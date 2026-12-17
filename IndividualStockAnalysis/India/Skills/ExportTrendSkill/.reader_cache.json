@@ -35146,30 +35146,43 @@
     "anz": 0,
     "canada": 0,
     "efta": 0,
-    "eu": 25,
-    "gulf": 0,
-    "other": 25,
-    "uk": 5,
-    "us": 45
+    "eu": 20,
+    "gulf": 5,
+    "other": 40,
+    "uk": 0,
+    "us": 35
    },
    "destinations_basis": "inferred",
-   "export_share_band": "10-25%",
-   "export_share_pct": null,
-   "export_share_period": "FY25",
-   "export_share_quote": null,
+   "export_share_band": "under 10%",
+   "export_share_pct": 9.8,
+   "export_share_period": "Q1 FY27",
+   "export_share_quote": "Exports account for 9.8% of consolidated revenue at present.",
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "Supplies Indian two-wheeler, car and appliance makers; cheaper imported cars or appliances could marginally displace domestic volumes",
+   "import_risk_why": "Supplies Indian auto and appliance OEMs; lower duties on EU cars or machinery only marginally affect its domestic customer base.",
    "made_abroad_pct": 0,
    "sector": "auto_components",
-   "tariff_hurt": "",
-   "trade": [],
-   "trade_action": "none",
+   "tariff_hurt": "US tariff uncertainty led customers to prepone orders into an earlier quarter, distorting shipment timing and quarterly export growth.",
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "eu",
+     "quote": "There are a lot of very strong automotive customers and appliance companies that are ba sed in the EU.",
+     "says": "India-EU deal seen as positive; many strong automotive and appliance customers are based in the EU, though SJS was not waiting for it."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "So, a lot of these orders were preponed, where in Q3 we shipped material just to get over those tariff uncertainty that were there.",
+     "says": "Tariff uncertainty caused customers to prepone shipments into Q3, distorting quarterly growth; management still sees US market open to its niche products."
+    }
+   ],
+   "trade_action": "talk",
    "trend": "growing",
-   "trend_quote": null,
-   "what_it_exports": "Decorative aesthetic parts: appliques, logos, dials, badges, chrome-plated and optical plastic parts for automakers and appliance brands"
+   "trend_quote": "Exports continued to gain traction during the quarter, growing by 83.2% year-on-year to Rs. 255.8 mn and contributing 9.8% of consolidated revenue.",
+   "what_it_exports": "Decorative aesthetic and functional parts — logos, decals, dials, cover glass, display systems — for global auto and appliance OEMs"
   },
-  "stamp": "0bb82189dfa8017d7210d3856900d3e0"
+  "stamp": "955b37ee7d78c45199cb3b35daea5f83"
  },
  "export::SKFINDIA": {
   "answer": {
@@ -35376,26 +35389,48 @@
  "export::SKYWAYS": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
-   "destinations": null,
-   "destinations_basis": "unknown",
+   "confidence": "medium",
+   "destinations": {
+    "anz": 0,
+    "canada": 0,
+    "efta": 0,
+    "eu": 5,
+    "gulf": 25,
+    "other": 55,
+    "uk": 15,
+    "us": 0
+   },
+   "destinations_basis": "inferred",
    "export_share_band": "unknown",
    "export_share_pct": null,
    "export_share_period": "",
    "export_share_quote": null,
-   "exports": "unclear",
+   "exports": "services",
    "import_risk": "none",
-   "import_risk_why": "Logistics/air services provider; lower Indian import duties would not displace its domestic service revenue.",
+   "import_risk_why": "Logistics provider earns on both export and import cargo, so lower Indian duties raise volumes rather than threaten sales.",
    "made_abroad_pct": null,
    "sector": "other_services",
    "tariff_hurt": "",
-   "trade": [],
-   "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": ""
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "uk",
+     "quote": "With the India-UK FTA now in place, we are confident that this step will further boost our business volumes, not just on India-UK trade lane but also for global customers seeking logistics solutions in UK.",
+     "says": "India-UK FTA expected to boost volumes on the India-UK lane and attract global customers needing logistics in the UK."
+    },
+    {
+     "effect": "helps",
+     "market": "other",
+     "quote": "Free trade agreements are creating further momentum by improving market access for Indian exporters, reducing friction across cross-bor der trade.",
+     "says": "New FTAs improve market access for Indian exporters and cut cross-border friction, creating opportunity for India-to-world logistics connectivity."
+    }
+   ],
+   "trade_action": "talk",
+   "trend": "growing",
+   "trend_quote": "And Skyways, in the same period, actually on the air export side has grown 19%.",
+   "what_it_exports": "Air, ocean and express freight forwarding and logistics services moving India-linked international cargo for exporters and global customers"
   },
-  "stamp": "e0dffc933cabd74d8a09da642fd3027b"
+  "stamp": "187a9a2cc65e4991a5d3b35be7c56a45"
  },
  "export::SMCGLOBAL": {
   "answer": {
@@ -35592,35 +35627,60 @@
  "export::SOMANYCERA": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
+   "confidence": "high",
    "destinations": {
-    "anz": 3,
-    "canada": 2,
+    "anz": 5,
+    "canada": 0,
     "efta": 0,
-    "eu": 5,
-    "gulf": 30,
-    "other": 45,
+    "eu": 10,
+    "gulf": 20,
+    "other": 60,
     "uk": 5,
-    "us": 10
+    "us": 0
    },
    "destinations_basis": "inferred",
    "export_share_band": "under 10%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "export_share_pct": 2,
+   "export_share_period": "FY26",
+   "export_share_quote": "It's only about 1.5% to 2% we export, and we think we will be at that figure only.",
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "Tiles not in the listed duty-cut categories; premium European tile imports are a small, niche competitive threat",
-   "made_abroad_pct": 0,
+   "import_risk_why": "Tiles and bathware are not in the liberalised categories; domestic retail demand drives sales, imports are a minor threat.",
+   "made_abroad_pct": null,
    "sector": "building_materials",
-   "tariff_hurt": "EU anti-dumping duties imposed on Indian ceramic tiles raise landed cost in Europe; a US duty probe on Indian tiles also adds risk.",
-   "trade": [],
-   "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Ceramic and vitrified floor/wall tiles, and some sanitaryware and bath fittings"
+   "tariff_hurt": "",
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "us",
+     "quote": "As far as American tariffs are concerned which is a positive for India for the tile market.",
+     "says": "American tariffs seen as a positive for India's tile market, so overall exports should also grow."
+    },
+    {
+     "effect": "neutral",
+     "market": "us",
+     "quote": "We don't export to the US at all and what we are hearing is that the US duty which they were talking is not going to be as severe",
+     "says": "US anti-dumping duty talk irrelevant to the company since it does not export to the US at all."
+    },
+    {
+     "effect": "neutral",
+     "market": "eu",
+     "quote": "So these strategic calls of EU, etcetera, doesn't really affect Somany Ceramics immediately.",
+     "says": "EU strategic trade measures do not affect Somany immediately given its tiny export share."
+    },
+    {
+     "effect": "helps",
+     "market": "other",
+     "quote": "Any which way India will become slightly more competitive in the export market, wherever China was very significant.",
+     "says": "Where China was significant, India becomes slightly more competitive in export markets, benefiting the Indian tile industry."
+    }
+   ],
+   "trade_action": "talk",
+   "trend": "steady",
+   "trend_quote": "It's only about 1.5% to 2% we export, and we think we will be at that figure only.",
+   "what_it_exports": "Ceramic and vitrified tiles, plus bathware/sanitaryware, shipped to roughly 71 countries; value-added, less price-sensitive products"
   },
-  "stamp": "54dbed2ded020c7c08713e3454eddecb"
+  "stamp": "8e1bdfcca341f73dd3865dd952a3ee66"
  },
  "export::SONACOMS": {
   "answer": {
@@ -35792,49 +35852,55 @@
     "anz": 0,
     "canada": 0,
     "efta": 0,
-    "eu": 20,
+    "eu": 30,
     "gulf": 0,
-    "other": 10,
-    "uk": 60,
-    "us": 10
+    "other": 0,
+    "uk": 45,
+    "us": 25
    },
-   "destinations_basis": "inferred",
+   "destinations_basis": "stated",
    "export_share_band": "over 50%",
    "export_share_pct": null,
    "export_share_period": "",
    "export_share_quote": null,
    "exports": "goods",
-   "import_risk": "low",
-   "import_risk_why": "Domestic brand and retail business is small; listed duty-cut categories do not cover apparel.",
-   "made_abroad_pct": 0,
+   "import_risk": "none",
+   "import_risk_why": "",
+   "made_abroad_pct": null,
    "sector": "textiles_apparel",
-   "tariff_hurt": "US tariff increases on Indian apparel raised landed costs and slowed US order growth, though US is a small share of its exports.",
+   "tariff_hurt": "US tariffs disrupted Young Brand bookings in Q2 FY26, forcing calibrated commercial support to customers with spillover effects into later quarters.",
    "trade": [
     {
      "effect": "helps",
      "market": "uk",
-     "quote": null,
-     "says": "Management sees the India-UK trade agreement removing roughly 10-12% UK import duty on garments as a major advantage, given its UK-heavy customer base."
+     "quote": "This agreement climinates tariffs on nearly all Indian textile and apparel exports to the UK., allowing for expanded exports and increasing trade going ahead.",
+     "says": "India-UK FTA removes tariffs on nearly all Indian textile and apparel exports to the UK, enabling expanded exports."
+    },
+    {
+     "effect": "helps",
+     "market": "us",
+     "quote": "The India -U.S. pact, which brings tariffs down to 18% strengthens our competitiveness and opens access to USD 118 billion U.S. textile import market.",
+     "says": "India-US pact cuts tariffs to 18%, improving competitiveness and opening access to the large US textile import market."
     },
     {
      "effect": "helps",
      "market": "eu",
-     "quote": null,
-     "says": "Management expects a future India-EU trade agreement to improve competitiveness versus Bangladesh and Vietnam in European markets."
+     "quote": "EU will also be through during the same time, duty -free.",
+     "says": "EU-India trade deal signed and expected to become operational duty-free within a few months."
     },
     {
      "effect": "hurts",
      "market": "us",
-     "quote": null,
-     "says": "Higher US tariffs on Indian goods cited as a headwind, though management notes limited direct US exposure."
+     "quote": "The US tariff situation in Q2 temporarily disrupted the booking, and we provided calibrated commercial support to maintain continuity, which had a spillover effect into later quarters.",
+     "says": "US tariffs temporarily disrupted order bookings at the wholly US-facing Young Brand unit, requiring commercial support with spillover into later quarters."
     }
    ],
    "trade_action": "talk",
    "trend": "growing",
-   "trend_quote": null,
-   "what_it_exports": "Knitted garments, mainly infant and kidswear, plus some adult knitwear, for large foreign retailers; also yarn."
+   "trend_quote": "The export witnessed a growth of 24% year -on-year with export quantity of 18.9 million pieces in Q2 FY26 compared to 15.3 million pieces in Q2 FY25.",
+   "what_it_exports": "Knitted garments — kidswear and intimate wear — shipped to UK, European and US retail brands"
   },
-  "stamp": "2a636cbe0877a7a362fdd56bd2a22013"
+  "stamp": "ec134a7af9ab4a4634dce08645ad207d"
  },
  "export::SPECTRUM": {
   "answer": {
@@ -35921,35 +35987,54 @@
  "export::SPORTKING": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
+   "confidence": "high",
    "destinations": {
-    "anz": 1,
-    "canada": 1,
+    "anz": 0,
+    "canada": 0,
     "efta": 0,
-    "eu": 15,
-    "gulf": 3,
-    "other": 73,
-    "uk": 2,
-    "us": 5
+    "eu": 7,
+    "gulf": 0,
+    "other": 93,
+    "uk": 0,
+    "us": 0
    },
    "destinations_basis": "inferred",
-   "export_share_band": "25-50%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "export_share_band": "over 50%",
+   "export_share_pct": 52,
+   "export_share_period": "FY25",
+   "export_share_quote": "For the full financial year exports grew by 15%, contributing to a little more than majority of the financial sales at 52%.",
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "Yarn is outside the listed duty-cut categories; EU/UK spinners are not competitive in Indian cotton yarn.",
-   "made_abroad_pct": null,
+   "import_risk_why": "Yarn is not among the goods India is cutting duties on; cotton imports are an input, not a competing product.",
+   "made_abroad_pct": 0,
    "sector": "textiles_apparel",
-   "tariff_hurt": "",
-   "trade": [],
-   "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Cotton, blended and acrylic yarn; some knitted fabric, from its Punjab spinning mills."
+   "tariff_hurt": "High US tariffs on Indian apparel muted demand for 3-4 months, dampening the substantial growth seen the previous year.",
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "eu",
+     "quote": "But for yarn, sir, we are just going to get zero duty access to EU market, and we are anticipating the demand from the domestic garment manufacturers from the increased export.",
+     "says": "Under the EU FTA yarn gets zero duty access to the EU, and garment duties fall from 12% to 0%, lifting domestic yarn demand."
+    },
+    {
+     "effect": "helps",
+     "market": "uk",
+     "quote": "I think it has just happened last month, and we have not received any orders really which has been coming out of this U.K. FTA right now.",
+     "says": "UK FTA benefit expected only indirectly and over time; no orders received yet from it."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "So because of high tariffs on -- by U.S.A. on Indian apparel, the demand has been very muted for last 3, 4 months.",
+     "says": "High US tariffs on Indian apparel muted demand for three to four months, dampening growth, though the trade deal now leaves India better placed than competitors."
+    }
+   ],
+   "trade_action": "talk",
+   "trend": "growing",
+   "trend_quote": "Overall quarterly exports increased by 43% year-on-year and 5% sequentially.",
+   "what_it_exports": "Cotton and blended yarn, plus a smaller share of garments, shipped mainly to Bangladesh and China"
   },
-  "stamp": "2abb2e5b830ea18a59d2495c9d01c8f9"
+  "stamp": "0dd7f433316c353a0599e16075f1bf7a"
  },
  "export::SRF": {
   "answer": {
@@ -36035,61 +36120,107 @@
     "anz": 0,
     "canada": 0,
     "efta": 0,
-    "eu": 30,
+    "eu": 52,
     "gulf": 0,
-    "other": 20,
-    "uk": 5,
-    "us": 45
+    "other": 4,
+    "uk": 0,
+    "us": 44
    },
-   "destinations_basis": "inferred",
-   "export_share_band": "25-50%",
+   "destinations_basis": "stated",
+   "export_share_band": "10-25%",
    "export_share_pct": null,
    "export_share_period": "",
    "export_share_quote": null,
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "Lower EU steel duties cut input costs; imported cars arrive with wheels fitted, so domestic OEM wheel demand is little affected.",
+   "import_risk_why": "Supplies wheels to domestic OEM plants; cheaper EU/UK car and steel imports only indirectly affect its India volumes.",
    "made_abroad_pct": null,
    "sector": "auto_components",
-   "tariff_hurt": "US Section 232 steel and derivative-product tariffs raise landed cost of India-made wheels in its largest export market.",
+   "tariff_hurt": "US tariffs cut exports 26% year-on-year to INR111 crores in Q2 and 19% later, eroding the high-margin export segment and EBITDA growth.",
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "us",
+     "quote": "One is we definitely think that the tariff situation in U.S. is pretty much it has come under control, and we expect further improvement in terms of having greater access to the market based on the trade deal negotiations that are going on as we speak in Delhi.",
+     "says": "Expects greater US market access from ongoing trade deal negotiations in Delhi, possibly preferential access for India."
+    },
+    {
+     "effect": "helps",
+     "market": "us",
+     "quote": "And so now with the tariffs coming down to 10%, and now we feel that it's a level playing field for everyone, so that's why you will see that in the month of June, we have shown a 7% increase in exports.",
+     "says": "US tariffs falling to 10% levelled the field versus Vietnam and Thailand, producing a 7% export increase in June."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "To mitigate the impact of the recent imposed tariff, we are working on derisking strategy, thereby reducing our dependence on U.S. market with specific focus on Europe and South America.",
+     "says": "US tariff hikes on Indian imports cut high-margin export revenue; company derisking by shifting focus to Europe and South America."
+    },
+    {
+     "effect": "helps",
+     "market": "eu",
+     "quote": "The demand side is fairly stable in Europe, given that old customers and no tariff situation or anything of that sort.",
+     "says": "No tariff issues in Europe; demand stable with old customers, Europe now over 58% of export revenue."
+    }
+   ],
+   "trade_action": "concrete",
+   "trend": "falling",
+   "trend_quote": "On the export front, our exports declined by 19%.",
+   "what_it_exports": "Steel and aluminium alloy wheels, off-road/OTR wheels and aluminium knuckles for automotive OEMs abroad"
+  },
+  "stamp": "70ae6c180f4ea16492728be829f902a9"
+ },
+ "export::STALLION": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "medium",
+   "destinations": {
+    "anz": 0,
+    "canada": 0,
+    "efta": 0,
+    "eu": 0,
+    "gulf": 40,
+    "other": 60,
+    "uk": 0,
+    "us": 0
+   },
+   "destinations_basis": "inferred",
+   "export_share_band": "under 10%",
+   "export_share_pct": null,
+   "export_share_period": "",
+   "export_share_quote": null,
+   "exports": "goods",
+   "import_risk": "medium",
+   "import_risk_why": "Lower Indian duties on EU chemicals could pressure its domestic refrigerant and fluorochemical sales, which are mostly India-focused.",
+   "made_abroad_pct": null,
+   "sector": "chemicals",
+   "tariff_hurt": "Global tariff-related headwinds and geopolitical disruption hit Indian exports to Africa and the Middle East and trans-shipment routes.",
    "trade": [
     {
      "effect": "hurts",
      "market": "us",
-     "quote": null,
-     "says": "Management has flagged US tariffs on steel and steel-derivative products, including wheels, as a pressure on US-bound shipments and pricing."
+     "quote": "Second, more important is after the latest impact with US in this tariff war, the Indian Government has also realized there's no permanent friends.",
+     "says": "Management cited the US tariff war as pushing India back toward Asia-first sourcing and making dealing with China less of a taboo."
+    },
+    {
+     "effect": "hurts",
+     "market": "other",
+     "quote": "Lot of the Indian exports to Africa to a lot of places even Middle East in all the countries, sizable market that was there, it's completely impacted.",
+     "says": "Indian exports to Africa and the Middle East, plus trans-shipment and shipping routes, are described as completely impacted."
+    },
+    {
+     "effect": "neutral",
+     "market": "gulf",
+     "quote": "we definitely have plans for export and also enhancing our footprint across other countries, meaning we have plans for Middle East, we have plans Middle East is more for accessing African sales.",
+     "says": "Plans Middle East presence as a stepping point to control African and Middle Eastern sales, given insecure dealings in Africa."
     }
    ],
    "trade_action": "none",
    "trend": "unknown",
    "trend_quote": null,
-   "what_it_exports": "Steel and aluminium alloy wheels for passenger cars, commercial vehicles, tractors and trailers, supplied to global OEMs and aftermarket."
+   "what_it_exports": "Refrigerant gases such as R32 and HFO blends, and other fluorochemical products"
   },
-  "stamp": "2cb58accab607c9920d35728085f7de9"
- },
- "export::STALLION": {
-  "answer": {
-   "_model": "claude-opus-5",
-   "confidence": "low",
-   "destinations": null,
-   "destinations_basis": "unknown",
-   "export_share_band": "under 10%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
-   "exports": "unclear",
-   "import_risk": "low",
-   "import_risk_why": "Lower EU chemical duties could add competition in refrigerant gases, but cheaper imported inputs also help this import-based debulker.",
-   "made_abroad_pct": null,
-   "sector": "chemicals",
-   "tariff_hurt": "",
-   "trade": [],
-   "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Possibly refrigerant and industrial gases; the business is primarily domestic Indian sourcing, debulking and distribution."
-  },
-  "stamp": "6ec7029339705c4ec4493af350d8a1e9"
+  "stamp": "cc22b337d3b2e430f52c4b23c0440123"
  },
  "export::STAR": {
   "answer": {
@@ -36176,35 +36307,54 @@
  "export::STEELCAS": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
+   "confidence": "high",
    "destinations": {
     "anz": 5,
-    "canada": 0,
+    "canada": 5,
     "efta": 0,
-    "eu": 35,
+    "eu": 20,
     "gulf": 0,
-    "other": 20,
-    "uk": 5,
-    "us": 35
+    "other": 15,
+    "uk": 10,
+    "us": 45
    },
    "destinations_basis": "inferred",
    "export_share_band": "over 50%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "export_share_pct": 60,
+   "export_share_period": "FY26",
+   "export_share_quote": "During the year, exports contributed over 60% of revenues, reaffirming our str ong global positioning, while we continued to witness steady traction from North America and other developed markets alongside increased engagement with global OEMs driven by ongoing supply chain diversification.",
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "Castings are customer-specific; EU steel duty cuts mainly affect commodity steel, not engineered castings",
-   "made_abroad_pct": 0,
+   "import_risk_why": "Lower EU duties on iron, steel and machinery could add competition for its Indian OEM castings sales, but EU castings are costlier.",
+   "made_abroad_pct": null,
    "sector": "engineering",
-   "tariff_hurt": "",
-   "trade": [],
-   "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Steel castings for earthmoving, mining, construction and railway equipment makers"
+   "tariff_hurt": "US tariffs moderated demand; share of sales to the US fell from about 30% last year to roughly 26-27%.",
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "uk",
+     "quote": "Moreover, trade agreement with U.K. has been finalized and our t ariffs on steel castings are lower in U.K.",
+     "says": "UK trade agreement finalised and tariffs on steel castings are lower in the UK, making India more competitive."
+    },
+    {
+     "effect": "neutral",
+     "market": "eu",
+     "quote": "But at the moment, the duty levels are around 6%, 6.5% between India and European Union.",
+     "says": "India-EU duty currently around 6-6.5%; management unsure what duty levels will be after the trade agreement takes effect."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "While we are seeing some moderation in the U.S. due to tariff -related and broader geopolitical factors, interest from customers and investors remains strong across other markets, rei nforcing confidence in our strategy and execution.",
+     "says": "US tariffs caused moderation in US demand, though products stay cost-competitive versus Chinese suppliers; a US trade deal is awaited."
+    }
+   ],
+   "trade_action": "talk",
+   "trend": "growing",
+   "trend_quote": "In this environment, the export segment has clearly emerged as a stronger growth driver, consistently outperforming the domestic business across both the quarter and the full year.",
+   "what_it_exports": "Steel castings and machined components for earthmoving, mining, construction, locomotive and railway OEMs"
   },
-  "stamp": "d12e9fe2a92e995b4f3f76f701f5d353"
+  "stamp": "2fc075b48650b8a92451024f23ebdd52"
  },
  "export::STLNETWORK": {
   "answer": {
@@ -36300,35 +36450,54 @@
  "export::STOVEKRAFT": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
+   "confidence": "high",
    "destinations": {
     "anz": 0,
     "canada": 0,
     "efta": 0,
-    "eu": 5,
-    "gulf": 15,
-    "other": 15,
-    "uk": 5,
-    "us": 60
+    "eu": 20,
+    "gulf": 0,
+    "other": 10,
+    "uk": 0,
+    "us": 70
    },
    "destinations_basis": "inferred",
-   "export_share_band": "under 10%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "export_share_band": "10-25%",
+   "export_share_pct": 10.7,
+   "export_share_period": "FY26",
+   "export_share_quote": "For FY '26, e -commerce contribution at 35.9%, general trade, 29.7%; modern retail 12.4% OEM export 10.7%, retail E BOs at 7.5% an d corporate sales at 3.8%.",
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "Competition in India is mainly from Chinese imports and local players; EU machinery or appliance duty cuts are of limited relevance.",
+   "import_risk_why": "Sells kitchen appliances in India; no passage mentions competition from imports under India's trade agreements.",
    "made_abroad_pct": null,
    "sector": "consumer_goods",
-   "tariff_hurt": "unknown; higher US tariffs on Indian goods in 2025 plausibly pressured its US cookware exports, but specific management commentary is not known to me.",
-   "trade": [],
-   "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Kitchen and home appliances: pressure cookers, non-stick cookware, LPG stoves, small electrical appliances, made at Indian plants."
+   "tariff_hurt": "US tariffs disrupted export orders, causing lower export sales and a 6.4% consolidated revenue degrowth in Q3 FY26 and a lost growth opportunity.",
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "us",
+     "quote": "tariff on Indians goods from nearly 50% tariff to around 18% is expected to meaningfully improve export competitiveness and open more sustainable growth opportunities for the Indian kitchen appliance industry in global markets.",
+     "says": "US tariff on Indian goods cut from nearly 50% to about 18%, expected to improve export competitiveness; OEM export share rose to 8.7% in Q4."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "Export sales has faced headwinds due to persistent c onsistent uncertainty surrounding trade negotiations and tariff structures between India and the United States.",
+     "says": "Uncertainty over India-US trade negotiations and tariff structures created export headwinds and delayed order completion."
+    },
+    {
+     "effect": "neutral",
+     "market": "us",
+     "quote": "All our exports are on FOB basis, including freight or tariff is borne by our customers.",
+     "says": "All exports are FOB, so tariffs and customs duties are paid by the overseas customer, not Stove Kraft."
+    }
+   ],
+   "trade_action": "concrete",
+   "trend": "growing",
+   "trend_quote": "Exports will continue to grow.",
+   "what_it_exports": "Kitchen appliances and cookware, including pressure cookers, made in India for OEM customers such as IKEA"
   },
-  "stamp": "ceea220490e2b259bb55c5b00696c08a"
+  "stamp": "da4e4b2892116a7c8214312bb84d2779"
  },
  "export::STYL": {
   "answer": {
@@ -36385,35 +36554,60 @@
  "export::STYLAMIND": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "medium",
+   "confidence": "high",
    "destinations": {
-    "anz": 8,
+    "anz": 5,
     "canada": 2,
-    "efta": 1,
-    "eu": 28,
-    "gulf": 12,
-    "other": 32,
+    "efta": 0,
+    "eu": 50,
+    "gulf": 10,
+    "other": 20,
     "uk": 5,
-    "us": 12
+    "us": 8
    },
    "destinations_basis": "inferred",
    "export_share_band": "over 50%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "export_share_pct": 75,
+   "export_share_period": "FY26",
+   "export_share_quote": "Yes, 75% is exports.",
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "Laminates and solid surfaces are not among the product lines covered by these duty concessions",
+   "import_risk_why": "Domestic share is small and laminates face little duty-cut exposure; only acrylic raw-material dumping is a mild concern.",
    "made_abroad_pct": null,
    "sector": "building_materials",
-   "tariff_hurt": "",
-   "trade": [],
-   "trade_action": "none",
+   "tariff_hurt": "US tariff hikes (up to 50%) made American buyers reduce purchases and stall orders; tariff now 10% but uncertain.",
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "eu",
+     "quote": "We are bullish for the European market definitely.",
+     "says": "EU trade deal announced; management bullish on Europe, its biggest market, expecting it will help compete with European manufacturers once in force."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "USA also, they are not buying, they have reduced buying.",
+     "says": "US tariff rose to 50% at one point, buyers reduced purchases; currently 10% and under review."
+    },
+    {
+     "effect": "neutral",
+     "market": "us",
+     "quote": "The tariff right now, US is 10%.",
+     "says": "Tariff currently 10%, re-implemented after it was due to drop; situation uncertain but orders still processed."
+    },
+    {
+     "effect": "hurts",
+     "market": "other",
+     "quote": "Do not know about dumping, they are doing 15 to 20% less than us.",
+     "says": "Anti-dumping duty on acrylic from China and Korea uncertain; they price 15-20% below Stylam."
+    }
+   ],
+   "trade_action": "talk",
    "trend": "growing",
-   "trend_quote": null,
-   "what_it_exports": "Decorative high-pressure laminates, compact laminates, exterior cladding panels and acrylic solid surfaces"
+   "trend_quote": "V alue growth has been 14%, yes, b ut volume growth has not picked up.",
+   "what_it_exports": "High-pressure decorative laminates, acrylic solid surface and allied laminate sheets made in India"
   },
-  "stamp": "ffbd80623cef98a50bebc56972d39d71"
+  "stamp": "767ce849df0a297ff26b4f474425b153"
  },
  "export::STYLEBAAZA": {
   "answer": {
@@ -36699,40 +36893,59 @@
  "export::SUNDRMFAST": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
+   "confidence": "medium",
    "destinations": {
-    "anz": 2,
-    "canada": 2,
-    "efta": 1,
-    "eu": 25,
-    "gulf": 2,
-    "other": 18,
+    "anz": 0,
+    "canada": 5,
+    "efta": 0,
+    "eu": 15,
+    "gulf": 3,
+    "other": 22,
     "uk": 5,
-    "us": 45
+    "us": 50
    },
-   "destinations_basis": "inferred",
+   "destinations_basis": "stated",
    "export_share_band": "25-50%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "export_share_pct": 25,
+   "export_share_period": "FY26",
+   "export_share_quote": "And as our exports, in fact, had dropped due to tariff and other impact last year to around 25% of our total revenues, it's back to almost 30% now.",
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "Lower duties on EU/US machinery and steel could add import competition in fasteners, but OEM ties limit it",
+   "import_risk_why": "Lower EU duties on iron, steel and machinery could expose its Indian fastener and component sales to more import competition",
    "made_abroad_pct": null,
    "sector": "auto_components",
-   "tariff_hurt": "",
-   "trade": [],
-   "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "High-tensile fasteners, powder metal parts, radiator caps, hubs, shafts, cold-extruded and forged precision components for global auto OEMs and tier-1s"
+   "tariff_hurt": "US tariffs of 25% to 50% on iron and steel content cut contribution and pushed exports down from about 30% to 23-25% of revenue",
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "uk",
+     "quote": "See, as far as the U.K. FTA is concerned, I think it's too early to talk on that. But definitely, we see opportunities there.",
+     "says": "Too early to assess the UK FTA, but management sees opportunities there and is expanding in Europe and UK"
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "some of our products are at 25%, some of them are 50% depending on the iron and steel content and that has had an impact at the contribution stage",
+     "says": "US tariffs of 25-50% depending on iron and steel content hit contribution; exports moderated because of tariff pressures"
+    },
+    {
+     "effect": "helps",
+     "market": "us",
+     "quote": "Also, as you know, the reciprocal duty is down to 10%.",
+     "says": "Reciprocal duty cut to 10% and customer reimbursements eased the tariff burden, though steel/aluminium duties stay high"
+    }
+   ],
+   "trade_action": "talk",
+   "trend": "growing",
+   "trend_quote": "again, a strong performance of 40% in exports, and the OE business has done well",
+   "what_it_exports": "Fasteners and precision engineered auto components for commercial vehicles, cars, off-road vehicles and aftermarket customers abroad"
   },
-  "stamp": "229ae523d04d4d8d33e2bc1fa8fdadf5"
+  "stamp": "e6b0b5f897fc7fd6d74240b338510809"
  },
  "export::SUNDROP": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
+   "confidence": "medium",
    "destinations": {
     "anz": 0,
     "canada": 0,
@@ -36749,18 +36962,18 @@
    "export_share_period": "",
    "export_share_quote": null,
    "exports": "goods",
-   "import_risk": "low",
-   "import_risk_why": "Lower duties on EU/EFTA processed foods and confectionery could add competition in its snacks and spreads categories",
+   "import_risk": "medium",
+   "import_risk_why": "Lower Indian duties on EU/EFTA processed food could increase competition for its Italian olive oil, pasta and olives range",
    "made_abroad_pct": null,
    "sector": "food_agri",
    "tariff_hurt": "",
    "trade": [],
    "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Packaged foods and snacks - Act II popcorn, Sundrop edible oils, peanut butter and spreads"
+   "trend": "growing",
+   "trend_quote": "And that business also has been growing strongly for us.",
+   "what_it_exports": "Packaged and culinary food products (Del Monte range, mayonnaise, sauces) to food-service key accounts abroad"
   },
-  "stamp": "5a7d59dc1db6fbad776fd5d2a7c1f1d1"
+  "stamp": "88ea7e1735230d138d02f18d70572fc0"
  },
  "export::SUNFLAG": {
   "answer": {
@@ -36906,14 +37119,14 @@
    "_model": "claude-opus-5",
    "confidence": "medium",
    "destinations": {
-    "anz": 2,
-    "canada": 2,
+    "anz": 0,
+    "canada": 5,
     "efta": 0,
     "eu": 30,
-    "gulf": 3,
-    "other": 18,
-    "uk": 5,
-    "us": 40
+    "gulf": 0,
+    "other": 20,
+    "uk": 0,
+    "us": 45
    },
    "destinations_basis": "inferred",
    "export_share_band": "10-25%",
@@ -36922,17 +37135,36 @@
    "export_share_quote": null,
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "Supplies custom cables to Indian two-wheeler OEMs; imported EU/UK cars and machinery barely substitute for its domestic sales",
+   "import_risk_why": "EU/US machinery and component duty cuts could add import competition, but company supplies OEM-specified cables domestically.",
    "made_abroad_pct": null,
    "sector": "auto_components",
-   "tariff_hurt": "",
-   "trade": [],
-   "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Automotive control cables, speedometer/instrument clusters and halogen lamps/bulbs to vehicle OEMs and aftermarket distributors overseas"
+   "tariff_hurt": "US tariffs on India and other sourcing bases created a complex scenario; most were passed on, but some costs could not be passed on.",
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "us",
+     "quote": "-India tariff agreement has provided a kind of a directional comfort.",
+     "says": "US-India tariff agreement gives directional comfort, though implementation details are still awaited."
+    },
+    {
+     "effect": "helps",
+     "market": "us",
+     "quote": "And now hopefully with this tariff uncertainties coming behind us, I would say that we will now focus on winning business and establishing ourselves in the US market by strongly positioning ourselves onshore and nearshore.",
+     "says": "With tariff uncertainty behind, focus shifts to winning business and positioning onshore and nearshore in the US."
+    },
+    {
+     "effect": "neutral",
+     "market": "us",
+     "quote": "All I can say is that the tariffs have been passed, passed on to customers.",
+     "says": "Most US tariff costs across India, China and other sourcing countries have been passed on to customers."
+    }
+   ],
+   "trade_action": "talk",
+   "trend": "growing",
+   "trend_quote": "We had a strong export growth from India, nearly 35%, I think.",
+   "what_it_exports": "Automotive and non-automotive control cables and related mechanical components made in India, shipped mainly to Western markets"
   },
-  "stamp": "626cf30b319c1172ee3b600d170be20d"
+  "stamp": "66d37a4e72e6e58d96c66aa9c81db926"
  },
  "export::SUPREMEIND": {
   "answer": {
@@ -37349,33 +37581,58 @@
    "_model": "claude-opus-5",
    "confidence": "medium",
    "destinations": {
-    "anz": 2,
-    "canada": 1,
+    "anz": 15,
+    "canada": 0,
     "efta": 0,
-    "eu": 5,
-    "gulf": 30,
-    "other": 55,
-    "uk": 2,
-    "us": 5
+    "eu": 0,
+    "gulf": 20,
+    "other": 35,
+    "uk": 0,
+    "us": 30
    },
    "destinations_basis": "inferred",
-   "export_share_band": "under 10%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "export_share_band": "10-25%",
+   "export_share_pct": 10,
+   "export_share_period": "FY25",
+   "export_share_quote": "So broadly, you can say that, 90% is domestic and 10% is export.",
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "Air coolers face little EU/UK/US competition; main import pressure is Chinese, not from these agreements",
-   "made_abroad_pct": null,
+   "import_risk_why": "Air coolers face mainly Chinese, not EU/UK/US, competition; Indian duty cuts under these agreements touch little of its range.",
+   "made_abroad_pct": 25,
    "sector": "consumer_goods",
    "tariff_hurt": "",
-   "trade": [],
-   "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Air coolers and related cooling appliances made in India, shipped to overseas distributors and retailers"
+   "trade": [
+    {
+     "effect": "neutral",
+     "market": "uk",
+     "quote": "U.K. is not such a huge, huge market. In any case, the duties weren't there. So really it will not matter.",
+     "says": "UK FTA brings no real benefit; UK is a small market and duties were not there anyway."
+    },
+    {
+     "effect": "helps",
+     "market": "us",
+     "quote": "Currently as we speak , the duty on China is about 145% , while on India , it is 26%.",
+     "says": "US tariff on India far below China's, giving Symphony a price arbitrage versus Chinese competitors and an incentive to export from India."
+    },
+    {
+     "effect": "neutral",
+     "market": "us",
+     "quote": "Fortunately, by the time our products reached the shores of America, even this year, the tariff had come down to whatever, 12% or so. So even from India, it wasn't really material.",
+     "says": "By the time shipments reached the US the tariff had fallen to about 12%, so it was not material from India."
+    },
+    {
+     "effect": "helps",
+     "market": "other",
+     "quote": "now in Mexico, despite they have imposed tariff up to 50%, as far as air cooler is concerned, there is no tariff",
+     "says": "Mexico levies no tariff on air coolers despite tariffs up to 50% elsewhere, and none between Mexico and the US."
+    }
+   ],
+   "trade_action": "talk",
+   "trend": "falling",
+   "trend_quote": "Export revenue was impacted mainly on account of ongoing Middle East geopolitical headwinds.",
+   "what_it_exports": "Air coolers and other cooling appliances made in India, shipped to group subsidiaries and customers in the US, Mexico, Middle East and Australia"
   },
-  "stamp": "d9d20375d417a65c436c6c155a974464"
+  "stamp": "a1d82a7e9eb656b0951f1c2b17c55b8a"
  },
  "export::SYNCOMF": {
   "answer": {
@@ -37566,35 +37823,60 @@
  "export::TALBROAUTO": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "medium",
+   "confidence": "high",
    "destinations": {
     "anz": 0,
     "canada": 0,
     "efta": 0,
-    "eu": 45,
-    "gulf": 5,
-    "other": 20,
-    "uk": 5,
-    "us": 25
+    "eu": 26,
+    "gulf": 0,
+    "other": 6,
+    "uk": 54,
+    "us": 14
    },
-   "destinations_basis": "inferred",
-   "export_share_band": "10-25%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "destinations_basis": "stated",
+   "export_share_band": "25-50%",
+   "export_share_pct": 25,
+   "export_share_period": "9M FY26",
+   "export_share_quote": "Over the 9 -month period, contribution from exports came at 25%.",
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "Mostly India OEM/aftermarket supply; lower duties on EU/UK cars and machinery pose limited direct competition.",
+   "import_risk_why": "Cheaper EU/UK car and machinery imports could marginally dent Indian OEM volumes it supplies, but components themselves face little direct substitution.",
    "made_abroad_pct": null,
    "sector": "auto_components",
-   "tariff_hurt": "",
-   "trade": [],
-   "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Gaskets, heat shields, forgings, chassis and suspension components for global automotive OEMs and aftermarket customers."
+   "tariff_hurt": "US tariffs stalled Meritor order, losing about INR30-40 crores of business; European demand also muted, denting forging exports.",
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "eu",
+     "quote": "The recently signed India -linked EU free trade agreement opens up opportunities for the auto com industry, not only in exports bu t also technology collaborations and investment -led growth.",
+     "says": "Newly signed India-EU FTA opens export, technology collaboration and investment opportunities; strong traction and a INR500 crore forging order from Europe."
+    },
+    {
+     "effect": "neutral",
+     "market": "uk",
+     "quote": "Not affecting components really, no.",
+     "says": "Management says the recent UK and EU FTAs do not really affect components; earlier it said it was too early to assess UK FTA benefits."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "That business couldn't mature because of Trump tariff, etcetera, when it was backed out.",
+     "says": "Trump tariffs caused Meritor business to be backed out, costing roughly INR30-40 crores, though the customer is now returning."
+    },
+    {
+     "effect": "helps",
+     "market": "eu",
+     "quote": "And in fact, we have recently received an order of INR500 crores in the Forging divisio n from Europe.",
+     "says": "With FTA and tariff reduction, management sees good European traction and cites a recent INR500 crore forging order from Europe."
+    }
+   ],
+   "trade_action": "concrete",
+   "trend": "steady",
+   "trend_quote": "Exports remain a significant part of our busines s, contributing to 26% of our total revenue.",
+   "what_it_exports": "Hot forgings, gaskets, chassis and suspension components for global OEMs and Tier-1 suppliers"
   },
-  "stamp": "64ce1d914e61549dfc1a5324a086f5f9"
+  "stamp": "e8f6e2f140c9ebc71cabf59c99c1e07f"
  },
  "export::TANLA": {
   "answer": {
@@ -37691,35 +37973,60 @@
  "export::TARSONS": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
+   "confidence": "high",
    "destinations": {
-    "anz": 3,
-    "canada": 2,
-    "efta": 2,
-    "eu": 40,
-    "gulf": 3,
+    "anz": 0,
+    "canada": 0,
+    "efta": 0,
+    "eu": 30,
+    "gulf": 0,
     "other": 25,
     "uk": 5,
-    "us": 20
+    "us": 40
    },
    "destinations_basis": "inferred",
-   "export_share_band": "10-25%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "export_share_band": "25-50%",
+   "export_share_pct": 35,
+   "export_share_period": "FY26",
+   "export_share_quote": "If you take Tarsons as 65% of business in India and 35% of business outside India",
    "exports": "goods",
-   "import_risk": "medium",
-   "import_risk_why": "Lower Indian duties on EU medical/optical devices and plastics could sharpen import competition in its domestic labware market",
+   "import_risk": "low",
+   "import_risk_why": "EU duty cuts could ease imported labware pricing in India, but management says the FTA will not affect domestic competition",
    "made_abroad_pct": null,
    "sector": "medical_devices",
-   "tariff_hurt": "",
-   "trade": [],
-   "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Plastic labware consumables: centrifuge tubes, pipettes and tips, petri dishes, cryoware, for research labs and diagnostics"
+   "tariff_hurt": "US tariff uncertainty, alongside Middle East supply disruption, helped drive a 13.4% export decline in Q4 FY26",
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "eu",
+     "quote": "The India -EU FTA is always welcome, because it makes our products more competitive, but the degree and the delta is sma ll.",
+     "says": "India-EU FTA cuts the 6% duty European importers pay on Tarsons products to zero, making them more competitive, though the delta is small."
+    },
+    {
+     "effect": "helps",
+     "market": "eu",
+     "quote": "But in Europe, we had similar duties, but with the India, EU F TA trade deal, if it comes into effect, it is not yet into effect, we might have a benefit of about certain percentage points between us and the Chinese.",
+     "says": "If the India-EU trade deal takes effect, Tarsons could gain several percentage points of duty advantage versus Chinese competitors in Europe."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "However, overall revenue growth was moderated by a 13.4% decline in export during the quarter, primarily due to the Middle East crisis, which disrupted supply chain and impacted shipment dispatch as well as uncertainties surrounding U.S.",
+     "says": "US tariff uncertainty contributed to the Q4 FY26 export decline; management awaits an India-US trade deal before discussing pass-through with customers."
+    },
+    {
+     "effect": "neutral",
+     "market": "us",
+     "quote": "In fact, customers are quite supporti ng to us , and customers and Tarsons both are optimistic about some reduction in tariffs.",
+     "says": "Tariffs on Tarsons products are the same as for the rest of India, change daily, and so far show no impact on business."
+    }
+   ],
+   "trade_action": "talk",
+   "trend": "growing",
+   "trend_quote": "Our standalone export business has witnessed a strong recovery growing 37% this quarter and 33% in H1 .",
+   "what_it_exports": "Life science labware plastics and consumables, including biopharmaceutical containers and bioprocess products, plus white-label contract manufacturing"
   },
-  "stamp": "68cc6a433c3f4c5a2cd0fd5890a515f5"
+  "stamp": "dd53a6436d085f5416470d6d9a395cca"
  },
  "export::TASTYBITE": {
   "answer": {
@@ -38276,18 +38583,37 @@
    "export_share_period": "",
    "export_share_quote": null,
    "exports": "none",
-   "import_risk": "none",
-   "import_risk_why": "Domestic freight, warehousing and coastal shipping services; lower Indian import duties would, if anything, raise cargo volumes.",
+   "import_risk": "low",
+   "import_risk_why": "Domestic logistics provider; cheaper imports shift cargo mix rather than displace its India services, and can add inbound volumes.",
    "made_abroad_pct": null,
-   "sector": "other_services",
-   "tariff_hurt": "",
-   "trade": [],
+   "sector": "none",
+   "tariff_hurt": "Customers' export production to West Asia slowed and tariff scepticism delayed customer plans, trimming freight volumes; shipping itself unaffected.",
+   "trade": [
+    {
+     "effect": "neutral",
+     "market": "other",
+     "quote": "Some of the sentiments because of the impending FTAs etc, is also having an impact on supply chain diversity.",
+     "says": "Sentiment around impending FTAs is affecting customers' supply chain diversity and network/supplier design decisions."
+    },
+    {
+     "effect": "hurts",
+     "market": "other",
+     "quote": "Some of the customers we met are also a little sceptical with when it comes to tariffs. There have been some delayed plans, they delayed some of their plans.",
+     "says": "Customers are sceptical about tariffs and have delayed some of their plans, though demand remains high."
+    },
+    {
+     "effect": "hurts",
+     "market": "gulf",
+     "quote": "We've seen some places’ export production getting affected, specifically, some engine manufacturers, a sector that was sending products to West Asia; I think that has been slightly affected.",
+     "says": "Export production of some engine manufacturers shipping to West Asia was affected, denting those customers' freight volumes."
+    }
+   ],
    "trade_action": "none",
    "trend": "unknown",
    "trend_quote": null,
    "what_it_exports": ""
   },
-  "stamp": "44daa2d819bce071ff568acc1991b8b4"
+  "stamp": "22af8b5dbc4c33b25fb0bf0da8ed302d"
  },
  "export::TCIEXP": {
   "answer": {
@@ -38300,51 +38626,89 @@
    "export_share_period": "",
    "export_share_quote": null,
    "exports": "none",
-   "import_risk": "none",
-   "import_risk_why": "",
+   "import_risk": "low",
+   "import_risk_why": "Domestic express logistics provider; lower Indian import duties would likely add freight volumes rather than displace its services.",
    "made_abroad_pct": null,
    "sector": "none",
-   "tariff_hurt": "",
-   "trade": [],
-   "trade_action": "none",
+   "tariff_hurt": "Export-linked freight customer segments moderated, and its international air business was affected by disruption and sharply higher international air prices.",
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "us",
+     "quote": "So, with that and business environment now is a good news where like tariff has also reduced from 25% to 18% and this penalty tariff is also removed.",
+     "says": "Tariff reduced from 25% to 18% and penalty tariff removed, improving overall business scenario for customers."
+    },
+    {
+     "effect": "helps",
+     "market": "us",
+     "quote": "And again, one segment which we really facing challenges was lifestyle and textile industry, which is I think they will be also we have the boost up with these kind of like tariff has removed from that.",
+     "says": "Tariff removal expected to revive lifestyle and textile customers, a segment where it faced challenges."
+    }
+   ],
+   "trade_action": "talk",
    "trend": "unknown",
    "trend_quote": null,
    "what_it_exports": ""
   },
-  "stamp": "00aa69b2b052d025a3b952fc2002bbf0"
+  "stamp": "c8b800bf902ac36d57b95d8d26597bff"
  },
  "export::TCPLPACK": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
+   "confidence": "medium",
    "destinations": {
-    "anz": 10,
-    "canada": 0,
+    "anz": 0,
+    "canada": 1,
     "efta": 0,
-    "eu": 20,
-    "gulf": 15,
-    "other": 40,
-    "uk": 5,
-    "us": 10
+    "eu": 4,
+    "gulf": 45,
+    "other": 43,
+    "uk": 3,
+    "us": 4
    },
    "destinations_basis": "inferred",
-   "export_share_band": "10-25%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "export_share_band": "25-50%",
+   "export_share_pct": 32.5,
+   "export_share_period": "FY24",
+   "export_share_quote": "we put out for the first time in the deck that 32%, 33% of our revenues came from exports this year",
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "Packaging is bought locally by Indian brand owners; listed duty cuts mainly touch finished goods, not carton conversion",
+   "import_risk_why": "Sells packaging to Indian manufacturers; cheaper imported paperboard would lower input costs rather than displace its sales",
    "made_abroad_pct": null,
    "sector": "plastics_packaging",
-   "tariff_hurt": "",
-   "trade": [],
-   "trade_action": "none",
-   "trend": "growing",
-   "trend_quote": null,
-   "what_it_exports": "Printed folding cartons, flexible packaging laminates, rigid boxes and paper sacks for FMCG, food, beverage and tobacco brands"
+   "tariff_hurt": "US tariff of 50% made business impossible, halting new developments; existing US clients continued but limited new work.",
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "us",
+     "quote": "So at least that opens a door which was completely closed.",
+     "says": "US tariff cut from 50% to 18% reopens a door that was completely closed; inquiries have started but conversion will take time."
+    },
+    {
+     "effect": "helps",
+     "market": "eu",
+     "quote": "With the EU, our folding carton was already at zero, so there is no impact there. But on the flexible packaging side, we save a few percent on the tariff.",
+     "says": "EU FTA gives no benefit on folding cartons (already zero duty) but saves a few percent of tariff on flexible packaging."
+    },
+    {
+     "effect": "helps",
+     "market": "uk",
+     "quote": "Flexibles it’s helped somewhat. There is a slight reduction in duties, which will make us mo re competitive than, say, if they were buying from a Vietnam or a Turkey, now we can be a little more competitive.",
+     "says": "FTAs add little duty benefit since cartons already moved at zero duty, but improve sentiment toward sourcing from India."
+    },
+    {
+     "effect": "neutral",
+     "market": "gulf",
+     "quote": "This helped mitigate softness in export markets, particularly in Q4 when shipments were affected by disruptions in the Middle East.",
+     "says": "Middle East shipments were disrupted in Q4 FY26, but management expects recovery; no tariff or agreement issue cited."
+    }
+   ],
+   "trade_action": "talk",
+   "trend": "falling",
+   "trend_quote": "This domestic performance helped offset the decline in export volumes, which remained subdued amid continued softness in international markets.",
+   "what_it_exports": "Printed folding cartons and flexible packaging materials for consumer brands across many segments"
   },
-  "stamp": "1f30f8806cedc6cb279e478a5dff281b"
+  "stamp": "c9de61fbbfe481ccb4507841283b2a91"
  },
  "export::TCS": {
   "answer": {
@@ -38466,25 +38830,41 @@
   "answer": {
    "_model": "claude-opus-5",
    "confidence": "medium",
-   "destinations": null,
-   "destinations_basis": "unknown",
-   "export_share_band": "none",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
-   "exports": "none",
+   "destinations": {
+    "anz": 0,
+    "canada": 0,
+    "efta": 0,
+    "eu": 0,
+    "gulf": 60,
+    "other": 40,
+    "uk": 0,
+    "us": 0
+   },
+   "destinations_basis": "inferred",
+   "export_share_band": "under 10%",
+   "export_share_pct": 4,
+   "export_share_period": "Q2 FY26",
+   "export_share_quote": "Our global business contributed a net revenue of about 4% in the last quarter and has become EBITDA positive.",
+   "exports": "services",
    "import_risk": "none",
    "import_risk_why": "",
    "made_abroad_pct": null,
    "sector": "other_services",
    "tariff_hurt": "",
-   "trade": [],
+   "trade": [
+    {
+     "effect": "neutral",
+     "market": "us",
+     "quote": "I think just with the element of the tariff play and how the impact of that, there's been some urgency in government quarters to work on various aspects of the laws",
+     "says": "Tariff impact created urgency in government to simplify, rationalise and digitise laws, improving ease of doing business in India."
+    }
+   ],
    "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": ""
+   "trend": "growing",
+   "trend_quote": "Our global business grew by 200% in terms of revenue, a meaningful milestone for us.",
+   "what_it_exports": "Staffing, consulting-led hiring and end-to-end recruitment delivery from India to global clients"
   },
-  "stamp": "7a062f666c54e515985f8c150561f5e2"
+  "stamp": "4b3c77868c6f0c07371940ebcc97d671"
  },
  "export::TECHM": {
   "answer": {
@@ -38709,35 +39089,35 @@
  "export::TEMPSENS": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
+   "confidence": "medium",
    "destinations": {
-    "anz": 3,
-    "canada": 2,
-    "efta": 2,
-    "eu": 35,
-    "gulf": 10,
-    "other": 23,
-    "uk": 5,
+    "anz": 2,
+    "canada": 3,
+    "efta": 0,
+    "eu": 20,
+    "gulf": 12,
+    "other": 40,
+    "uk": 3,
     "us": 20
    },
    "destinations_basis": "inferred",
    "export_share_band": "25-50%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
-   "exports": "both",
+   "export_share_pct": 37,
+   "export_share_period": "H1FY27",
+   "export_share_quote": "So export revenue more than doubled in the first half to INR94 crores, which is about 37% of our total product revenue against 25% last year.",
+   "exports": "goods",
    "import_risk": "medium",
-   "import_risk_why": "Lower EU duties on machinery, electrical and measuring instruments could increase competition in its Indian instrumentation market",
+   "import_risk_why": "Lower EU duties on machinery and electrical equipment could increase competition in its Indian sensor, heater and cable sales.",
    "made_abroad_pct": null,
    "sector": "engineering",
    "tariff_hurt": "",
    "trade": [],
    "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Temperature sensors, thermocouples, RTDs, thermal imaging and calibration instruments, heaters, furnaces, instrumentation cables"
+   "trend": "growing",
+   "trend_quote": "Export has grown 46% CAGR between FY24 and '26.",
+   "what_it_exports": "Temperature sensors, electrical heating elements and specialized cables for industrial plants in over 80 countries"
   },
-  "stamp": "c8637d4c5d4a61e829f2fdfacde1f358"
+  "stamp": "e9e585fa5e7b021f3dc15b2d83bc36b4"
  },
  "export::TENNIND": {
   "answer": {
@@ -39115,33 +39495,58 @@
    "_model": "claude-opus-5",
    "confidence": "medium",
    "destinations": {
-    "anz": 12,
+    "anz": 2,
     "canada": 3,
-    "efta": 0,
-    "eu": 18,
-    "gulf": 8,
-    "other": 19,
-    "uk": 5,
-    "us": 35
+    "efta": 2,
+    "eu": 20,
+    "gulf": 5,
+    "other": 15,
+    "uk": 3,
+    "us": 50
    },
    "destinations_basis": "inferred",
    "export_share_band": "over 50%",
    "export_share_pct": null,
    "export_share_period": "",
    "export_share_quote": null,
-   "exports": "goods",
+   "exports": "both",
    "import_risk": "low",
-   "import_risk_why": "EU iron, steel and machinery duty cuts could add competition in its smaller domestic scaffolding and closure sales",
+   "import_risk_why": "Lower EU steel and machinery duties could touch domestic scaffolding sales, but its main competitor is China, not Europe",
    "made_abroad_pct": null,
    "sector": "engineering",
-   "tariff_hurt": "",
-   "trade": [],
-   "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Steel scaffolding and formwork systems, drum closures for barrels, steel tubes, cotton yarn and garments"
+   "tariff_hurt": "US Section 232 tariffs of 50% on scaffolding and 27.6% on drum closures raise landed cost, though management says it passes these on to customers",
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "eu",
+     "quote": "The India -EU trade deal also should help somewhat, although it does not have any material impact on tariffs or anything.",
+     "says": "India-EU trade deal should help demand somewhat, though management says it has no material tariff impact; some pickup seen in Western and Central Europe."
+    },
+    {
+     "effect": "helps",
+     "market": "us",
+     "quote": "It will probably be only positive because tariffs will go down in the US",
+     "says": "Scaffolding margin guidance of 15% assumes the US trade deal implementation holds; drum closure seen improving as US tariffs fall."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "So, the tariff is currently at 50%. We are paying 50% and this is not country specific.",
+     "says": "Scaffolding pays 50% Section 232 steel and aluminium tariff in the US; drum closures now also under Section 232 at 27.6%."
+    },
+    {
+     "effect": "neutral",
+     "market": "us",
+     "quote": "So we are at an advantage over China. So we don't need to absorb anything. We are able to pass this on to the customers and they are paying.",
+     "says": "Tariff is not country-specific, so no absorption needed; it is passed to customers and China pays an extra 25%, leaving Technocraft advantaged."
+    }
+   ],
+   "trade_action": "talk",
+   "trend": "growing",
+   "trend_quote": "But the order inflows are increasing.",
+   "what_it_exports": "Steel scaffolding and formwork systems, drum closures, Mach One formwork, textiles, and engineering design services"
   },
-  "stamp": "b65cce3d210f414e00485417d68ca906"
+  "stamp": "e99471d848ebbd7b3018a7b53c0e30b2"
  },
  "export::TIINDIA": {
   "answer": {
@@ -39198,16 +39603,16 @@
  "export::TIL": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
+   "confidence": "medium",
    "destinations": {
-    "anz": 0,
+    "anz": 20,
     "canada": 0,
     "efta": 0,
-    "eu": 0,
-    "gulf": 25,
-    "other": 75,
+    "eu": 10,
+    "gulf": 0,
+    "other": 45,
     "uk": 0,
-    "us": 0
+    "us": 25
    },
    "destinations_basis": "inferred",
    "export_share_band": "under 10%",
@@ -39216,17 +39621,24 @@
    "export_share_quote": null,
    "exports": "goods",
    "import_risk": "medium",
-   "import_risk_why": "Lower EU machinery duties could cheapen imported European cranes and handling equipment competing with TIL in India.",
+   "import_risk_why": "Lower EU machinery duties would add to existing competitive pressure from imported cranes in India",
    "made_abroad_pct": null,
    "sector": "engineering",
    "tariff_hurt": "",
-   "trade": [],
-   "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Mobile and rough-terrain cranes, pick-and-carry cranes, reachstackers and other material-handling equipment made at Kolkata-area plants."
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "us",
+     "quote": "So all the tariff discussions which are going on, et cetera, there is a lot of manufacturing opportunities which are unfolding in India -- in India in terms of having their manufacturing facility.",
+     "says": "Tariff discussions are unfolding manufacturing opportunities in India; partners want India as a hub for markets US/European plants cannot serve."
+    }
+   ],
+   "trade_action": "talk",
+   "trend": "growing",
+   "trend_quote": "TIL has been exporting in the past, and we believe TIL will get back into export market from this financial year onwards.",
+   "what_it_exports": "Mobile cranes, container handling machines, fabricated weldments, and gas compression packages"
   },
-  "stamp": "6bfe56507e6f6f1e5a8f26aeb3fc06ed"
+  "stamp": "523e9cc736c18e99e7f77cc0c96cd285"
  },
  "export::TIMETECHNO": {
   "answer": {
@@ -39335,26 +39747,54 @@
  "export::TINNARUBR": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
-   "destinations": null,
-   "destinations_basis": "unknown",
+   "confidence": "medium",
+   "destinations": {
+    "anz": 0,
+    "canada": 0,
+    "efta": 0,
+    "eu": 10,
+    "gulf": 0,
+    "other": 80,
+    "uk": 0,
+    "us": 10
+   },
+   "destinations_basis": "inferred",
    "export_share_band": "under 10%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "export_share_pct": 6,
+   "export_share_period": "Q2FY27",
+   "export_share_quote": "which also includes export volume, which has contributed 6% to our total revenue",
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "Recycled rubber and bitumen inputs are bulky, locally sourced; listed duty cuts cover goods largely unrelated to its products.",
+   "import_risk_why": "Recycled rubber and steel scrap for Indian tyre makers; not among the categories where India is cutting duties",
    "made_abroad_pct": null,
    "sector": "tyres_rubber",
-   "tariff_hurt": "",
-   "trade": [],
+   "tariff_hurt": "Only indirect: management notes very high US tariffs disrupt container freight rates unpredictably; no direct sales impact claimed",
+   "trade": [
+    {
+     "effect": "neutral",
+     "market": "us",
+     "quote": "We actually have very little business with the U S.",
+     "says": "Management says US business is very little, so Trump tariffs have no impact on the company"
+    },
+    {
+     "effect": "neutral",
+     "market": "us",
+     "quote": "our business and projections are not dependent on this regulations that you are mentioning",
+     "says": "US tariffs on metal products will not affect business or projections, including the non-rubber/steel segment"
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "but even impact like very high tariffs in the U.S., even tha t disrupts container freights very dramatically",
+     "says": "Very high US tariffs disrupt container freight dramatically, which is hard to predict"
+    }
+   ],
    "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Tyre-recycling products: crumb rubber, reclaimed rubber, crumb rubber modified bitumen inputs, steel abrasives and recovered tyre steel wire."
+   "trend": "growing",
+   "trend_quote": "Also, it is worth mentioning that exports continuing to be a strong growth catalyst for us with the company delivering a robust 30% volume growth in FY26 over last financial year.",
+   "what_it_exports": "Recycled rubber materials — micronized rubber powder, reclaim rubber and crumb rubber — sold to multinational tyre manufacturers"
   },
-  "stamp": "29e8907b3fc23cafa2bcd3b5e34befb9"
+  "stamp": "bce2450fd8d8a7db04dd50fa8b631ae8"
  },
  "export::TIPSMUSIC": {
   "answer": {
@@ -39972,26 +40412,33 @@
  "export::TRUALT": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
+   "confidence": "medium",
    "destinations": null,
    "destinations_basis": "unknown",
-   "export_share_band": "under 10%",
+   "export_share_band": "none",
    "export_share_pct": null,
    "export_share_period": "",
    "export_share_quote": null,
-   "exports": "unclear",
-   "import_risk": "low",
-   "import_risk_why": "Fuel ethanol sold to Indian OMCs under blending mandate; only extra neutral alcohol faces indirect risk from cheaper imported spirits.",
+   "exports": "none",
+   "import_risk": "medium",
+   "import_risk_why": "Permitted US DDGS imports could pressure prices of its ethanol by-product sold in India.",
    "made_abroad_pct": null,
-   "sector": "chemicals",
+   "sector": "none",
    "tariff_hurt": "",
-   "trade": [],
+   "trade": [
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "I just want to keep you informed that recently in the US trade deal, we are hearing rumors/information that DDGS has been allowed for import up to 5 lakh metric tons.",
+     "says": "US trade deal reportedly allows DDGS imports up to 5 lakh metric tons, which management links to a DDGS price of about INR22-26."
+    }
+   ],
    "trade_action": "none",
    "trend": "unknown",
    "trend_quote": null,
    "what_it_exports": ""
   },
-  "stamp": "24170a0a42bffcd7bbd76399448ea2f8"
+  "stamp": "5fe1e22ea53ab8412d946dcf26bba7fb"
  },
  "export::TSFINV": {
   "answer": {
@@ -40030,32 +40477,51 @@
    "confidence": "medium",
    "destinations": {
     "anz": 0,
-    "canada": 5,
+    "canada": 0,
     "efta": 0,
-    "eu": 5,
-    "gulf": 30,
-    "other": 35,
-    "uk": 5,
-    "us": 20
+    "eu": 40,
+    "gulf": 0,
+    "other": 15,
+    "uk": 15,
+    "us": 30
    },
    "destinations_basis": "inferred",
    "export_share_band": "under 10%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "export_share_pct": 2.7,
+   "export_share_period": "FY25",
+   "export_share_quote": "From a year perspective, we reported a 1.4% growth, around Rs. 67 crores of exports and around Rs. 2,460 odd crores of domestic sales.",
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "Lower EU duties on electrical appliances could aid European kitchen-appliance brands, but main competition is Chinese imports",
+   "import_risk_why": "Lower duties could admit EU/UK cookware and small appliances, but its India sales are mass-market and price-led",
    "made_abroad_pct": null,
    "sector": "consumer_goods",
-   "tariff_hurt": "",
-   "trade": [],
-   "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Pressure cookers, cookware, kitchen appliances and gas stoves under the Prestige brand"
+   "tariff_hurt": "US tariff uncertainty left white-label customers waiting to take consignments, causing an overhang and slowdown in fulfilling export orders.",
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "uk",
+     "quote": "With respect to UK-India FTA, it's too early to say, but definitely there will be some benefits, especially for the export of stainless-steel cookware from India to UK.",
+     "says": "India-UK FTA expected to benefit exports, especially stainless-steel cookware from India to UK, but benefits will take time."
+    },
+    {
+     "effect": "helps",
+     "market": "eu",
+     "quote": "There are benefits both in India -U.K. FTA and also we expect that in the India -EU FTA as well, but that will take some time for us to get these benefits .",
+     "says": "India-EU FTA expected to exempt some product categories from duty, giving reasonable export gains, though rollout awaited."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "The U.S. market remains challenged.",
+     "says": "US tariff uncertainty keeps the market challenged; white-label customers delay taking consignments, impacting exports."
+    }
+   ],
+   "trade_action": "talk",
+   "trend": "falling",
+   "trend_quote": "Again, a little bit of a dampening that happened because of our exports business.",
+   "what_it_exports": "Cookware and kitchen appliances, largely third-party white-label contract-manufactured products, including stainless-steel cookware"
   },
-  "stamp": "c9aa60e7506638ef3e58471f27233dc7"
+  "stamp": "28e9b4463cd7be3722df1f7d5873e151"
  },
  "export::TTML": {
   "answer": {
@@ -40376,18 +40842,18 @@
  "export::UFBL": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
+   "confidence": "high",
    "destinations": null,
    "destinations_basis": "unknown",
-   "export_share_band": "unknown",
+   "export_share_band": "none",
    "export_share_pct": null,
    "export_share_period": "",
    "export_share_quote": null,
-   "exports": "unclear",
-   "import_risk": "low",
-   "import_risk_why": "Name suggests packaged/processed food in India, where EU and EFTA duty cuts on processed food could add competition; unverified.",
+   "exports": "none",
+   "import_risk": "none",
+   "import_risk_why": "",
    "made_abroad_pct": null,
-   "sector": "food_agri",
+   "sector": "none",
    "tariff_hurt": "",
    "trade": [],
    "trade_action": "none",
@@ -40395,21 +40861,21 @@
    "trend_quote": null,
    "what_it_exports": ""
   },
-  "stamp": "d98916dd69fa64d4d77f6bcdc9393c45"
+  "stamp": "0dffd52c78c6cf332b170fd1caa957c3"
  },
  "export::UFLEX": {
   "answer": {
    "_model": "claude-opus-5",
    "confidence": "medium",
    "destinations": {
-    "anz": 3,
-    "canada": 3,
-    "efta": 1,
-    "eu": 15,
+    "anz": 0,
+    "canada": 0,
+    "efta": 0,
+    "eu": 25,
     "gulf": 10,
-    "other": 50,
-    "uk": 3,
-    "us": 15
+    "other": 35,
+    "uk": 0,
+    "us": 30
    },
    "destinations_basis": "inferred",
    "export_share_band": "10-25%",
@@ -40418,30 +40884,42 @@
    "export_share_quote": null,
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "Lower EU duties on chemicals and plastics could marginally increase competition in Indian film and resin supply.",
+   "import_risk_why": "Lower Indian duties on EU chemicals and plastics could add import competition in its domestic films and packaging sales.",
    "made_abroad_pct": null,
    "sector": "plastics_packaging",
-   "tariff_hurt": "US and EU anti-dumping/countervailing duties on Indian PET film restrict direct exports, pushing the company toward overseas manufacturing instead.",
+   "tariff_hurt": "US tariffs, including a 25% oil-related levy, on packaging material exported from India to the USA; burden only partly passed to customers.",
    "trade": [
     {
      "effect": "hurts",
      "market": "us",
-     "quote": null,
-     "says": "Anti-dumping and countervailing duties on Indian PET film have long constrained direct exports to the US market."
+     "quote": "In India also, because of the tariff and 25% additional oil -related tariff, we have been impacted because we export packaging material from India to USA, and we have had an impact of that, which we partially have been able to pass on to the customer.",
+     "says": "US tariffs including 25% additional oil-related tariff hit packaging material exported from India to USA; only partly passed on to customers."
     },
     {
      "effect": "hurts",
      "market": "eu",
-     "quote": null,
-     "says": "EU anti-dumping measures on Indian polyester film have limited export volumes into Europe."
+     "quote": "In Europe also, we have seen that the exports, which were earlier happening into U.S, because of the U.S. tariffs, some of the exports have been diverted from China and other Southeast Asia countries to the Europe.",
+     "says": "US tariffs diverted Chinese and Southeast Asian exports into Europe, hurting UFlex's European production, sales and pricing."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "a lot of exports were Q3 and 9M FY26 EARNINGS CONFERENCE CALL : February 16, 202 6 Page 7 | 25 reoriented to the non -US market",
+     "says": "Tariff uncertainty forced reorientation of exports away from the US, creating supply mismatch and pricing pressure in Europe and MENA too."
+    },
+    {
+     "effect": "helps",
+     "market": "other",
+     "quote": "Egypt generally is a destination, is a geography with very stable tariff regime, very stable trade relations with most of the major markets including US and EU, so Egypt for us was a strategic decisio n to set up this expansion of facility.",
+     "says": "Egypt chosen for its stable tariff regime and trade relations with the US and EU, serving as an export gateway."
     }
    ],
    "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "BOPET and BOPP packaging films, metallised and coated films, flexible laminates, pouches, holography and aseptic liquid packaging"
+   "trend": "falling",
+   "trend_quote": "Even the exports from India have come down in Q2 marginally by about 18%",
+   "what_it_exports": "Flexible packaging films (BOPET/BOPP) and converted packaging material/pouches shipped from India to overseas customers"
   },
-  "stamp": "940d2f5cbfe65ec8221ab6f47d5916ee"
+  "stamp": "93fc6b092bddb82b92092a201ddb9be9"
  },
  "export::UJJIVANSFB": {
   "answer": {
@@ -40559,35 +41037,60 @@
  "export::UNIMECH": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "medium",
+   "confidence": "high",
    "destinations": {
     "anz": 0,
     "canada": 0,
     "efta": 0,
-    "eu": 20,
-    "gulf": 0,
-    "other": 10,
-    "uk": 10,
-    "us": 60
+    "eu": 25,
+    "gulf": 5,
+    "other": 25,
+    "uk": 15,
+    "us": 30
    },
    "destinations_basis": "inferred",
    "export_share_band": "over 50%",
-   "export_share_pct": null,
-   "export_share_period": "FY25",
-   "export_share_quote": null,
+   "export_share_pct": 90,
+   "export_share_period": "FY26",
+   "export_share_quote": "right now I see almost 90% of our revenue is export",
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "Almost all revenue is export-based; limited Indian sales exposed to lower machinery or industrial goods import duties",
+   "import_risk_why": "Almost all revenue is export; small domestic base limits exposure to lower Indian duties on EU machinery or US industrial goods.",
    "made_abroad_pct": null,
    "sector": "defence_aerospace",
-   "tariff_hurt": "",
-   "trade": [],
+   "tariff_hurt": "US tariffs (50% cut to 18%) on the ~20% of tooling shipped directly into the US; the tariff hit is shared between Unimech and customers.",
+   "trade": [
+    {
+     "effect": "neutral",
+     "market": "eu",
+     "quote": "On the previous question, the customers generally take care of duties and such on most of what we ship out, so, these are all transparent.",
+     "says": "Management deferred on incremental EU FTA benefit, noting customers generally bear duties on shipments, since civil aerospace parts largely enter Europe duty-free."
+    },
+    {
+     "effect": "neutral",
+     "market": "uk",
+     "quote": "Gaurav, I believe we will have to guide you towards this question to an offline mode.",
+     "says": "On the UK FTA's incremental help, management said it needs more study and moved the question offline."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "20% -- for the 20% it's been shared between -- the tariff hit is been shared between Unimech and our customers.",
+     "says": "US tariff hit on the roughly 20% of tooling shipped into the US is shared between Unimech and its customers."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "only, which will definitely attract the kind of tariff. Of course, not 50%, now it is 18%.",
+     "says": "US tariff cut from 50% to 18% still applies; company built a free trade warehouse so customers hold US inventory in India."
+    }
+   ],
    "trade_action": "none",
    "trend": "growing",
    "trend_quote": null,
-   "what_it_exports": "Aero tooling, ground support equipment, jigs, fixtures, precision machined parts and mechanical assemblies for aerospace, defence and energy OEMs"
+   "what_it_exports": "Aero engine and airframe tooling, precision machined components, metallic bellows, exhaust manifolds and tubular assemblies for global OEMs"
   },
-  "stamp": "ae51771b677ddeeda91add8afd9a4896"
+  "stamp": "eae092b6fba2a0ce4944d9a570ab47b1"
  },
  "export::UNIONBANK": {
   "answer": {
@@ -40625,33 +41128,58 @@
    "_model": "claude-opus-5",
    "confidence": "medium",
    "destinations": {
-    "anz": 3,
-    "canada": 2,
+    "anz": 0,
+    "canada": 3,
     "efta": 0,
-    "eu": 22,
+    "eu": 25,
     "gulf": 0,
-    "other": 16,
-    "uk": 2,
-    "us": 55
+    "other": 8,
+    "uk": 4,
+    "us": 60
    },
    "destinations_basis": "inferred",
    "export_share_band": "over 50%",
-   "export_share_pct": null,
-   "export_share_period": "FY25",
-   "export_share_quote": null,
+   "export_share_pct": 26,
+   "export_share_period": "FY26",
+   "export_share_quote": "Direct exports is about 26%.",
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "Indian sales are a small share and go to OEMs; imported EU/US machinery parts are costlier substitutes.",
-   "made_abroad_pct": null,
+   "import_risk_why": "Only about 14% of sales are delivered in India; its named competition there is China, not EU or US suppliers.",
+   "made_abroad_pct": 8,
    "sector": "auto_components",
-   "tariff_hurt": "",
-   "trade": [],
-   "trade_action": "none",
-   "trend": "falling",
-   "trend_quote": null,
-   "what_it_exports": "Three-point linkage systems and precision machined parts for off-highway agricultural tractors and construction equipment, mainly to OEMs and aftermarket."
+   "tariff_hurt": "US Section 232 duty of 50% on steel or aluminium content remains on its shipments, though management says tariffs are P&L neutral.",
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "eu",
+     "quote": "So, I think that remains and it only gets strengthened with the FTA that India and EU have signed.",
+     "says": "Management says its differentiated position is strengthened by the India-EU free trade agreement."
+    },
+    {
+     "effect": "helps",
+     "market": "us",
+     "quote": "What we have all read is that reciprocal tariff has gone down to 18%, but the date of notification is not available.",
+     "says": "Reciprocal tariff reportedly cut to 18%, which management says revives the China Plus One strategy."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "And the Section 232 tariff which said 50% tariff on the steel or aluminum content remains as it is.",
+     "says": "Section 232 duty of 50% on steel or aluminium content stays unchanged."
+    },
+    {
+     "effect": "neutral",
+     "market": "us",
+     "quote": "I think number 1, on tariffs, we've always said that we are P&L neutral as far as tariffs are concerned.",
+     "says": "Management says tariffs are passed through and have no net effect on profit and loss."
+    }
+   ],
+   "trade_action": "talk",
+   "trend": "growing",
+   "trend_quote": "The growth of 18% sequentially that has come quarter- on-quarter is largely driven by volumes.",
+   "what_it_exports": "Off-highway vehicle components — 3-point linkage systems and precision machined parts for agriculture and construction equipment makers"
   },
-  "stamp": "a0611053cc95bc5be40be4e058ac591f"
+  "stamp": "a107aee345c9bb8c04d36f6a97a038c4"
  },
  "export::UNITDSPR": {
   "answer": {
@@ -40980,33 +41508,46 @@
    "_model": "claude-opus-5",
    "confidence": "medium",
    "destinations": {
-    "anz": 5,
-    "canada": 10,
+    "anz": 2,
+    "canada": 14,
     "efta": 0,
-    "eu": 5,
-    "gulf": 15,
-    "other": 10,
-    "uk": 10,
-    "us": 45
+    "eu": 2,
+    "gulf": 3,
+    "other": 2,
+    "uk": 2,
+    "us": 75
    },
    "destinations_basis": "inferred",
-   "export_share_band": "10-25%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "export_share_band": "25-50%",
+   "export_share_pct": 37,
+   "export_share_period": "LTM to Sep 2026",
+   "export_share_quote": "Over the last 12 months, 37% of our consolidated sales were made outside India.",
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "Imported EU/EFTA processed foods and confectionery could add competition, but its ice cream and ethnic frozen range is price-led and local",
+   "import_risk_why": "Processed food and confectionery duty cuts could add imported competition, but its Indian mass-market ice cream relies on local cold chain.",
    "made_abroad_pct": null,
    "sector": "food_agri",
-   "tariff_hurt": "",
-   "trade": [],
+   "tariff_hurt": "US tariffs on Indian-sourced product were paid and later refunded (~INR21 crores); company keeps US plant partly as a hedge against North America tariff moves.",
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "us",
+     "quote": "Reported EBITDA includes a one-time US tariff refund of approximately INR21 crores, as also mentioned by Ram earlier.",
+     "says": "Reported EBITDA included a one-time US tariff refund of about INR21 crores, though management stressed profit gains came mainly from operations."
+    },
+    {
+     "effect": "neutral",
+     "market": "us",
+     "quote": "So, that was our intention, along with giving us flexibility during any tariff kind of discussion within the North America region.",
+     "says": "US manufacturing was set up to serve markets India cannot ship to and to give flexibility during North America tariff discussions; most volume still sourced from India."
+    }
+   ],
    "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Frozen vegetables, ready-to-eat Indian foods, frozen snacks, pulps and ice cream, mainly to Indian diaspora markets"
+   "trend": "growing",
+   "trend_quote": "Direct exports from India to other markets were INR32 crores, up 8%.",
+   "what_it_exports": "Ice cream, frozen desserts and processed frozen foods made in India, sold in the US, Canada and 23 other countries"
   },
-  "stamp": "a0d3dc6c9d55ed3637f4c6986f9087e1"
+  "stamp": "4444c34afc60e547db294be43fdb3a1f"
  },
  "export::VAIBHAVGBL": {
   "answer": {
@@ -41306,7 +41847,7 @@
  "export::VENKEYS": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
+   "confidence": "medium",
    "destinations": null,
    "destinations_basis": "unknown",
    "export_share_band": "under 10%",
@@ -41314,88 +41855,135 @@
    "export_share_period": "",
    "export_share_quote": null,
    "exports": "goods",
-   "import_risk": "medium",
-   "import_risk_why": "Lower duties on US and ANZ farm goods, including poultry and feed, could pressure its Indian poultry business",
+   "import_risk": "high",
+   "import_risk_why": "A US deal opening chicken leg piece imports at INR 60-70/kg would undercut its domestic poultry sales",
    "made_abroad_pct": null,
    "sector": "food_agri",
-   "tariff_hurt": "",
-   "trade": [],
-   "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Poultry products, SPF eggs, poultry vaccines and animal health/nutritional products"
+   "tariff_hurt": "Not a tariff: high Indian prices block corn exports to Bangladesh (cheaper Brazilian supply), and biosecurity/quality issues blocked egg export attempts.",
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "us",
+     "quote": "So we will -- so Venky's will be benefited once the trade deal gets finalized, right?",
+     "says": "Management confirmed Venky's would benefit once the pending India-US trade deal is finalized."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "Sir, now another big concern is that the tariff negotiation with U.S. and if they are able to arm twist us to open our imports of chicken leg piece, which is a waste product in U.S., and we have already lost the case in WTO.",
+     "says": "Fears US tariff talks force India to open imports of cheap chicken leg pieces, landing around INR 60-70/kg."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "Akhil Parekh: Sir, if the U.S. imports are allowed, will that be a beneficial situation for us? N.K.Toshniwal: No, not at all.",
+     "says": "Allowing US soya/edible oil imports would not benefit the company; soya tariffs falling would hurt Indian soybean farmers."
+    },
+    {
+     "effect": "hurts",
+     "market": "other",
+     "quote": "So we will not be able to export the DDGS from India at a profit or at a competitive prices.",
+     "says": "Even with permitted DDGS exports, double logistics cost makes Indian DDGS uncompetitive abroad."
+    }
+   ],
+   "trade_action": "talk",
+   "trend": "growing",
+   "trend_quote": "And we are -- in export front also, we started selling to a few of the countries outside India.",
+   "what_it_exports": "Small volumes of poultry and animal health/nutrition products, including specialty and therapeutic items, shipped to a few countries"
   },
-  "stamp": "aa352503eea336cb8d28a9013be96c22"
+  "stamp": "c199497d119ad69e6af282b66c9c2e8a"
  },
  "export::VENTIVE": {
   "answer": {
    "_model": "claude-opus-5",
    "confidence": "medium",
-   "destinations": null,
-   "destinations_basis": "unknown",
-   "export_share_band": "none",
+   "destinations": {
+    "anz": 0,
+    "canada": 0,
+    "efta": 0,
+    "eu": 25,
+    "gulf": 0,
+    "other": 35,
+    "uk": 10,
+    "us": 30
+   },
+   "destinations_basis": "inferred",
+   "export_share_band": "10-25%",
    "export_share_pct": null,
    "export_share_period": "",
    "export_share_quote": null,
-   "exports": "none",
+   "exports": "services",
    "import_risk": "none",
    "import_risk_why": "",
    "made_abroad_pct": null,
-   "sector": "none",
+   "sector": "other_services",
    "tariff_hurt": "",
-   "trade": [],
+   "trade": [
+    {
+     "effect": "neutral",
+     "market": "us",
+     "quote": "aren't we relieved that everything is behind us, hopefully now?",
+     "says": "On US tariffs and the related travel slowdown, management said the disruption is now behind them, with sentiment similar across domestic and international travellers."
+    }
+   ],
    "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": ""
+   "trend": "falling",
+   "trend_quote": "Apart from that, I think I'm seeing a very strong domestic demand offsetting some FTAs.",
+   "what_it_exports": "Hotel rooms, F&B and MICE at its India hotels sold to foreign tourists and overseas corporate guests, earning foreign exchange"
   },
-  "stamp": "1e86ee0836befc001da20350e99c649b"
+  "stamp": "e29c5ca93fd65b376da59ecf645db689"
  },
  "export::VENUSPIPES": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
+   "confidence": "medium",
    "destinations": {
-    "anz": 5,
+    "anz": 0,
     "canada": 0,
     "efta": 0,
-    "eu": 35,
-    "gulf": 10,
-    "other": 25,
-    "uk": 10,
-    "us": 15
+    "eu": 40,
+    "gulf": 5,
+    "other": 5,
+    "uk": 0,
+    "us": 50
    },
    "destinations_basis": "inferred",
    "export_share_band": "25-50%",
    "export_share_pct": null,
-   "export_share_period": "FY25",
+   "export_share_period": "",
    "export_share_quote": null,
    "exports": "goods",
    "import_risk": "medium",
-   "import_risk_why": "Lower Indian duties on EU iron and steel could increase competing stainless pipe imports into its domestic market",
+   "import_risk_why": "Lower Indian duties on EU iron and steel could bring cheaper imported stainless pipes into its domestic market.",
    "made_abroad_pct": null,
    "sector": "metals",
-   "tariff_hurt": "US steel tariffs and EU anti-dumping/safeguard duties on Indian stainless tubes raise buyer costs and cap export volumes",
+   "tariff_hurt": "US Section 232 duty rose to 50%, cutting US share of exports from over 20% to about 12% in a quarter.",
    "trade": [
     {
-     "effect": "hurts",
+     "effect": "helps",
      "market": "us",
-     "quote": null,
-     "says": "US Section 232 steel tariffs raise landed cost of Indian stainless pipe shipments to American buyers"
+     "quote": "So I think as a pipe perspective, we should see order from USA also coming forward in coming quarters.",
+     "says": "Recent US tariff deal removed uncertainty on Section 232 duty; management expects US pipe orders to come in coming quarters."
     },
     {
      "effect": "hurts",
-     "market": "eu",
-     "quote": null,
-     "says": "EU anti-dumping and safeguard measures on stainless steel tubes from India constrain European volumes"
+     "market": "us",
+     "quote": "there had been changes in Section 232 tariff which has been on our product, which has made from 25% to 50% in the month of June only",
+     "says": "Section 232 duty on their product doubled from 25% to 50% in June, though company says limited effect so far."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "In the welde d front, there is some AD and CVD is almost 13%, which is applicable to all the suppliers from the internationally.",
+     "says": "US anti-dumping and countervailing duty of about 13% applies to welded pipe from all international suppliers."
     }
    ],
-   "trade_action": "none",
+   "trade_action": "talk",
    "trend": "growing",
-   "trend_quote": null,
-   "what_it_exports": "Stainless steel seamless and welded pipes, tubes, U-tubes and fittings for industrial, oil and gas, chemical use"
+   "trend_quote": "Our export business achieved a new milestone, with exports reaching an all -time high of INR 147 crores and constituting 41% of revenue.",
+   "what_it_exports": "Stainless steel seamless and welded pipes and tubes, plus fittings, made in India"
   },
-  "stamp": "9d66522282e7f8cd731172cfcf3fd02f"
+  "stamp": "a76bed23a6943a79a96d0a92f2ac46ed"
  },
  "export::VENUSREM": {
   "answer": {
@@ -41448,17 +42036,17 @@
    "_model": "claude-opus-5",
    "confidence": "low",
    "destinations": {
-    "anz": 5,
-    "canada": 5,
+    "anz": 0,
+    "canada": 0,
     "efta": 0,
-    "eu": 10,
-    "gulf": 5,
+    "eu": 15,
+    "gulf": 10,
     "other": 15,
-    "uk": 10,
-    "us": 50
+    "uk": 15,
+    "us": 45
    },
    "destinations_basis": "inferred",
-   "export_share_band": "10-25%",
+   "export_share_band": "under 10%",
    "export_share_pct": null,
    "export_share_period": "",
    "export_share_quote": null,
@@ -41470,44 +42058,35 @@
    "tariff_hurt": "",
    "trade": [],
    "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Online technology upskilling courses (Edureka) delivered from India to overseas learners and corporates"
+   "trend": "growing",
+   "trend_quote": "we had a great opportunity, which we leveraged on to take the higher education and vocational business global",
+   "what_it_exports": "Online software upskilling and higher-education pathway programmes sold from India to overseas learners, mainly English-speaking countries"
   },
-  "stamp": "77469a7a00777963dfb0faa660001e74"
+  "stamp": "eedd45ffc06a8a0036fb5011813a2586"
  },
  "export::VESUVIUS": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
-   "destinations": {
-    "anz": 5,
-    "canada": 0,
-    "efta": 0,
-    "eu": 15,
-    "gulf": 15,
-    "other": 50,
-    "uk": 5,
-    "us": 10
-   },
-   "destinations_basis": "inferred",
-   "export_share_band": "10-25%",
+   "confidence": "medium",
+   "destinations": null,
+   "destinations_basis": "unknown",
+   "export_share_band": "under 10%",
    "export_share_pct": null,
    "export_share_period": "",
    "export_share_quote": null,
    "exports": "goods",
    "import_risk": "medium",
-   "import_risk_why": "Lower duties on EU iron, steel, ceramics and machinery could let European refractory makers compete harder in India",
-   "made_abroad_pct": 0,
+   "import_risk_why": "Lower steel import duties could cut Indian steel output, its customer base; management flagged rising imports and weak steel prices",
+   "made_abroad_pct": null,
    "sector": "building_materials",
    "tariff_hurt": "",
    "trade": [],
    "trade_action": "none",
    "trend": "growing",
-   "trend_quote": null,
-   "what_it_exports": "Refractories for steel making: continuous-casting flow control products, slide-gate plates, nozzles, tundish and furnace refractories, largely to Vesuvius group companies"
+   "trend_quote": "So exports, we will grow, but it is not a major part of our growth story.",
+   "what_it_exports": "Refractory products — flow control refractories and advanced monolithic refractories for steelmaking"
   },
-  "stamp": "a10afade526a21786630ea5a93ba894c"
+  "stamp": "46df54916f72906822937dfbe7c2e8aa"
  },
  "export::VGUARD": {
   "answer": {
@@ -41536,59 +42115,87 @@
  "export::VIDHIING": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
+   "confidence": "high",
    "destinations": {
-    "anz": 3,
+    "anz": 10,
     "canada": 2,
     "efta": 0,
-    "eu": 25,
-    "gulf": 5,
-    "other": 30,
+    "eu": 30,
+    "gulf": 2,
+    "other": 34,
     "uk": 5,
-    "us": 30
+    "us": 17
    },
    "destinations_basis": "inferred",
    "export_share_band": "over 50%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "export_share_pct": 95,
+   "export_share_period": "FY26",
+   "export_share_quote": "And since 95% of the company's revenue is generated by the form of exports, a depreciating rupee would make us more comfortable and is good news for us here.",
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "EU chemicals duty cuts could add import competition in food colours, but main rivalry is from China.",
+   "import_risk_why": "About 95% of revenue is exports, so lower Indian duties on EU chemicals would affect only a small domestic base",
    "made_abroad_pct": null,
    "sector": "chemicals",
-   "tariff_hurt": "",
-   "trade": [],
+   "tariff_hurt": "US 50% tariff on Indian goods cut customer inventories and hit US sales roughly 10% in the September quarter, with 20% top-line decline",
+   "trade": [
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "So , when the 50% tariff was applicable in Indian products, of course, the inventory levels at the c ustomer end was on a much lower side than what they used to be.",
+     "says": "50% US tariff on Indian products pushed customer inventory levels much lower than usual."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "Like I said, our sales to U SA were only affected by 10% in the first quarter. So you can call it a small tariff impact.",
+     "says": "US sales affected about 10% in the quarter; management calls it a small tariff impact."
+    },
+    {
+     "effect": "neutral",
+     "market": "us",
+     "quote": "Just for your information, the whole tariff which was put on India at 50%, we have not reduced a penny on our pricing to the US market.",
+     "says": "Did not cut prices despite the 50% tariff, citing pricing power; expects market to open up as tariffs settle."
+    }
+   ],
    "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Synthetic food colours and dyes (tartrazine, sunset yellow, lakes) and specialty food ingredients for food, beverage, pharma customers."
+   "trend": "steady",
+   "trend_quote": "Despite these challenging conditions, Vidhi has delivered an exceptional performance, demonstrating the resilience of our business model, the strength of our customer relationships and the agility of our management team.",
+   "what_it_exports": "Synthetic food colours and specialty food ingredients, including value-added colour products, for food and industrial applications"
   },
-  "stamp": "413ed9faca5c3153ea564a61dd22d7ba"
+  "stamp": "b9adcdd262c58cbd57301bd1706f7ff0"
  },
  "export::VIDYAWIRES": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
-   "destinations": null,
-   "destinations_basis": "unknown",
-   "export_share_band": "under 10%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "confidence": "high",
+   "destinations": {
+    "anz": 10,
+    "canada": 10,
+    "efta": 0,
+    "eu": 10,
+    "gulf": 20,
+    "other": 20,
+    "uk": 5,
+    "us": 25
+   },
+   "destinations_basis": "inferred",
+   "export_share_band": "10-25%",
+   "export_share_pct": 12,
+   "export_share_period": "FY26",
+   "export_share_quote": "currently we are at 12% of exports of the total business volume",
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "Winding wire is not on the listed duty-cut lists; only indirect exposure via cheaper EU electrical equipment",
+   "import_risk_why": "Winding wire counts as electrical equipment, but EU suppliers are not price-competitive in this freight-heavy commodity product",
    "made_abroad_pct": null,
    "sector": "metals",
    "tariff_hurt": "",
    "trade": [],
    "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Copper and aluminium winding wires, strips and insulated conductors used in transformers, motors and electrical equipment"
+   "trend": "falling",
+   "trend_quote": "In one of the year, we were around 18 % to 19% of export, but last two years we are in 12% of exports.",
+   "what_it_exports": "Copper and aluminium winding wires, busbars, PV ribbon and CTC conductors for transformers, motors and solar modules"
   },
-  "stamp": "205db04c8fde7f628d9179d753cfed87"
+  "stamp": "9637422f9cd609416def23d848b74589"
  },
  "export::VIJAYA": {
   "answer": {
@@ -41675,92 +42282,118 @@
  "export::VIMTALABS": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
+   "confidence": "high",
    "destinations": {
-    "anz": 0,
-    "canada": 0,
-    "efta": 5,
-    "eu": 25,
-    "gulf": 0,
-    "other": 15,
-    "uk": 5,
-    "us": 50
+    "anz": 2,
+    "canada": 3,
+    "efta": 2,
+    "eu": 18,
+    "gulf": 3,
+    "other": 5,
+    "uk": 7,
+    "us": 60
    },
    "destinations_basis": "inferred",
    "export_share_band": "25-50%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "export_share_pct": 38,
+   "export_share_period": "Q4FY26",
+   "export_share_quote": "In Q4 it has been around 38%.",
    "exports": "services",
-   "import_risk": "low",
-   "import_risk_why": "Lab testing and research services sold in India face little direct competition from lower import duties on goods",
+   "import_risk": "none",
+   "import_risk_why": "Lab testing and research services sold in India are not exposed to lower Indian import duties on goods.",
    "made_abroad_pct": null,
    "sector": "other_services",
-   "tariff_hurt": "",
-   "trade": [],
+   "tariff_hurt": "US tariffs strained pharma clients, causing a small lull in business last year, since reversed; services themselves largely unaffected.",
+   "trade": [
+    {
+     "effect": "neutral",
+     "market": "us",
+     "quote": "So, there's hardly any impact of tariffs on the services that we provide.",
+     "says": "Management says US tariffs have hardly any impact on the services Vimta provides; a US subsidiary is for customer proximity, not tariffs."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "I think the pharmaceutical industry was under strain because of the tariffs imposed by US. I think these have now been reversed.",
+     "says": "US tariffs strained the pharma industry last year, causing a small lull; management says these have now been reversed."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "If, I think, the tariffs and all are increased, then the exports might get impacted.",
+     "says": "Higher tariffs on developed markets would be a risk to exports, though no impact seen so far."
+    }
+   ],
    "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Contract analytical testing, bioanalytical and clinical research services for overseas pharma and other clients, delivered from Indian labs"
+   "trend": "growing",
+   "trend_quote": "the export percentage has actually slightly gone up in Q3",
+   "what_it_exports": "Pharmaceutical analytical testing and CRO services — pharma analytics, preclinical and discovery research — delivered from Indian labs to overseas clients"
   },
-  "stamp": "07bfb6bfff6238116e3bda1e4d709dc1"
+  "stamp": "1d95c917ec958a03ca1c314cddae4ee3"
  },
  "export::VINATIORGA": {
   "answer": {
    "_model": "claude-opus-5",
    "confidence": "medium",
-   "destinations": {
-    "anz": 0,
-    "canada": 0,
-    "efta": 0,
-    "eu": 20,
-    "gulf": 0,
-    "other": 45,
-    "uk": 0,
-    "us": 35
-   },
-   "destinations_basis": "inferred",
+   "destinations": null,
+   "destinations_basis": "unknown",
    "export_share_band": "over 50%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "export_share_pct": 55,
+   "export_share_period": "FY25",
+   "export_share_quote": "55%, 3 years, 4 years back it was 70%.",
    "exports": "goods",
-   "import_risk": "low",
-   "import_risk_why": "Mostly export-driven, cost-leading global producer of niche monomers; limited exposure to Indian market import competition.",
-   "made_abroad_pct": 0,
+   "import_risk": "medium",
+   "import_risk_why": "Lower Indian duties on EU chemicals could erode the anti-dumping protection supporting its domestic butyl phenol sales.",
+   "made_abroad_pct": null,
    "sector": "chemicals",
    "tariff_hurt": "",
-   "trade": [],
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "other",
+     "quote": "We were able to get an anti dumping duty imposed and that can potentially change the revenue potential",
+     "says": "Anti-dumping duty secured on imports, which management says can change the revenue potential of the product."
+    }
+   ],
    "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Specialty chemicals: ATBS monomer, IBB, isobutylene derivatives, butyl phenols and antioxidants for oilfield, pharma and polymer customers."
+   "trend": "falling",
+   "trend_quote": "export has decreased I believe from 70% to 60%",
+   "what_it_exports": "Specialty chemicals: ATBS, butyl phenols, isobutyl benzene, isobutylene and customised chemical products"
   },
-  "stamp": "1a07733b5b1fb7964db60ac3e7114343"
+  "stamp": "3bde70bc42343d7aba8667a38aee228b"
  },
  "export::VINCOFE": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
-   "destinations": null,
-   "destinations_basis": "unknown",
-   "export_share_band": "unknown",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "confidence": "high",
+   "destinations": {
+    "anz": 0,
+    "canada": 0,
+    "efta": 0,
+    "eu": 9,
+    "gulf": 3,
+    "other": 84,
+    "uk": 0,
+    "us": 4
+   },
+   "destinations_basis": "inferred",
+   "export_share_band": "over 50%",
+   "export_share_pct": 85,
+   "export_share_period": "Q2 FY27",
+   "export_share_quote": "15% is the domestic and 85% is the exports.",
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "EU/EFTA processed-food duty cuts could add modest competition in Indian instant coffee and beverage sales",
+   "import_risk_why": "Only about 15% of revenue is domestic; processed-food duty cuts could touch that small Indian share",
    "made_abroad_pct": null,
    "sector": "food_agri",
    "tariff_hurt": "",
    "trade": [],
    "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Instant/soluble and processed coffee products"
+   "trend": "growing",
+   "trend_quote": "Exports contimue to be the primary growth driver, accounting for a predominant share of revenue with strong traction across Europe, Russia and CIS countries, Aftica, Southeast Asia and Central America and new geographies.",
+   "what_it_exports": "Instant coffee, instant chicory and value-added beverage products, largely private-label and customised for global customers"
   },
-  "stamp": "162ca09b484d8213936aa12effbae307"
+  "stamp": "10771ee9d89c18fc3f92456a4cffda29"
  },
  "export::VINDHYATEL": {
   "answer": {
@@ -41838,35 +42471,60 @@
  "export::VISHNU": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
+   "confidence": "medium",
    "destinations": {
-    "anz": 2,
-    "canada": 1,
+    "anz": 3,
+    "canada": 3,
     "efta": 0,
-    "eu": 20,
+    "eu": 15,
     "gulf": 5,
-    "other": 55,
+    "other": 52,
     "uk": 2,
-    "us": 15
+    "us": 20
    },
    "destinations_basis": "inferred",
    "export_share_band": "25-50%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "export_share_pct": 46,
+   "export_share_period": "FY25",
+   "export_share_quote": "The company a chieved a well -balanced mix of sales between domestic and ex ports in the ratio of 54: 46 during the year.",
    "exports": "goods",
-   "import_risk": "low",
-   "import_risk_why": "EU chemical duty cuts could add competition, but EU chromium chemical output is limited by REACH restrictions.",
+   "import_risk": "medium",
+   "import_risk_why": "Lower Indian duties on EU chemicals could aid imports competing with its ~60% domestic chrome share and new import-substitute product",
    "made_abroad_pct": null,
    "sector": "chemicals",
-   "tariff_hurt": "",
-   "trade": [],
-   "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Chromium chemicals — basic chromium sulphate, sodium dichromate, chrome oxide green — plus barium chemicals."
+   "tariff_hurt": "Close to 53% US tariffs stopped chrome chemical exports to the United States for six months; earlier shipments carried 10% duty borne by customers.",
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "us",
+     "quote": "So, with this US tariffs coming down, we are hoping t hat the volumes will increase in North America in the coming quarters.",
+     "says": "US tariffs coming down is positive for chrome chemicals; management expects North America volumes and revenue share to rise to 14-15%."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "Because in the last 6 months, we cou ld not export chrome chemicals to the United States, mainly on account of close to 53% tariffs.",
+     "says": "Roughly 53% US tariffs blocked chrome chemical exports to the United States for about six months."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "It is 5% of our Chrome business and close to 4% of our Barium business.",
+     "says": "Customers so far bear the 10% duty on arriving shipments; tariff exposure is 5% of chrome and 4% of barium business."
+    },
+    {
+     "effect": "hurts",
+     "market": "other",
+     "quote": "So, there is always a correlation between the tariffs and other countries apart from USA.",
+     "says": "US tariffs on China create ripple effects in other markets such as South America, where Vishnu also sells."
+    }
+   ],
+   "trade_action": "talk",
+   "trend": "growing",
+   "trend_quote": "Consolidated domestic and export sales continued their upward trajectory in FY25, recording year-on-year growth of 22% and 16%, respectively.",
+   "what_it_exports": "Chrome/chromium chemicals, barium chemicals including barium carbonate, barium sulphate, sodium sulphide, sulphur, and chrome metal"
   },
-  "stamp": "d460138d72fb991dc4cd541a4a3fd5c4"
+  "stamp": "7e530cd465c5ada244aa13015f765961"
  },
  "export::VISL": {
   "answer": {
@@ -42096,35 +42754,54 @@
  "export::VSSL": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
+   "confidence": "high",
    "destinations": {
     "anz": 0,
     "canada": 0,
     "efta": 0,
-    "eu": 30,
-    "gulf": 5,
-    "other": 55,
-    "uk": 5,
-    "us": 5
+    "eu": 0,
+    "gulf": 0,
+    "other": 100,
+    "uk": 0,
+    "us": 0
    },
    "destinations_basis": "inferred",
-   "export_share_band": "10-25%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "export_share_band": "under 10%",
+   "export_share_pct": 7,
+   "export_share_period": "Q1FY27",
+   "export_share_quote": "the total exports is still accounting for about 6% to 7% direct export and another 5% is going as indirect exports through -- which is going to Aichi through the trading arm in India",
    "exports": "goods",
    "import_risk": "medium",
-   "import_risk_why": "India cutting iron and steel duties under an EU pact could bring competing European special/alloy steel into its home market.",
-   "made_abroad_pct": null,
+   "import_risk_why": "India-EU FTA duty cuts on iron and steel could expose its domestic alloy steel sales to European competition.",
+   "made_abroad_pct": 0,
    "sector": "metals",
-   "tariff_hurt": "US Section 232 steel tariffs and EU safeguard quotas/CBAM constrain Indian steel exports generally; company-specific impact unknown to me.",
-   "trade": [],
-   "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Alloy and special steel bars, rounds and billets for automotive, bearing and engineering customers"
+   "tariff_hurt": "US tariffs cut customers' component exports to the US, lowering the company's bright bar volumes in Q2 FY26.",
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "eu",
+     "quote": "And with an FTA which has been signed with EU, they are expecting much bigger imports of components from India.",
+     "says": "EU FTA expected to drive much bigger imports of Indian components; company well placed on CBAM thanks to green steel, boosting indirect exports."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "And as the US exports have got affected because of the tariff issue, so that has affected our volume in bright bars.",
+     "says": "US tariffs cut customers' component exports, reducing the company's bright bar volumes in Q2."
+    },
+    {
+     "effect": "neutral",
+     "market": "us",
+     "quote": "There was a reduction in off-take earlier, but there seems to b e covering up now.",
+     "says": "Off-take from tariff-affected customers such as GNA Axles dipped but is recovering; overall sales on budget."
+    }
+   ],
+   "trade_action": "talk",
+   "trend": "steady",
+   "trend_quote": "It does not change from quarter- to-quarter.",
+   "what_it_exports": "Alloy automotive special steel bars, mainly to Aichi Steel/Toyota supply chain in Thailand and Southeast Asia"
   },
-  "stamp": "bb3018acba444cb77f654e041939a5f6"
+  "stamp": "660738aa42d81800e6837400e26be1dc"
  },
  "export::VSTIND": {
   "answer": {
@@ -42153,35 +42830,60 @@
  "export::VSTTILLERS": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
+   "confidence": "medium",
    "destinations": {
     "anz": 0,
     "canada": 0,
     "efta": 0,
-    "eu": 10,
+    "eu": 80,
     "gulf": 0,
-    "other": 60,
-    "uk": 0,
-    "us": 30
+    "other": 10,
+    "uk": 10,
+    "us": 0
    },
-   "destinations_basis": "inferred",
-   "export_share_band": "under 10%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "destinations_basis": "stated",
+   "export_share_band": "10-25%",
+   "export_share_pct": 13,
+   "export_share_period": "FY24",
+   "export_share_quote": "Last year we closed at about 13% of international business.",
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "Lower EU machinery duties could add competition in compact tractors, but EU units are premium-priced versus its domestic range",
+   "import_risk_why": "Imported US and EU farm machinery costs far more than VST's compact Indian tillers and tractors",
    "made_abroad_pct": null,
    "sector": "vehicles",
-   "tariff_hurt": "",
-   "trade": [],
-   "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Power tillers, compact tractors, small farm machinery, engines and precision components"
+   "tariff_hurt": "US tariffs halted the Monarch venture with no revenue booked, and threaten the planned FY27 US launch; higher rates would make it unviable.",
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "eu",
+     "quote": "Coming to the second question, EU FTA, I've already answered there could be possibilities, especially because the taxation was not big on tra ctors earlier, so it doesn't affect that.",
+     "says": "EU FTA adds little on tractor duties, which were already low, but could help set up VST operations and staff in Europe."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "Arjun, Monarch is at a standstill at this point in time, considering the tariffs.",
+     "says": "US tariffs have put the Monarch US project on hold, with no revenue booked."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "See, U.S. trade tariffs at 25% definitely would create margin pressure, .",
+     "says": "25% US tariff is workable but pressures margin; 50% rules out the market, and lower Korean tariffs would outprice VST."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "So to be realistic, because if something like 100% tariff comes up on the new bill that is going through the U.S. Congress.",
+     "says": "A possible 100% tariff from pending US legislation could derail VST's planned US market expansion."
+    }
+   ],
+   "trade_action": "talk",
+   "trend": "falling",
+   "trend_quote": "Exports, however, we are down by about 33% at 254 vis-à-vis last year of 382.",
+   "what_it_exports": "Power tillers, tractors, power weeders and reapers made in India, sold mainly through distributors in Europe"
   },
-  "stamp": "9f833be5834f0fde563cdd1a4b920802"
+  "stamp": "756878432b4fb2effc78cdbf8ff78d79"
  },
  "export::VTL": {
   "answer": {
@@ -42562,16 +43264,16 @@
  "export::WENDT": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
+   "confidence": "medium",
    "destinations": {
-    "anz": 3,
+    "anz": 0,
     "canada": 0,
-    "efta": 2,
-    "eu": 30,
-    "gulf": 5,
-    "other": 45,
-    "uk": 5,
-    "us": 10
+    "efta": 0,
+    "eu": 40,
+    "gulf": 0,
+    "other": 20,
+    "uk": 0,
+    "us": 40
    },
    "destinations_basis": "inferred",
    "export_share_band": "10-25%",
@@ -42580,50 +43282,75 @@
    "export_share_quote": null,
    "exports": "goods",
    "import_risk": "medium",
-   "import_risk_why": "Lower EU duties on machinery and abrasives could increase competition from European grinding machine and superabrasive suppliers in India.",
+   "import_risk_why": "Lower EU duties on machinery and electrical equipment could raise competition for its India-made grinding machines and tools",
    "made_abroad_pct": null,
    "sector": "engineering",
    "tariff_hurt": "",
    "trade": [],
    "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Diamond and CBN superabrasive grinding wheels, precision grinding machines, and precision machined components."
+   "trend": "steady",
+   "trend_quote": "Export super abrasive sales grew by 2% over the previous year.",
+   "what_it_exports": "Super abrasives (diamond/CBN grinding wheels and tools) and grinding machines"
   },
-  "stamp": "f80ba54b1952991d1ef430795f8c4405"
+  "stamp": "ee19c70fd71344c8a484a7ec4848b473"
  },
  "export::WHEELS": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "medium",
+   "confidence": "high",
    "destinations": {
-    "anz": 3,
-    "canada": 2,
+    "anz": 0,
+    "canada": 0,
     "efta": 0,
-    "eu": 35,
-    "gulf": 2,
-    "other": 18,
-    "uk": 5,
+    "eu": 25,
+    "gulf": 0,
+    "other": 40,
+    "uk": 0,
     "us": 35
    },
    "destinations_basis": "inferred",
-   "export_share_band": "10-25%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "export_share_band": "25-50%",
+   "export_share_pct": 26,
+   "export_share_period": "FY26",
+   "export_share_quote": "So if you look at last year, it was 26% of our sales.",
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "Sells wheels to Indian truck, tractor and off-highway OEMs; cheaper EU/UK car and machinery imports touch little of this demand.",
-   "made_abroad_pct": 0,
+   "import_risk_why": "Heavy wheels and cylinders are freight-sensitive and customer-localised, so cheaper EU machinery or steel imports barely displace its Indian sales.",
+   "made_abroad_pct": null,
    "sector": "auto_components",
-   "tariff_hurt": "Not known specifically; US tariffs on Indian goods and steel-derivative duties would raise landed cost of wheel exports, but company commentary unknown.",
-   "trade": [],
+   "tariff_hurt": "US tariffs of 25% on auto wheels and 33-35% on non-auto, plus an extra 25% oil tariff partly shared by the company from Q3.",
+   "trade": [
+    {
+     "effect": "neutral",
+     "market": "eu",
+     "quote": "Yes. FTAs are too early to call.",
+     "says": "On an EU FTA, management said it is too early to call any benefit."
+    },
+    {
+     "effect": "hurts",
+     "market": "eu",
+     "quote": "Like CBAM will continue because as and when we make exports to Europe, we have to make the provision for CBAM.",
+     "says": "CBAM provisioning continues on every export shipment to Europe."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "So auto is kind of 25% tariff and that's more of the PV type of -- PV and truck .",
+     "says": "About 25% tariff on auto-type wheels and roughly 33-35% effective on construction and agriculture products."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "we thought the tariff earlier was about a 25% tariff, but the oil tariff is 25% on top of that",
+     "says": "Oil-linked tariff adds 25% on top, with some cost sharing hitting from Q3, though margins maintained."
+    }
+   ],
    "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Steel wheels and rims for trucks, tractors, construction and off-highway equipment; some air suspension and fabricated components."
+   "trend": "growing",
+   "trend_quote": "we were able to grow our export from 25% to 26%",
+   "what_it_exports": "Wheels for trucks, cars, tractors and construction equipment, hydraulic cylinders, aluminium wheels and windmill components"
   },
-  "stamp": "74ec632931fcf5819cf43c9c09fee351"
+  "stamp": "3434abfc095138015921fe0da4223eed"
  },
  "export::WHIRLPOOL": {
   "answer": {
@@ -42873,59 +43600,112 @@
  "export::XPROINDIA": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
-   "destinations": null,
-   "destinations_basis": "unknown",
-   "export_share_band": "10-25%",
+   "confidence": "medium",
+   "destinations": {
+    "anz": 0,
+    "canada": 0,
+    "efta": 0,
+    "eu": 30,
+    "gulf": 10,
+    "other": 15,
+    "uk": 5,
+    "us": 40
+   },
+   "destinations_basis": "inferred",
+   "export_share_band": "under 10%",
    "export_share_pct": null,
    "export_share_period": "",
    "export_share_quote": null,
    "exports": "goods",
-   "import_risk": "medium",
-   "import_risk_why": "Lower duties on EU chemicals and plastics could increase competing imports of specialty and capacitor-grade films into India.",
-   "made_abroad_pct": 0,
+   "import_risk": "low",
+   "import_risk_why": "Already sells without tariff protection; import competition is China and Korea, with very little film coming from Europe.",
+   "made_abroad_pct": null,
    "sector": "plastics_packaging",
    "tariff_hurt": "",
-   "trade": [],
-   "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Specialty polymer films, mainly capacitor-grade dielectric and BOPP films; some coextruded/cross-laminated film products."
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "gulf",
+     "quote": "Importantly, India and the Middl e East, India and the UAE have in place an FTA agreement called the CEPA, which allows free trade across.",
+     "says": "India-UAE CEPA free trade agreement allows free trade; company is an early user of the India-Middle East corridor, though its UAE unit is in a free zone."
+    },
+    {
+     "effect": "hurts",
+     "market": "other",
+     "quote": "I'll give you that we have stood in this market for the last few years without any tariff protection.",
+     "says": "Company has competed globally, including against Chinese suppliers, without any tariff or anti-dumping protection in India."
+    },
+    {
+     "effect": "neutral",
+     "market": "us",
+     "quote": "The Indian economy has been resilient despite the environment of elevated trade protectionist and tariff -related uncertainties.",
+     "says": "Elevated trade protectionism and tariff-related uncertainty cited as part of the global backdrop, not as a specific barrier to its exports."
+    }
+   ],
+   "trade_action": "talk",
+   "trend": "growing",
+   "trend_quote": "Our exports were up 82% in the first ha lf and we have gained share both in India and in exports, even in a soft market.",
+   "what_it_exports": "Dielectric capacitor films, co-extruded plastic sheets and thermoformed liners"
   },
-  "stamp": "ed6dffffcd9e01401d7c8465261c6d00"
+  "stamp": "6da3e6c3aa195547f104c2a6ba312f80"
  },
  "export::YASHO": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "medium",
+   "confidence": "high",
    "destinations": {
-    "anz": 3,
+    "anz": 2,
     "canada": 2,
     "efta": 2,
     "eu": 30,
-    "gulf": 5,
-    "other": 33,
-    "uk": 5,
-    "us": 20
+    "gulf": 3,
+    "other": 28,
+    "uk": 3,
+    "us": 30
    },
    "destinations_basis": "inferred",
-   "export_share_band": "25-50%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "export_share_band": "over 50%",
+   "export_share_pct": 62,
+   "export_share_period": "FY26",
+   "export_share_quote": "Industrial Chemicals contributed 87% of revenue for both the quarter and the full year, while exports accounted for 62%, underscoring resilience despite global challenges.",
    "exports": "goods",
    "import_risk": "medium",
-   "import_risk_why": "Lower Indian duties on EU chemicals could increase import competition in its domestic specialty chemical sales",
+   "import_risk_why": "Domestic sales (~38% of revenue) already face cheap chemical imports; EU chemical duty cuts could add pressure in India.",
    "made_abroad_pct": null,
    "sector": "chemicals",
-   "tariff_hurt": "",
-   "trade": [],
-   "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Specialty chemicals: rubber accelerators, lubricant additives, aroma chemicals, antioxidants and food-grade preservatives"
+   "tariff_hurt": "US tariffs slowed export growth in a quarter; products facing the 50% US tariff carry only very limited business.",
+   "trade": [
+    {
+     "effect": "helps",
+     "market": "eu",
+     "quote": "See, number one, Europe should be definitely benefited to us because under the treaty, what we realized that the chemical has been brought down to 0%, but we have to wait and watch when that happens.",
+     "says": "India-EU FTA brings chemical duties to 0%, which should benefit Europe business, though timing of implementation is uncertain."
+    },
+    {
+     "effect": "helps",
+     "market": "eu",
+     "quote": "Well, number -- first and foremost, India, Europe and treaty FTA will come in place only by early January, hopefully, we are hopeful that it will come in by early January.",
+     "says": "FTA expected in force by early January; meanwhile growth comes from existing relationships and a one-year-old Europe team."
+    },
+    {
+     "effect": "neutral",
+     "market": "us",
+     "quote": "So a lot of product of Yasho had an exemption on the tariff.",
+     "says": "Many Yasho products were exempted from US tariffs; where the 50% tariff applies, the company has very little business."
+    },
+    {
+     "effect": "hurts",
+     "market": "us",
+     "quote": "Last quarter, export did not grow the way we anticipated purely because of the tariff issues.",
+     "says": "Tariff issues held back export growth in one quarter versus management's expectations."
+    }
+   ],
+   "trade_action": "talk",
+   "trend": "growing",
+   "trend_quote": "We do expect to -- we see that our exports are growing.",
+   "what_it_exports": "Industrial and specialty chemicals — lubricant, rubber, performance and coating chemicals — plus consumer-segment chemicals"
   },
-  "stamp": "9b0bed4bb702ff7ae7ad2a7d68eb486e"
+  "stamp": "54a93c5b94b98a1c0eaee7e28162ba94"
  },
  "export::YATHARTH": {
   "answer": {
@@ -43148,35 +43928,35 @@
  "export::ZOTA": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "low",
+   "confidence": "high",
    "destinations": {
     "anz": 0,
     "canada": 0,
     "efta": 0,
-    "eu": 2,
+    "eu": 0,
     "gulf": 10,
-    "other": 88,
+    "other": 90,
     "uk": 0,
     "us": 0
    },
    "destinations_basis": "inferred",
-   "export_share_band": "25-50%",
-   "export_share_pct": null,
-   "export_share_period": "",
-   "export_share_quote": null,
+   "export_share_band": "under 10%",
+   "export_share_pct": 6,
+   "export_share_period": "FY26",
+   "export_share_quote": "Export operations accounted for nearly 6%, maintaining a steady contribution",
    "exports": "goods",
    "import_risk": "low",
-   "import_risk_why": "Domestic sales are generic medicines and retail pharmacy; listed duty cuts do not cover Indian generic formulations",
+   "import_risk_why": "Generic formulations and Indian retail pharmacy face little competition from EU medical device or chemical duty cuts",
    "made_abroad_pct": null,
    "sector": "pharma",
    "tariff_hurt": "",
    "trade": [],
    "trade_action": "none",
-   "trend": "unknown",
-   "trend_quote": null,
-   "what_it_exports": "Generic pharmaceutical formulations — tablets, capsules, syrups, ointments, injectables — made at its Gujarat plants"
+   "trend": "steady",
+   "trend_quote": "Export sales contributed INR 3,471 lakhs, mainly maintaining the stability.",
+   "what_it_exports": "Generic pharmaceutical formulations made at its Sachin, Surat facility, sold in over 30 countries"
   },
-  "stamp": "21d3315cd6d201c0133717bc76d7a5eb"
+  "stamp": "b9d94330bf05919e8944f7bf5b812595"
  },
  "export::ZYDUSLIFE": {
   "answer": {

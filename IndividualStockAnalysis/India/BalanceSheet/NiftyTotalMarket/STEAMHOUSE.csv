@@ -1,0 +1,34 @@
+,parent_line_item,Mar 2021,Mar 2022,Mar 2023,Mar 2024,Mar 2025,Mar 2026,Sep 2026
+Equity Capital,,3.0,3.0,15.0,45.0,45.0,45.0,55.0
+Reserves,,6.0,21.0,42.0,58.0,87.0,128.0,522.0
+Borrowings,,24.0,56.0,126.0,230.0,271.0,335.0,317.0
+Other Liabilities,,20.0,68.0,65.0,89.0,140.0,171.0,84.0
+Total Liabilities,,53.0,148.0,247.0,422.0,544.0,679.0,978.0
+Fixed Assets,,20.0,60.0,138.0,209.0,288.0,364.0,407.0
+CWIP,,8.0,45.0,44.0,64.0,116.0,165.0,204.0
+Investments,,7.0,0.0,0.0,0.0,0.0,0.0,3.0
+Other Assets,,18.0,43.0,66.0,149.0,141.0,151.0,364.0
+Total Assets,,53.0,148.0,247.0,422.0,544.0,679.0,978.0
+Land,Fixed Assets,,,,,0.0,2.67,
+Building,Fixed Assets,,,,,9.91,13.18,
+Plant Machinery,Fixed Assets,,,,,40.74,48.08,
+Equipments,Fixed Assets,,,,,1.34,1.53,
+Computers,Fixed Assets,,,,,0.53,0.65,
+Furniture n fittings,Fixed Assets,,,,,113.05,143.66,
+Vehicles,Fixed Assets,,,,,2.05,2.08,
+Intangible Assets,Fixed Assets,,,,,0.02,0.02,11.67
+Other fixed assets,Fixed Assets,,,,,154.69,196.97,
+Gross Block,Fixed Assets,,,,,322.33,408.84,
+Accumulated Depreciation,Fixed Assets,,,,,34.68,44.9,
+Long term Borrowings,Borrowings,,,,,99.0,99.0,120.0
+Short term Borrowings,Borrowings,,,,,124.0,182.0,148.0
+Lease Liabilities,Borrowings,,,,,49.0,54.0,50.0
+Other Borrowings,Borrowings,,,,,0.0,-0.0,
+Trade Payables,Other Liabilities,,,,,78.0,93.0,12.0
+Advance from Customers,Other Liabilities,,,,,4.0,0.0,
+Other liability items,Other Liabilities,,,,,58.0,78.0,73.0
+Inventories,Other Assets,,,,,46.0,41.0,45.0
+Trade receivables,Other Assets,,,,,30.0,39.0,36.0
+Cash Equivalents,Other Assets,,,,,8.0,11.0,176.0
+Loans n Advances,Other Assets,,,,,22.0,11.0,19.0
+Other asset items,Other Assets,,,,,34.0,49.0,88.0

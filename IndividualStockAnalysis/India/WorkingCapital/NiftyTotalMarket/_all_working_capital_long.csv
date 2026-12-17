@@ -68614,3 +68614,4155 @@ SIS,Mar 2023,ROCE %,11.0
 SIS,Mar 2024,ROCE %,10.0
 SIS,Mar 2025,ROCE %,5.0
 SIS,Mar 2026,ROCE %,14.0
+SJS,Mar 2022,Debtor Days,85.0
+SJS,Mar 2023,Debtor Days,76.0
+SJS,Mar 2024,Debtor Days,94.0
+SJS,Mar 2025,Debtor Days,84.0
+SJS,Mar 2026,Debtor Days,85.0
+SJS,Mar 2022,Inventory Days,95.0
+SJS,Mar 2023,Inventory Days,95.0
+SJS,Mar 2024,Inventory Days,92.0
+SJS,Mar 2025,Inventory Days,71.0
+SJS,Mar 2026,Inventory Days,76.0
+SJS,Mar 2022,Days Payable,71.0
+SJS,Mar 2023,Days Payable,83.0
+SJS,Mar 2024,Days Payable,79.0
+SJS,Mar 2025,Days Payable,71.0
+SJS,Mar 2026,Days Payable,81.0
+SJS,Mar 2022,Cash Conversion Cycle,109.0
+SJS,Mar 2023,Cash Conversion Cycle,88.0
+SJS,Mar 2024,Cash Conversion Cycle,108.0
+SJS,Mar 2025,Cash Conversion Cycle,84.0
+SJS,Mar 2026,Cash Conversion Cycle,81.0
+SJS,Mar 2022,Working Capital Days,64.0
+SJS,Mar 2023,Working Capital Days,50.0
+SJS,Mar 2024,Working Capital Days,58.0
+SJS,Mar 2025,Working Capital Days,73.0
+SJS,Mar 2026,Working Capital Days,56.0
+SJS,Mar 2022,ROCE %,23.0
+SJS,Mar 2023,ROCE %,29.0
+SJS,Mar 2024,ROCE %,
+SJS,Mar 2025,ROCE %,
+SJS,Mar 2026,ROCE %,
+SKYWAYS,Mar 2022,Debtor Days,56.0
+SKYWAYS,Mar 2023,Debtor Days,38.0
+SKYWAYS,Mar 2024,Debtor Days,90.0
+SKYWAYS,Mar 2025,Debtor Days,74.0
+SKYWAYS,Mar 2026,Debtor Days,75.0
+SKYWAYS,Mar 2022,Inventory Days,
+SKYWAYS,Mar 2023,Inventory Days,
+SKYWAYS,Mar 2024,Inventory Days,
+SKYWAYS,Mar 2025,Inventory Days,
+SKYWAYS,Mar 2026,Inventory Days,
+SKYWAYS,Mar 2022,Days Payable,
+SKYWAYS,Mar 2023,Days Payable,
+SKYWAYS,Mar 2024,Days Payable,
+SKYWAYS,Mar 2025,Days Payable,
+SKYWAYS,Mar 2026,Days Payable,
+SKYWAYS,Mar 2022,Cash Conversion Cycle,56.0
+SKYWAYS,Mar 2023,Cash Conversion Cycle,38.0
+SKYWAYS,Mar 2024,Cash Conversion Cycle,90.0
+SKYWAYS,Mar 2025,Cash Conversion Cycle,74.0
+SKYWAYS,Mar 2026,Cash Conversion Cycle,75.0
+SKYWAYS,Mar 2022,Working Capital Days,-9.0
+SKYWAYS,Mar 2023,Working Capital Days,-5.0
+SKYWAYS,Mar 2024,Working Capital Days,-14.0
+SKYWAYS,Mar 2025,Working Capital Days,-13.0
+SKYWAYS,Mar 2026,Working Capital Days,-5.0
+SKYWAYS,Mar 2022,ROCE %,24.0
+SKYWAYS,Mar 2023,ROCE %,16.0
+SKYWAYS,Mar 2024,ROCE %,13.0
+SKYWAYS,Mar 2025,ROCE %,13.0
+SKYWAYS,Mar 2026,ROCE %,
+SMCGLOBAL,Mar 2015,Debtor Days,235.0
+SMCGLOBAL,Mar 2016,Debtor Days,278.0
+SMCGLOBAL,Mar 2017,Debtor Days,296.0
+SMCGLOBAL,Mar 2018,Debtor Days,232.0
+SMCGLOBAL,Mar 2019,Debtor Days,379.0
+SMCGLOBAL,Mar 2020,Debtor Days,127.0
+SMCGLOBAL,Mar 2021,Debtor Days,133.0
+SMCGLOBAL,Mar 2022,Debtor Days,139.0
+SMCGLOBAL,Mar 2023,Debtor Days,113.0
+SMCGLOBAL,Mar 2024,Debtor Days,116.0
+SMCGLOBAL,Mar 2025,Debtor Days,136.0
+SMCGLOBAL,Mar 2026,Debtor Days,161.0
+SMCGLOBAL,Mar 2015,Inventory Days,
+SMCGLOBAL,Mar 2016,Inventory Days,
+SMCGLOBAL,Mar 2017,Inventory Days,
+SMCGLOBAL,Mar 2018,Inventory Days,
+SMCGLOBAL,Mar 2019,Inventory Days,
+SMCGLOBAL,Mar 2020,Inventory Days,
+SMCGLOBAL,Mar 2021,Inventory Days,
+SMCGLOBAL,Mar 2022,Inventory Days,
+SMCGLOBAL,Mar 2023,Inventory Days,
+SMCGLOBAL,Mar 2024,Inventory Days,
+SMCGLOBAL,Mar 2025,Inventory Days,
+SMCGLOBAL,Mar 2026,Inventory Days,
+SMCGLOBAL,Mar 2015,Days Payable,
+SMCGLOBAL,Mar 2016,Days Payable,
+SMCGLOBAL,Mar 2017,Days Payable,
+SMCGLOBAL,Mar 2018,Days Payable,
+SMCGLOBAL,Mar 2019,Days Payable,
+SMCGLOBAL,Mar 2020,Days Payable,
+SMCGLOBAL,Mar 2021,Days Payable,
+SMCGLOBAL,Mar 2022,Days Payable,
+SMCGLOBAL,Mar 2023,Days Payable,
+SMCGLOBAL,Mar 2024,Days Payable,
+SMCGLOBAL,Mar 2025,Days Payable,
+SMCGLOBAL,Mar 2026,Days Payable,
+SMCGLOBAL,Mar 2015,Cash Conversion Cycle,235.0
+SMCGLOBAL,Mar 2016,Cash Conversion Cycle,278.0
+SMCGLOBAL,Mar 2017,Cash Conversion Cycle,296.0
+SMCGLOBAL,Mar 2018,Cash Conversion Cycle,232.0
+SMCGLOBAL,Mar 2019,Cash Conversion Cycle,379.0
+SMCGLOBAL,Mar 2020,Cash Conversion Cycle,127.0
+SMCGLOBAL,Mar 2021,Cash Conversion Cycle,133.0
+SMCGLOBAL,Mar 2022,Cash Conversion Cycle,139.0
+SMCGLOBAL,Mar 2023,Cash Conversion Cycle,113.0
+SMCGLOBAL,Mar 2024,Cash Conversion Cycle,116.0
+SMCGLOBAL,Mar 2025,Cash Conversion Cycle,136.0
+SMCGLOBAL,Mar 2026,Cash Conversion Cycle,161.0
+SMCGLOBAL,Mar 2015,Working Capital Days,143.0
+SMCGLOBAL,Mar 2016,Working Capital Days,54.0
+SMCGLOBAL,Mar 2017,Working Capital Days,-102.0
+SMCGLOBAL,Mar 2018,Working Capital Days,-302.0
+SMCGLOBAL,Mar 2019,Working Capital Days,-306.0
+SMCGLOBAL,Mar 2020,Working Capital Days,-279.0
+SMCGLOBAL,Mar 2021,Working Capital Days,-250.0
+SMCGLOBAL,Mar 2022,Working Capital Days,-280.0
+SMCGLOBAL,Mar 2023,Working Capital Days,-270.0
+SMCGLOBAL,Mar 2024,Working Capital Days,-312.0
+SMCGLOBAL,Mar 2025,Working Capital Days,-159.0
+SMCGLOBAL,Mar 2026,Working Capital Days,-220.0
+SMCGLOBAL,Mar 2015,ROCE %,13.0
+SMCGLOBAL,Mar 2016,ROCE %,10.0
+SMCGLOBAL,Mar 2017,ROCE %,12.0
+SMCGLOBAL,Mar 2018,ROCE %,13.0
+SMCGLOBAL,Mar 2019,ROCE %,12.0
+SMCGLOBAL,Mar 2020,ROCE %,9.0
+SMCGLOBAL,Mar 2021,ROCE %,17.0
+SMCGLOBAL,Mar 2022,ROCE %,21.0
+SMCGLOBAL,Mar 2023,ROCE %,15.0
+SMCGLOBAL,Mar 2024,ROCE %,18.0
+SMCGLOBAL,Mar 2025,ROCE %,15.0
+SMCGLOBAL,Mar 2026,ROCE %,11.0
+SOMANYCERA,Mar 2015,Debtor Days,62.0
+SOMANYCERA,Mar 2016,Debtor Days,69.0
+SOMANYCERA,Mar 2017,Debtor Days,90.0
+SOMANYCERA,Mar 2018,Debtor Days,107.0
+SOMANYCERA,Mar 2019,Debtor Days,89.0
+SOMANYCERA,Mar 2020,Debtor Days,63.0
+SOMANYCERA,Mar 2021,Debtor Days,49.0
+SOMANYCERA,Mar 2022,Debtor Days,41.0
+SOMANYCERA,Mar 2023,Debtor Days,40.0
+SOMANYCERA,Mar 2024,Debtor Days,47.0
+SOMANYCERA,Mar 2025,Debtor Days,51.0
+SOMANYCERA,Mar 2026,Debtor Days,39.0
+SOMANYCERA,Mar 2015,Inventory Days,55.0
+SOMANYCERA,Mar 2016,Inventory Days,50.0
+SOMANYCERA,Mar 2017,Inventory Days,114.0
+SOMANYCERA,Mar 2018,Inventory Days,148.0
+SOMANYCERA,Mar 2019,Inventory Days,142.0
+SOMANYCERA,Mar 2020,Inventory Days,200.0
+SOMANYCERA,Mar 2021,Inventory Days,125.0
+SOMANYCERA,Mar 2022,Inventory Days,119.0
+SOMANYCERA,Mar 2023,Inventory Days,147.0
+SOMANYCERA,Mar 2024,Inventory Days,113.0
+SOMANYCERA,Mar 2025,Inventory Days,103.0
+SOMANYCERA,Mar 2026,Inventory Days,97.0
+SOMANYCERA,Mar 2015,Days Payable,84.0
+SOMANYCERA,Mar 2016,Days Payable,72.0
+SOMANYCERA,Mar 2017,Days Payable,84.0
+SOMANYCERA,Mar 2018,Days Payable,133.0
+SOMANYCERA,Mar 2019,Days Payable,113.0
+SOMANYCERA,Mar 2020,Days Payable,105.0
+SOMANYCERA,Mar 2021,Days Payable,94.0
+SOMANYCERA,Mar 2022,Days Payable,114.0
+SOMANYCERA,Mar 2023,Days Payable,141.0
+SOMANYCERA,Mar 2024,Days Payable,93.0
+SOMANYCERA,Mar 2025,Days Payable,102.0
+SOMANYCERA,Mar 2026,Days Payable,92.0
+SOMANYCERA,Mar 2015,Cash Conversion Cycle,33.0
+SOMANYCERA,Mar 2016,Cash Conversion Cycle,46.0
+SOMANYCERA,Mar 2017,Cash Conversion Cycle,119.0
+SOMANYCERA,Mar 2018,Cash Conversion Cycle,123.0
+SOMANYCERA,Mar 2019,Cash Conversion Cycle,118.0
+SOMANYCERA,Mar 2020,Cash Conversion Cycle,158.0
+SOMANYCERA,Mar 2021,Cash Conversion Cycle,80.0
+SOMANYCERA,Mar 2022,Cash Conversion Cycle,47.0
+SOMANYCERA,Mar 2023,Cash Conversion Cycle,45.0
+SOMANYCERA,Mar 2024,Cash Conversion Cycle,67.0
+SOMANYCERA,Mar 2025,Cash Conversion Cycle,52.0
+SOMANYCERA,Mar 2026,Cash Conversion Cycle,44.0
+SOMANYCERA,Mar 2015,Working Capital Days,11.0
+SOMANYCERA,Mar 2016,Working Capital Days,20.0
+SOMANYCERA,Mar 2017,Working Capital Days,25.0
+SOMANYCERA,Mar 2018,Working Capital Days,23.0
+SOMANYCERA,Mar 2019,Working Capital Days,33.0
+SOMANYCERA,Mar 2020,Working Capital Days,31.0
+SOMANYCERA,Mar 2021,Working Capital Days,-6.0
+SOMANYCERA,Mar 2022,Working Capital Days,-17.0
+SOMANYCERA,Mar 2023,Working Capital Days,-15.0
+SOMANYCERA,Mar 2024,Working Capital Days,-15.0
+SOMANYCERA,Mar 2025,Working Capital Days,-11.0
+SOMANYCERA,Mar 2026,Working Capital Days,-11.0
+SOMANYCERA,Mar 2015,ROCE %,20.0
+SOMANYCERA,Mar 2016,ROCE %,21.0
+SOMANYCERA,Mar 2017,ROCE %,24.0
+SOMANYCERA,Mar 2018,ROCE %,14.0
+SOMANYCERA,Mar 2019,ROCE %,11.0
+SOMANYCERA,Mar 2020,ROCE %,7.0
+SOMANYCERA,Mar 2021,ROCE %,12.0
+SOMANYCERA,Mar 2022,ROCE %,12.0
+SOMANYCERA,Mar 2023,ROCE %,9.0
+SOMANYCERA,Mar 2024,ROCE %,14.0
+SOMANYCERA,Mar 2025,ROCE %,12.0
+SOMANYCERA,Mar 2026,ROCE %,13.0
+SOTL,Mar 2006,Debtor Days,96.0
+SOTL,Mar 2007,Debtor Days,87.0
+SOTL,Mar 2008,Debtor Days,86.0
+SOTL,Mar 2009,Debtor Days,80.0
+SOTL,Mar 2021,Debtor Days,103.0
+SOTL,Mar 2022,Debtor Days,73.0
+SOTL,Mar 2023,Debtor Days,75.0
+SOTL,Mar 2024,Debtor Days,76.0
+SOTL,Mar 2025,Debtor Days,74.0
+SOTL,Mar 2026,Debtor Days,77.0
+SOTL,Mar 2006,Inventory Days,126.0
+SOTL,Mar 2007,Inventory Days,88.0
+SOTL,Mar 2008,Inventory Days,90.0
+SOTL,Mar 2009,Inventory Days,65.0
+SOTL,Mar 2021,Inventory Days,179.0
+SOTL,Mar 2022,Inventory Days,95.0
+SOTL,Mar 2023,Inventory Days,103.0
+SOTL,Mar 2024,Inventory Days,100.0
+SOTL,Mar 2025,Inventory Days,91.0
+SOTL,Mar 2026,Inventory Days,90.0
+SOTL,Mar 2006,Days Payable,132.0
+SOTL,Mar 2007,Days Payable,109.0
+SOTL,Mar 2008,Days Payable,134.0
+SOTL,Mar 2009,Days Payable,123.0
+SOTL,Mar 2021,Days Payable,164.0
+SOTL,Mar 2022,Days Payable,102.0
+SOTL,Mar 2023,Days Payable,92.0
+SOTL,Mar 2024,Days Payable,90.0
+SOTL,Mar 2025,Days Payable,69.0
+SOTL,Mar 2026,Days Payable,79.0
+SOTL,Mar 2006,Cash Conversion Cycle,89.0
+SOTL,Mar 2007,Cash Conversion Cycle,66.0
+SOTL,Mar 2008,Cash Conversion Cycle,42.0
+SOTL,Mar 2009,Cash Conversion Cycle,23.0
+SOTL,Mar 2021,Cash Conversion Cycle,118.0
+SOTL,Mar 2022,Cash Conversion Cycle,67.0
+SOTL,Mar 2023,Cash Conversion Cycle,87.0
+SOTL,Mar 2024,Cash Conversion Cycle,87.0
+SOTL,Mar 2025,Cash Conversion Cycle,96.0
+SOTL,Mar 2026,Cash Conversion Cycle,88.0
+SOTL,Mar 2006,Working Capital Days,71.0
+SOTL,Mar 2007,Working Capital Days,68.0
+SOTL,Mar 2008,Working Capital Days,42.0
+SOTL,Mar 2009,Working Capital Days,33.0
+SOTL,Mar 2021,Working Capital Days,92.0
+SOTL,Mar 2022,Working Capital Days,67.0
+SOTL,Mar 2023,Working Capital Days,87.0
+SOTL,Mar 2024,Working Capital Days,89.0
+SOTL,Mar 2025,Working Capital Days,94.0
+SOTL,Mar 2026,Working Capital Days,87.0
+SOTL,Mar 2006,ROCE %,23.0
+SOTL,Mar 2007,ROCE %,32.0
+SOTL,Mar 2008,ROCE %,10.0
+SOTL,Mar 2009,ROCE %,31.0
+SOTL,Mar 2021,ROCE %,24.0
+SOTL,Mar 2022,ROCE %,18.0
+SOTL,Mar 2023,ROCE %,9.0
+SOTL,Mar 2024,ROCE %,13.0
+SOTL,Mar 2025,ROCE %,
+SOTL,Mar 2026,ROCE %,
+SPAL,Mar 2015,Debtor Days,58.0
+SPAL,Mar 2016,Debtor Days,56.0
+SPAL,Mar 2017,Debtor Days,78.0
+SPAL,Mar 2018,Debtor Days,91.0
+SPAL,Mar 2019,Debtor Days,57.0
+SPAL,Mar 2020,Debtor Days,42.0
+SPAL,Mar 2021,Debtor Days,65.0
+SPAL,Mar 2022,Debtor Days,49.0
+SPAL,Mar 2023,Debtor Days,35.0
+SPAL,Mar 2024,Debtor Days,55.0
+SPAL,Mar 2025,Debtor Days,66.0
+SPAL,Mar 2026,Debtor Days,59.0
+SPAL,Mar 2015,Inventory Days,190.0
+SPAL,Mar 2016,Inventory Days,228.0
+SPAL,Mar 2017,Inventory Days,147.0
+SPAL,Mar 2018,Inventory Days,268.0
+SPAL,Mar 2019,Inventory Days,277.0
+SPAL,Mar 2020,Inventory Days,233.0
+SPAL,Mar 2021,Inventory Days,327.0
+SPAL,Mar 2022,Inventory Days,342.0
+SPAL,Mar 2023,Inventory Days,223.0
+SPAL,Mar 2024,Inventory Days,214.0
+SPAL,Mar 2025,Inventory Days,234.0
+SPAL,Mar 2026,Inventory Days,167.0
+SPAL,Mar 2015,Days Payable,173.0
+SPAL,Mar 2016,Days Payable,209.0
+SPAL,Mar 2017,Days Payable,101.0
+SPAL,Mar 2018,Days Payable,145.0
+SPAL,Mar 2019,Days Payable,122.0
+SPAL,Mar 2020,Days Payable,86.0
+SPAL,Mar 2021,Days Payable,123.0
+SPAL,Mar 2022,Days Payable,116.0
+SPAL,Mar 2023,Days Payable,74.0
+SPAL,Mar 2024,Days Payable,80.0
+SPAL,Mar 2025,Days Payable,83.0
+SPAL,Mar 2026,Days Payable,69.0
+SPAL,Mar 2015,Cash Conversion Cycle,74.0
+SPAL,Mar 2016,Cash Conversion Cycle,75.0
+SPAL,Mar 2017,Cash Conversion Cycle,123.0
+SPAL,Mar 2018,Cash Conversion Cycle,215.0
+SPAL,Mar 2019,Cash Conversion Cycle,212.0
+SPAL,Mar 2020,Cash Conversion Cycle,189.0
+SPAL,Mar 2021,Cash Conversion Cycle,269.0
+SPAL,Mar 2022,Cash Conversion Cycle,275.0
+SPAL,Mar 2023,Cash Conversion Cycle,184.0
+SPAL,Mar 2024,Cash Conversion Cycle,190.0
+SPAL,Mar 2025,Cash Conversion Cycle,216.0
+SPAL,Mar 2026,Cash Conversion Cycle,156.0
+SPAL,Mar 2015,Working Capital Days,-79.0
+SPAL,Mar 2016,Working Capital Days,-58.0
+SPAL,Mar 2017,Working Capital Days,20.0
+SPAL,Mar 2018,Working Capital Days,39.0
+SPAL,Mar 2019,Working Capital Days,42.0
+SPAL,Mar 2020,Working Capital Days,46.0
+SPAL,Mar 2021,Working Capital Days,74.0
+SPAL,Mar 2022,Working Capital Days,80.0
+SPAL,Mar 2023,Working Capital Days,26.0
+SPAL,Mar 2024,Working Capital Days,53.0
+SPAL,Mar 2025,Working Capital Days,51.0
+SPAL,Mar 2026,Working Capital Days,24.0
+SPAL,Mar 2015,ROCE %,14.0
+SPAL,Mar 2016,ROCE %,18.0
+SPAL,Mar 2017,ROCE %,23.0
+SPAL,Mar 2018,ROCE %,17.0
+SPAL,Mar 2019,ROCE %,18.0
+SPAL,Mar 2020,ROCE %,11.0
+SPAL,Mar 2021,ROCE %,10.0
+SPAL,Mar 2022,ROCE %,16.0
+SPAL,Mar 2023,ROCE %,15.0
+SPAL,Mar 2024,ROCE %,13.0
+SPAL,Mar 2025,ROCE %,14.0
+SPAL,Mar 2026,ROCE %,14.0
+SPECTRUM,Mar 2019,Debtor Days,61.0
+SPECTRUM,Mar 2020,Debtor Days,61.0
+SPECTRUM,Mar 2021,Debtor Days,50.0
+SPECTRUM,Mar 2022,Debtor Days,60.0
+SPECTRUM,Mar 2023,Debtor Days,91.0
+SPECTRUM,Mar 2024,Debtor Days,113.0
+SPECTRUM,Mar 2025,Debtor Days,60.0
+SPECTRUM,Mar 2026,Debtor Days,
+SPECTRUM,Mar 2019,Inventory Days,157.0
+SPECTRUM,Mar 2020,Inventory Days,207.0
+SPECTRUM,Mar 2021,Inventory Days,135.0
+SPECTRUM,Mar 2022,Inventory Days,146.0
+SPECTRUM,Mar 2023,Inventory Days,102.0
+SPECTRUM,Mar 2024,Inventory Days,101.0
+SPECTRUM,Mar 2025,Inventory Days,157.0
+SPECTRUM,Mar 2026,Inventory Days,
+SPECTRUM,Mar 2019,Days Payable,55.0
+SPECTRUM,Mar 2020,Days Payable,86.0
+SPECTRUM,Mar 2021,Days Payable,79.0
+SPECTRUM,Mar 2022,Days Payable,103.0
+SPECTRUM,Mar 2023,Days Payable,60.0
+SPECTRUM,Mar 2024,Days Payable,54.0
+SPECTRUM,Mar 2025,Days Payable,92.0
+SPECTRUM,Mar 2026,Days Payable,
+SPECTRUM,Mar 2019,Cash Conversion Cycle,163.0
+SPECTRUM,Mar 2020,Cash Conversion Cycle,182.0
+SPECTRUM,Mar 2021,Cash Conversion Cycle,106.0
+SPECTRUM,Mar 2022,Cash Conversion Cycle,103.0
+SPECTRUM,Mar 2023,Cash Conversion Cycle,133.0
+SPECTRUM,Mar 2024,Cash Conversion Cycle,160.0
+SPECTRUM,Mar 2025,Cash Conversion Cycle,124.0
+SPECTRUM,Mar 2026,Cash Conversion Cycle,
+SPECTRUM,Mar 2019,Working Capital Days,42.0
+SPECTRUM,Mar 2020,Working Capital Days,34.0
+SPECTRUM,Mar 2021,Working Capital Days,21.0
+SPECTRUM,Mar 2022,Working Capital Days,4.0
+SPECTRUM,Mar 2023,Working Capital Days,34.0
+SPECTRUM,Mar 2024,Working Capital Days,47.0
+SPECTRUM,Mar 2025,Working Capital Days,29.0
+SPECTRUM,Mar 2026,Working Capital Days,
+SPECTRUM,Mar 2019,ROCE %,10.0
+SPECTRUM,Mar 2020,ROCE %,12.0
+SPECTRUM,Mar 2021,ROCE %,11.0
+SPECTRUM,Mar 2022,ROCE %,16.0
+SPECTRUM,Mar 2023,ROCE %,15.0
+SPECTRUM,Mar 2024,ROCE %,17.0
+SPECTRUM,Mar 2025,ROCE %,
+SPECTRUM,Mar 2026,ROCE %,
+SPORTKING,Mar 2015,Debtor Days,21.0
+SPORTKING,Mar 2016,Debtor Days,17.0
+SPORTKING,Mar 2017,Debtor Days,55.0
+SPORTKING,Mar 2018,Debtor Days,46.0
+SPORTKING,Mar 2019,Debtor Days,61.0
+SPORTKING,Mar 2020,Debtor Days,48.0
+SPORTKING,Mar 2021,Debtor Days,59.0
+SPORTKING,Mar 2022,Debtor Days,70.0
+SPORTKING,Mar 2023,Debtor Days,39.0
+SPORTKING,Mar 2024,Debtor Days,55.0
+SPORTKING,Mar 2025,Debtor Days,66.0
+SPORTKING,Mar 2026,Debtor Days,58.0
+SPORTKING,Mar 2015,Inventory Days,78.0
+SPORTKING,Mar 2016,Inventory Days,146.0
+SPORTKING,Mar 2017,Inventory Days,173.0
+SPORTKING,Mar 2018,Inventory Days,148.0
+SPORTKING,Mar 2019,Inventory Days,150.0
+SPORTKING,Mar 2020,Inventory Days,85.0
+SPORTKING,Mar 2021,Inventory Days,129.0
+SPORTKING,Mar 2022,Inventory Days,163.0
+SPORTKING,Mar 2023,Inventory Days,88.0
+SPORTKING,Mar 2024,Inventory Days,138.0
+SPORTKING,Mar 2025,Inventory Days,90.0
+SPORTKING,Mar 2026,Inventory Days,84.0
+SPORTKING,Mar 2015,Days Payable,14.0
+SPORTKING,Mar 2016,Days Payable,10.0
+SPORTKING,Mar 2017,Days Payable,12.0
+SPORTKING,Mar 2018,Days Payable,42.0
+SPORTKING,Mar 2019,Days Payable,83.0
+SPORTKING,Mar 2020,Days Payable,31.0
+SPORTKING,Mar 2021,Days Payable,40.0
+SPORTKING,Mar 2022,Days Payable,39.0
+SPORTKING,Mar 2023,Days Payable,24.0
+SPORTKING,Mar 2024,Days Payable,19.0
+SPORTKING,Mar 2025,Days Payable,19.0
+SPORTKING,Mar 2026,Days Payable,13.0
+SPORTKING,Mar 2015,Cash Conversion Cycle,85.0
+SPORTKING,Mar 2016,Cash Conversion Cycle,153.0
+SPORTKING,Mar 2017,Cash Conversion Cycle,216.0
+SPORTKING,Mar 2018,Cash Conversion Cycle,151.0
+SPORTKING,Mar 2019,Cash Conversion Cycle,128.0
+SPORTKING,Mar 2020,Cash Conversion Cycle,102.0
+SPORTKING,Mar 2021,Cash Conversion Cycle,148.0
+SPORTKING,Mar 2022,Cash Conversion Cycle,194.0
+SPORTKING,Mar 2023,Cash Conversion Cycle,102.0
+SPORTKING,Mar 2024,Cash Conversion Cycle,174.0
+SPORTKING,Mar 2025,Cash Conversion Cycle,137.0
+SPORTKING,Mar 2026,Cash Conversion Cycle,129.0
+SPORTKING,Mar 2015,Working Capital Days,9.0
+SPORTKING,Mar 2016,Working Capital Days,13.0
+SPORTKING,Mar 2017,Working Capital Days,17.0
+SPORTKING,Mar 2018,Working Capital Days,13.0
+SPORTKING,Mar 2019,Working Capital Days,-35.0
+SPORTKING,Mar 2020,Working Capital Days,13.0
+SPORTKING,Mar 2021,Working Capital Days,39.0
+SPORTKING,Mar 2022,Working Capital Days,70.0
+SPORTKING,Mar 2023,Working Capital Days,69.0
+SPORTKING,Mar 2024,Working Capital Days,81.0
+SPORTKING,Mar 2025,Working Capital Days,88.0
+SPORTKING,Mar 2026,Working Capital Days,96.0
+SPORTKING,Mar 2015,ROCE %,11.0
+SPORTKING,Mar 2016,ROCE %,10.0
+SPORTKING,Mar 2017,ROCE %,10.0
+SPORTKING,Mar 2018,ROCE %,8.0
+SPORTKING,Mar 2019,ROCE %,11.0
+SPORTKING,Mar 2020,ROCE %,10.0
+SPORTKING,Mar 2021,ROCE %,21.0
+SPORTKING,Mar 2022,ROCE %,53.0
+SPORTKING,Mar 2023,ROCE %,18.0
+SPORTKING,Mar 2024,ROCE %,10.0
+SPORTKING,Mar 2025,ROCE %,12.0
+SPORTKING,Mar 2026,ROCE %,13.0
+SSRETAIL,Mar 2026,Debtor Days,2.0
+SSRETAIL,Mar 2026,Inventory Days,57.0
+SSRETAIL,Mar 2026,Days Payable,8.0
+SSRETAIL,Mar 2026,Cash Conversion Cycle,51.0
+SSRETAIL,Mar 2026,Working Capital Days,22.0
+SSRETAIL,Mar 2026,ROCE %,
+SSWL,Mar 2022,Debtor Days,40.0
+SSWL,Mar 2023,Debtor Days,32.0
+SSWL,Mar 2024,Debtor Days,37.0
+SSWL,Mar 2025,Debtor Days,40.0
+SSWL,Mar 2026,Debtor Days,43.0
+SSWL,Mar 2022,Inventory Days,108.0
+SSWL,Mar 2023,Inventory Days,101.0
+SSWL,Mar 2024,Inventory Days,90.0
+SSWL,Mar 2025,Inventory Days,95.0
+SSWL,Mar 2026,Inventory Days,102.0
+SSWL,Mar 2022,Days Payable,110.0
+SSWL,Mar 2023,Days Payable,95.0
+SSWL,Mar 2024,Days Payable,77.0
+SSWL,Mar 2025,Days Payable,96.0
+SSWL,Mar 2026,Days Payable,108.0
+SSWL,Mar 2022,Cash Conversion Cycle,38.0
+SSWL,Mar 2023,Cash Conversion Cycle,37.0
+SSWL,Mar 2024,Cash Conversion Cycle,49.0
+SSWL,Mar 2025,Cash Conversion Cycle,39.0
+SSWL,Mar 2026,Cash Conversion Cycle,38.0
+SSWL,Mar 2022,Working Capital Days,-6.0
+SSWL,Mar 2023,Working Capital Days,-7.0
+SSWL,Mar 2024,Working Capital Days,-14.0
+SSWL,Mar 2025,Working Capital Days,-9.0
+SSWL,Mar 2026,Working Capital Days,-0.0
+SSWL,Mar 2022,ROCE %,21.0
+SSWL,Mar 2023,ROCE %,17.0
+SSWL,Mar 2024,ROCE %,15.0
+SSWL,Mar 2025,ROCE %,15.0
+SSWL,Mar 2026,ROCE %,
+STALLION,Mar 2021,Debtor Days,282.0
+STALLION,Mar 2022,Debtor Days,56.0
+STALLION,Mar 2023,Debtor Days,69.0
+STALLION,Mar 2024,Debtor Days,111.0
+STALLION,Mar 2025,Debtor Days,102.0
+STALLION,Mar 2026,Debtor Days,66.0
+STALLION,Mar 2021,Inventory Days,128.0
+STALLION,Mar 2022,Inventory Days,113.0
+STALLION,Mar 2023,Inventory Days,80.0
+STALLION,Mar 2024,Inventory Days,178.0
+STALLION,Mar 2025,Inventory Days,128.0
+STALLION,Mar 2026,Inventory Days,134.0
+STALLION,Mar 2021,Days Payable,394.0
+STALLION,Mar 2022,Days Payable,76.0
+STALLION,Mar 2023,Days Payable,46.0
+STALLION,Mar 2024,Days Payable,7.0
+STALLION,Mar 2025,Days Payable,27.0
+STALLION,Mar 2026,Days Payable,19.0
+STALLION,Mar 2021,Cash Conversion Cycle,16.0
+STALLION,Mar 2022,Cash Conversion Cycle,93.0
+STALLION,Mar 2023,Cash Conversion Cycle,103.0
+STALLION,Mar 2024,Cash Conversion Cycle,282.0
+STALLION,Mar 2025,Cash Conversion Cycle,203.0
+STALLION,Mar 2026,Cash Conversion Cycle,180.0
+STALLION,Mar 2021,Working Capital Days,57.0
+STALLION,Mar 2022,Working Capital Days,82.0
+STALLION,Mar 2023,Working Capital Days,62.0
+STALLION,Mar 2024,Working Capital Days,147.0
+STALLION,Mar 2025,Working Capital Days,196.0
+STALLION,Mar 2026,Working Capital Days,145.0
+STALLION,Mar 2021,ROCE %,55.0
+STALLION,Mar 2022,ROCE %,22.0
+STALLION,Mar 2023,ROCE %,18.0
+STALLION,Mar 2024,ROCE %,20.0
+STALLION,Mar 2025,ROCE %,12.0
+STALLION,Mar 2026,ROCE %,
+STEAMHOUSE,Mar 2025,Debtor Days,28.0
+STEAMHOUSE,Mar 2026,Debtor Days,29.0
+STEAMHOUSE,Mar 2025,Inventory Days,59.0
+STEAMHOUSE,Mar 2026,Inventory Days,44.0
+STEAMHOUSE,Mar 2025,Days Payable,100.0
+STEAMHOUSE,Mar 2026,Days Payable,99.0
+STEAMHOUSE,Mar 2025,Cash Conversion Cycle,-13.0
+STEAMHOUSE,Mar 2026,Cash Conversion Cycle,-26.0
+STEAMHOUSE,Mar 2025,Working Capital Days,-132.0
+STEAMHOUSE,Mar 2026,Working Capital Days,-167.0
+STEAMHOUSE,Mar 2025,ROCE %,
+STEAMHOUSE,Mar 2026,ROCE %,
+STEELCAS,Mar 2015,Debtor Days,140.0
+STEELCAS,Mar 2016,Debtor Days,97.0
+STEELCAS,Mar 2017,Debtor Days,94.0
+STEELCAS,Mar 2018,Debtor Days,83.0
+STEELCAS,Mar 2019,Debtor Days,65.0
+STEELCAS,Mar 2020,Debtor Days,52.0
+STEELCAS,Mar 2021,Debtor Days,119.0
+STEELCAS,Mar 2022,Debtor Days,91.0
+STEELCAS,Mar 2023,Debtor Days,59.0
+STEELCAS,Mar 2024,Debtor Days,83.0
+STEELCAS,Mar 2025,Debtor Days,95.0
+STEELCAS,Mar 2026,Debtor Days,93.0
+STEELCAS,Mar 2015,Inventory Days,512.0
+STEELCAS,Mar 2016,Inventory Days,214.0
+STEELCAS,Mar 2017,Inventory Days,447.0
+STEELCAS,Mar 2018,Inventory Days,349.0
+STEELCAS,Mar 2019,Inventory Days,99.0
+STEELCAS,Mar 2020,Inventory Days,180.0
+STEELCAS,Mar 2021,Inventory Days,276.0
+STEELCAS,Mar 2022,Inventory Days,330.0
+STEELCAS,Mar 2023,Inventory Days,139.0
+STEELCAS,Mar 2024,Inventory Days,116.0
+STEELCAS,Mar 2025,Inventory Days,219.0
+STEELCAS,Mar 2026,Inventory Days,171.0
+STEELCAS,Mar 2015,Days Payable,177.0
+STEELCAS,Mar 2016,Days Payable,90.0
+STEELCAS,Mar 2017,Days Payable,260.0
+STEELCAS,Mar 2018,Days Payable,256.0
+STEELCAS,Mar 2019,Days Payable,67.0
+STEELCAS,Mar 2020,Days Payable,82.0
+STEELCAS,Mar 2021,Days Payable,151.0
+STEELCAS,Mar 2022,Days Payable,192.0
+STEELCAS,Mar 2023,Days Payable,120.0
+STEELCAS,Mar 2024,Days Payable,88.0
+STEELCAS,Mar 2025,Days Payable,162.0
+STEELCAS,Mar 2026,Days Payable,106.0
+STEELCAS,Mar 2015,Cash Conversion Cycle,475.0
+STEELCAS,Mar 2016,Cash Conversion Cycle,221.0
+STEELCAS,Mar 2017,Cash Conversion Cycle,281.0
+STEELCAS,Mar 2018,Cash Conversion Cycle,176.0
+STEELCAS,Mar 2019,Cash Conversion Cycle,97.0
+STEELCAS,Mar 2020,Cash Conversion Cycle,150.0
+STEELCAS,Mar 2021,Cash Conversion Cycle,244.0
+STEELCAS,Mar 2022,Cash Conversion Cycle,230.0
+STEELCAS,Mar 2023,Cash Conversion Cycle,78.0
+STEELCAS,Mar 2024,Cash Conversion Cycle,111.0
+STEELCAS,Mar 2025,Cash Conversion Cycle,153.0
+STEELCAS,Mar 2026,Cash Conversion Cycle,158.0
+STEELCAS,Mar 2015,Working Capital Days,-136.0
+STEELCAS,Mar 2016,Working Capital Days,-47.0
+STEELCAS,Mar 2017,Working Capital Days,-30.0
+STEELCAS,Mar 2018,Working Capital Days,-8.0
+STEELCAS,Mar 2019,Working Capital Days,26.0
+STEELCAS,Mar 2020,Working Capital Days,46.0
+STEELCAS,Mar 2021,Working Capital Days,88.0
+STEELCAS,Mar 2022,Working Capital Days,44.0
+STEELCAS,Mar 2023,Working Capital Days,44.0
+STEELCAS,Mar 2024,Working Capital Days,82.0
+STEELCAS,Mar 2025,Working Capital Days,118.0
+STEELCAS,Mar 2026,Working Capital Days,116.0
+STEELCAS,Mar 2015,ROCE %,-5.0
+STEELCAS,Mar 2016,ROCE %,7.0
+STEELCAS,Mar 2017,ROCE %,7.0
+STEELCAS,Mar 2018,ROCE %,17.0
+STEELCAS,Mar 2019,ROCE %,24.0
+STEELCAS,Mar 2020,ROCE %,13.0
+STEELCAS,Mar 2021,ROCE %,12.0
+STEELCAS,Mar 2022,ROCE %,25.0
+STEELCAS,Mar 2023,ROCE %,42.0
+STEELCAS,Mar 2024,ROCE %,40.0
+STEELCAS,Mar 2025,ROCE %,33.0
+STEELCAS,Mar 2026,ROCE %,32.0
+STOVEKRAFT,Mar 2015,Debtor Days,50.0
+STOVEKRAFT,Mar 2016,Debtor Days,36.0
+STOVEKRAFT,Mar 2017,Debtor Days,44.0
+STOVEKRAFT,Mar 2018,Debtor Days,55.0
+STOVEKRAFT,Mar 2019,Debtor Days,51.0
+STOVEKRAFT,Mar 2020,Debtor Days,56.0
+STOVEKRAFT,Mar 2021,Debtor Days,36.0
+STOVEKRAFT,Mar 2026,Debtor Days,26.0
+STOVEKRAFT,Mar 2015,Inventory Days,74.0
+STOVEKRAFT,Mar 2016,Inventory Days,71.0
+STOVEKRAFT,Mar 2017,Inventory Days,78.0
+STOVEKRAFT,Mar 2018,Inventory Days,109.0
+STOVEKRAFT,Mar 2019,Inventory Days,81.0
+STOVEKRAFT,Mar 2020,Inventory Days,96.0
+STOVEKRAFT,Mar 2021,Inventory Days,102.0
+STOVEKRAFT,Mar 2026,Inventory Days,133.0
+STOVEKRAFT,Mar 2015,Days Payable,95.0
+STOVEKRAFT,Mar 2016,Days Payable,90.0
+STOVEKRAFT,Mar 2017,Days Payable,117.0
+STOVEKRAFT,Mar 2018,Days Payable,150.0
+STOVEKRAFT,Mar 2019,Days Payable,112.0
+STOVEKRAFT,Mar 2020,Days Payable,125.0
+STOVEKRAFT,Mar 2021,Days Payable,115.0
+STOVEKRAFT,Mar 2026,Days Payable,133.0
+STOVEKRAFT,Mar 2015,Cash Conversion Cycle,28.0
+STOVEKRAFT,Mar 2016,Cash Conversion Cycle,17.0
+STOVEKRAFT,Mar 2017,Cash Conversion Cycle,5.0
+STOVEKRAFT,Mar 2018,Cash Conversion Cycle,14.0
+STOVEKRAFT,Mar 2019,Cash Conversion Cycle,21.0
+STOVEKRAFT,Mar 2020,Cash Conversion Cycle,28.0
+STOVEKRAFT,Mar 2021,Cash Conversion Cycle,23.0
+STOVEKRAFT,Mar 2026,Cash Conversion Cycle,27.0
+STOVEKRAFT,Mar 2015,Working Capital Days,28.0
+STOVEKRAFT,Mar 2016,Working Capital Days,14.0
+STOVEKRAFT,Mar 2017,Working Capital Days,16.0
+STOVEKRAFT,Mar 2018,Working Capital Days,-35.0
+STOVEKRAFT,Mar 2019,Working Capital Days,-36.0
+STOVEKRAFT,Mar 2020,Working Capital Days,-37.0
+STOVEKRAFT,Mar 2021,Working Capital Days,23.0
+STOVEKRAFT,Mar 2026,Working Capital Days,-10.0
+STOVEKRAFT,Mar 2015,ROCE %,-12.0
+STOVEKRAFT,Mar 2016,ROCE %,-2.0
+STOVEKRAFT,Mar 2017,ROCE %,2.0
+STOVEKRAFT,Mar 2018,ROCE %,8.0
+STOVEKRAFT,Mar 2019,ROCE %,9.0
+STOVEKRAFT,Mar 2020,ROCE %,32.0
+STOVEKRAFT,Mar 2021,ROCE %,
+STOVEKRAFT,Mar 2026,ROCE %,
+STYLAMIND,Mar 2019,Debtor Days,63.0
+STYLAMIND,Mar 2020,Debtor Days,69.0
+STYLAMIND,Mar 2021,Debtor Days,76.0
+STYLAMIND,Mar 2022,Debtor Days,66.0
+STYLAMIND,Mar 2023,Debtor Days,48.0
+STYLAMIND,Mar 2024,Debtor Days,64.0
+STYLAMIND,Mar 2025,Debtor Days,73.0
+STYLAMIND,Mar 2026,Debtor Days,67.0
+STYLAMIND,Mar 2019,Inventory Days,93.0
+STYLAMIND,Mar 2020,Inventory Days,98.0
+STYLAMIND,Mar 2021,Inventory Days,106.0
+STYLAMIND,Mar 2022,Inventory Days,129.0
+STYLAMIND,Mar 2023,Inventory Days,110.0
+STYLAMIND,Mar 2024,Inventory Days,112.0
+STYLAMIND,Mar 2025,Inventory Days,121.0
+STYLAMIND,Mar 2026,Inventory Days,132.0
+STYLAMIND,Mar 2019,Days Payable,38.0
+STYLAMIND,Mar 2020,Days Payable,52.0
+STYLAMIND,Mar 2021,Days Payable,76.0
+STYLAMIND,Mar 2022,Days Payable,56.0
+STYLAMIND,Mar 2023,Days Payable,27.0
+STYLAMIND,Mar 2024,Days Payable,29.0
+STYLAMIND,Mar 2025,Days Payable,30.0
+STYLAMIND,Mar 2026,Days Payable,50.0
+STYLAMIND,Mar 2019,Cash Conversion Cycle,117.0
+STYLAMIND,Mar 2020,Cash Conversion Cycle,115.0
+STYLAMIND,Mar 2021,Cash Conversion Cycle,106.0
+STYLAMIND,Mar 2022,Cash Conversion Cycle,139.0
+STYLAMIND,Mar 2023,Cash Conversion Cycle,131.0
+STYLAMIND,Mar 2024,Cash Conversion Cycle,147.0
+STYLAMIND,Mar 2025,Cash Conversion Cycle,163.0
+STYLAMIND,Mar 2026,Cash Conversion Cycle,150.0
+STYLAMIND,Mar 2019,Working Capital Days,30.0
+STYLAMIND,Mar 2020,Working Capital Days,36.0
+STYLAMIND,Mar 2021,Working Capital Days,72.0
+STYLAMIND,Mar 2022,Working Capital Days,82.0
+STYLAMIND,Mar 2023,Working Capital Days,82.0
+STYLAMIND,Mar 2024,Working Capital Days,108.0
+STYLAMIND,Mar 2025,Working Capital Days,110.0
+STYLAMIND,Mar 2026,Working Capital Days,100.0
+STYLAMIND,Mar 2019,ROCE %,17.0
+STYLAMIND,Mar 2020,ROCE %,24.0
+STYLAMIND,Mar 2021,ROCE %,25.0
+STYLAMIND,Mar 2022,ROCE %,32.0
+STYLAMIND,Mar 2023,ROCE %,34.0
+STYLAMIND,Mar 2024,ROCE %,27.0
+STYLAMIND,Mar 2025,ROCE %,27.0
+STYLAMIND,Mar 2026,ROCE %,
+STYLEBAAZA,Mar 2023,Debtor Days,0.0
+STYLEBAAZA,Mar 2024,Debtor Days,0.0
+STYLEBAAZA,Mar 2025,Debtor Days,0.0
+STYLEBAAZA,Mar 2026,Debtor Days,0.0
+STYLEBAAZA,Mar 2023,Inventory Days,217.0
+STYLEBAAZA,Mar 2024,Inventory Days,244.0
+STYLEBAAZA,Mar 2025,Inventory Days,214.0
+STYLEBAAZA,Mar 2026,Inventory Days,203.0
+STYLEBAAZA,Mar 2023,Days Payable,113.0
+STYLEBAAZA,Mar 2024,Days Payable,148.0
+STYLEBAAZA,Mar 2025,Days Payable,127.0
+STYLEBAAZA,Mar 2026,Days Payable,117.0
+STYLEBAAZA,Mar 2023,Cash Conversion Cycle,103.0
+STYLEBAAZA,Mar 2024,Cash Conversion Cycle,97.0
+STYLEBAAZA,Mar 2025,Cash Conversion Cycle,86.0
+STYLEBAAZA,Mar 2026,Cash Conversion Cycle,86.0
+STYLEBAAZA,Mar 2023,Working Capital Days,23.0
+STYLEBAAZA,Mar 2024,Working Capital Days,3.0
+STYLEBAAZA,Mar 2025,Working Capital Days,25.0
+STYLEBAAZA,Mar 2026,Working Capital Days,-8.0
+STYLEBAAZA,Mar 2023,ROCE %,9.0
+STYLEBAAZA,Mar 2024,ROCE %,8.0
+STYLEBAAZA,Mar 2025,ROCE %,
+STYLEBAAZA,Mar 2026,ROCE %,
+SUNCLAY,Mar 2017,Debtor Days,21.0
+SUNCLAY,Mar 2018,Debtor Days,27.0
+SUNCLAY,Mar 2021,Debtor Days,72.0
+SUNCLAY,Mar 2022,Debtor Days,58.0
+SUNCLAY,Mar 2023,Debtor Days,45.0
+SUNCLAY,Mar 2024,Debtor Days,76.0
+SUNCLAY,Mar 2025,Debtor Days,51.0
+SUNCLAY,Mar 2026,Debtor Days,66.0
+SUNCLAY,Mar 2017,Inventory Days,55.0
+SUNCLAY,Mar 2018,Inventory Days,44.0
+SUNCLAY,Mar 2021,Inventory Days,202.0
+SUNCLAY,Mar 2022,Inventory Days,165.0
+SUNCLAY,Mar 2023,Inventory Days,133.0
+SUNCLAY,Mar 2024,Inventory Days,179.0
+SUNCLAY,Mar 2025,Inventory Days,115.0
+SUNCLAY,Mar 2026,Inventory Days,164.0
+SUNCLAY,Mar 2017,Days Payable,83.0
+SUNCLAY,Mar 2018,Days Payable,94.0
+SUNCLAY,Mar 2021,Days Payable,179.0
+SUNCLAY,Mar 2022,Days Payable,154.0
+SUNCLAY,Mar 2023,Days Payable,129.0
+SUNCLAY,Mar 2024,Days Payable,214.0
+SUNCLAY,Mar 2025,Days Payable,102.0
+SUNCLAY,Mar 2026,Days Payable,163.0
+SUNCLAY,Mar 2017,Cash Conversion Cycle,-7.0
+SUNCLAY,Mar 2018,Cash Conversion Cycle,-23.0
+SUNCLAY,Mar 2021,Cash Conversion Cycle,94.0
+SUNCLAY,Mar 2022,Cash Conversion Cycle,69.0
+SUNCLAY,Mar 2023,Cash Conversion Cycle,49.0
+SUNCLAY,Mar 2024,Cash Conversion Cycle,40.0
+SUNCLAY,Mar 2025,Cash Conversion Cycle,64.0
+SUNCLAY,Mar 2026,Cash Conversion Cycle,67.0
+SUNCLAY,Mar 2017,Working Capital Days,-20.0
+SUNCLAY,Mar 2018,Working Capital Days,-35.0
+SUNCLAY,Mar 2021,Working Capital Days,-41.0
+SUNCLAY,Mar 2022,Working Capital Days,-24.0
+SUNCLAY,Mar 2023,Working Capital Days,-15.0
+SUNCLAY,Mar 2024,Working Capital Days,-132.0
+SUNCLAY,Mar 2025,Working Capital Days,-50.0
+SUNCLAY,Mar 2026,Working Capital Days,-33.0
+SUNCLAY,Mar 2017,ROCE %,16.0
+SUNCLAY,Mar 2018,ROCE %,4.0
+SUNCLAY,Mar 2021,ROCE %,-1.0
+SUNCLAY,Mar 2022,ROCE %,-2.0
+SUNCLAY,Mar 2023,ROCE %,-2.0
+SUNCLAY,Mar 2024,ROCE %,-3.0
+SUNCLAY,Mar 2025,ROCE %,
+SUNCLAY,Mar 2026,ROCE %,
+SUNDRMFAST,Mar 2015,Debtor Days,57.0
+SUNDRMFAST,Mar 2016,Debtor Days,61.0
+SUNDRMFAST,Mar 2017,Debtor Days,72.0
+SUNDRMFAST,Mar 2018,Debtor Days,75.0
+SUNDRMFAST,Mar 2019,Debtor Days,71.0
+SUNDRMFAST,Mar 2020,Debtor Days,64.0
+SUNDRMFAST,Mar 2021,Debtor Days,89.0
+SUNDRMFAST,Mar 2022,Debtor Days,75.0
+SUNDRMFAST,Mar 2023,Debtor Days,74.0
+SUNDRMFAST,Mar 2024,Debtor Days,80.0
+SUNDRMFAST,Mar 2025,Debtor Days,89.0
+SUNDRMFAST,Mar 2026,Debtor Days,89.0
+SUNDRMFAST,Mar 2015,Inventory Days,149.0
+SUNDRMFAST,Mar 2016,Inventory Days,117.0
+SUNDRMFAST,Mar 2017,Inventory Days,132.0
+SUNDRMFAST,Mar 2018,Inventory Days,128.0
+SUNDRMFAST,Mar 2019,Inventory Days,127.0
+SUNDRMFAST,Mar 2020,Inventory Days,136.0
+SUNDRMFAST,Mar 2021,Inventory Days,172.0
+SUNDRMFAST,Mar 2022,Inventory Days,145.0
+SUNDRMFAST,Mar 2023,Inventory Days,135.0
+SUNDRMFAST,Mar 2024,Inventory Days,147.0
+SUNDRMFAST,Mar 2025,Inventory Days,166.0
+SUNDRMFAST,Mar 2026,Inventory Days,175.0
+SUNDRMFAST,Mar 2015,Days Payable,84.0
+SUNDRMFAST,Mar 2016,Days Payable,93.0
+SUNDRMFAST,Mar 2017,Days Payable,103.0
+SUNDRMFAST,Mar 2018,Days Payable,110.0
+SUNDRMFAST,Mar 2019,Days Payable,96.0
+SUNDRMFAST,Mar 2020,Days Payable,92.0
+SUNDRMFAST,Mar 2021,Days Payable,151.0
+SUNDRMFAST,Mar 2022,Days Payable,101.0
+SUNDRMFAST,Mar 2023,Days Payable,79.0
+SUNDRMFAST,Mar 2024,Days Payable,83.0
+SUNDRMFAST,Mar 2025,Days Payable,78.0
+SUNDRMFAST,Mar 2026,Days Payable,91.0
+SUNDRMFAST,Mar 2015,Cash Conversion Cycle,122.0
+SUNDRMFAST,Mar 2016,Cash Conversion Cycle,85.0
+SUNDRMFAST,Mar 2017,Cash Conversion Cycle,101.0
+SUNDRMFAST,Mar 2018,Cash Conversion Cycle,93.0
+SUNDRMFAST,Mar 2019,Cash Conversion Cycle,103.0
+SUNDRMFAST,Mar 2020,Cash Conversion Cycle,108.0
+SUNDRMFAST,Mar 2021,Cash Conversion Cycle,110.0
+SUNDRMFAST,Mar 2022,Cash Conversion Cycle,119.0
+SUNDRMFAST,Mar 2023,Cash Conversion Cycle,130.0
+SUNDRMFAST,Mar 2024,Cash Conversion Cycle,144.0
+SUNDRMFAST,Mar 2025,Cash Conversion Cycle,177.0
+SUNDRMFAST,Mar 2026,Cash Conversion Cycle,173.0
+SUNDRMFAST,Mar 2015,Working Capital Days,5.0
+SUNDRMFAST,Mar 2016,Working Capital Days,9.0
+SUNDRMFAST,Mar 2017,Working Capital Days,14.0
+SUNDRMFAST,Mar 2018,Working Capital Days,31.0
+SUNDRMFAST,Mar 2019,Working Capital Days,29.0
+SUNDRMFAST,Mar 2020,Working Capital Days,24.0
+SUNDRMFAST,Mar 2021,Working Capital Days,48.0
+SUNDRMFAST,Mar 2022,Working Capital Days,49.0
+SUNDRMFAST,Mar 2023,Working Capital Days,57.0
+SUNDRMFAST,Mar 2024,Working Capital Days,69.0
+SUNDRMFAST,Mar 2025,Working Capital Days,78.0
+SUNDRMFAST,Mar 2026,Working Capital Days,86.0
+SUNDRMFAST,Mar 2015,ROCE %,17.0
+SUNDRMFAST,Mar 2016,ROCE %,20.0
+SUNDRMFAST,Mar 2017,ROCE %,29.0
+SUNDRMFAST,Mar 2018,ROCE %,28.0
+SUNDRMFAST,Mar 2019,ROCE %,27.0
+SUNDRMFAST,Mar 2020,ROCE %,16.0
+SUNDRMFAST,Mar 2021,ROCE %,17.0
+SUNDRMFAST,Mar 2022,ROCE %,20.0
+SUNDRMFAST,Mar 2023,ROCE %,19.0
+SUNDRMFAST,Mar 2024,ROCE %,19.0
+SUNDRMFAST,Mar 2025,ROCE %,17.0
+SUNDRMFAST,Mar 2026,ROCE %,18.0
+SUNDROP,Mar 2015,Debtor Days,12.0
+SUNDROP,Mar 2016,Debtor Days,20.0
+SUNDROP,Mar 2017,Debtor Days,18.0
+SUNDROP,Mar 2018,Debtor Days,22.0
+SUNDROP,Mar 2019,Debtor Days,36.0
+SUNDROP,Mar 2020,Debtor Days,33.0
+SUNDROP,Mar 2021,Debtor Days,15.0
+SUNDROP,Mar 2022,Debtor Days,32.0
+SUNDROP,Mar 2023,Debtor Days,30.0
+SUNDROP,Mar 2024,Debtor Days,32.0
+SUNDROP,Mar 2025,Debtor Days,40.0
+SUNDROP,Mar 2026,Debtor Days,25.0
+SUNDROP,Mar 2015,Inventory Days,88.0
+SUNDROP,Mar 2016,Inventory Days,103.0
+SUNDROP,Mar 2017,Inventory Days,89.0
+SUNDROP,Mar 2018,Inventory Days,72.0
+SUNDROP,Mar 2019,Inventory Days,61.0
+SUNDROP,Mar 2020,Inventory Days,55.0
+SUNDROP,Mar 2021,Inventory Days,80.0
+SUNDROP,Mar 2022,Inventory Days,105.0
+SUNDROP,Mar 2023,Inventory Days,127.0
+SUNDROP,Mar 2024,Inventory Days,136.0
+SUNDROP,Mar 2025,Inventory Days,148.0
+SUNDROP,Mar 2026,Inventory Days,84.0
+SUNDROP,Mar 2015,Days Payable,33.0
+SUNDROP,Mar 2016,Days Payable,29.0
+SUNDROP,Mar 2017,Days Payable,41.0
+SUNDROP,Mar 2018,Days Payable,49.0
+SUNDROP,Mar 2019,Days Payable,46.0
+SUNDROP,Mar 2020,Days Payable,34.0
+SUNDROP,Mar 2021,Days Payable,41.0
+SUNDROP,Mar 2022,Days Payable,45.0
+SUNDROP,Mar 2023,Days Payable,41.0
+SUNDROP,Mar 2024,Days Payable,55.0
+SUNDROP,Mar 2025,Days Payable,135.0
+SUNDROP,Mar 2026,Days Payable,67.0
+SUNDROP,Mar 2015,Cash Conversion Cycle,67.0
+SUNDROP,Mar 2016,Cash Conversion Cycle,94.0
+SUNDROP,Mar 2017,Cash Conversion Cycle,66.0
+SUNDROP,Mar 2018,Cash Conversion Cycle,45.0
+SUNDROP,Mar 2019,Cash Conversion Cycle,51.0
+SUNDROP,Mar 2020,Cash Conversion Cycle,54.0
+SUNDROP,Mar 2021,Cash Conversion Cycle,55.0
+SUNDROP,Mar 2022,Cash Conversion Cycle,92.0
+SUNDROP,Mar 2023,Cash Conversion Cycle,116.0
+SUNDROP,Mar 2024,Cash Conversion Cycle,113.0
+SUNDROP,Mar 2025,Cash Conversion Cycle,52.0
+SUNDROP,Mar 2026,Cash Conversion Cycle,42.0
+SUNDROP,Mar 2015,Working Capital Days,22.0
+SUNDROP,Mar 2016,Working Capital Days,23.0
+SUNDROP,Mar 2017,Working Capital Days,33.0
+SUNDROP,Mar 2018,Working Capital Days,36.0
+SUNDROP,Mar 2019,Working Capital Days,52.0
+SUNDROP,Mar 2020,Working Capital Days,52.0
+SUNDROP,Mar 2021,Working Capital Days,46.0
+SUNDROP,Mar 2022,Working Capital Days,55.0
+SUNDROP,Mar 2023,Working Capital Days,59.0
+SUNDROP,Mar 2024,Working Capital Days,62.0
+SUNDROP,Mar 2025,Working Capital Days,46.0
+SUNDROP,Mar 2026,Working Capital Days,34.0
+SUNDROP,Mar 2015,ROCE %,14.0
+SUNDROP,Mar 2016,ROCE %,11.0
+SUNDROP,Mar 2017,ROCE %,12.0
+SUNDROP,Mar 2018,ROCE %,15.0
+SUNDROP,Mar 2019,ROCE %,14.0
+SUNDROP,Mar 2020,ROCE %,10.0
+SUNDROP,Mar 2021,ROCE %,10.0
+SUNDROP,Mar 2022,ROCE %,7.0
+SUNDROP,Mar 2023,ROCE %,5.0
+SUNDROP,Mar 2024,ROCE %,3.0
+SUNDROP,Mar 2025,ROCE %,0.0
+SUNDROP,Mar 2026,ROCE %,2.0
+SUNFLAG,Mar 2015,Debtor Days,42.0
+SUNFLAG,Mar 2016,Debtor Days,53.0
+SUNFLAG,Mar 2017,Debtor Days,62.0
+SUNFLAG,Mar 2018,Debtor Days,55.0
+SUNFLAG,Mar 2019,Debtor Days,48.0
+SUNFLAG,Mar 2020,Debtor Days,46.0
+SUNFLAG,Mar 2021,Debtor Days,41.0
+SUNFLAG,Mar 2022,Debtor Days,37.0
+SUNFLAG,Mar 2023,Debtor Days,33.0
+SUNFLAG,Mar 2024,Debtor Days,37.0
+SUNFLAG,Mar 2025,Debtor Days,37.0
+SUNFLAG,Mar 2026,Debtor Days,31.0
+SUNFLAG,Mar 2015,Inventory Days,140.0
+SUNFLAG,Mar 2016,Inventory Days,129.0
+SUNFLAG,Mar 2017,Inventory Days,166.0
+SUNFLAG,Mar 2018,Inventory Days,130.0
+SUNFLAG,Mar 2019,Inventory Days,147.0
+SUNFLAG,Mar 2020,Inventory Days,190.0
+SUNFLAG,Mar 2021,Inventory Days,164.0
+SUNFLAG,Mar 2022,Inventory Days,186.0
+SUNFLAG,Mar 2023,Inventory Days,142.0
+SUNFLAG,Mar 2024,Inventory Days,137.0
+SUNFLAG,Mar 2025,Inventory Days,154.0
+SUNFLAG,Mar 2026,Inventory Days,144.0
+SUNFLAG,Mar 2015,Days Payable,70.0
+SUNFLAG,Mar 2016,Days Payable,64.0
+SUNFLAG,Mar 2017,Days Payable,59.0
+SUNFLAG,Mar 2018,Days Payable,57.0
+SUNFLAG,Mar 2019,Days Payable,71.0
+SUNFLAG,Mar 2020,Days Payable,106.0
+SUNFLAG,Mar 2021,Days Payable,80.0
+SUNFLAG,Mar 2022,Days Payable,102.0
+SUNFLAG,Mar 2023,Days Payable,93.0
+SUNFLAG,Mar 2024,Days Payable,87.0
+SUNFLAG,Mar 2025,Days Payable,79.0
+SUNFLAG,Mar 2026,Days Payable,80.0
+SUNFLAG,Mar 2015,Cash Conversion Cycle,112.0
+SUNFLAG,Mar 2016,Cash Conversion Cycle,118.0
+SUNFLAG,Mar 2017,Cash Conversion Cycle,169.0
+SUNFLAG,Mar 2018,Cash Conversion Cycle,128.0
+SUNFLAG,Mar 2019,Cash Conversion Cycle,124.0
+SUNFLAG,Mar 2020,Cash Conversion Cycle,130.0
+SUNFLAG,Mar 2021,Cash Conversion Cycle,124.0
+SUNFLAG,Mar 2022,Cash Conversion Cycle,122.0
+SUNFLAG,Mar 2023,Cash Conversion Cycle,83.0
+SUNFLAG,Mar 2024,Cash Conversion Cycle,88.0
+SUNFLAG,Mar 2025,Cash Conversion Cycle,112.0
+SUNFLAG,Mar 2026,Cash Conversion Cycle,95.0
+SUNFLAG,Mar 2015,Working Capital Days,30.0
+SUNFLAG,Mar 2016,Working Capital Days,38.0
+SUNFLAG,Mar 2017,Working Capital Days,44.0
+SUNFLAG,Mar 2018,Working Capital Days,51.0
+SUNFLAG,Mar 2019,Working Capital Days,46.0
+SUNFLAG,Mar 2020,Working Capital Days,61.0
+SUNFLAG,Mar 2021,Working Capital Days,77.0
+SUNFLAG,Mar 2022,Working Capital Days,54.0
+SUNFLAG,Mar 2023,Working Capital Days,40.0
+SUNFLAG,Mar 2024,Working Capital Days,23.0
+SUNFLAG,Mar 2025,Working Capital Days,34.0
+SUNFLAG,Mar 2026,Working Capital Days,30.0
+SUNFLAG,Mar 2015,ROCE %,12.0
+SUNFLAG,Mar 2016,ROCE %,16.0
+SUNFLAG,Mar 2017,ROCE %,12.0
+SUNFLAG,Mar 2018,ROCE %,20.0
+SUNFLAG,Mar 2019,ROCE %,17.0
+SUNFLAG,Mar 2020,ROCE %,9.0
+SUNFLAG,Mar 2021,ROCE %,11.0
+SUNFLAG,Mar 2022,ROCE %,16.0
+SUNFLAG,Mar 2023,ROCE %,12.0
+SUNFLAG,Mar 2024,ROCE %,6.0
+SUNFLAG,Mar 2025,ROCE %,4.0
+SUNFLAG,Mar 2026,ROCE %,4.0
+SUPRAJIT,Mar 2015,Debtor Days,75.0
+SUPRAJIT,Mar 2016,Debtor Days,81.0
+SUPRAJIT,Mar 2017,Debtor Days,74.0
+SUPRAJIT,Mar 2018,Debtor Days,74.0
+SUPRAJIT,Mar 2019,Debtor Days,67.0
+SUPRAJIT,Mar 2020,Debtor Days,64.0
+SUPRAJIT,Mar 2021,Debtor Days,74.0
+SUPRAJIT,Mar 2022,Debtor Days,59.0
+SUPRAJIT,Mar 2023,Debtor Days,61.0
+SUPRAJIT,Mar 2024,Debtor Days,65.0
+SUPRAJIT,Mar 2025,Debtor Days,65.0
+SUPRAJIT,Mar 2026,Debtor Days,68.0
+SUPRAJIT,Mar 2015,Inventory Days,78.0
+SUPRAJIT,Mar 2016,Inventory Days,110.0
+SUPRAJIT,Mar 2017,Inventory Days,109.0
+SUPRAJIT,Mar 2018,Inventory Days,110.0
+SUPRAJIT,Mar 2019,Inventory Days,113.0
+SUPRAJIT,Mar 2020,Inventory Days,116.0
+SUPRAJIT,Mar 2021,Inventory Days,126.0
+SUPRAJIT,Mar 2022,Inventory Days,122.0
+SUPRAJIT,Mar 2023,Inventory Days,120.0
+SUPRAJIT,Mar 2024,Inventory Days,108.0
+SUPRAJIT,Mar 2025,Inventory Days,123.0
+SUPRAJIT,Mar 2026,Inventory Days,134.0
+SUPRAJIT,Mar 2015,Days Payable,56.0
+SUPRAJIT,Mar 2016,Days Payable,61.0
+SUPRAJIT,Mar 2017,Days Payable,56.0
+SUPRAJIT,Mar 2018,Days Payable,83.0
+SUPRAJIT,Mar 2019,Days Payable,70.0
+SUPRAJIT,Mar 2020,Days Payable,85.0
+SUPRAJIT,Mar 2021,Days Payable,95.0
+SUPRAJIT,Mar 2022,Days Payable,66.0
+SUPRAJIT,Mar 2023,Days Payable,66.0
+SUPRAJIT,Mar 2024,Days Payable,71.0
+SUPRAJIT,Mar 2025,Days Payable,74.0
+SUPRAJIT,Mar 2026,Days Payable,71.0
+SUPRAJIT,Mar 2015,Cash Conversion Cycle,98.0
+SUPRAJIT,Mar 2016,Cash Conversion Cycle,130.0
+SUPRAJIT,Mar 2017,Cash Conversion Cycle,127.0
+SUPRAJIT,Mar 2018,Cash Conversion Cycle,100.0
+SUPRAJIT,Mar 2019,Cash Conversion Cycle,110.0
+SUPRAJIT,Mar 2020,Cash Conversion Cycle,95.0
+SUPRAJIT,Mar 2021,Cash Conversion Cycle,105.0
+SUPRAJIT,Mar 2022,Cash Conversion Cycle,116.0
+SUPRAJIT,Mar 2023,Cash Conversion Cycle,115.0
+SUPRAJIT,Mar 2024,Cash Conversion Cycle,103.0
+SUPRAJIT,Mar 2025,Cash Conversion Cycle,114.0
+SUPRAJIT,Mar 2026,Cash Conversion Cycle,131.0
+SUPRAJIT,Mar 2015,Working Capital Days,6.0
+SUPRAJIT,Mar 2016,Working Capital Days,23.0
+SUPRAJIT,Mar 2017,Working Capital Days,52.0
+SUPRAJIT,Mar 2018,Working Capital Days,24.0
+SUPRAJIT,Mar 2019,Working Capital Days,28.0
+SUPRAJIT,Mar 2020,Working Capital Days,8.0
+SUPRAJIT,Mar 2021,Working Capital Days,21.0
+SUPRAJIT,Mar 2022,Working Capital Days,27.0
+SUPRAJIT,Mar 2023,Working Capital Days,33.0
+SUPRAJIT,Mar 2024,Working Capital Days,26.0
+SUPRAJIT,Mar 2025,Working Capital Days,20.0
+SUPRAJIT,Mar 2026,Working Capital Days,32.0
+SUPRAJIT,Mar 2015,ROCE %,23.0
+SUPRAJIT,Mar 2016,ROCE %,24.0
+SUPRAJIT,Mar 2017,ROCE %,23.0
+SUPRAJIT,Mar 2018,ROCE %,23.0
+SUPRAJIT,Mar 2019,ROCE %,22.0
+SUPRAJIT,Mar 2020,ROCE %,15.0
+SUPRAJIT,Mar 2021,ROCE %,17.0
+SUPRAJIT,Mar 2022,ROCE %,17.0
+SUPRAJIT,Mar 2023,ROCE %,15.0
+SUPRAJIT,Mar 2024,ROCE %,12.0
+SUPRAJIT,Mar 2025,ROCE %,11.0
+SUPRAJIT,Mar 2026,ROCE %,15.0
+SURAKSHA,Mar 2020,Debtor Days,14.0
+SURAKSHA,Mar 2021,Debtor Days,16.0
+SURAKSHA,Mar 2022,Debtor Days,12.0
+SURAKSHA,Mar 2023,Debtor Days,9.0
+SURAKSHA,Mar 2024,Debtor Days,15.0
+SURAKSHA,Mar 2025,Debtor Days,20.0
+SURAKSHA,Mar 2026,Debtor Days,27.0
+SURAKSHA,Mar 2020,Inventory Days,93.0
+SURAKSHA,Mar 2021,Inventory Days,62.0
+SURAKSHA,Mar 2022,Inventory Days,38.0
+SURAKSHA,Mar 2023,Inventory Days,82.0
+SURAKSHA,Mar 2024,Inventory Days,89.0
+SURAKSHA,Mar 2025,Inventory Days,100.0
+SURAKSHA,Mar 2026,Inventory Days,81.0
+SURAKSHA,Mar 2020,Days Payable,227.0
+SURAKSHA,Mar 2021,Days Payable,177.0
+SURAKSHA,Mar 2022,Days Payable,84.0
+SURAKSHA,Mar 2023,Days Payable,187.0
+SURAKSHA,Mar 2024,Days Payable,193.0
+SURAKSHA,Mar 2025,Days Payable,169.0
+SURAKSHA,Mar 2026,Days Payable,209.0
+SURAKSHA,Mar 2020,Cash Conversion Cycle,-120.0
+SURAKSHA,Mar 2021,Cash Conversion Cycle,-99.0
+SURAKSHA,Mar 2022,Cash Conversion Cycle,-34.0
+SURAKSHA,Mar 2023,Cash Conversion Cycle,-96.0
+SURAKSHA,Mar 2024,Cash Conversion Cycle,-89.0
+SURAKSHA,Mar 2025,Cash Conversion Cycle,-49.0
+SURAKSHA,Mar 2026,Cash Conversion Cycle,-101.0
+SURAKSHA,Mar 2020,Working Capital Days,-35.0
+SURAKSHA,Mar 2021,Working Capital Days,-19.0
+SURAKSHA,Mar 2022,Working Capital Days,-15.0
+SURAKSHA,Mar 2023,Working Capital Days,-49.0
+SURAKSHA,Mar 2024,Working Capital Days,-37.0
+SURAKSHA,Mar 2025,Working Capital Days,-23.0
+SURAKSHA,Mar 2026,Working Capital Days,-28.0
+SURAKSHA,Mar 2020,ROCE %,24.0
+SURAKSHA,Mar 2021,ROCE %,9.0
+SURAKSHA,Mar 2022,ROCE %,17.0
+SURAKSHA,Mar 2023,ROCE %,18.0
+SURAKSHA,Mar 2024,ROCE %,17.0
+SURAKSHA,Mar 2025,ROCE %,
+SURAKSHA,Mar 2026,ROCE %,
+SWANDEF,Mar 2015,Debtor Days,18.0
+SWANDEF,Mar 2016,Debtor Days,13.0
+SWANDEF,Mar 2017,Debtor Days,2.0
+SWANDEF,Mar 2018,Debtor Days,14.0
+SWANDEF,Mar 2019,Debtor Days,11.0
+SWANDEF,Mar 2020,Debtor Days,14.0
+SWANDEF,Mar 2021,Debtor Days,149.0
+SWANDEF,Mar 2022,Debtor Days,47.0
+SWANDEF,Mar 2023,Debtor Days,0.0
+SWANDEF,Mar 2024,Debtor Days,25.0
+SWANDEF,Mar 2025,Debtor Days,16.0
+SWANDEF,Mar 2026,Debtor Days,
+SWANDEF,Mar 2015,Inventory Days,405.0
+SWANDEF,Mar 2016,Inventory Days,3982.0
+SWANDEF,Mar 2017,Inventory Days,892.0
+SWANDEF,Mar 2018,Inventory Days,657.0
+SWANDEF,Mar 2019,Inventory Days,1466.0
+SWANDEF,Mar 2020,Inventory Days,7331.0
+SWANDEF,Mar 2021,Inventory Days,692279.0
+SWANDEF,Mar 2022,Inventory Days,1972614.0
+SWANDEF,Mar 2023,Inventory Days,1899893.0
+SWANDEF,Mar 2024,Inventory Days,165503.0
+SWANDEF,Mar 2025,Inventory Days,739.0
+SWANDEF,Mar 2026,Inventory Days,
+SWANDEF,Mar 2015,Days Payable,399.0
+SWANDEF,Mar 2016,Days Payable,1770.0
+SWANDEF,Mar 2017,Days Payable,313.0
+SWANDEF,Mar 2018,Days Payable,274.0
+SWANDEF,Mar 2019,Days Payable,673.0
+SWANDEF,Mar 2020,Days Payable,4512.0
+SWANDEF,Mar 2021,Days Payable,112894.0
+SWANDEF,Mar 2022,Days Payable,109865.0
+SWANDEF,Mar 2023,Days Payable,49762.0
+SWANDEF,Mar 2024,Days Payable,6676.0
+SWANDEF,Mar 2025,Days Payable,30.0
+SWANDEF,Mar 2026,Days Payable,
+SWANDEF,Mar 2015,Cash Conversion Cycle,24.0
+SWANDEF,Mar 2016,Cash Conversion Cycle,2225.0
+SWANDEF,Mar 2017,Cash Conversion Cycle,582.0
+SWANDEF,Mar 2018,Cash Conversion Cycle,396.0
+SWANDEF,Mar 2019,Cash Conversion Cycle,805.0
+SWANDEF,Mar 2020,Cash Conversion Cycle,2833.0
+SWANDEF,Mar 2021,Cash Conversion Cycle,149.0
+SWANDEF,Mar 2022,Cash Conversion Cycle,579431.0
+SWANDEF,Mar 2023,Cash Conversion Cycle,1862749.0
+SWANDEF,Mar 2024,Cash Conversion Cycle,158852.0
+SWANDEF,Mar 2025,Cash Conversion Cycle,725.0
+SWANDEF,Mar 2026,Cash Conversion Cycle,
+SWANDEF,Mar 2015,Working Capital Days,-817.0
+SWANDEF,Mar 2016,Working Capital Days,-2952.0
+SWANDEF,Mar 2017,Working Capital Days,-2287.0
+SWANDEF,Mar 2018,Working Capital Days,-9356.0
+SWANDEF,Mar 2019,Working Capital Days,-25570.0
+SWANDEF,Mar 2020,Working Capital Days,-68665.0
+SWANDEF,Mar 2021,Working Capital Days,-969876.0
+SWANDEF,Mar 2022,Working Capital Days,-1083806.0
+SWANDEF,Mar 2023,Working Capital Days,127588.0
+SWANDEF,Mar 2024,Working Capital Days,63122.0
+SWANDEF,Mar 2025,Working Capital Days,1099.0
+SWANDEF,Mar 2026,Working Capital Days,
+SWANDEF,Mar 2015,ROCE %,-1.0
+SWANDEF,Mar 2016,ROCE %,-3.0
+SWANDEF,Mar 2017,ROCE %,-1.0
+SWANDEF,Mar 2018,ROCE %,-3.0
+SWANDEF,Mar 2019,ROCE %,-2.0
+SWANDEF,Mar 2020,ROCE %,-22.0
+SWANDEF,Mar 2021,ROCE %,-17.0
+SWANDEF,Mar 2022,ROCE %,-26.0
+SWANDEF,Mar 2023,ROCE %,-4.0
+SWANDEF,Mar 2024,ROCE %,-6.0
+SWANDEF,Mar 2025,ROCE %,-8.0
+SWANDEF,Mar 2026,ROCE %,
+SWARAJENG,Mar 2015,Debtor Days,5.0
+SWARAJENG,Mar 2016,Debtor Days,5.0
+SWARAJENG,Mar 2017,Debtor Days,7.0
+SWARAJENG,Mar 2018,Debtor Days,7.0
+SWARAJENG,Mar 2019,Debtor Days,8.0
+SWARAJENG,Mar 2020,Debtor Days,2.0
+SWARAJENG,Mar 2021,Debtor Days,42.0
+SWARAJENG,Mar 2022,Debtor Days,33.0
+SWARAJENG,Mar 2023,Debtor Days,33.0
+SWARAJENG,Mar 2024,Debtor Days,31.0
+SWARAJENG,Mar 2025,Debtor Days,38.0
+SWARAJENG,Mar 2026,Debtor Days,37.0
+SWARAJENG,Mar 2015,Inventory Days,30.0
+SWARAJENG,Mar 2016,Inventory Days,26.0
+SWARAJENG,Mar 2017,Inventory Days,19.0
+SWARAJENG,Mar 2018,Inventory Days,20.0
+SWARAJENG,Mar 2019,Inventory Days,26.0
+SWARAJENG,Mar 2020,Inventory Days,23.0
+SWARAJENG,Mar 2021,Inventory Days,29.0
+SWARAJENG,Mar 2022,Inventory Days,25.0
+SWARAJENG,Mar 2023,Inventory Days,22.0
+SWARAJENG,Mar 2024,Inventory Days,23.0
+SWARAJENG,Mar 2025,Inventory Days,22.0
+SWARAJENG,Mar 2026,Inventory Days,17.0
+SWARAJENG,Mar 2015,Days Payable,43.0
+SWARAJENG,Mar 2016,Days Payable,50.0
+SWARAJENG,Mar 2017,Days Payable,52.0
+SWARAJENG,Mar 2018,Days Payable,63.0
+SWARAJENG,Mar 2019,Days Payable,58.0
+SWARAJENG,Mar 2020,Days Payable,61.0
+SWARAJENG,Mar 2021,Days Payable,78.0
+SWARAJENG,Mar 2022,Days Payable,53.0
+SWARAJENG,Mar 2023,Days Payable,53.0
+SWARAJENG,Mar 2024,Days Payable,52.0
+SWARAJENG,Mar 2025,Days Payable,61.0
+SWARAJENG,Mar 2026,Days Payable,58.0
+SWARAJENG,Mar 2015,Cash Conversion Cycle,-9.0
+SWARAJENG,Mar 2016,Cash Conversion Cycle,-19.0
+SWARAJENG,Mar 2017,Cash Conversion Cycle,-25.0
+SWARAJENG,Mar 2018,Cash Conversion Cycle,-35.0
+SWARAJENG,Mar 2019,Cash Conversion Cycle,-24.0
+SWARAJENG,Mar 2020,Cash Conversion Cycle,-36.0
+SWARAJENG,Mar 2021,Cash Conversion Cycle,-7.0
+SWARAJENG,Mar 2022,Cash Conversion Cycle,5.0
+SWARAJENG,Mar 2023,Cash Conversion Cycle,2.0
+SWARAJENG,Mar 2024,Cash Conversion Cycle,2.0
+SWARAJENG,Mar 2025,Cash Conversion Cycle,-1.0
+SWARAJENG,Mar 2026,Cash Conversion Cycle,-3.0
+SWARAJENG,Mar 2015,Working Capital Days,-38.0
+SWARAJENG,Mar 2016,Working Capital Days,34.0
+SWARAJENG,Mar 2017,Working Capital Days,54.0
+SWARAJENG,Mar 2018,Working Capital Days,3.0
+SWARAJENG,Mar 2019,Working Capital Days,6.0
+SWARAJENG,Mar 2020,Working Capital Days,2.0
+SWARAJENG,Mar 2021,Working Capital Days,13.0
+SWARAJENG,Mar 2022,Working Capital Days,16.0
+SWARAJENG,Mar 2023,Working Capital Days,17.0
+SWARAJENG,Mar 2024,Working Capital Days,12.0
+SWARAJENG,Mar 2025,Working Capital Days,9.0
+SWARAJENG,Mar 2026,Working Capital Days,28.0
+SWARAJENG,Mar 2015,ROCE %,37.0
+SWARAJENG,Mar 2016,ROCE %,32.0
+SWARAJENG,Mar 2017,ROCE %,39.0
+SWARAJENG,Mar 2018,ROCE %,47.0
+SWARAJENG,Mar 2019,ROCE %,55.0
+SWARAJENG,Mar 2020,ROCE %,39.0
+SWARAJENG,Mar 2021,ROCE %,48.0
+SWARAJENG,Mar 2022,ROCE %,50.0
+SWARAJENG,Mar 2023,ROCE %,55.0
+SWARAJENG,Mar 2024,ROCE %,52.0
+SWARAJENG,Mar 2025,ROCE %,56.0
+SWARAJENG,Mar 2026,ROCE %,58.0
+SYMPHONY,Jun 2015,Debtor Days,23.0
+SYMPHONY,Mar 2016,Debtor Days,38.0
+SYMPHONY,Mar 2017,Debtor Days,25.0
+SYMPHONY,Mar 2018,Debtor Days,28.0
+SYMPHONY,Mar 2019,Debtor Days,45.0
+SYMPHONY,Mar 2020,Debtor Days,40.0
+SYMPHONY,Mar 2021,Debtor Days,67.0
+SYMPHONY,Mar 2022,Debtor Days,73.0
+SYMPHONY,Mar 2023,Debtor Days,35.0
+SYMPHONY,Mar 2024,Debtor Days,53.0
+SYMPHONY,Mar 2025,Debtor Days,33.0
+SYMPHONY,Mar 2026,Debtor Days,49.0
+SYMPHONY,Jun 2015,Inventory Days,70.0
+SYMPHONY,Mar 2016,Inventory Days,100.0
+SYMPHONY,Mar 2017,Inventory Days,77.0
+SYMPHONY,Mar 2018,Inventory Days,75.0
+SYMPHONY,Mar 2019,Inventory Days,96.0
+SYMPHONY,Mar 2020,Inventory Days,74.0
+SYMPHONY,Mar 2021,Inventory Days,87.0
+SYMPHONY,Mar 2022,Inventory Days,111.0
+SYMPHONY,Mar 2023,Inventory Days,137.0
+SYMPHONY,Mar 2024,Inventory Days,140.0
+SYMPHONY,Mar 2025,Inventory Days,129.0
+SYMPHONY,Mar 2026,Inventory Days,193.0
+SYMPHONY,Jun 2015,Days Payable,61.0
+SYMPHONY,Mar 2016,Days Payable,90.0
+SYMPHONY,Mar 2017,Days Payable,55.0
+SYMPHONY,Mar 2018,Days Payable,55.0
+SYMPHONY,Mar 2019,Days Payable,104.0
+SYMPHONY,Mar 2020,Days Payable,72.0
+SYMPHONY,Mar 2021,Days Payable,100.0
+SYMPHONY,Mar 2022,Days Payable,95.0
+SYMPHONY,Mar 2023,Days Payable,91.0
+SYMPHONY,Mar 2024,Days Payable,81.0
+SYMPHONY,Mar 2025,Days Payable,82.0
+SYMPHONY,Mar 2026,Days Payable,79.0
+SYMPHONY,Jun 2015,Cash Conversion Cycle,32.0
+SYMPHONY,Mar 2016,Cash Conversion Cycle,48.0
+SYMPHONY,Mar 2017,Cash Conversion Cycle,48.0
+SYMPHONY,Mar 2018,Cash Conversion Cycle,48.0
+SYMPHONY,Mar 2019,Cash Conversion Cycle,38.0
+SYMPHONY,Mar 2020,Cash Conversion Cycle,42.0
+SYMPHONY,Mar 2021,Cash Conversion Cycle,55.0
+SYMPHONY,Mar 2022,Cash Conversion Cycle,88.0
+SYMPHONY,Mar 2023,Cash Conversion Cycle,81.0
+SYMPHONY,Mar 2024,Cash Conversion Cycle,112.0
+SYMPHONY,Mar 2025,Cash Conversion Cycle,81.0
+SYMPHONY,Mar 2026,Cash Conversion Cycle,162.0
+SYMPHONY,Jun 2015,Working Capital Days,-3.0
+SYMPHONY,Mar 2016,Working Capital Days,29.0
+SYMPHONY,Mar 2017,Working Capital Days,23.0
+SYMPHONY,Mar 2018,Working Capital Days,41.0
+SYMPHONY,Mar 2019,Working Capital Days,10.0
+SYMPHONY,Mar 2020,Working Capital Days,-1.0
+SYMPHONY,Mar 2021,Working Capital Days,22.0
+SYMPHONY,Mar 2022,Working Capital Days,26.0
+SYMPHONY,Mar 2023,Working Capital Days,15.0
+SYMPHONY,Mar 2024,Working Capital Days,17.0
+SYMPHONY,Mar 2025,Working Capital Days,-14.0
+SYMPHONY,Mar 2026,Working Capital Days,23.0
+SYMPHONY,Jun 2015,ROCE %,50.0
+SYMPHONY,Mar 2016,ROCE %,51.0
+SYMPHONY,Mar 2017,ROCE %,58.0
+SYMPHONY,Mar 2018,ROCE %,46.0
+SYMPHONY,Mar 2019,ROCE %,22.0
+SYMPHONY,Mar 2020,ROCE %,29.0
+SYMPHONY,Mar 2021,ROCE %,16.0
+SYMPHONY,Mar 2022,ROCE %,17.0
+SYMPHONY,Mar 2023,ROCE %,15.0
+SYMPHONY,Mar 2024,ROCE %,19.0
+SYMPHONY,Mar 2025,ROCE %,37.0
+SYMPHONY,Mar 2026,ROCE %,21.0
+TALBROAUTO,Mar 2015,Debtor Days,70.0
+TALBROAUTO,Mar 2016,Debtor Days,75.0
+TALBROAUTO,Mar 2017,Debtor Days,101.0
+TALBROAUTO,Mar 2018,Debtor Days,115.0
+TALBROAUTO,Mar 2019,Debtor Days,102.0
+TALBROAUTO,Mar 2020,Debtor Days,119.0
+TALBROAUTO,Mar 2021,Debtor Days,127.0
+TALBROAUTO,Mar 2022,Debtor Days,96.0
+TALBROAUTO,Mar 2023,Debtor Days,95.0
+TALBROAUTO,Mar 2024,Debtor Days,99.0
+TALBROAUTO,Mar 2025,Debtor Days,108.0
+TALBROAUTO,Mar 2026,Debtor Days,118.0
+TALBROAUTO,Mar 2015,Inventory Days,213.0
+TALBROAUTO,Mar 2016,Inventory Days,236.0
+TALBROAUTO,Mar 2017,Inventory Days,200.0
+TALBROAUTO,Mar 2018,Inventory Days,180.0
+TALBROAUTO,Mar 2019,Inventory Days,148.0
+TALBROAUTO,Mar 2020,Inventory Days,192.0
+TALBROAUTO,Mar 2021,Inventory Days,156.0
+TALBROAUTO,Mar 2022,Inventory Days,136.0
+TALBROAUTO,Mar 2023,Inventory Days,138.0
+TALBROAUTO,Mar 2024,Inventory Days,110.0
+TALBROAUTO,Mar 2025,Inventory Days,107.0
+TALBROAUTO,Mar 2026,Inventory Days,118.0
+TALBROAUTO,Mar 2015,Days Payable,154.0
+TALBROAUTO,Mar 2016,Days Payable,178.0
+TALBROAUTO,Mar 2017,Days Payable,188.0
+TALBROAUTO,Mar 2018,Days Payable,226.0
+TALBROAUTO,Mar 2019,Days Payable,157.0
+TALBROAUTO,Mar 2020,Days Payable,188.0
+TALBROAUTO,Mar 2021,Days Payable,229.0
+TALBROAUTO,Mar 2022,Days Payable,182.0
+TALBROAUTO,Mar 2023,Days Payable,176.0
+TALBROAUTO,Mar 2024,Days Payable,145.0
+TALBROAUTO,Mar 2025,Days Payable,144.0
+TALBROAUTO,Mar 2026,Days Payable,161.0
+TALBROAUTO,Mar 2015,Cash Conversion Cycle,129.0
+TALBROAUTO,Mar 2016,Cash Conversion Cycle,132.0
+TALBROAUTO,Mar 2017,Cash Conversion Cycle,112.0
+TALBROAUTO,Mar 2018,Cash Conversion Cycle,69.0
+TALBROAUTO,Mar 2019,Cash Conversion Cycle,93.0
+TALBROAUTO,Mar 2020,Cash Conversion Cycle,123.0
+TALBROAUTO,Mar 2021,Cash Conversion Cycle,55.0
+TALBROAUTO,Mar 2022,Cash Conversion Cycle,49.0
+TALBROAUTO,Mar 2023,Cash Conversion Cycle,57.0
+TALBROAUTO,Mar 2024,Cash Conversion Cycle,63.0
+TALBROAUTO,Mar 2025,Cash Conversion Cycle,71.0
+TALBROAUTO,Mar 2026,Cash Conversion Cycle,75.0
+TALBROAUTO,Mar 2015,Working Capital Days,15.0
+TALBROAUTO,Mar 2016,Working Capital Days,16.0
+TALBROAUTO,Mar 2017,Working Capital Days,-7.0
+TALBROAUTO,Mar 2018,Working Capital Days,-2.0
+TALBROAUTO,Mar 2019,Working Capital Days,4.0
+TALBROAUTO,Mar 2020,Working Capital Days,2.0
+TALBROAUTO,Mar 2021,Working Capital Days,23.0
+TALBROAUTO,Mar 2022,Working Capital Days,32.0
+TALBROAUTO,Mar 2023,Working Capital Days,40.0
+TALBROAUTO,Mar 2024,Working Capital Days,45.0
+TALBROAUTO,Mar 2025,Working Capital Days,57.0
+TALBROAUTO,Mar 2026,Working Capital Days,71.0
+TALBROAUTO,Mar 2015,ROCE %,16.0
+TALBROAUTO,Mar 2016,ROCE %,13.0
+TALBROAUTO,Mar 2017,ROCE %,11.0
+TALBROAUTO,Mar 2018,ROCE %,13.0
+TALBROAUTO,Mar 2019,ROCE %,15.0
+TALBROAUTO,Mar 2020,ROCE %,9.0
+TALBROAUTO,Mar 2021,ROCE %,13.0
+TALBROAUTO,Mar 2022,ROCE %,18.0
+TALBROAUTO,Mar 2023,ROCE %,19.0
+TALBROAUTO,Mar 2024,ROCE %,21.0
+TALBROAUTO,Mar 2025,ROCE %,19.0
+TALBROAUTO,Mar 2026,ROCE %,18.0
+TARSONS,Mar 2021,Debtor Days,75.0
+TARSONS,Mar 2022,Debtor Days,79.0
+TARSONS,Mar 2024,Debtor Days,96.0
+TARSONS,Mar 2025,Debtor Days,74.0
+TARSONS,Mar 2026,Debtor Days,74.0
+TARSONS,Mar 2021,Inventory Days,277.0
+TARSONS,Mar 2022,Inventory Days,478.0
+TARSONS,Mar 2024,Inventory Days,572.0
+TARSONS,Mar 2025,Inventory Days,355.0
+TARSONS,Mar 2026,Inventory Days,341.0
+TARSONS,Mar 2021,Days Payable,35.0
+TARSONS,Mar 2022,Days Payable,75.0
+TARSONS,Mar 2024,Days Payable,65.0
+TARSONS,Mar 2025,Days Payable,44.0
+TARSONS,Mar 2026,Days Payable,53.0
+TARSONS,Mar 2021,Cash Conversion Cycle,317.0
+TARSONS,Mar 2022,Cash Conversion Cycle,482.0
+TARSONS,Mar 2024,Cash Conversion Cycle,602.0
+TARSONS,Mar 2025,Cash Conversion Cycle,385.0
+TARSONS,Mar 2026,Cash Conversion Cycle,361.0
+TARSONS,Mar 2021,Working Capital Days,108.0
+TARSONS,Mar 2022,Working Capital Days,150.0
+TARSONS,Mar 2024,Working Capital Days,-1.0
+TARSONS,Mar 2025,Working Capital Days,38.0
+TARSONS,Mar 2026,Working Capital Days,-20.0
+TARSONS,Mar 2021,ROCE %,7.0
+TARSONS,Mar 2022,ROCE %,5.0
+TARSONS,Mar 2024,ROCE %,
+TARSONS,Mar 2025,ROCE %,
+TARSONS,Mar 2026,ROCE %,
+TASTYBITE,Mar 2015,Debtor Days,40.0
+TASTYBITE,Mar 2016,Debtor Days,43.0
+TASTYBITE,Mar 2017,Debtor Days,48.0
+TASTYBITE,Mar 2018,Debtor Days,45.0
+TASTYBITE,Mar 2019,Debtor Days,42.0
+TASTYBITE,Mar 2020,Debtor Days,49.0
+TASTYBITE,Mar 2021,Debtor Days,51.0
+TASTYBITE,Mar 2022,Debtor Days,53.0
+TASTYBITE,Mar 2023,Debtor Days,44.0
+TASTYBITE,Mar 2024,Debtor Days,40.0
+TASTYBITE,Mar 2025,Debtor Days,49.0
+TASTYBITE,Mar 2026,Debtor Days,47.0
+TASTYBITE,Mar 2015,Inventory Days,48.0
+TASTYBITE,Mar 2016,Inventory Days,56.0
+TASTYBITE,Mar 2017,Inventory Days,69.0
+TASTYBITE,Mar 2018,Inventory Days,72.0
+TASTYBITE,Mar 2019,Inventory Days,87.0
+TASTYBITE,Mar 2020,Inventory Days,77.0
+TASTYBITE,Mar 2021,Inventory Days,104.0
+TASTYBITE,Mar 2022,Inventory Days,98.0
+TASTYBITE,Mar 2023,Inventory Days,106.0
+TASTYBITE,Mar 2024,Inventory Days,97.0
+TASTYBITE,Mar 2025,Inventory Days,91.0
+TASTYBITE,Mar 2026,Inventory Days,115.0
+TASTYBITE,Mar 2015,Days Payable,58.0
+TASTYBITE,Mar 2016,Days Payable,58.0
+TASTYBITE,Mar 2017,Days Payable,50.0
+TASTYBITE,Mar 2018,Days Payable,55.0
+TASTYBITE,Mar 2019,Days Payable,68.0
+TASTYBITE,Mar 2020,Days Payable,62.0
+TASTYBITE,Mar 2021,Days Payable,74.0
+TASTYBITE,Mar 2022,Days Payable,91.0
+TASTYBITE,Mar 2023,Days Payable,83.0
+TASTYBITE,Mar 2024,Days Payable,58.0
+TASTYBITE,Mar 2025,Days Payable,54.0
+TASTYBITE,Mar 2026,Days Payable,72.0
+TASTYBITE,Mar 2015,Cash Conversion Cycle,30.0
+TASTYBITE,Mar 2016,Cash Conversion Cycle,42.0
+TASTYBITE,Mar 2017,Cash Conversion Cycle,66.0
+TASTYBITE,Mar 2018,Cash Conversion Cycle,63.0
+TASTYBITE,Mar 2019,Cash Conversion Cycle,60.0
+TASTYBITE,Mar 2020,Cash Conversion Cycle,64.0
+TASTYBITE,Mar 2021,Cash Conversion Cycle,82.0
+TASTYBITE,Mar 2022,Cash Conversion Cycle,61.0
+TASTYBITE,Mar 2023,Cash Conversion Cycle,68.0
+TASTYBITE,Mar 2024,Cash Conversion Cycle,79.0
+TASTYBITE,Mar 2025,Cash Conversion Cycle,85.0
+TASTYBITE,Mar 2026,Cash Conversion Cycle,90.0
+TASTYBITE,Mar 2015,Working Capital Days,6.0
+TASTYBITE,Mar 2016,Working Capital Days,28.0
+TASTYBITE,Mar 2017,Working Capital Days,44.0
+TASTYBITE,Mar 2018,Working Capital Days,57.0
+TASTYBITE,Mar 2019,Working Capital Days,60.0
+TASTYBITE,Mar 2020,Working Capital Days,36.0
+TASTYBITE,Mar 2021,Working Capital Days,42.0
+TASTYBITE,Mar 2022,Working Capital Days,48.0
+TASTYBITE,Mar 2023,Working Capital Days,35.0
+TASTYBITE,Mar 2024,Working Capital Days,61.0
+TASTYBITE,Mar 2025,Working Capital Days,76.0
+TASTYBITE,Mar 2026,Working Capital Days,80.0
+TASTYBITE,Mar 2015,ROCE %,23.0
+TASTYBITE,Mar 2016,ROCE %,28.0
+TASTYBITE,Mar 2017,ROCE %,31.0
+TASTYBITE,Mar 2018,ROCE %,30.0
+TASTYBITE,Mar 2019,ROCE %,32.0
+TASTYBITE,Mar 2020,ROCE %,28.0
+TASTYBITE,Mar 2021,ROCE %,18.0
+TASTYBITE,Mar 2022,ROCE %,6.0
+TASTYBITE,Mar 2023,ROCE %,14.0
+TASTYBITE,Mar 2024,ROCE %,17.0
+TASTYBITE,Mar 2025,ROCE %,11.0
+TASTYBITE,Mar 2026,ROCE %,14.0
+TBZ,Mar 2015,Debtor Days,0.0
+TBZ,Mar 2016,Debtor Days,0.0
+TBZ,Mar 2017,Debtor Days,0.0
+TBZ,Mar 2018,Debtor Days,5.0
+TBZ,Mar 2019,Debtor Days,5.0
+TBZ,Mar 2020,Debtor Days,1.0
+TBZ,Mar 2021,Debtor Days,1.0
+TBZ,Mar 2022,Debtor Days,0.0
+TBZ,Mar 2023,Debtor Days,0.0
+TBZ,Mar 2024,Debtor Days,3.0
+TBZ,Mar 2025,Debtor Days,0.0
+TBZ,Mar 2026,Debtor Days,0.0
+TBZ,Mar 2015,Inventory Days,246.0
+TBZ,Mar 2016,Inventory Days,292.0
+TBZ,Mar 2017,Inventory Days,261.0
+TBZ,Mar 2018,Inventory Days,265.0
+TBZ,Mar 2019,Inventory Days,307.0
+TBZ,Mar 2020,Inventory Days,293.0
+TBZ,Mar 2021,Inventory Days,326.0
+TBZ,Mar 2022,Inventory Days,276.0
+TBZ,Mar 2023,Inventory Days,214.0
+TBZ,Mar 2024,Inventory Days,223.0
+TBZ,Mar 2025,Inventory Days,241.0
+TBZ,Mar 2026,Inventory Days,249.0
+TBZ,Mar 2015,Days Payable,24.0
+TBZ,Mar 2016,Days Payable,24.0
+TBZ,Mar 2017,Days Payable,20.0
+TBZ,Mar 2018,Days Payable,24.0
+TBZ,Mar 2019,Days Payable,51.0
+TBZ,Mar 2020,Days Payable,48.0
+TBZ,Mar 2021,Days Payable,46.0
+TBZ,Mar 2022,Days Payable,46.0
+TBZ,Mar 2023,Days Payable,36.0
+TBZ,Mar 2024,Days Payable,20.0
+TBZ,Mar 2025,Days Payable,27.0
+TBZ,Mar 2026,Days Payable,24.0
+TBZ,Mar 2015,Cash Conversion Cycle,222.0
+TBZ,Mar 2016,Cash Conversion Cycle,269.0
+TBZ,Mar 2017,Cash Conversion Cycle,241.0
+TBZ,Mar 2018,Cash Conversion Cycle,246.0
+TBZ,Mar 2019,Cash Conversion Cycle,261.0
+TBZ,Mar 2020,Cash Conversion Cycle,246.0
+TBZ,Mar 2021,Cash Conversion Cycle,280.0
+TBZ,Mar 2022,Cash Conversion Cycle,230.0
+TBZ,Mar 2023,Cash Conversion Cycle,178.0
+TBZ,Mar 2024,Cash Conversion Cycle,205.0
+TBZ,Mar 2025,Cash Conversion Cycle,215.0
+TBZ,Mar 2026,Cash Conversion Cycle,226.0
+TBZ,Mar 2015,Working Capital Days,61.0
+TBZ,Mar 2016,Working Capital Days,63.0
+TBZ,Mar 2017,Working Capital Days,66.0
+TBZ,Mar 2018,Working Capital Days,67.0
+TBZ,Mar 2019,Working Capital Days,66.0
+TBZ,Mar 2020,Working Capital Days,64.0
+TBZ,Mar 2021,Working Capital Days,105.0
+TBZ,Mar 2022,Working Capital Days,75.0
+TBZ,Mar 2023,Working Capital Days,63.0
+TBZ,Mar 2024,Working Capital Days,73.0
+TBZ,Mar 2025,Working Capital Days,65.0
+TBZ,Mar 2026,Working Capital Days,74.0
+TBZ,Mar 2015,ROCE %,8.0
+TBZ,Mar 2016,ROCE %,3.0
+TBZ,Mar 2017,ROCE %,6.0
+TBZ,Mar 2018,ROCE %,7.0
+TBZ,Mar 2019,ROCE %,7.0
+TBZ,Mar 2020,ROCE %,8.0
+TBZ,Mar 2021,ROCE %,11.0
+TBZ,Mar 2022,ROCE %,6.0
+TBZ,Mar 2023,ROCE %,9.0
+TBZ,Mar 2024,ROCE %,11.0
+TBZ,Mar 2025,ROCE %,12.0
+TBZ,Mar 2026,ROCE %,22.0
+TCI,Mar 2015,Debtor Days,66.0
+TCI,Mar 2016,Debtor Days,69.0
+TCI,Mar 2017,Debtor Days,67.0
+TCI,Mar 2018,Debtor Days,66.0
+TCI,Mar 2019,Debtor Days,68.0
+TCI,Mar 2020,Debtor Days,65.0
+TCI,Mar 2021,Debtor Days,67.0
+TCI,Mar 2022,Debtor Days,57.0
+TCI,Mar 2023,Debtor Days,54.0
+TCI,Mar 2024,Debtor Days,54.0
+TCI,Mar 2025,Debtor Days,59.0
+TCI,Mar 2026,Debtor Days,61.0
+TCI,Mar 2015,Inventory Days,
+TCI,Mar 2016,Inventory Days,
+TCI,Mar 2017,Inventory Days,
+TCI,Mar 2018,Inventory Days,
+TCI,Mar 2019,Inventory Days,
+TCI,Mar 2020,Inventory Days,
+TCI,Mar 2021,Inventory Days,
+TCI,Mar 2022,Inventory Days,
+TCI,Mar 2023,Inventory Days,
+TCI,Mar 2024,Inventory Days,
+TCI,Mar 2025,Inventory Days,
+TCI,Mar 2026,Inventory Days,
+TCI,Mar 2015,Days Payable,
+TCI,Mar 2016,Days Payable,
+TCI,Mar 2017,Days Payable,
+TCI,Mar 2018,Days Payable,
+TCI,Mar 2019,Days Payable,
+TCI,Mar 2020,Days Payable,
+TCI,Mar 2021,Days Payable,
+TCI,Mar 2022,Days Payable,
+TCI,Mar 2023,Days Payable,
+TCI,Mar 2024,Days Payable,
+TCI,Mar 2025,Days Payable,
+TCI,Mar 2026,Days Payable,
+TCI,Mar 2015,Cash Conversion Cycle,66.0
+TCI,Mar 2016,Cash Conversion Cycle,69.0
+TCI,Mar 2017,Cash Conversion Cycle,67.0
+TCI,Mar 2018,Cash Conversion Cycle,66.0
+TCI,Mar 2019,Cash Conversion Cycle,68.0
+TCI,Mar 2020,Cash Conversion Cycle,65.0
+TCI,Mar 2021,Cash Conversion Cycle,67.0
+TCI,Mar 2022,Cash Conversion Cycle,57.0
+TCI,Mar 2023,Cash Conversion Cycle,54.0
+TCI,Mar 2024,Cash Conversion Cycle,54.0
+TCI,Mar 2025,Cash Conversion Cycle,59.0
+TCI,Mar 2026,Cash Conversion Cycle,61.0
+TCI,Mar 2015,Working Capital Days,17.0
+TCI,Mar 2016,Working Capital Days,7.0
+TCI,Mar 2017,Working Capital Days,12.0
+TCI,Mar 2018,Working Capital Days,18.0
+TCI,Mar 2019,Working Capital Days,25.0
+TCI,Mar 2020,Working Capital Days,28.0
+TCI,Mar 2021,Working Capital Days,38.0
+TCI,Mar 2022,Working Capital Days,49.0
+TCI,Mar 2023,Working Capital Days,48.0
+TCI,Mar 2024,Working Capital Days,53.0
+TCI,Mar 2025,Working Capital Days,52.0
+TCI,Mar 2026,Working Capital Days,51.0
+TCI,Mar 2015,ROCE %,17.0
+TCI,Mar 2016,ROCE %,10.0
+TCI,Mar 2017,ROCE %,13.0
+TCI,Mar 2018,ROCE %,16.0
+TCI,Mar 2019,ROCE %,17.0
+TCI,Mar 2020,ROCE %,14.0
+TCI,Mar 2021,ROCE %,15.0
+TCI,Mar 2022,ROCE %,23.0
+TCI,Mar 2023,ROCE %,22.0
+TCI,Mar 2024,ROCE %,20.0
+TCI,Mar 2025,ROCE %,21.0
+TCI,Mar 2026,ROCE %,19.0
+TCIEXP,Mar 2023,Debtor Days,68.0
+TCIEXP,Mar 2024,Debtor Days,70.0
+TCIEXP,Mar 2025,Debtor Days,
+TCIEXP,Mar 2026,Debtor Days,
+TCIEXP,Mar 2023,Inventory Days,
+TCIEXP,Mar 2024,Inventory Days,
+TCIEXP,Mar 2025,Inventory Days,
+TCIEXP,Mar 2026,Inventory Days,
+TCIEXP,Mar 2023,Days Payable,
+TCIEXP,Mar 2024,Days Payable,
+TCIEXP,Mar 2025,Days Payable,
+TCIEXP,Mar 2026,Days Payable,
+TCIEXP,Mar 2023,Cash Conversion Cycle,68.0
+TCIEXP,Mar 2024,Cash Conversion Cycle,70.0
+TCIEXP,Mar 2025,Cash Conversion Cycle,
+TCIEXP,Mar 2026,Cash Conversion Cycle,
+TCIEXP,Mar 2023,Working Capital Days,41.0
+TCIEXP,Mar 2024,Working Capital Days,43.0
+TCIEXP,Mar 2025,Working Capital Days,
+TCIEXP,Mar 2026,Working Capital Days,
+TCIEXP,Mar 2023,ROCE %,15.0
+TCIEXP,Mar 2024,ROCE %,14.0
+TCIEXP,Mar 2025,ROCE %,
+TCIEXP,Mar 2026,ROCE %,
+TCPLPACK,Mar 2020,Debtor Days,72.0
+TCPLPACK,Mar 2021,Debtor Days,77.0
+TCPLPACK,Mar 2022,Debtor Days,73.0
+TCPLPACK,Mar 2023,Debtor Days,82.0
+TCPLPACK,Mar 2024,Debtor Days,95.0
+TCPLPACK,Mar 2025,Debtor Days,93.0
+TCPLPACK,Mar 2026,Debtor Days,
+TCPLPACK,Mar 2020,Inventory Days,101.0
+TCPLPACK,Mar 2021,Inventory Days,102.0
+TCPLPACK,Mar 2022,Inventory Days,99.0
+TCPLPACK,Mar 2023,Inventory Days,85.0
+TCPLPACK,Mar 2024,Inventory Days,78.0
+TCPLPACK,Mar 2025,Inventory Days,85.0
+TCPLPACK,Mar 2026,Inventory Days,
+TCPLPACK,Mar 2020,Days Payable,98.0
+TCPLPACK,Mar 2021,Days Payable,93.0
+TCPLPACK,Mar 2022,Days Payable,67.0
+TCPLPACK,Mar 2023,Days Payable,75.0
+TCPLPACK,Mar 2024,Days Payable,78.0
+TCPLPACK,Mar 2025,Days Payable,80.0
+TCPLPACK,Mar 2026,Days Payable,
+TCPLPACK,Mar 2020,Cash Conversion Cycle,74.0
+TCPLPACK,Mar 2021,Cash Conversion Cycle,86.0
+TCPLPACK,Mar 2022,Cash Conversion Cycle,106.0
+TCPLPACK,Mar 2023,Cash Conversion Cycle,92.0
+TCPLPACK,Mar 2024,Cash Conversion Cycle,95.0
+TCPLPACK,Mar 2025,Cash Conversion Cycle,98.0
+TCPLPACK,Mar 2026,Cash Conversion Cycle,
+TCPLPACK,Mar 2020,Working Capital Days,2.0
+TCPLPACK,Mar 2021,Working Capital Days,-2.0
+TCPLPACK,Mar 2022,Working Capital Days,13.0
+TCPLPACK,Mar 2023,Working Capital Days,18.0
+TCPLPACK,Mar 2024,Working Capital Days,24.0
+TCPLPACK,Mar 2025,Working Capital Days,29.0
+TCPLPACK,Mar 2026,Working Capital Days,
+TCPLPACK,Mar 2020,ROCE %,14.0
+TCPLPACK,Mar 2021,ROCE %,21.0
+TCPLPACK,Mar 2022,ROCE %,19.0
+TCPLPACK,Mar 2023,ROCE %,20.0
+TCPLPACK,Mar 2024,ROCE %,18.0
+TCPLPACK,Mar 2025,ROCE %,
+TCPLPACK,Mar 2026,ROCE %,
+TEAMLEASE,Mar 2015,Debtor Days,15.0
+TEAMLEASE,Mar 2016,Debtor Days,18.0
+TEAMLEASE,Mar 2017,Debtor Days,21.0
+TEAMLEASE,Mar 2018,Debtor Days,23.0
+TEAMLEASE,Mar 2019,Debtor Days,22.0
+TEAMLEASE,Mar 2020,Debtor Days,21.0
+TEAMLEASE,Mar 2021,Debtor Days,21.0
+TEAMLEASE,Mar 2022,Debtor Days,21.0
+TEAMLEASE,Mar 2023,Debtor Days,18.0
+TEAMLEASE,Mar 2024,Debtor Days,18.0
+TEAMLEASE,Mar 2025,Debtor Days,16.0
+TEAMLEASE,Mar 2026,Debtor Days,17.0
+TEAMLEASE,Mar 2015,Inventory Days,
+TEAMLEASE,Mar 2016,Inventory Days,
+TEAMLEASE,Mar 2017,Inventory Days,
+TEAMLEASE,Mar 2018,Inventory Days,
+TEAMLEASE,Mar 2019,Inventory Days,
+TEAMLEASE,Mar 2020,Inventory Days,
+TEAMLEASE,Mar 2021,Inventory Days,
+TEAMLEASE,Mar 2022,Inventory Days,
+TEAMLEASE,Mar 2023,Inventory Days,
+TEAMLEASE,Mar 2024,Inventory Days,
+TEAMLEASE,Mar 2025,Inventory Days,
+TEAMLEASE,Mar 2026,Inventory Days,
+TEAMLEASE,Mar 2015,Days Payable,
+TEAMLEASE,Mar 2016,Days Payable,
+TEAMLEASE,Mar 2017,Days Payable,
+TEAMLEASE,Mar 2018,Days Payable,
+TEAMLEASE,Mar 2019,Days Payable,
+TEAMLEASE,Mar 2020,Days Payable,
+TEAMLEASE,Mar 2021,Days Payable,
+TEAMLEASE,Mar 2022,Days Payable,
+TEAMLEASE,Mar 2023,Days Payable,
+TEAMLEASE,Mar 2024,Days Payable,
+TEAMLEASE,Mar 2025,Days Payable,
+TEAMLEASE,Mar 2026,Days Payable,
+TEAMLEASE,Mar 2015,Cash Conversion Cycle,15.0
+TEAMLEASE,Mar 2016,Cash Conversion Cycle,18.0
+TEAMLEASE,Mar 2017,Cash Conversion Cycle,21.0
+TEAMLEASE,Mar 2018,Cash Conversion Cycle,23.0
+TEAMLEASE,Mar 2019,Cash Conversion Cycle,22.0
+TEAMLEASE,Mar 2020,Cash Conversion Cycle,21.0
+TEAMLEASE,Mar 2021,Cash Conversion Cycle,21.0
+TEAMLEASE,Mar 2022,Cash Conversion Cycle,21.0
+TEAMLEASE,Mar 2023,Cash Conversion Cycle,18.0
+TEAMLEASE,Mar 2024,Cash Conversion Cycle,18.0
+TEAMLEASE,Mar 2025,Cash Conversion Cycle,16.0
+TEAMLEASE,Mar 2026,Cash Conversion Cycle,17.0
+TEAMLEASE,Mar 2015,Working Capital Days,-3.0
+TEAMLEASE,Mar 2016,Working Capital Days,-3.0
+TEAMLEASE,Mar 2017,Working Capital Days,-3.0
+TEAMLEASE,Mar 2018,Working Capital Days,-8.0
+TEAMLEASE,Mar 2019,Working Capital Days,-5.0
+TEAMLEASE,Mar 2020,Working Capital Days,-7.0
+TEAMLEASE,Mar 2021,Working Capital Days,-5.0
+TEAMLEASE,Mar 2022,Working Capital Days,-3.0
+TEAMLEASE,Mar 2023,Working Capital Days,-5.0
+TEAMLEASE,Mar 2024,Working Capital Days,-2.0
+TEAMLEASE,Mar 2025,Working Capital Days,3.0
+TEAMLEASE,Mar 2026,Working Capital Days,3.0
+TEAMLEASE,Mar 2015,ROCE %,24.0
+TEAMLEASE,Mar 2016,ROCE %,16.0
+TEAMLEASE,Mar 2017,ROCE %,15.0
+TEAMLEASE,Mar 2018,ROCE %,18.0
+TEAMLEASE,Mar 2019,ROCE %,20.0
+TEAMLEASE,Mar 2020,ROCE %,15.0
+TEAMLEASE,Mar 2021,ROCE %,14.0
+TEAMLEASE,Mar 2022,ROCE %,16.0
+TEAMLEASE,Mar 2023,ROCE %,14.0
+TEAMLEASE,Mar 2024,ROCE %,13.0
+TEAMLEASE,Mar 2025,ROCE %,13.0
+TEAMLEASE,Mar 2026,ROCE %,15.0
+TECHNOCRAF,Mar 2023,Debtor Days,104.0
+TECHNOCRAF,Mar 2024,Debtor Days,162.0
+TECHNOCRAF,Mar 2025,Debtor Days,76.0
+TECHNOCRAF,Mar 2026,Debtor Days,125.0
+TECHNOCRAF,Mar 2023,Inventory Days,111.0
+TECHNOCRAF,Mar 2024,Inventory Days,433.0
+TECHNOCRAF,Mar 2025,Inventory Days,253.0
+TECHNOCRAF,Mar 2026,Inventory Days,
+TECHNOCRAF,Mar 2023,Days Payable,42.0
+TECHNOCRAF,Mar 2024,Days Payable,61.0
+TECHNOCRAF,Mar 2025,Days Payable,209.0
+TECHNOCRAF,Mar 2026,Days Payable,
+TECHNOCRAF,Mar 2023,Cash Conversion Cycle,104.0
+TECHNOCRAF,Mar 2024,Cash Conversion Cycle,231.0
+TECHNOCRAF,Mar 2025,Cash Conversion Cycle,448.0
+TECHNOCRAF,Mar 2026,Cash Conversion Cycle,168.0
+TECHNOCRAF,Mar 2023,Working Capital Days,75.0
+TECHNOCRAF,Mar 2024,Working Capital Days,121.0
+TECHNOCRAF,Mar 2025,Working Capital Days,104.0
+TECHNOCRAF,Mar 2026,Working Capital Days,78.0
+TECHNOCRAF,Mar 2023,ROCE %,26.0
+TECHNOCRAF,Mar 2024,ROCE %,31.0
+TECHNOCRAF,Mar 2025,ROCE %,
+TECHNOCRAF,Mar 2026,ROCE %,
+TEMPSENS,Mar 2021,Debtor Days,86.0
+TEMPSENS,Mar 2022,Debtor Days,84.0
+TEMPSENS,Mar 2023,Debtor Days,83.0
+TEMPSENS,Mar 2024,Debtor Days,61.0
+TEMPSENS,Mar 2025,Debtor Days,62.0
+TEMPSENS,Mar 2026,Debtor Days,70.0
+TEMPSENS,Mar 2021,Inventory Days,106.0
+TEMPSENS,Mar 2022,Inventory Days,100.0
+TEMPSENS,Mar 2023,Inventory Days,107.0
+TEMPSENS,Mar 2024,Inventory Days,125.0
+TEMPSENS,Mar 2025,Inventory Days,157.0
+TEMPSENS,Mar 2026,Inventory Days,170.0
+TEMPSENS,Mar 2021,Days Payable,43.0
+TEMPSENS,Mar 2022,Days Payable,30.0
+TEMPSENS,Mar 2023,Days Payable,32.0
+TEMPSENS,Mar 2024,Days Payable,34.0
+TEMPSENS,Mar 2025,Days Payable,26.0
+TEMPSENS,Mar 2026,Days Payable,30.0
+TEMPSENS,Mar 2021,Cash Conversion Cycle,148.0
+TEMPSENS,Mar 2022,Cash Conversion Cycle,153.0
+TEMPSENS,Mar 2023,Cash Conversion Cycle,158.0
+TEMPSENS,Mar 2024,Cash Conversion Cycle,151.0
+TEMPSENS,Mar 2025,Cash Conversion Cycle,193.0
+TEMPSENS,Mar 2026,Cash Conversion Cycle,210.0
+TEMPSENS,Mar 2021,Working Capital Days,88.0
+TEMPSENS,Mar 2022,Working Capital Days,95.0
+TEMPSENS,Mar 2023,Working Capital Days,103.0
+TEMPSENS,Mar 2024,Working Capital Days,80.0
+TEMPSENS,Mar 2025,Working Capital Days,62.0
+TEMPSENS,Mar 2026,Working Capital Days,92.0
+TEMPSENS,Mar 2021,ROCE %,36.0
+TEMPSENS,Mar 2022,ROCE %,29.0
+TEMPSENS,Mar 2023,ROCE %,26.0
+TEMPSENS,Mar 2024,ROCE %,23.0
+TEMPSENS,Mar 2025,ROCE %,18.0
+TEMPSENS,Mar 2026,ROCE %,
+TFCILTD,Mar 2020,ROE %,11.0
+TFCILTD,Mar 2021,ROE %,10.0
+TFCILTD,Mar 2022,ROE %,10.0
+THEJO,Mar 2015,Debtor Days,108.0
+THEJO,Mar 2016,Debtor Days,112.0
+THEJO,Mar 2017,Debtor Days,120.0
+THEJO,Mar 2018,Debtor Days,109.0
+THEJO,Mar 2019,Debtor Days,102.0
+THEJO,Mar 2020,Debtor Days,122.0
+THEJO,Mar 2021,Debtor Days,104.0
+THEJO,Mar 2022,Debtor Days,92.0
+THEJO,Mar 2023,Debtor Days,83.0
+THEJO,Mar 2024,Debtor Days,89.0
+THEJO,Mar 2025,Debtor Days,89.0
+THEJO,Mar 2026,Debtor Days,100.0
+THEJO,Mar 2015,Inventory Days,110.0
+THEJO,Mar 2016,Inventory Days,281.0
+THEJO,Mar 2017,Inventory Days,221.0
+THEJO,Mar 2018,Inventory Days,196.0
+THEJO,Mar 2019,Inventory Days,315.0
+THEJO,Mar 2020,Inventory Days,229.0
+THEJO,Mar 2021,Inventory Days,214.0
+THEJO,Mar 2022,Inventory Days,198.0
+THEJO,Mar 2023,Inventory Days,201.0
+THEJO,Mar 2024,Inventory Days,194.0
+THEJO,Mar 2025,Inventory Days,209.0
+THEJO,Mar 2026,Inventory Days,234.0
+THEJO,Mar 2015,Days Payable,131.0
+THEJO,Mar 2016,Days Payable,193.0
+THEJO,Mar 2017,Days Payable,185.0
+THEJO,Mar 2018,Days Payable,155.0
+THEJO,Mar 2019,Days Payable,207.0
+THEJO,Mar 2020,Days Payable,178.0
+THEJO,Mar 2021,Days Payable,223.0
+THEJO,Mar 2022,Days Payable,131.0
+THEJO,Mar 2023,Days Payable,161.0
+THEJO,Mar 2024,Days Payable,126.0
+THEJO,Mar 2025,Days Payable,130.0
+THEJO,Mar 2026,Days Payable,181.0
+THEJO,Mar 2015,Cash Conversion Cycle,87.0
+THEJO,Mar 2016,Cash Conversion Cycle,200.0
+THEJO,Mar 2017,Cash Conversion Cycle,157.0
+THEJO,Mar 2018,Cash Conversion Cycle,150.0
+THEJO,Mar 2019,Cash Conversion Cycle,210.0
+THEJO,Mar 2020,Cash Conversion Cycle,173.0
+THEJO,Mar 2021,Cash Conversion Cycle,94.0
+THEJO,Mar 2022,Cash Conversion Cycle,159.0
+THEJO,Mar 2023,Cash Conversion Cycle,123.0
+THEJO,Mar 2024,Cash Conversion Cycle,156.0
+THEJO,Mar 2025,Cash Conversion Cycle,168.0
+THEJO,Mar 2026,Cash Conversion Cycle,153.0
+THEJO,Mar 2015,Working Capital Days,25.0
+THEJO,Mar 2016,Working Capital Days,33.0
+THEJO,Mar 2017,Working Capital Days,38.0
+THEJO,Mar 2018,Working Capital Days,52.0
+THEJO,Mar 2019,Working Capital Days,63.0
+THEJO,Mar 2020,Working Capital Days,73.0
+THEJO,Mar 2021,Working Capital Days,75.0
+THEJO,Mar 2022,Working Capital Days,84.0
+THEJO,Mar 2023,Working Capital Days,70.0
+THEJO,Mar 2024,Working Capital Days,82.0
+THEJO,Mar 2025,Working Capital Days,86.0
+THEJO,Mar 2026,Working Capital Days,92.0
+THEJO,Mar 2015,ROCE %,7.0
+THEJO,Mar 2016,ROCE %,8.0
+THEJO,Mar 2017,ROCE %,16.0
+THEJO,Mar 2018,ROCE %,22.0
+THEJO,Mar 2019,ROCE %,24.0
+THEJO,Mar 2020,ROCE %,33.0
+THEJO,Mar 2021,ROCE %,28.0
+THEJO,Mar 2022,ROCE %,31.0
+THEJO,Mar 2023,ROCE %,21.0
+THEJO,Mar 2024,ROCE %,28.0
+THEJO,Mar 2025,ROCE %,22.0
+THEJO,Mar 2026,ROCE %,19.0
+TIIL,Mar 2015,Debtor Days,86.0
+TIIL,Mar 2016,Debtor Days,72.0
+TIIL,Mar 2017,Debtor Days,74.0
+TIIL,Mar 2018,Debtor Days,85.0
+TIIL,Mar 2019,Debtor Days,91.0
+TIIL,Mar 2020,Debtor Days,92.0
+TIIL,Mar 2021,Debtor Days,97.0
+TIIL,Mar 2022,Debtor Days,87.0
+TIIL,Mar 2023,Debtor Days,77.0
+TIIL,Mar 2024,Debtor Days,76.0
+TIIL,Mar 2025,Debtor Days,76.0
+TIIL,Mar 2026,Debtor Days,88.0
+TIIL,Mar 2015,Inventory Days,148.0
+TIIL,Mar 2016,Inventory Days,187.0
+TIIL,Mar 2017,Inventory Days,298.0
+TIIL,Mar 2018,Inventory Days,259.0
+TIIL,Mar 2019,Inventory Days,291.0
+TIIL,Mar 2020,Inventory Days,357.0
+TIIL,Mar 2021,Inventory Days,316.0
+TIIL,Mar 2022,Inventory Days,249.0
+TIIL,Mar 2023,Inventory Days,371.0
+TIIL,Mar 2024,Inventory Days,271.0
+TIIL,Mar 2025,Inventory Days,228.0
+TIIL,Mar 2026,Inventory Days,251.0
+TIIL,Mar 2015,Days Payable,45.0
+TIIL,Mar 2016,Days Payable,14.0
+TIIL,Mar 2017,Days Payable,39.0
+TIIL,Mar 2018,Days Payable,36.0
+TIIL,Mar 2019,Days Payable,27.0
+TIIL,Mar 2020,Days Payable,45.0
+TIIL,Mar 2021,Days Payable,77.0
+TIIL,Mar 2022,Days Payable,64.0
+TIIL,Mar 2023,Days Payable,68.0
+TIIL,Mar 2024,Days Payable,35.0
+TIIL,Mar 2025,Days Payable,35.0
+TIIL,Mar 2026,Days Payable,33.0
+TIIL,Mar 2015,Cash Conversion Cycle,190.0
+TIIL,Mar 2016,Cash Conversion Cycle,244.0
+TIIL,Mar 2017,Cash Conversion Cycle,334.0
+TIIL,Mar 2018,Cash Conversion Cycle,308.0
+TIIL,Mar 2019,Cash Conversion Cycle,354.0
+TIIL,Mar 2020,Cash Conversion Cycle,404.0
+TIIL,Mar 2021,Cash Conversion Cycle,337.0
+TIIL,Mar 2022,Cash Conversion Cycle,272.0
+TIIL,Mar 2023,Cash Conversion Cycle,380.0
+TIIL,Mar 2024,Cash Conversion Cycle,312.0
+TIIL,Mar 2025,Cash Conversion Cycle,269.0
+TIIL,Mar 2026,Cash Conversion Cycle,306.0
+TIIL,Mar 2015,Working Capital Days,70.0
+TIIL,Mar 2016,Working Capital Days,37.0
+TIIL,Mar 2017,Working Capital Days,60.0
+TIIL,Mar 2018,Working Capital Days,54.0
+TIIL,Mar 2019,Working Capital Days,55.0
+TIIL,Mar 2020,Working Capital Days,70.0
+TIIL,Mar 2021,Working Capital Days,98.0
+TIIL,Mar 2022,Working Capital Days,88.0
+TIIL,Mar 2023,Working Capital Days,84.0
+TIIL,Mar 2024,Working Capital Days,93.0
+TIIL,Mar 2025,Working Capital Days,75.0
+TIIL,Mar 2026,Working Capital Days,98.0
+TIIL,Mar 2015,ROCE %,15.0
+TIIL,Mar 2016,ROCE %,18.0
+TIIL,Mar 2017,ROCE %,17.0
+TIIL,Mar 2018,ROCE %,17.0
+TIIL,Mar 2019,ROCE %,15.0
+TIIL,Mar 2020,ROCE %,13.0
+TIIL,Mar 2021,ROCE %,12.0
+TIIL,Mar 2022,ROCE %,22.0
+TIIL,Mar 2023,ROCE %,20.0
+TIIL,Mar 2024,ROCE %,19.0
+TIIL,Mar 2025,ROCE %,16.0
+TIIL,Mar 2026,ROCE %,16.0
+TIL,Mar 2015,Debtor Days,72.0
+TIL,Mar 2016,Debtor Days,160.0
+TIL,Mar 2017,Debtor Days,90.0
+TIL,Mar 2018,Debtor Days,129.0
+TIL,Mar 2019,Debtor Days,154.0
+TIL,Mar 2020,Debtor Days,204.0
+TIL,Mar 2021,Debtor Days,278.0
+TIL,Mar 2022,Debtor Days,144.0
+TIL,Mar 2023,Debtor Days,251.0
+TIL,Mar 2024,Debtor Days,199.0
+TIL,Mar 2025,Debtor Days,156.0
+TIL,Mar 2026,Debtor Days,239.0
+TIL,Mar 2015,Inventory Days,140.0
+TIL,Mar 2016,Inventory Days,296.0
+TIL,Mar 2017,Inventory Days,357.0
+TIL,Mar 2018,Inventory Days,450.0
+TIL,Mar 2019,Inventory Days,350.0
+TIL,Mar 2020,Inventory Days,296.0
+TIL,Mar 2021,Inventory Days,359.0
+TIL,Mar 2022,Inventory Days,1934.0
+TIL,Mar 2023,Inventory Days,1664.0
+TIL,Mar 2024,Inventory Days,1017.0
+TIL,Mar 2025,Inventory Days,226.0
+TIL,Mar 2026,Inventory Days,325.0
+TIL,Mar 2015,Days Payable,49.0
+TIL,Mar 2016,Days Payable,162.0
+TIL,Mar 2017,Days Payable,152.0
+TIL,Mar 2018,Days Payable,149.0
+TIL,Mar 2019,Days Payable,152.0
+TIL,Mar 2020,Days Payable,149.0
+TIL,Mar 2021,Days Payable,120.0
+TIL,Mar 2022,Days Payable,1095.0
+TIL,Mar 2023,Days Payable,961.0
+TIL,Mar 2024,Days Payable,753.0
+TIL,Mar 2025,Days Payable,139.0
+TIL,Mar 2026,Days Payable,192.0
+TIL,Mar 2015,Cash Conversion Cycle,163.0
+TIL,Mar 2016,Cash Conversion Cycle,295.0
+TIL,Mar 2017,Cash Conversion Cycle,295.0
+TIL,Mar 2018,Cash Conversion Cycle,430.0
+TIL,Mar 2019,Cash Conversion Cycle,351.0
+TIL,Mar 2020,Cash Conversion Cycle,352.0
+TIL,Mar 2021,Cash Conversion Cycle,517.0
+TIL,Mar 2022,Cash Conversion Cycle,983.0
+TIL,Mar 2023,Cash Conversion Cycle,954.0
+TIL,Mar 2024,Cash Conversion Cycle,462.0
+TIL,Mar 2025,Cash Conversion Cycle,243.0
+TIL,Mar 2026,Cash Conversion Cycle,372.0
+TIL,Mar 2015,Working Capital Days,29.0
+TIL,Mar 2016,Working Capital Days,79.0
+TIL,Mar 2017,Working Capital Days,83.0
+TIL,Mar 2018,Working Capital Days,71.0
+TIL,Mar 2019,Working Capital Days,63.0
+TIL,Mar 2020,Working Capital Days,60.0
+TIL,Mar 2021,Working Capital Days,153.0
+TIL,Mar 2022,Working Capital Days,-989.0
+TIL,Mar 2023,Working Capital Days,-2331.0
+TIL,Mar 2024,Working Capital Days,-426.0
+TIL,Mar 2025,Working Capital Days,61.0
+TIL,Mar 2026,Working Capital Days,11.0
+TIL,Mar 2015,ROCE %,12.0
+TIL,Mar 2016,ROCE %,1.0
+TIL,Mar 2017,ROCE %,35.0
+TIL,Mar 2018,ROCE %,8.0
+TIL,Mar 2019,ROCE %,10.0
+TIL,Mar 2020,ROCE %,1.0
+TIL,Mar 2021,ROCE %,-6.0
+TIL,Mar 2022,ROCE %,-31.0
+TIL,Mar 2023,ROCE %,-35.0
+TIL,Mar 2024,ROCE %,-49.0
+TIL,Mar 2025,ROCE %,11.0
+TIL,Mar 2026,ROCE %,3.0
+TINNARUBR,Mar 2015,Debtor Days,20.0
+TINNARUBR,Mar 2016,Debtor Days,32.0
+TINNARUBR,Mar 2017,Debtor Days,100.0
+TINNARUBR,Mar 2018,Debtor Days,100.0
+TINNARUBR,Mar 2019,Debtor Days,66.0
+TINNARUBR,Mar 2020,Debtor Days,68.0
+TINNARUBR,Mar 2021,Debtor Days,70.0
+TINNARUBR,Mar 2022,Debtor Days,52.0
+TINNARUBR,Mar 2023,Debtor Days,40.0
+TINNARUBR,Mar 2024,Debtor Days,30.0
+TINNARUBR,Mar 2025,Debtor Days,30.0
+TINNARUBR,Mar 2026,Debtor Days,45.0
+TINNARUBR,Mar 2015,Inventory Days,172.0
+TINNARUBR,Mar 2016,Inventory Days,70.0
+TINNARUBR,Mar 2017,Inventory Days,334.0
+TINNARUBR,Mar 2018,Inventory Days,212.0
+TINNARUBR,Mar 2019,Inventory Days,149.0
+TINNARUBR,Mar 2020,Inventory Days,166.0
+TINNARUBR,Mar 2021,Inventory Days,181.0
+TINNARUBR,Mar 2022,Inventory Days,115.0
+TINNARUBR,Mar 2023,Inventory Days,86.0
+TINNARUBR,Mar 2024,Inventory Days,85.0
+TINNARUBR,Mar 2025,Inventory Days,83.0
+TINNARUBR,Mar 2026,Inventory Days,99.0
+TINNARUBR,Mar 2015,Days Payable,70.0
+TINNARUBR,Mar 2016,Days Payable,30.0
+TINNARUBR,Mar 2017,Days Payable,40.0
+TINNARUBR,Mar 2018,Days Payable,61.0
+TINNARUBR,Mar 2019,Days Payable,39.0
+TINNARUBR,Mar 2020,Days Payable,53.0
+TINNARUBR,Mar 2021,Days Payable,81.0
+TINNARUBR,Mar 2022,Days Payable,93.0
+TINNARUBR,Mar 2023,Days Payable,48.0
+TINNARUBR,Mar 2024,Days Payable,66.0
+TINNARUBR,Mar 2025,Days Payable,62.0
+TINNARUBR,Mar 2026,Days Payable,80.0
+TINNARUBR,Mar 2015,Cash Conversion Cycle,122.0
+TINNARUBR,Mar 2016,Cash Conversion Cycle,71.0
+TINNARUBR,Mar 2017,Cash Conversion Cycle,393.0
+TINNARUBR,Mar 2018,Cash Conversion Cycle,251.0
+TINNARUBR,Mar 2019,Cash Conversion Cycle,176.0
+TINNARUBR,Mar 2020,Cash Conversion Cycle,181.0
+TINNARUBR,Mar 2021,Cash Conversion Cycle,169.0
+TINNARUBR,Mar 2022,Cash Conversion Cycle,74.0
+TINNARUBR,Mar 2023,Cash Conversion Cycle,77.0
+TINNARUBR,Mar 2024,Cash Conversion Cycle,49.0
+TINNARUBR,Mar 2025,Cash Conversion Cycle,51.0
+TINNARUBR,Mar 2026,Cash Conversion Cycle,64.0
+TINNARUBR,Mar 2015,Working Capital Days,-16.0
+TINNARUBR,Mar 2016,Working Capital Days,-3.0
+TINNARUBR,Mar 2017,Working Capital Days,-61.0
+TINNARUBR,Mar 2018,Working Capital Days,-36.0
+TINNARUBR,Mar 2019,Working Capital Days,-32.0
+TINNARUBR,Mar 2020,Working Capital Days,-45.0
+TINNARUBR,Mar 2021,Working Capital Days,74.0
+TINNARUBR,Mar 2022,Working Capital Days,5.0
+TINNARUBR,Mar 2023,Working Capital Days,21.0
+TINNARUBR,Mar 2024,Working Capital Days,6.0
+TINNARUBR,Mar 2025,Working Capital Days,6.0
+TINNARUBR,Mar 2026,Working Capital Days,11.0
+TINNARUBR,Mar 2015,ROCE %,12.0
+TINNARUBR,Mar 2016,ROCE %,8.0
+TINNARUBR,Mar 2017,ROCE %,-1.0
+TINNARUBR,Mar 2018,ROCE %,3.0
+TINNARUBR,Mar 2019,ROCE %,7.0
+TINNARUBR,Mar 2020,ROCE %,3.0
+TINNARUBR,Mar 2021,ROCE %,8.0
+TINNARUBR,Mar 2022,ROCE %,23.0
+TINNARUBR,Mar 2023,ROCE %,24.0
+TINNARUBR,Mar 2024,ROCE %,33.0
+TINNARUBR,Mar 2025,ROCE %,28.0
+TINNARUBR,Mar 2026,ROCE %,22.0
+TIRUMALCHM,Mar 2015,Debtor Days,52.0
+TIRUMALCHM,Mar 2016,Debtor Days,50.0
+TIRUMALCHM,Mar 2017,Debtor Days,49.0
+TIRUMALCHM,Mar 2018,Debtor Days,33.0
+TIRUMALCHM,Mar 2019,Debtor Days,33.0
+TIRUMALCHM,Mar 2020,Debtor Days,30.0
+TIRUMALCHM,Mar 2021,Debtor Days,29.0
+TIRUMALCHM,Mar 2022,Debtor Days,29.0
+TIRUMALCHM,Mar 2023,Debtor Days,17.0
+TIRUMALCHM,Mar 2024,Debtor Days,32.0
+TIRUMALCHM,Mar 2025,Debtor Days,35.0
+TIRUMALCHM,Mar 2026,Debtor Days,41.0
+TIRUMALCHM,Mar 2015,Inventory Days,42.0
+TIRUMALCHM,Mar 2016,Inventory Days,38.0
+TIRUMALCHM,Mar 2017,Inventory Days,82.0
+TIRUMALCHM,Mar 2018,Inventory Days,59.0
+TIRUMALCHM,Mar 2019,Inventory Days,84.0
+TIRUMALCHM,Mar 2020,Inventory Days,69.0
+TIRUMALCHM,Mar 2021,Inventory Days,74.0
+TIRUMALCHM,Mar 2022,Inventory Days,74.0
+TIRUMALCHM,Mar 2023,Inventory Days,76.0
+TIRUMALCHM,Mar 2024,Inventory Days,55.0
+TIRUMALCHM,Mar 2025,Inventory Days,57.0
+TIRUMALCHM,Mar 2026,Inventory Days,50.0
+TIRUMALCHM,Mar 2015,Days Payable,38.0
+TIRUMALCHM,Mar 2016,Days Payable,92.0
+TIRUMALCHM,Mar 2017,Days Payable,139.0
+TIRUMALCHM,Mar 2018,Days Payable,53.0
+TIRUMALCHM,Mar 2019,Days Payable,119.0
+TIRUMALCHM,Mar 2020,Days Payable,123.0
+TIRUMALCHM,Mar 2021,Days Payable,129.0
+TIRUMALCHM,Mar 2022,Days Payable,141.0
+TIRUMALCHM,Mar 2023,Days Payable,118.0
+TIRUMALCHM,Mar 2024,Days Payable,113.0
+TIRUMALCHM,Mar 2025,Days Payable,103.0
+TIRUMALCHM,Mar 2026,Days Payable,77.0
+TIRUMALCHM,Mar 2015,Cash Conversion Cycle,56.0
+TIRUMALCHM,Mar 2016,Cash Conversion Cycle,-3.0
+TIRUMALCHM,Mar 2017,Cash Conversion Cycle,-8.0
+TIRUMALCHM,Mar 2018,Cash Conversion Cycle,39.0
+TIRUMALCHM,Mar 2019,Cash Conversion Cycle,-2.0
+TIRUMALCHM,Mar 2020,Cash Conversion Cycle,-24.0
+TIRUMALCHM,Mar 2021,Cash Conversion Cycle,-26.0
+TIRUMALCHM,Mar 2022,Cash Conversion Cycle,-39.0
+TIRUMALCHM,Mar 2023,Cash Conversion Cycle,-25.0
+TIRUMALCHM,Mar 2024,Cash Conversion Cycle,-26.0
+TIRUMALCHM,Mar 2025,Cash Conversion Cycle,-11.0
+TIRUMALCHM,Mar 2026,Cash Conversion Cycle,14.0
+TIRUMALCHM,Mar 2015,Working Capital Days,-8.0
+TIRUMALCHM,Mar 2016,Working Capital Days,-15.0
+TIRUMALCHM,Mar 2017,Working Capital Days,-5.0
+TIRUMALCHM,Mar 2018,Working Capital Days,37.0
+TIRUMALCHM,Mar 2019,Working Capital Days,4.0
+TIRUMALCHM,Mar 2020,Working Capital Days,-5.0
+TIRUMALCHM,Mar 2021,Working Capital Days,-19.0
+TIRUMALCHM,Mar 2022,Working Capital Days,-23.0
+TIRUMALCHM,Mar 2023,Working Capital Days,-61.0
+TIRUMALCHM,Mar 2024,Working Capital Days,-93.0
+TIRUMALCHM,Mar 2025,Working Capital Days,-57.0
+TIRUMALCHM,Mar 2026,Working Capital Days,-160.0
+TIRUMALCHM,Mar 2015,ROCE %,7.0
+TIRUMALCHM,Mar 2016,ROCE %,24.0
+TIRUMALCHM,Mar 2017,ROCE %,33.0
+TIRUMALCHM,Mar 2018,ROCE %,49.0
+TIRUMALCHM,Mar 2019,ROCE %,26.0
+TIRUMALCHM,Mar 2020,ROCE %,7.0
+TIRUMALCHM,Mar 2021,ROCE %,20.0
+TIRUMALCHM,Mar 2022,ROCE %,35.0
+TIRUMALCHM,Mar 2023,ROCE %,11.0
+TIRUMALCHM,Mar 2024,ROCE %,0.0
+TIRUMALCHM,Mar 2025,ROCE %,0.0
+TIRUMALCHM,Mar 2026,ROCE %,-3.0
+TRUALT,Mar 2023,Debtor Days,89.0
+TRUALT,Mar 2024,Debtor Days,65.0
+TRUALT,Mar 2025,Debtor Days,86.0
+TRUALT,Mar 2026,Debtor Days,
+TRUALT,Mar 2023,Inventory Days,72.0
+TRUALT,Mar 2024,Inventory Days,60.0
+TRUALT,Mar 2025,Inventory Days,173.0
+TRUALT,Mar 2026,Inventory Days,
+TRUALT,Mar 2023,Days Payable,70.0
+TRUALT,Mar 2024,Days Payable,139.0
+TRUALT,Mar 2025,Days Payable,89.0
+TRUALT,Mar 2026,Days Payable,
+TRUALT,Mar 2023,Cash Conversion Cycle,92.0
+TRUALT,Mar 2024,Cash Conversion Cycle,-14.0
+TRUALT,Mar 2025,Cash Conversion Cycle,170.0
+TRUALT,Mar 2026,Cash Conversion Cycle,
+TRUALT,Mar 2023,Working Capital Days,-130.0
+TRUALT,Mar 2024,Working Capital Days,-27.0
+TRUALT,Mar 2025,Working Capital Days,63.0
+TRUALT,Mar 2026,Working Capital Days,
+TRUALT,Mar 2023,ROCE %,14.0
+TRUALT,Mar 2024,ROCE %,10.0
+TRUALT,Mar 2025,ROCE %,
+TRUALT,Mar 2026,ROCE %,
+TTKPRESTIG,Mar 2007,Debtor Days,59.0
+TTKPRESTIG,Mar 2016,Debtor Days,43.0
+TTKPRESTIG,Mar 2017,Debtor Days,45.0
+TTKPRESTIG,Mar 2018,Debtor Days,50.0
+TTKPRESTIG,Mar 2019,Debtor Days,53.0
+TTKPRESTIG,Mar 2020,Debtor Days,49.0
+TTKPRESTIG,Mar 2021,Debtor Days,48.0
+TTKPRESTIG,Mar 2022,Debtor Days,44.0
+TTKPRESTIG,Mar 2023,Debtor Days,44.0
+TTKPRESTIG,Mar 2024,Debtor Days,40.0
+TTKPRESTIG,Mar 2025,Debtor Days,39.0
+TTKPRESTIG,Mar 2026,Debtor Days,35.0
+TTKPRESTIG,Mar 2007,Inventory Days,185.0
+TTKPRESTIG,Mar 2016,Inventory Days,134.0
+TTKPRESTIG,Mar 2017,Inventory Days,133.0
+TTKPRESTIG,Mar 2018,Inventory Days,147.0
+TTKPRESTIG,Mar 2019,Inventory Days,141.0
+TTKPRESTIG,Mar 2020,Inventory Days,143.0
+TTKPRESTIG,Mar 2021,Inventory Days,128.0
+TTKPRESTIG,Mar 2022,Inventory Days,134.0
+TTKPRESTIG,Mar 2023,Inventory Days,130.0
+TTKPRESTIG,Mar 2024,Inventory Days,128.0
+TTKPRESTIG,Mar 2025,Inventory Days,142.0
+TTKPRESTIG,Mar 2026,Inventory Days,146.0
+TTKPRESTIG,Mar 2007,Days Payable,67.0
+TTKPRESTIG,Mar 2016,Days Payable,54.0
+TTKPRESTIG,Mar 2017,Days Payable,55.0
+TTKPRESTIG,Mar 2018,Days Payable,80.0
+TTKPRESTIG,Mar 2019,Days Payable,61.0
+TTKPRESTIG,Mar 2020,Days Payable,60.0
+TTKPRESTIG,Mar 2021,Days Payable,73.0
+TTKPRESTIG,Mar 2022,Days Payable,89.0
+TTKPRESTIG,Mar 2023,Days Payable,60.0
+TTKPRESTIG,Mar 2024,Days Payable,56.0
+TTKPRESTIG,Mar 2025,Days Payable,55.0
+TTKPRESTIG,Mar 2026,Days Payable,62.0
+TTKPRESTIG,Mar 2007,Cash Conversion Cycle,176.0
+TTKPRESTIG,Mar 2016,Cash Conversion Cycle,122.0
+TTKPRESTIG,Mar 2017,Cash Conversion Cycle,123.0
+TTKPRESTIG,Mar 2018,Cash Conversion Cycle,117.0
+TTKPRESTIG,Mar 2019,Cash Conversion Cycle,133.0
+TTKPRESTIG,Mar 2020,Cash Conversion Cycle,132.0
+TTKPRESTIG,Mar 2021,Cash Conversion Cycle,104.0
+TTKPRESTIG,Mar 2022,Cash Conversion Cycle,89.0
+TTKPRESTIG,Mar 2023,Cash Conversion Cycle,114.0
+TTKPRESTIG,Mar 2024,Cash Conversion Cycle,113.0
+TTKPRESTIG,Mar 2025,Cash Conversion Cycle,125.0
+TTKPRESTIG,Mar 2026,Cash Conversion Cycle,119.0
+TTKPRESTIG,Mar 2007,Working Capital Days,103.0
+TTKPRESTIG,Mar 2016,Working Capital Days,77.0
+TTKPRESTIG,Mar 2017,Working Capital Days,70.0
+TTKPRESTIG,Mar 2018,Working Capital Days,65.0
+TTKPRESTIG,Mar 2019,Working Capital Days,76.0
+TTKPRESTIG,Mar 2020,Working Capital Days,68.0
+TTKPRESTIG,Mar 2021,Working Capital Days,65.0
+TTKPRESTIG,Mar 2022,Working Capital Days,52.0
+TTKPRESTIG,Mar 2023,Working Capital Days,69.0
+TTKPRESTIG,Mar 2024,Working Capital Days,58.0
+TTKPRESTIG,Mar 2025,Working Capital Days,69.0
+TTKPRESTIG,Mar 2026,Working Capital Days,66.0
+TTKPRESTIG,Mar 2007,ROCE %,21.0
+TTKPRESTIG,Mar 2016,ROCE %,24.0
+TTKPRESTIG,Mar 2017,ROCE %,22.0
+TTKPRESTIG,Mar 2018,ROCE %,25.0
+TTKPRESTIG,Mar 2019,ROCE %,19.0
+TTKPRESTIG,Mar 2020,ROCE %,21.0
+TTKPRESTIG,Mar 2021,ROCE %,24.0
+TTKPRESTIG,Mar 2022,ROCE %,18.0
+TTKPRESTIG,Mar 2023,ROCE %,14.0
+TTKPRESTIG,Mar 2024,ROCE %,12.0
+TTKPRESTIG,Mar 2025,ROCE %,12.0
+TTKPRESTIG,Mar 2026,ROCE %,
+TURTLEMINT,Mar 2022,Debtor Days,95.0
+TURTLEMINT,Mar 2023,Debtor Days,91.0
+TURTLEMINT,Mar 2024,Debtor Days,173.0
+TURTLEMINT,Mar 2025,Debtor Days,76.0
+TURTLEMINT,Mar 2026,Debtor Days,53.0
+TURTLEMINT,Mar 2022,Inventory Days,
+TURTLEMINT,Mar 2023,Inventory Days,
+TURTLEMINT,Mar 2024,Inventory Days,
+TURTLEMINT,Mar 2025,Inventory Days,
+TURTLEMINT,Mar 2026,Inventory Days,
+TURTLEMINT,Mar 2022,Days Payable,
+TURTLEMINT,Mar 2023,Days Payable,
+TURTLEMINT,Mar 2024,Days Payable,
+TURTLEMINT,Mar 2025,Days Payable,
+TURTLEMINT,Mar 2026,Days Payable,
+TURTLEMINT,Mar 2022,Cash Conversion Cycle,95.0
+TURTLEMINT,Mar 2023,Cash Conversion Cycle,91.0
+TURTLEMINT,Mar 2024,Cash Conversion Cycle,173.0
+TURTLEMINT,Mar 2025,Cash Conversion Cycle,76.0
+TURTLEMINT,Mar 2026,Cash Conversion Cycle,53.0
+TURTLEMINT,Mar 2022,Working Capital Days,9.0
+TURTLEMINT,Mar 2023,Working Capital Days,467.0
+TURTLEMINT,Mar 2024,Working Capital Days,1156.0
+TURTLEMINT,Mar 2025,Working Capital Days,95.0
+TURTLEMINT,Mar 2026,Working Capital Days,31.0
+TURTLEMINT,Mar 2022,ROCE %,-64.0
+TURTLEMINT,Mar 2023,ROCE %,-28.0
+TURTLEMINT,Mar 2024,ROCE %,-37.0
+TURTLEMINT,Mar 2025,ROCE %,-36.0
+TURTLEMINT,Mar 2026,ROCE %,
+TVSHLTD,Mar 2015,Debtor Days,19.0
+TVSHLTD,Mar 2016,Debtor Days,19.0
+TVSHLTD,Mar 2017,Debtor Days,23.0
+TVSHLTD,Mar 2018,Debtor Days,27.0
+TVSHLTD,Mar 2019,Debtor Days,29.0
+TVSHLTD,Mar 2020,Debtor Days,29.0
+TVSHLTD,Mar 2021,Debtor Days,22.0
+TVSHLTD,Mar 2022,Debtor Days,19.0
+TVSHLTD,Mar 2023,Debtor Days,16.0
+TVSHLTD,Mar 2024,Debtor Days,17.0
+TVSHLTD,Mar 2025,Debtor Days,14.0
+TVSHLTD,Mar 2026,Debtor Days,17.0
+TVSHLTD,Mar 2015,Inventory Days,58.0
+TVSHLTD,Mar 2016,Inventory Days,48.0
+TVSHLTD,Mar 2017,Inventory Days,55.0
+TVSHLTD,Mar 2018,Inventory Days,44.0
+TVSHLTD,Mar 2019,Inventory Days,41.0
+TVSHLTD,Mar 2020,Inventory Days,42.0
+TVSHLTD,Mar 2021,Inventory Days,46.0
+TVSHLTD,Mar 2022,Inventory Days,44.0
+TVSHLTD,Mar 2023,Inventory Days,39.0
+TVSHLTD,Mar 2024,Inventory Days,60.0
+TVSHLTD,Mar 2025,Inventory Days,33.0
+TVSHLTD,Mar 2026,Inventory Days,26.0
+TVSHLTD,Mar 2015,Days Payable,77.0
+TVSHLTD,Mar 2016,Days Payable,76.0
+TVSHLTD,Mar 2017,Days Payable,83.0
+TVSHLTD,Mar 2018,Days Payable,94.0
+TVSHLTD,Mar 2019,Days Payable,84.0
+TVSHLTD,Mar 2020,Days Payable,97.0
+TVSHLTD,Mar 2021,Days Payable,124.0
+TVSHLTD,Mar 2022,Days Payable,107.0
+TVSHLTD,Mar 2023,Days Payable,92.0
+TVSHLTD,Mar 2024,Days Payable,99.0
+TVSHLTD,Mar 2025,Days Payable,103.0
+TVSHLTD,Mar 2026,Days Payable,104.0
+TVSHLTD,Mar 2015,Cash Conversion Cycle,-0.0
+TVSHLTD,Mar 2016,Cash Conversion Cycle,-8.0
+TVSHLTD,Mar 2017,Cash Conversion Cycle,-5.0
+TVSHLTD,Mar 2018,Cash Conversion Cycle,-22.0
+TVSHLTD,Mar 2019,Cash Conversion Cycle,-14.0
+TVSHLTD,Mar 2020,Cash Conversion Cycle,-25.0
+TVSHLTD,Mar 2021,Cash Conversion Cycle,-57.0
+TVSHLTD,Mar 2022,Cash Conversion Cycle,-43.0
+TVSHLTD,Mar 2023,Cash Conversion Cycle,-37.0
+TVSHLTD,Mar 2024,Cash Conversion Cycle,-22.0
+TVSHLTD,Mar 2025,Cash Conversion Cycle,-57.0
+TVSHLTD,Mar 2026,Cash Conversion Cycle,-61.0
+TVSHLTD,Mar 2015,Working Capital Days,-7.0
+TVSHLTD,Mar 2016,Working Capital Days,-17.0
+TVSHLTD,Mar 2017,Working Capital Days,-22.0
+TVSHLTD,Mar 2018,Working Capital Days,-36.0
+TVSHLTD,Mar 2019,Working Capital Days,-1.0
+TVSHLTD,Mar 2020,Working Capital Days,93.0
+TVSHLTD,Mar 2021,Working Capital Days,71.0
+TVSHLTD,Mar 2022,Working Capital Days,81.0
+TVSHLTD,Mar 2023,Working Capital Days,-25.0
+TVSHLTD,Mar 2024,Working Capital Days,-32.0
+TVSHLTD,Mar 2025,Working Capital Days,-38.0
+TVSHLTD,Mar 2026,Working Capital Days,-34.0
+TVSHLTD,Mar 2015,ROCE %,18.0
+TVSHLTD,Mar 2016,ROCE %,20.0
+TVSHLTD,Mar 2017,ROCE %,19.0
+TVSHLTD,Mar 2018,ROCE %,16.0
+TVSHLTD,Mar 2019,ROCE %,15.0
+TVSHLTD,Mar 2020,ROCE %,12.0
+TVSHLTD,Mar 2021,ROCE %,11.0
+TVSHLTD,Mar 2022,ROCE %,11.0
+TVSHLTD,Mar 2023,ROCE %,12.0
+TVSHLTD,Mar 2024,ROCE %,15.0
+TVSHLTD,Mar 2025,ROCE %,15.0
+TVSHLTD,Mar 2026,ROCE %,17.0
+TVSSRICHAK,Mar 2015,Debtor Days,38.0
+TVSSRICHAK,Mar 2016,Debtor Days,29.0
+TVSSRICHAK,Mar 2017,Debtor Days,38.0
+TVSSRICHAK,Mar 2018,Debtor Days,41.0
+TVSSRICHAK,Mar 2019,Debtor Days,51.0
+TVSSRICHAK,Mar 2020,Debtor Days,36.0
+TVSSRICHAK,Mar 2021,Debtor Days,46.0
+TVSSRICHAK,Mar 2022,Debtor Days,34.0
+TVSSRICHAK,Mar 2023,Debtor Days,27.0
+TVSSRICHAK,Mar 2024,Debtor Days,35.0
+TVSSRICHAK,Mar 2025,Debtor Days,39.0
+TVSSRICHAK,Mar 2026,Debtor Days,41.0
+TVSSRICHAK,Mar 2015,Inventory Days,74.0
+TVSSRICHAK,Mar 2016,Inventory Days,63.0
+TVSSRICHAK,Mar 2017,Inventory Days,138.0
+TVSSRICHAK,Mar 2018,Inventory Days,95.0
+TVSSRICHAK,Mar 2019,Inventory Days,123.0
+TVSSRICHAK,Mar 2020,Inventory Days,135.0
+TVSSRICHAK,Mar 2021,Inventory Days,149.0
+TVSSRICHAK,Mar 2022,Inventory Days,198.0
+TVSSRICHAK,Mar 2023,Inventory Days,161.0
+TVSSRICHAK,Mar 2024,Inventory Days,159.0
+TVSSRICHAK,Mar 2025,Inventory Days,154.0
+TVSSRICHAK,Mar 2026,Inventory Days,128.0
+TVSSRICHAK,Mar 2015,Days Payable,52.0
+TVSSRICHAK,Mar 2016,Days Payable,34.0
+TVSSRICHAK,Mar 2017,Days Payable,67.0
+TVSSRICHAK,Mar 2018,Days Payable,50.0
+TVSSRICHAK,Mar 2019,Days Payable,83.0
+TVSSRICHAK,Mar 2020,Days Payable,70.0
+TVSSRICHAK,Mar 2021,Days Payable,102.0
+TVSSRICHAK,Mar 2022,Days Payable,102.0
+TVSSRICHAK,Mar 2023,Days Payable,85.0
+TVSSRICHAK,Mar 2024,Days Payable,91.0
+TVSSRICHAK,Mar 2025,Days Payable,97.0
+TVSSRICHAK,Mar 2026,Days Payable,92.0
+TVSSRICHAK,Mar 2015,Cash Conversion Cycle,59.0
+TVSSRICHAK,Mar 2016,Cash Conversion Cycle,58.0
+TVSSRICHAK,Mar 2017,Cash Conversion Cycle,109.0
+TVSSRICHAK,Mar 2018,Cash Conversion Cycle,86.0
+TVSSRICHAK,Mar 2019,Cash Conversion Cycle,91.0
+TVSSRICHAK,Mar 2020,Cash Conversion Cycle,101.0
+TVSSRICHAK,Mar 2021,Cash Conversion Cycle,93.0
+TVSSRICHAK,Mar 2022,Cash Conversion Cycle,131.0
+TVSSRICHAK,Mar 2023,Cash Conversion Cycle,102.0
+TVSSRICHAK,Mar 2024,Cash Conversion Cycle,103.0
+TVSSRICHAK,Mar 2025,Cash Conversion Cycle,96.0
+TVSSRICHAK,Mar 2026,Cash Conversion Cycle,77.0
+TVSSRICHAK,Mar 2015,Working Capital Days,7.0
+TVSSRICHAK,Mar 2016,Working Capital Days,5.0
+TVSSRICHAK,Mar 2017,Working Capital Days,-0.0
+TVSSRICHAK,Mar 2018,Working Capital Days,-3.0
+TVSSRICHAK,Mar 2019,Working Capital Days,4.0
+TVSSRICHAK,Mar 2020,Working Capital Days,18.0
+TVSSRICHAK,Mar 2021,Working Capital Days,28.0
+TVSSRICHAK,Mar 2022,Working Capital Days,36.0
+TVSSRICHAK,Mar 2023,Working Capital Days,6.0
+TVSSRICHAK,Mar 2024,Working Capital Days,6.0
+TVSSRICHAK,Mar 2025,Working Capital Days,-13.0
+TVSSRICHAK,Mar 2026,Working Capital Days,-19.0
+TVSSRICHAK,Mar 2015,ROCE %,30.0
+TVSSRICHAK,Mar 2016,ROCE %,50.0
+TVSSRICHAK,Mar 2017,ROCE %,32.0
+TVSSRICHAK,Mar 2018,ROCE %,22.0
+TVSSRICHAK,Mar 2019,ROCE %,18.0
+TVSSRICHAK,Mar 2020,ROCE %,11.0
+TVSSRICHAK,Mar 2021,ROCE %,12.0
+TVSSRICHAK,Mar 2022,ROCE %,7.0
+TVSSRICHAK,Mar 2023,ROCE %,9.0
+TVSSRICHAK,Mar 2024,ROCE %,11.0
+TVSSRICHAK,Mar 2025,ROCE %,5.0
+TVSSRICHAK,Mar 2026,ROCE %,8.0
+UEL,Mar 2015,Debtor Days,271.0
+UEL,Mar 2016,Debtor Days,154.0
+UEL,Mar 2017,Debtor Days,143.0
+UEL,Mar 2018,Debtor Days,201.0
+UEL,Mar 2015,Inventory Days,474.0
+UEL,Mar 2016,Inventory Days,154.0
+UEL,Mar 2017,Inventory Days,44.0
+UEL,Mar 2018,Inventory Days,141.0
+UEL,Mar 2015,Days Payable,256.0
+UEL,Mar 2016,Days Payable,235.0
+UEL,Mar 2017,Days Payable,127.0
+UEL,Mar 2018,Days Payable,183.0
+UEL,Mar 2015,Cash Conversion Cycle,489.0
+UEL,Mar 2016,Cash Conversion Cycle,73.0
+UEL,Mar 2017,Cash Conversion Cycle,59.0
+UEL,Mar 2018,Cash Conversion Cycle,159.0
+UEL,Mar 2015,Working Capital Days,355.0
+UEL,Mar 2016,Working Capital Days,73.0
+UEL,Mar 2017,Working Capital Days,47.0
+UEL,Mar 2018,Working Capital Days,108.0
+UEL,Mar 2015,ROCE %,20.0
+UEL,Mar 2016,ROCE %,22.0
+UEL,Mar 2017,ROCE %,11.0
+UEL,Mar 2018,ROCE %,
+UFBL,Mar 2016,Debtor Days,5.0
+UFBL,Mar 2017,Debtor Days,3.0
+UFBL,Mar 2018,Debtor Days,3.0
+UFBL,Mar 2019,Debtor Days,2.0
+UFBL,Mar 2020,Debtor Days,1.0
+UFBL,Mar 2021,Debtor Days,2.0
+UFBL,Mar 2022,Debtor Days,2.0
+UFBL,Mar 2023,Debtor Days,2.0
+UFBL,Mar 2024,Debtor Days,1.0
+UFBL,Mar 2025,Debtor Days,1.0
+UFBL,Mar 2026,Debtor Days,1.0
+UFBL,Mar 2016,Inventory Days,30.0
+UFBL,Mar 2017,Inventory Days,33.0
+UFBL,Mar 2018,Inventory Days,19.0
+UFBL,Mar 2019,Inventory Days,41.0
+UFBL,Mar 2020,Inventory Days,43.0
+UFBL,Mar 2021,Inventory Days,37.0
+UFBL,Mar 2022,Inventory Days,34.0
+UFBL,Mar 2023,Inventory Days,44.0
+UFBL,Mar 2024,Inventory Days,35.0
+UFBL,Mar 2025,Inventory Days,
+UFBL,Mar 2026,Inventory Days,
+UFBL,Mar 2016,Days Payable,78.0
+UFBL,Mar 2017,Days Payable,85.0
+UFBL,Mar 2018,Days Payable,141.0
+UFBL,Mar 2019,Days Payable,301.0
+UFBL,Mar 2020,Days Payable,118.0
+UFBL,Mar 2021,Days Payable,109.0
+UFBL,Mar 2022,Days Payable,103.0
+UFBL,Mar 2023,Days Payable,103.0
+UFBL,Mar 2024,Days Payable,113.0
+UFBL,Mar 2025,Days Payable,
+UFBL,Mar 2026,Days Payable,
+UFBL,Mar 2016,Cash Conversion Cycle,-43.0
+UFBL,Mar 2017,Cash Conversion Cycle,-49.0
+UFBL,Mar 2018,Cash Conversion Cycle,3.0
+UFBL,Mar 2019,Cash Conversion Cycle,2.0
+UFBL,Mar 2020,Cash Conversion Cycle,-121.0
+UFBL,Mar 2021,Cash Conversion Cycle,-257.0
+UFBL,Mar 2022,Cash Conversion Cycle,-73.0
+UFBL,Mar 2023,Cash Conversion Cycle,-69.0
+UFBL,Mar 2024,Cash Conversion Cycle,-68.0
+UFBL,Mar 2025,Cash Conversion Cycle,-58.0
+UFBL,Mar 2026,Cash Conversion Cycle,-77.0
+UFBL,Mar 2016,Working Capital Days,-29.0
+UFBL,Mar 2017,Working Capital Days,-18.0
+UFBL,Mar 2018,Working Capital Days,-27.0
+UFBL,Mar 2019,Working Capital Days,-24.0
+UFBL,Mar 2020,Working Capital Days,-94.0
+UFBL,Mar 2021,Working Capital Days,-226.0
+UFBL,Mar 2022,Working Capital Days,-54.0
+UFBL,Mar 2023,Working Capital Days,-45.0
+UFBL,Mar 2024,Working Capital Days,-46.0
+UFBL,Mar 2025,Working Capital Days,-46.0
+UFBL,Mar 2026,Working Capital Days,-64.0
+UFBL,Mar 2016,ROCE %,13.0
+UFBL,Mar 2017,ROCE %,6.0
+UFBL,Mar 2018,ROCE %,5.0
+UFBL,Mar 2019,ROCE %,-4.0
+UFBL,Mar 2020,ROCE %,3.0
+UFBL,Mar 2021,ROCE %,9.0
+UFBL,Mar 2022,ROCE %,6.0
+UFBL,Mar 2023,ROCE %,5.0
+UFBL,Mar 2024,ROCE %,2.0
+UFBL,Mar 2025,ROCE %,
+UFBL,Mar 2026,ROCE %,
+UFLEX,Mar 2015,Debtor Days,90.0
+UFLEX,Mar 2016,Debtor Days,85.0
+UFLEX,Mar 2017,Debtor Days,93.0
+UFLEX,Mar 2018,Debtor Days,104.0
+UFLEX,Mar 2019,Debtor Days,94.0
+UFLEX,Mar 2020,Debtor Days,96.0
+UFLEX,Mar 2021,Debtor Days,99.0
+UFLEX,Mar 2022,Debtor Days,98.0
+UFLEX,Mar 2023,Debtor Days,80.0
+UFLEX,Mar 2024,Debtor Days,94.0
+UFLEX,Mar 2025,Debtor Days,91.0
+UFLEX,Mar 2026,Debtor Days,92.0
+UFLEX,Mar 2015,Inventory Days,63.0
+UFLEX,Mar 2016,Inventory Days,64.0
+UFLEX,Mar 2017,Inventory Days,70.0
+UFLEX,Mar 2018,Inventory Days,72.0
+UFLEX,Mar 2019,Inventory Days,63.0
+UFLEX,Mar 2020,Inventory Days,73.0
+UFLEX,Mar 2021,Inventory Days,89.0
+UFLEX,Mar 2022,Inventory Days,86.0
+UFLEX,Mar 2023,Inventory Days,91.0
+UFLEX,Mar 2024,Inventory Days,84.0
+UFLEX,Mar 2025,Inventory Days,100.0
+UFLEX,Mar 2026,Inventory Days,97.0
+UFLEX,Mar 2015,Days Payable,72.0
+UFLEX,Mar 2016,Days Payable,80.0
+UFLEX,Mar 2017,Days Payable,98.0
+UFLEX,Mar 2018,Days Payable,108.0
+UFLEX,Mar 2019,Days Payable,79.0
+UFLEX,Mar 2020,Days Payable,90.0
+UFLEX,Mar 2021,Days Payable,104.0
+UFLEX,Mar 2022,Days Payable,92.0
+UFLEX,Mar 2023,Days Payable,85.0
+UFLEX,Mar 2024,Days Payable,90.0
+UFLEX,Mar 2025,Days Payable,90.0
+UFLEX,Mar 2026,Days Payable,99.0
+UFLEX,Mar 2015,Cash Conversion Cycle,80.0
+UFLEX,Mar 2016,Cash Conversion Cycle,68.0
+UFLEX,Mar 2017,Cash Conversion Cycle,64.0
+UFLEX,Mar 2018,Cash Conversion Cycle,68.0
+UFLEX,Mar 2019,Cash Conversion Cycle,78.0
+UFLEX,Mar 2020,Cash Conversion Cycle,79.0
+UFLEX,Mar 2021,Cash Conversion Cycle,83.0
+UFLEX,Mar 2022,Cash Conversion Cycle,92.0
+UFLEX,Mar 2023,Cash Conversion Cycle,87.0
+UFLEX,Mar 2024,Cash Conversion Cycle,88.0
+UFLEX,Mar 2025,Cash Conversion Cycle,101.0
+UFLEX,Mar 2026,Cash Conversion Cycle,89.0
+UFLEX,Mar 2015,Working Capital Days,23.0
+UFLEX,Mar 2016,Working Capital Days,23.0
+UFLEX,Mar 2017,Working Capital Days,22.0
+UFLEX,Mar 2018,Working Capital Days,36.0
+UFLEX,Mar 2019,Working Capital Days,32.0
+UFLEX,Mar 2020,Working Capital Days,31.0
+UFLEX,Mar 2021,Working Capital Days,45.0
+UFLEX,Mar 2022,Working Capital Days,56.0
+UFLEX,Mar 2023,Working Capital Days,41.0
+UFLEX,Mar 2024,Working Capital Days,36.0
+UFLEX,Mar 2025,Working Capital Days,20.0
+UFLEX,Mar 2026,Working Capital Days,12.0
+UFLEX,Mar 2015,ROCE %,9.0
+UFLEX,Mar 2016,ROCE %,10.0
+UFLEX,Mar 2017,ROCE %,10.0
+UFLEX,Mar 2018,ROCE %,9.0
+UFLEX,Mar 2019,ROCE %,10.0
+UFLEX,Mar 2020,ROCE %,10.0
+UFLEX,Mar 2021,ROCE %,15.0
+UFLEX,Mar 2022,ROCE %,17.0
+UFLEX,Mar 2023,ROCE %,10.0
+UFLEX,Mar 2024,ROCE %,6.0
+UFLEX,Mar 2025,ROCE %,8.0
+UFLEX,Mar 2026,ROCE %,7.0
+UNIMECH,Mar 2022,Debtor Days,76.0
+UNIMECH,Mar 2023,Debtor Days,125.0
+UNIMECH,Mar 2024,Debtor Days,82.0
+UNIMECH,Mar 2025,Debtor Days,83.0
+UNIMECH,Mar 2026,Debtor Days,98.0
+UNIMECH,Mar 2022,Inventory Days,242.0
+UNIMECH,Mar 2023,Inventory Days,303.0
+UNIMECH,Mar 2024,Inventory Days,165.0
+UNIMECH,Mar 2025,Inventory Days,136.0
+UNIMECH,Mar 2026,Inventory Days,156.0
+UNIMECH,Mar 2022,Days Payable,211.0
+UNIMECH,Mar 2023,Days Payable,133.0
+UNIMECH,Mar 2024,Days Payable,106.0
+UNIMECH,Mar 2025,Days Payable,111.0
+UNIMECH,Mar 2026,Days Payable,117.0
+UNIMECH,Mar 2022,Cash Conversion Cycle,106.0
+UNIMECH,Mar 2023,Cash Conversion Cycle,295.0
+UNIMECH,Mar 2024,Cash Conversion Cycle,141.0
+UNIMECH,Mar 2025,Cash Conversion Cycle,108.0
+UNIMECH,Mar 2026,Cash Conversion Cycle,137.0
+UNIMECH,Mar 2022,Working Capital Days,-21.0
+UNIMECH,Mar 2023,Working Capital Days,100.0
+UNIMECH,Mar 2024,Working Capital Days,83.0
+UNIMECH,Mar 2025,Working Capital Days,44.0
+UNIMECH,Mar 2026,Working Capital Days,-61.0
+UNIMECH,Mar 2022,ROCE %,75.0
+UNIMECH,Mar 2023,ROCE %,22.0
+UNIMECH,Mar 2024,ROCE %,11.0
+UNIMECH,Mar 2025,ROCE %,
+UNIMECH,Mar 2026,ROCE %,
+UNIPARTS,Mar 2014,Debtor Days,37.0
+UNIPARTS,Mar 2019,Debtor Days,50.0
+UNIPARTS,Mar 2020,Debtor Days,49.0
+UNIPARTS,Mar 2021,Debtor Days,68.0
+UNIPARTS,Mar 2022,Debtor Days,58.0
+UNIPARTS,Mar 2023,Debtor Days,42.0
+UNIPARTS,Mar 2024,Debtor Days,43.0
+UNIPARTS,Mar 2025,Debtor Days,43.0
+UNIPARTS,Mar 2026,Debtor Days,44.0
+UNIPARTS,Mar 2014,Inventory Days,250.0
+UNIPARTS,Mar 2019,Inventory Days,363.0
+UNIPARTS,Mar 2020,Inventory Days,398.0
+UNIPARTS,Mar 2021,Inventory Days,359.0
+UNIPARTS,Mar 2022,Inventory Days,417.0
+UNIPARTS,Mar 2023,Inventory Days,352.0
+UNIPARTS,Mar 2024,Inventory Days,376.0
+UNIPARTS,Mar 2025,Inventory Days,404.0
+UNIPARTS,Mar 2026,Inventory Days,409.0
+UNIPARTS,Mar 2014,Days Payable,0.0
+UNIPARTS,Mar 2019,Days Payable,68.0
+UNIPARTS,Mar 2020,Days Payable,58.0
+UNIPARTS,Mar 2021,Days Payable,93.0
+UNIPARTS,Mar 2022,Days Payable,81.0
+UNIPARTS,Mar 2023,Days Payable,53.0
+UNIPARTS,Mar 2024,Days Payable,73.0
+UNIPARTS,Mar 2025,Days Payable,94.0
+UNIPARTS,Mar 2026,Days Payable,127.0
+UNIPARTS,Mar 2014,Cash Conversion Cycle,288.0
+UNIPARTS,Mar 2019,Cash Conversion Cycle,345.0
+UNIPARTS,Mar 2020,Cash Conversion Cycle,389.0
+UNIPARTS,Mar 2021,Cash Conversion Cycle,333.0
+UNIPARTS,Mar 2022,Cash Conversion Cycle,393.0
+UNIPARTS,Mar 2023,Cash Conversion Cycle,340.0
+UNIPARTS,Mar 2024,Cash Conversion Cycle,346.0
+UNIPARTS,Mar 2025,Cash Conversion Cycle,353.0
+UNIPARTS,Mar 2026,Cash Conversion Cycle,326.0
+UNIPARTS,Mar 2014,Working Capital Days,99.0
+UNIPARTS,Mar 2019,Working Capital Days,52.0
+UNIPARTS,Mar 2020,Working Capital Days,73.0
+UNIPARTS,Mar 2021,Working Capital Days,117.0
+UNIPARTS,Mar 2022,Working Capital Days,122.0
+UNIPARTS,Mar 2023,Working Capital Days,136.0
+UNIPARTS,Mar 2024,Working Capital Days,134.0
+UNIPARTS,Mar 2025,Working Capital Days,124.0
+UNIPARTS,Mar 2026,Working Capital Days,107.0
+UNIPARTS,Mar 2014,ROCE %,11.0
+UNIPARTS,Mar 2019,ROCE %,17.0
+UNIPARTS,Mar 2020,ROCE %,30.0
+UNIPARTS,Mar 2021,ROCE %,32.0
+UNIPARTS,Mar 2022,ROCE %,18.0
+UNIPARTS,Mar 2023,ROCE %,12.0
+UNIPARTS,Mar 2024,ROCE %,22.0
+UNIPARTS,Mar 2025,ROCE %,
+UNIPARTS,Mar 2026,ROCE %,
+UNIVCABLES,Mar 2017,Debtor Days,139.0
+UNIVCABLES,Mar 2018,Debtor Days,159.0
+UNIVCABLES,Mar 2019,Debtor Days,157.0
+UNIVCABLES,Mar 2020,Debtor Days,187.0
+UNIVCABLES,Mar 2021,Debtor Days,229.0
+UNIVCABLES,Mar 2022,Debtor Days,195.0
+UNIVCABLES,Mar 2023,Debtor Days,148.0
+UNIVCABLES,Mar 2024,Debtor Days,195.0
+UNIVCABLES,Mar 2025,Debtor Days,138.0
+UNIVCABLES,Mar 2026,Debtor Days,138.0
+UNIVCABLES,Mar 2017,Inventory Days,89.0
+UNIVCABLES,Mar 2018,Inventory Days,71.0
+UNIVCABLES,Mar 2019,Inventory Days,101.0
+UNIVCABLES,Mar 2020,Inventory Days,89.0
+UNIVCABLES,Mar 2021,Inventory Days,101.0
+UNIVCABLES,Mar 2022,Inventory Days,79.0
+UNIVCABLES,Mar 2023,Inventory Days,61.0
+UNIVCABLES,Mar 2024,Inventory Days,70.0
+UNIVCABLES,Mar 2025,Inventory Days,79.0
+UNIVCABLES,Mar 2026,Inventory Days,98.0
+UNIVCABLES,Mar 2017,Days Payable,95.0
+UNIVCABLES,Mar 2018,Days Payable,114.0
+UNIVCABLES,Mar 2019,Days Payable,96.0
+UNIVCABLES,Mar 2020,Days Payable,106.0
+UNIVCABLES,Mar 2021,Days Payable,124.0
+UNIVCABLES,Mar 2022,Days Payable,118.0
+UNIVCABLES,Mar 2023,Days Payable,63.0
+UNIVCABLES,Mar 2024,Days Payable,82.0
+UNIVCABLES,Mar 2025,Days Payable,64.0
+UNIVCABLES,Mar 2026,Days Payable,121.0
+UNIVCABLES,Mar 2017,Cash Conversion Cycle,133.0
+UNIVCABLES,Mar 2018,Cash Conversion Cycle,116.0
+UNIVCABLES,Mar 2019,Cash Conversion Cycle,162.0
+UNIVCABLES,Mar 2020,Cash Conversion Cycle,169.0
+UNIVCABLES,Mar 2021,Cash Conversion Cycle,206.0
+UNIVCABLES,Mar 2022,Cash Conversion Cycle,155.0
+UNIVCABLES,Mar 2023,Cash Conversion Cycle,146.0
+UNIVCABLES,Mar 2024,Cash Conversion Cycle,183.0
+UNIVCABLES,Mar 2025,Cash Conversion Cycle,153.0
+UNIVCABLES,Mar 2026,Cash Conversion Cycle,115.0
+UNIVCABLES,Mar 2017,Working Capital Days,67.0
+UNIVCABLES,Mar 2018,Working Capital Days,53.0
+UNIVCABLES,Mar 2019,Working Capital Days,68.0
+UNIVCABLES,Mar 2020,Working Capital Days,58.0
+UNIVCABLES,Mar 2021,Working Capital Days,66.0
+UNIVCABLES,Mar 2022,Working Capital Days,79.0
+UNIVCABLES,Mar 2023,Working Capital Days,79.0
+UNIVCABLES,Mar 2024,Working Capital Days,80.0
+UNIVCABLES,Mar 2025,Working Capital Days,79.0
+UNIVCABLES,Mar 2026,Working Capital Days,48.0
+UNIVCABLES,Mar 2017,ROCE %,12.0
+UNIVCABLES,Mar 2018,ROCE %,17.0
+UNIVCABLES,Mar 2019,ROCE %,14.0
+UNIVCABLES,Mar 2020,ROCE %,9.0
+UNIVCABLES,Mar 2021,ROCE %,9.0
+UNIVCABLES,Mar 2022,ROCE %,12.0
+UNIVCABLES,Mar 2023,ROCE %,10.0
+UNIVCABLES,Mar 2024,ROCE %,9.0
+UNIVCABLES,Mar 2025,ROCE %,12.0
+UNIVCABLES,Mar 2026,ROCE %,
+UTKARSHBNK,Mar 2018,ROE %,-15.0
+UTKARSHBNK,Mar 2019,ROE %,16.0
+UTKARSHBNK,Mar 2020,ROE %,21.0
+UTKARSHBNK,Mar 2021,ROE %,9.0
+UTKARSHBNK,Mar 2022,ROE %,4.0
+UTKARSHBNK,Mar 2023,ROE %,23.0
+UTKARSHBNK,Mar 2024,ROE %,20.0
+UTKARSHBNK,Mar 2025,ROE %,1.0
+UTKARSHBNK,Mar 2026,ROE %,-40.0
+VADILALIND,Mar 2015,Debtor Days,14.0
+VADILALIND,Mar 2016,Debtor Days,18.0
+VADILALIND,Mar 2017,Debtor Days,8.0
+VADILALIND,Mar 2018,Debtor Days,28.0
+VADILALIND,Mar 2019,Debtor Days,20.0
+VADILALIND,Mar 2020,Debtor Days,27.0
+VADILALIND,Mar 2021,Debtor Days,36.0
+VADILALIND,Mar 2022,Debtor Days,34.0
+VADILALIND,Mar 2023,Debtor Days,27.0
+VADILALIND,Mar 2024,Debtor Days,31.0
+VADILALIND,Mar 2025,Debtor Days,36.0
+VADILALIND,Mar 2026,Debtor Days,43.0
+VADILALIND,Mar 2015,Inventory Days,144.0
+VADILALIND,Mar 2016,Inventory Days,138.0
+VADILALIND,Mar 2017,Inventory Days,135.0
+VADILALIND,Mar 2018,Inventory Days,119.0
+VADILALIND,Mar 2019,Inventory Days,157.0
+VADILALIND,Mar 2020,Inventory Days,179.0
+VADILALIND,Mar 2021,Inventory Days,211.0
+VADILALIND,Mar 2022,Inventory Days,170.0
+VADILALIND,Mar 2023,Inventory Days,167.0
+VADILALIND,Mar 2024,Inventory Days,146.0
+VADILALIND,Mar 2025,Inventory Days,234.0
+VADILALIND,Mar 2026,Inventory Days,196.0
+VADILALIND,Mar 2015,Days Payable,96.0
+VADILALIND,Mar 2016,Days Payable,104.0
+VADILALIND,Mar 2017,Days Payable,92.0
+VADILALIND,Mar 2018,Days Payable,91.0
+VADILALIND,Mar 2019,Days Payable,86.0
+VADILALIND,Mar 2020,Days Payable,98.0
+VADILALIND,Mar 2021,Days Payable,165.0
+VADILALIND,Mar 2022,Days Payable,85.0
+VADILALIND,Mar 2023,Days Payable,58.0
+VADILALIND,Mar 2024,Days Payable,62.0
+VADILALIND,Mar 2025,Days Payable,88.0
+VADILALIND,Mar 2026,Days Payable,71.0
+VADILALIND,Mar 2015,Cash Conversion Cycle,62.0
+VADILALIND,Mar 2016,Cash Conversion Cycle,51.0
+VADILALIND,Mar 2017,Cash Conversion Cycle,51.0
+VADILALIND,Mar 2018,Cash Conversion Cycle,56.0
+VADILALIND,Mar 2019,Cash Conversion Cycle,91.0
+VADILALIND,Mar 2020,Cash Conversion Cycle,107.0
+VADILALIND,Mar 2021,Cash Conversion Cycle,81.0
+VADILALIND,Mar 2022,Cash Conversion Cycle,119.0
+VADILALIND,Mar 2023,Cash Conversion Cycle,135.0
+VADILALIND,Mar 2024,Cash Conversion Cycle,115.0
+VADILALIND,Mar 2025,Cash Conversion Cycle,182.0
+VADILALIND,Mar 2026,Cash Conversion Cycle,168.0
+VADILALIND,Mar 2015,Working Capital Days,-49.0
+VADILALIND,Mar 2016,Working Capital Days,-40.0
+VADILALIND,Mar 2017,Working Capital Days,-37.0
+VADILALIND,Mar 2018,Working Capital Days,-4.0
+VADILALIND,Mar 2019,Working Capital Days,-5.0
+VADILALIND,Mar 2020,Working Capital Days,-14.0
+VADILALIND,Mar 2021,Working Capital Days,-20.0
+VADILALIND,Mar 2022,Working Capital Days,17.0
+VADILALIND,Mar 2023,Working Capital Days,29.0
+VADILALIND,Mar 2024,Working Capital Days,50.0
+VADILALIND,Mar 2025,Working Capital Days,83.0
+VADILALIND,Mar 2026,Working Capital Days,89.0
+VADILALIND,Mar 2015,ROCE %,10.0
+VADILALIND,Mar 2016,ROCE %,18.0
+VADILALIND,Mar 2017,ROCE %,17.0
+VADILALIND,Mar 2018,ROCE %,13.0
+VADILALIND,Mar 2019,ROCE %,20.0
+VADILALIND,Mar 2020,ROCE %,17.0
+VADILALIND,Mar 2021,ROCE %,7.0
+VADILALIND,Mar 2022,ROCE %,19.0
+VADILALIND,Mar 2023,ROCE %,26.0
+VADILALIND,Mar 2024,ROCE %,27.0
+VADILALIND,Mar 2025,ROCE %,25.0
+VADILALIND,Mar 2026,ROCE %,22.0
+VEEDOL,Mar 2015,Debtor Days,63.0
+VEEDOL,Mar 2016,Debtor Days,62.0
+VEEDOL,Mar 2017,Debtor Days,65.0
+VEEDOL,Mar 2018,Debtor Days,54.0
+VEEDOL,Mar 2019,Debtor Days,52.0
+VEEDOL,Mar 2020,Debtor Days,42.0
+VEEDOL,Mar 2021,Debtor Days,47.0
+VEEDOL,Mar 2022,Debtor Days,50.0
+VEEDOL,Mar 2023,Debtor Days,47.0
+VEEDOL,Mar 2024,Debtor Days,42.0
+VEEDOL,Mar 2025,Debtor Days,54.0
+VEEDOL,Mar 2026,Debtor Days,58.0
+VEEDOL,Mar 2015,Inventory Days,84.0
+VEEDOL,Mar 2016,Inventory Days,105.0
+VEEDOL,Mar 2017,Inventory Days,115.0
+VEEDOL,Mar 2018,Inventory Days,93.0
+VEEDOL,Mar 2019,Inventory Days,85.0
+VEEDOL,Mar 2020,Inventory Days,102.0
+VEEDOL,Mar 2021,Inventory Days,150.0
+VEEDOL,Mar 2022,Inventory Days,109.0
+VEEDOL,Mar 2023,Inventory Days,90.0
+VEEDOL,Mar 2024,Inventory Days,84.0
+VEEDOL,Mar 2025,Inventory Days,104.0
+VEEDOL,Mar 2026,Inventory Days,93.0
+VEEDOL,Mar 2015,Days Payable,60.0
+VEEDOL,Mar 2016,Days Payable,89.0
+VEEDOL,Mar 2017,Days Payable,96.0
+VEEDOL,Mar 2018,Days Payable,90.0
+VEEDOL,Mar 2019,Days Payable,80.0
+VEEDOL,Mar 2020,Days Payable,87.0
+VEEDOL,Mar 2021,Days Payable,107.0
+VEEDOL,Mar 2022,Days Payable,79.0
+VEEDOL,Mar 2023,Days Payable,64.0
+VEEDOL,Mar 2024,Days Payable,47.0
+VEEDOL,Mar 2025,Days Payable,51.0
+VEEDOL,Mar 2026,Days Payable,59.0
+VEEDOL,Mar 2015,Cash Conversion Cycle,87.0
+VEEDOL,Mar 2016,Cash Conversion Cycle,78.0
+VEEDOL,Mar 2017,Cash Conversion Cycle,84.0
+VEEDOL,Mar 2018,Cash Conversion Cycle,57.0
+VEEDOL,Mar 2019,Cash Conversion Cycle,56.0
+VEEDOL,Mar 2020,Cash Conversion Cycle,56.0
+VEEDOL,Mar 2021,Cash Conversion Cycle,90.0
+VEEDOL,Mar 2022,Cash Conversion Cycle,80.0
+VEEDOL,Mar 2023,Cash Conversion Cycle,73.0
+VEEDOL,Mar 2024,Cash Conversion Cycle,79.0
+VEEDOL,Mar 2025,Cash Conversion Cycle,107.0
+VEEDOL,Mar 2026,Cash Conversion Cycle,92.0
+VEEDOL,Mar 2015,Working Capital Days,62.0
+VEEDOL,Mar 2016,Working Capital Days,41.0
+VEEDOL,Mar 2017,Working Capital Days,65.0
+VEEDOL,Mar 2018,Working Capital Days,54.0
+VEEDOL,Mar 2019,Working Capital Days,53.0
+VEEDOL,Mar 2020,Working Capital Days,48.0
+VEEDOL,Mar 2021,Working Capital Days,71.0
+VEEDOL,Mar 2022,Working Capital Days,66.0
+VEEDOL,Mar 2023,Working Capital Days,59.0
+VEEDOL,Mar 2024,Working Capital Days,86.0
+VEEDOL,Mar 2025,Working Capital Days,92.0
+VEEDOL,Mar 2026,Working Capital Days,71.0
+VEEDOL,Mar 2015,ROCE %,18.0
+VEEDOL,Mar 2016,ROCE %,23.0
+VEEDOL,Mar 2017,ROCE %,26.0
+VEEDOL,Mar 2018,ROCE %,24.0
+VEEDOL,Mar 2019,ROCE %,22.0
+VEEDOL,Mar 2020,ROCE %,23.0
+VEEDOL,Mar 2021,ROCE %,26.0
+VEEDOL,Mar 2022,ROCE %,22.0
+VEEDOL,Mar 2023,ROCE %,20.0
+VEEDOL,Mar 2024,ROCE %,24.0
+VEEDOL,Mar 2025,ROCE %,24.0
+VEEDOL,Mar 2026,ROCE %,24.0
+VENKEYS,Mar 2015,Debtor Days,48.0
+VENKEYS,Mar 2016,Debtor Days,53.0
+VENKEYS,Mar 2017,Debtor Days,39.0
+VENKEYS,Mar 2018,Debtor Days,40.0
+VENKEYS,Mar 2019,Debtor Days,37.0
+VENKEYS,Mar 2020,Debtor Days,50.0
+VENKEYS,Mar 2021,Debtor Days,46.0
+VENKEYS,Mar 2022,Debtor Days,53.0
+VENKEYS,Mar 2023,Debtor Days,57.0
+VENKEYS,Mar 2024,Debtor Days,70.0
+VENKEYS,Mar 2025,Debtor Days,61.0
+VENKEYS,Mar 2026,Debtor Days,53.0
+VENKEYS,Mar 2015,Inventory Days,60.0
+VENKEYS,Mar 2016,Inventory Days,23.0
+VENKEYS,Mar 2017,Inventory Days,23.0
+VENKEYS,Mar 2018,Inventory Days,32.0
+VENKEYS,Mar 2019,Inventory Days,35.0
+VENKEYS,Mar 2020,Inventory Days,15.0
+VENKEYS,Mar 2021,Inventory Days,36.0
+VENKEYS,Mar 2022,Inventory Days,19.0
+VENKEYS,Mar 2023,Inventory Days,21.0
+VENKEYS,Mar 2024,Inventory Days,21.0
+VENKEYS,Mar 2025,Inventory Days,37.0
+VENKEYS,Mar 2026,Inventory Days,43.0
+VENKEYS,Mar 2015,Days Payable,51.0
+VENKEYS,Mar 2016,Days Payable,56.0
+VENKEYS,Mar 2017,Days Payable,36.0
+VENKEYS,Mar 2018,Days Payable,45.0
+VENKEYS,Mar 2019,Days Payable,47.0
+VENKEYS,Mar 2020,Days Payable,52.0
+VENKEYS,Mar 2021,Days Payable,57.0
+VENKEYS,Mar 2022,Days Payable,41.0
+VENKEYS,Mar 2023,Days Payable,46.0
+VENKEYS,Mar 2024,Days Payable,53.0
+VENKEYS,Mar 2025,Days Payable,40.0
+VENKEYS,Mar 2026,Days Payable,43.0
+VENKEYS,Mar 2015,Cash Conversion Cycle,58.0
+VENKEYS,Mar 2016,Cash Conversion Cycle,20.0
+VENKEYS,Mar 2017,Cash Conversion Cycle,27.0
+VENKEYS,Mar 2018,Cash Conversion Cycle,27.0
+VENKEYS,Mar 2019,Cash Conversion Cycle,25.0
+VENKEYS,Mar 2020,Cash Conversion Cycle,13.0
+VENKEYS,Mar 2021,Cash Conversion Cycle,24.0
+VENKEYS,Mar 2022,Cash Conversion Cycle,31.0
+VENKEYS,Mar 2023,Cash Conversion Cycle,31.0
+VENKEYS,Mar 2024,Cash Conversion Cycle,38.0
+VENKEYS,Mar 2025,Cash Conversion Cycle,58.0
+VENKEYS,Mar 2026,Cash Conversion Cycle,53.0
+VENKEYS,Mar 2015,Working Capital Days,-52.0
+VENKEYS,Mar 2016,Working Capital Days,-25.0
+VENKEYS,Mar 2017,Working Capital Days,-11.0
+VENKEYS,Mar 2018,Working Capital Days,7.0
+VENKEYS,Mar 2019,Working Capital Days,17.0
+VENKEYS,Mar 2020,Working Capital Days,-1.0
+VENKEYS,Mar 2021,Working Capital Days,25.0
+VENKEYS,Mar 2022,Working Capital Days,34.0
+VENKEYS,Mar 2023,Working Capital Days,35.0
+VENKEYS,Mar 2024,Working Capital Days,43.0
+VENKEYS,Mar 2025,Working Capital Days,55.0
+VENKEYS,Mar 2026,Working Capital Days,47.0
+VENKEYS,Mar 2015,ROCE %,9.0
+VENKEYS,Mar 2016,ROCE %,12.0
+VENKEYS,Mar 2017,ROCE %,25.0
+VENKEYS,Mar 2018,ROCE %,36.0
+VENKEYS,Mar 2019,ROCE %,28.0
+VENKEYS,Mar 2020,ROCE %,-2.0
+VENKEYS,Mar 2021,ROCE %,32.0
+VENKEYS,Mar 2022,ROCE %,18.0
+VENKEYS,Mar 2023,ROCE %,8.0
+VENKEYS,Mar 2024,ROCE %,8.0
+VENKEYS,Mar 2025,ROCE %,11.0
+VENKEYS,Mar 2026,ROCE %,12.0
+VENTIVE,Mar 2024,Debtor Days,13.0
+VENTIVE,Mar 2025,Debtor Days,26.0
+VENTIVE,Mar 2026,Debtor Days,16.0
+VENTIVE,Mar 2024,Inventory Days,
+VENTIVE,Mar 2025,Inventory Days,
+VENTIVE,Mar 2026,Inventory Days,
+VENTIVE,Mar 2024,Days Payable,
+VENTIVE,Mar 2025,Days Payable,
+VENTIVE,Mar 2026,Days Payable,
+VENTIVE,Mar 2024,Cash Conversion Cycle,-246.0
+VENTIVE,Mar 2025,Cash Conversion Cycle,26.0
+VENTIVE,Mar 2026,Cash Conversion Cycle,16.0
+VENTIVE,Mar 2024,Working Capital Days,121.0
+VENTIVE,Mar 2025,Working Capital Days,-34.0
+VENTIVE,Mar 2026,Working Capital Days,-48.0
+VENTIVE,Mar 2024,ROCE %,11.0
+VENTIVE,Mar 2025,ROCE %,
+VENTIVE,Mar 2026,ROCE %,
+VENUSPIPES,Mar 2019,Debtor Days,66.0
+VENUSPIPES,Mar 2020,Debtor Days,63.0
+VENUSPIPES,Mar 2021,Debtor Days,53.0
+VENUSPIPES,Mar 2022,Debtor Days,69.0
+VENUSPIPES,Mar 2023,Debtor Days,47.0
+VENUSPIPES,Mar 2024,Debtor Days,81.0
+VENUSPIPES,Mar 2025,Debtor Days,73.0
+VENUSPIPES,Mar 2026,Debtor Days,81.0
+VENUSPIPES,Mar 2019,Inventory Days,130.0
+VENUSPIPES,Mar 2020,Inventory Days,103.0
+VENUSPIPES,Mar 2021,Inventory Days,62.0
+VENUSPIPES,Mar 2022,Inventory Days,108.0
+VENUSPIPES,Mar 2023,Inventory Days,137.0
+VENUSPIPES,Mar 2024,Inventory Days,143.0
+VENUSPIPES,Mar 2025,Inventory Days,196.0
+VENUSPIPES,Mar 2026,Inventory Days,183.0
+VENUSPIPES,Mar 2019,Days Payable,117.0
+VENUSPIPES,Mar 2020,Days Payable,96.0
+VENUSPIPES,Mar 2021,Days Payable,59.0
+VENUSPIPES,Mar 2022,Days Payable,45.0
+VENUSPIPES,Mar 2023,Days Payable,61.0
+VENUSPIPES,Mar 2024,Days Payable,110.0
+VENUSPIPES,Mar 2025,Days Payable,137.0
+VENUSPIPES,Mar 2026,Days Payable,141.0
+VENUSPIPES,Mar 2019,Cash Conversion Cycle,80.0
+VENUSPIPES,Mar 2020,Cash Conversion Cycle,70.0
+VENUSPIPES,Mar 2021,Cash Conversion Cycle,56.0
+VENUSPIPES,Mar 2022,Cash Conversion Cycle,133.0
+VENUSPIPES,Mar 2023,Cash Conversion Cycle,123.0
+VENUSPIPES,Mar 2024,Cash Conversion Cycle,114.0
+VENUSPIPES,Mar 2025,Cash Conversion Cycle,132.0
+VENUSPIPES,Mar 2026,Cash Conversion Cycle,124.0
+VENUSPIPES,Mar 2019,Working Capital Days,46.0
+VENUSPIPES,Mar 2020,Working Capital Days,28.0
+VENUSPIPES,Mar 2021,Working Capital Days,40.0
+VENUSPIPES,Mar 2022,Working Capital Days,99.0
+VENUSPIPES,Mar 2023,Working Capital Days,75.0
+VENUSPIPES,Mar 2024,Working Capital Days,62.0
+VENUSPIPES,Mar 2025,Working Capital Days,62.0
+VENUSPIPES,Mar 2026,Working Capital Days,59.0
+VENUSPIPES,Mar 2019,ROCE %,22.0
+VENUSPIPES,Mar 2020,ROCE %,53.0
+VENUSPIPES,Mar 2021,ROCE %,37.0
+VENUSPIPES,Mar 2022,ROCE %,23.0
+VENUSPIPES,Mar 2023,ROCE %,28.0
+VENUSPIPES,Mar 2024,ROCE %,25.0
+VENUSPIPES,Mar 2025,ROCE %,21.0
+VENUSPIPES,Mar 2026,ROCE %,
+VERANDA,Mar 2021,Debtor Days,12.0
+VERANDA,Mar 2022,Debtor Days,39.0
+VERANDA,Mar 2023,Debtor Days,47.0
+VERANDA,Mar 2024,Debtor Days,25.0
+VERANDA,Mar 2025,Debtor Days,
+VERANDA,Mar 2026,Debtor Days,
+VERANDA,Mar 2021,Inventory Days,
+VERANDA,Mar 2022,Inventory Days,
+VERANDA,Mar 2023,Inventory Days,
+VERANDA,Mar 2024,Inventory Days,
+VERANDA,Mar 2025,Inventory Days,
+VERANDA,Mar 2026,Inventory Days,
+VERANDA,Mar 2021,Days Payable,
+VERANDA,Mar 2022,Days Payable,
+VERANDA,Mar 2023,Days Payable,
+VERANDA,Mar 2024,Days Payable,
+VERANDA,Mar 2025,Days Payable,
+VERANDA,Mar 2026,Days Payable,
+VERANDA,Mar 2021,Cash Conversion Cycle,12.0
+VERANDA,Mar 2022,Cash Conversion Cycle,39.0
+VERANDA,Mar 2023,Cash Conversion Cycle,47.0
+VERANDA,Mar 2024,Cash Conversion Cycle,25.0
+VERANDA,Mar 2025,Cash Conversion Cycle,
+VERANDA,Mar 2026,Cash Conversion Cycle,
+VERANDA,Mar 2021,Working Capital Days,-126.0
+VERANDA,Mar 2022,Working Capital Days,-435.0
+VERANDA,Mar 2023,Working Capital Days,-431.0
+VERANDA,Mar 2024,Working Capital Days,-71.0
+VERANDA,Mar 2025,Working Capital Days,
+VERANDA,Mar 2026,Working Capital Days,
+VERANDA,Mar 2021,ROCE %,-0.0
+VERANDA,Mar 2022,ROCE %,-8.0
+VERANDA,Mar 2023,ROCE %,13.0
+VERANDA,Mar 2024,ROCE %,
+VERANDA,Mar 2025,ROCE %,
+VERANDA,Mar 2026,ROCE %,
+VESUVIUS,Dec 2014,Debtor Days,105.0
+VESUVIUS,Dec 2015,Debtor Days,118.0
+VESUVIUS,Dec 2016,Debtor Days,119.0
+VESUVIUS,Dec 2017,Debtor Days,88.0
+VESUVIUS,Dec 2018,Debtor Days,72.0
+VESUVIUS,Dec 2019,Debtor Days,77.0
+VESUVIUS,Dec 2020,Debtor Days,75.0
+VESUVIUS,Dec 2021,Debtor Days,57.0
+VESUVIUS,Dec 2022,Debtor Days,57.0
+VESUVIUS,Dec 2023,Debtor Days,74.0
+VESUVIUS,Dec 2024,Debtor Days,75.0
+VESUVIUS,Dec 2025,Debtor Days,84.0
+VESUVIUS,Dec 2014,Inventory Days,69.0
+VESUVIUS,Dec 2015,Inventory Days,68.0
+VESUVIUS,Dec 2016,Inventory Days,77.0
+VESUVIUS,Dec 2017,Inventory Days,69.0
+VESUVIUS,Dec 2018,Inventory Days,84.0
+VESUVIUS,Dec 2019,Inventory Days,77.0
+VESUVIUS,Dec 2020,Inventory Days,91.0
+VESUVIUS,Dec 2021,Inventory Days,124.0
+VESUVIUS,Dec 2022,Inventory Days,92.0
+VESUVIUS,Dec 2023,Inventory Days,105.0
+VESUVIUS,Dec 2024,Inventory Days,87.0
+VESUVIUS,Dec 2025,Inventory Days,92.0
+VESUVIUS,Dec 2014,Days Payable,87.0
+VESUVIUS,Dec 2015,Days Payable,97.0
+VESUVIUS,Dec 2016,Days Payable,98.0
+VESUVIUS,Dec 2017,Days Payable,111.0
+VESUVIUS,Dec 2018,Days Payable,98.0
+VESUVIUS,Dec 2019,Days Payable,89.0
+VESUVIUS,Dec 2020,Days Payable,122.0
+VESUVIUS,Dec 2021,Days Payable,130.0
+VESUVIUS,Dec 2022,Days Payable,112.0
+VESUVIUS,Dec 2023,Days Payable,118.0
+VESUVIUS,Dec 2024,Days Payable,104.0
+VESUVIUS,Dec 2025,Days Payable,114.0
+VESUVIUS,Dec 2014,Cash Conversion Cycle,87.0
+VESUVIUS,Dec 2015,Cash Conversion Cycle,90.0
+VESUVIUS,Dec 2016,Cash Conversion Cycle,98.0
+VESUVIUS,Dec 2017,Cash Conversion Cycle,46.0
+VESUVIUS,Dec 2018,Cash Conversion Cycle,58.0
+VESUVIUS,Dec 2019,Cash Conversion Cycle,65.0
+VESUVIUS,Dec 2020,Cash Conversion Cycle,44.0
+VESUVIUS,Dec 2021,Cash Conversion Cycle,52.0
+VESUVIUS,Dec 2022,Cash Conversion Cycle,38.0
+VESUVIUS,Dec 2023,Cash Conversion Cycle,60.0
+VESUVIUS,Dec 2024,Cash Conversion Cycle,58.0
+VESUVIUS,Dec 2025,Cash Conversion Cycle,62.0
+VESUVIUS,Dec 2014,Working Capital Days,82.0
+VESUVIUS,Dec 2015,Working Capital Days,91.0
+VESUVIUS,Dec 2016,Working Capital Days,102.0
+VESUVIUS,Dec 2017,Working Capital Days,59.0
+VESUVIUS,Dec 2018,Working Capital Days,58.0
+VESUVIUS,Dec 2019,Working Capital Days,63.0
+VESUVIUS,Dec 2020,Working Capital Days,51.0
+VESUVIUS,Dec 2021,Working Capital Days,55.0
+VESUVIUS,Dec 2022,Working Capital Days,41.0
+VESUVIUS,Dec 2023,Working Capital Days,65.0
+VESUVIUS,Dec 2024,Working Capital Days,62.0
+VESUVIUS,Dec 2025,Working Capital Days,69.0
+VESUVIUS,Dec 2014,ROCE %,22.0
+VESUVIUS,Dec 2015,ROCE %,24.0
+VESUVIUS,Dec 2016,ROCE %,25.0
+VESUVIUS,Dec 2017,ROCE %,24.0
+VESUVIUS,Dec 2018,ROCE %,20.0
+VESUVIUS,Dec 2019,ROCE %,16.0
+VESUVIUS,Dec 2020,ROCE %,9.0
+VESUVIUS,Dec 2021,ROCE %,11.0
+VESUVIUS,Dec 2022,ROCE %,17.0
+VESUVIUS,Dec 2023,ROCE %,26.0
+VESUVIUS,Dec 2024,ROCE %,25.0
+VESUVIUS,Dec 2025,ROCE %,21.0
+VIDHIING,Mar 2020,Debtor Days,124.0
+VIDHIING,Mar 2021,Debtor Days,130.0
+VIDHIING,Mar 2022,Debtor Days,102.0
+VIDHIING,Mar 2023,Debtor Days,91.0
+VIDHIING,Mar 2024,Debtor Days,108.0
+VIDHIING,Mar 2025,Debtor Days,123.0
+VIDHIING,Mar 2026,Debtor Days,137.0
+VIDHIING,Mar 2020,Inventory Days,102.0
+VIDHIING,Mar 2021,Inventory Days,93.0
+VIDHIING,Mar 2022,Inventory Days,71.0
+VIDHIING,Mar 2023,Inventory Days,75.0
+VIDHIING,Mar 2024,Inventory Days,111.0
+VIDHIING,Mar 2025,Inventory Days,115.0
+VIDHIING,Mar 2026,Inventory Days,136.0
+VIDHIING,Mar 2020,Days Payable,53.0
+VIDHIING,Mar 2021,Days Payable,63.0
+VIDHIING,Mar 2022,Days Payable,36.0
+VIDHIING,Mar 2023,Days Payable,28.0
+VIDHIING,Mar 2024,Days Payable,31.0
+VIDHIING,Mar 2025,Days Payable,29.0
+VIDHIING,Mar 2026,Days Payable,35.0
+VIDHIING,Mar 2020,Cash Conversion Cycle,173.0
+VIDHIING,Mar 2021,Cash Conversion Cycle,159.0
+VIDHIING,Mar 2022,Cash Conversion Cycle,137.0
+VIDHIING,Mar 2023,Cash Conversion Cycle,138.0
+VIDHIING,Mar 2024,Cash Conversion Cycle,189.0
+VIDHIING,Mar 2025,Cash Conversion Cycle,209.0
+VIDHIING,Mar 2026,Cash Conversion Cycle,238.0
+VIDHIING,Mar 2020,Working Capital Days,124.0
+VIDHIING,Mar 2021,Working Capital Days,149.0
+VIDHIING,Mar 2022,Working Capital Days,103.0
+VIDHIING,Mar 2023,Working Capital Days,115.0
+VIDHIING,Mar 2024,Working Capital Days,155.0
+VIDHIING,Mar 2025,Working Capital Days,132.0
+VIDHIING,Mar 2026,Working Capital Days,161.0
+VIDHIING,Mar 2020,ROCE %,29.0
+VIDHIING,Mar 2021,ROCE %,33.0
+VIDHIING,Mar 2022,ROCE %,18.0
+VIDHIING,Mar 2023,ROCE %,17.0
+VIDHIING,Mar 2024,ROCE %,19.0
+VIDHIING,Mar 2025,ROCE %,19.0
+VIDHIING,Mar 2026,ROCE %,
+VIDYAWIRES,Mar 2022,Debtor Days,37.0
+VIDYAWIRES,Mar 2023,Debtor Days,31.0
+VIDYAWIRES,Mar 2024,Debtor Days,29.0
+VIDYAWIRES,Mar 2025,Debtor Days,35.0
+VIDYAWIRES,Mar 2026,Debtor Days,40.0
+VIDYAWIRES,Mar 2022,Inventory Days,25.0
+VIDYAWIRES,Mar 2023,Inventory Days,23.0
+VIDYAWIRES,Mar 2024,Inventory Days,23.0
+VIDYAWIRES,Mar 2025,Inventory Days,24.0
+VIDYAWIRES,Mar 2026,Inventory Days,28.0
+VIDYAWIRES,Mar 2022,Days Payable,4.0
+VIDYAWIRES,Mar 2023,Days Payable,3.0
+VIDYAWIRES,Mar 2024,Days Payable,2.0
+VIDYAWIRES,Mar 2025,Days Payable,2.0
+VIDYAWIRES,Mar 2026,Days Payable,5.0
+VIDYAWIRES,Mar 2022,Cash Conversion Cycle,59.0
+VIDYAWIRES,Mar 2023,Cash Conversion Cycle,52.0
+VIDYAWIRES,Mar 2024,Cash Conversion Cycle,50.0
+VIDYAWIRES,Mar 2025,Cash Conversion Cycle,57.0
+VIDYAWIRES,Mar 2026,Cash Conversion Cycle,64.0
+VIDYAWIRES,Mar 2022,Working Capital Days,23.0
+VIDYAWIRES,Mar 2023,Working Capital Days,27.0
+VIDYAWIRES,Mar 2024,Working Capital Days,32.0
+VIDYAWIRES,Mar 2025,Working Capital Days,35.0
+VIDYAWIRES,Mar 2026,Working Capital Days,55.0
+VIDYAWIRES,Mar 2022,ROCE %,21.0
+VIDYAWIRES,Mar 2023,ROCE %,24.0
+VIDYAWIRES,Mar 2024,ROCE %,21.0
+VIDYAWIRES,Mar 2025,ROCE %,
+VIDYAWIRES,Mar 2026,ROCE %,
+VIMTALABS,Mar 2020,Debtor Days,117.0
+VIMTALABS,Mar 2021,Debtor Days,127.0
+VIMTALABS,Mar 2022,Debtor Days,101.0
+VIMTALABS,Mar 2023,Debtor Days,92.0
+VIMTALABS,Mar 2024,Debtor Days,100.0
+VIMTALABS,Mar 2020,Inventory Days,191.0
+VIMTALABS,Mar 2021,Inventory Days,140.0
+VIMTALABS,Mar 2022,Inventory Days,115.0
+VIMTALABS,Mar 2023,Inventory Days,187.0
+VIMTALABS,Mar 2024,Inventory Days,185.0
+VIMTALABS,Mar 2020,Days Payable,117.0
+VIMTALABS,Mar 2021,Days Payable,142.0
+VIMTALABS,Mar 2022,Days Payable,82.0
+VIMTALABS,Mar 2023,Days Payable,119.0
+VIMTALABS,Mar 2024,Days Payable,62.0
+VIMTALABS,Mar 2020,Cash Conversion Cycle,191.0
+VIMTALABS,Mar 2021,Cash Conversion Cycle,125.0
+VIMTALABS,Mar 2022,Cash Conversion Cycle,134.0
+VIMTALABS,Mar 2023,Cash Conversion Cycle,159.0
+VIMTALABS,Mar 2024,Cash Conversion Cycle,223.0
+VIMTALABS,Mar 2020,Working Capital Days,64.0
+VIMTALABS,Mar 2021,Working Capital Days,86.0
+VIMTALABS,Mar 2022,Working Capital Days,86.0
+VIMTALABS,Mar 2023,Working Capital Days,76.0
+VIMTALABS,Mar 2024,Working Capital Days,89.0
+VIMTALABS,Mar 2020,ROCE %,14.0
+VIMTALABS,Mar 2021,ROCE %,24.0
+VIMTALABS,Mar 2022,ROCE %,25.0
+VIMTALABS,Mar 2023,ROCE %,18.0
+VIMTALABS,Mar 2024,ROCE %,
+VINATIORGA,Mar 2020,Debtor Days,72.0
+VINATIORGA,Mar 2021,Debtor Days,106.0
+VINATIORGA,Mar 2022,Debtor Days,104.0
+VINATIORGA,Mar 2023,Debtor Days,82.0
+VINATIORGA,Mar 2024,Debtor Days,102.0
+VINATIORGA,Mar 2025,Debtor Days,96.0
+VINATIORGA,Mar 2026,Debtor Days,85.0
+VINATIORGA,Mar 2020,Inventory Days,79.0
+VINATIORGA,Mar 2021,Inventory Days,115.0
+VINATIORGA,Mar 2022,Inventory Days,75.0
+VINATIORGA,Mar 2023,Inventory Days,79.0
+VINATIORGA,Mar 2024,Inventory Days,72.0
+VINATIORGA,Mar 2025,Inventory Days,68.0
+VINATIORGA,Mar 2026,Inventory Days,110.0
+VINATIORGA,Mar 2020,Days Payable,47.0
+VINATIORGA,Mar 2021,Days Payable,63.0
+VINATIORGA,Mar 2022,Days Payable,46.0
+VINATIORGA,Mar 2023,Days Payable,41.0
+VINATIORGA,Mar 2024,Days Payable,36.0
+VINATIORGA,Mar 2025,Days Payable,45.0
+VINATIORGA,Mar 2026,Days Payable,43.0
+VINATIORGA,Mar 2020,Cash Conversion Cycle,104.0
+VINATIORGA,Mar 2021,Cash Conversion Cycle,158.0
+VINATIORGA,Mar 2022,Cash Conversion Cycle,132.0
+VINATIORGA,Mar 2023,Cash Conversion Cycle,120.0
+VINATIORGA,Mar 2024,Cash Conversion Cycle,137.0
+VINATIORGA,Mar 2025,Cash Conversion Cycle,118.0
+VINATIORGA,Mar 2026,Cash Conversion Cycle,152.0
+VINATIORGA,Mar 2020,Working Capital Days,97.0
+VINATIORGA,Mar 2021,Working Capital Days,138.0
+VINATIORGA,Mar 2022,Working Capital Days,137.0
+VINATIORGA,Mar 2023,Working Capital Days,109.0
+VINATIORGA,Mar 2024,Working Capital Days,141.0
+VINATIORGA,Mar 2025,Working Capital Days,115.0
+VINATIORGA,Mar 2026,Working Capital Days,130.0
+VINATIORGA,Mar 2020,ROCE %,24.0
+VINATIORGA,Mar 2021,ROCE %,27.0
+VINATIORGA,Mar 2022,ROCE %,28.0
+VINATIORGA,Mar 2023,ROCE %,19.0
+VINATIORGA,Mar 2024,ROCE %,20.0
+VINATIORGA,Mar 2025,ROCE %,20.0
+VINATIORGA,Mar 2026,ROCE %,
+VINCOFE,Mar 2022,Debtor Days,124.0
+VINCOFE,Mar 2023,Debtor Days,70.0
+VINCOFE,Mar 2024,Debtor Days,60.0
+VINCOFE,Mar 2025,Debtor Days,93.0
+VINCOFE,Mar 2026,Debtor Days,88.0
+VINCOFE,Mar 2022,Inventory Days,94.0
+VINCOFE,Mar 2023,Inventory Days,
+VINCOFE,Mar 2024,Inventory Days,
+VINCOFE,Mar 2025,Inventory Days,
+VINCOFE,Mar 2026,Inventory Days,
+VINCOFE,Mar 2022,Days Payable,
+VINCOFE,Mar 2023,Days Payable,
+VINCOFE,Mar 2024,Days Payable,
+VINCOFE,Mar 2025,Days Payable,
+VINCOFE,Mar 2026,Days Payable,
+VINCOFE,Mar 2022,Cash Conversion Cycle,921.0
+VINCOFE,Mar 2023,Cash Conversion Cycle,608.0
+VINCOFE,Mar 2024,Cash Conversion Cycle,370.0
+VINCOFE,Mar 2025,Cash Conversion Cycle,207.0
+VINCOFE,Mar 2026,Cash Conversion Cycle,178.0
+VINCOFE,Mar 2022,Working Capital Days,234.0
+VINCOFE,Mar 2023,Working Capital Days,157.0
+VINCOFE,Mar 2024,Working Capital Days,241.0
+VINCOFE,Mar 2025,Working Capital Days,187.0
+VINCOFE,Mar 2026,Working Capital Days,147.0
+VINCOFE,Mar 2022,ROCE %,5.0
+VINCOFE,Mar 2023,ROCE %,9.0
+VINCOFE,Mar 2024,ROCE %,15.0
+VINCOFE,Mar 2025,ROCE %,18.0
+VINCOFE,Mar 2026,ROCE %,
+VINDHYATEL,Mar 2015,Debtor Days,192.0
+VINDHYATEL,Mar 2016,Debtor Days,142.0
+VINDHYATEL,Mar 2017,Debtor Days,170.0
+VINDHYATEL,Mar 2018,Debtor Days,196.0
+VINDHYATEL,Mar 2019,Debtor Days,211.0
+VINDHYATEL,Mar 2020,Debtor Days,214.0
+VINDHYATEL,Mar 2021,Debtor Days,280.0
+VINDHYATEL,Mar 2022,Debtor Days,195.0
+VINDHYATEL,Mar 2023,Debtor Days,129.0
+VINDHYATEL,Mar 2024,Debtor Days,83.0
+VINDHYATEL,Mar 2025,Debtor Days,153.0
+VINDHYATEL,Mar 2026,Debtor Days,212.0
+VINDHYATEL,Mar 2015,Inventory Days,92.0
+VINDHYATEL,Mar 2016,Inventory Days,104.0
+VINDHYATEL,Mar 2017,Inventory Days,915.0
+VINDHYATEL,Mar 2018,Inventory Days,850.0
+VINDHYATEL,Mar 2019,Inventory Days,2354.0
+VINDHYATEL,Mar 2020,Inventory Days,559.0
+VINDHYATEL,Mar 2021,Inventory Days,776.0
+VINDHYATEL,Mar 2022,Inventory Days,907.0
+VINDHYATEL,Mar 2023,Inventory Days,2000.0
+VINDHYATEL,Mar 2024,Inventory Days,722.0
+VINDHYATEL,Mar 2025,Inventory Days,651.0
+VINDHYATEL,Mar 2026,Inventory Days,
+VINDHYATEL,Mar 2015,Days Payable,167.0
+VINDHYATEL,Mar 2016,Days Payable,234.0
+VINDHYATEL,Mar 2017,Days Payable,1462.0
+VINDHYATEL,Mar 2018,Days Payable,1059.0
+VINDHYATEL,Mar 2019,Days Payable,1417.0
+VINDHYATEL,Mar 2020,Days Payable,400.0
+VINDHYATEL,Mar 2021,Days Payable,357.0
+VINDHYATEL,Mar 2022,Days Payable,841.0
+VINDHYATEL,Mar 2023,Days Payable,1320.0
+VINDHYATEL,Mar 2024,Days Payable,675.0
+VINDHYATEL,Mar 2025,Days Payable,580.0
+VINDHYATEL,Mar 2026,Days Payable,
+VINDHYATEL,Mar 2015,Cash Conversion Cycle,117.0
+VINDHYATEL,Mar 2016,Cash Conversion Cycle,12.0
+VINDHYATEL,Mar 2017,Cash Conversion Cycle,-377.0
+VINDHYATEL,Mar 2018,Cash Conversion Cycle,-14.0
+VINDHYATEL,Mar 2019,Cash Conversion Cycle,211.0
+VINDHYATEL,Mar 2020,Cash Conversion Cycle,1151.0
+VINDHYATEL,Mar 2021,Cash Conversion Cycle,439.0
+VINDHYATEL,Mar 2022,Cash Conversion Cycle,615.0
+VINDHYATEL,Mar 2023,Cash Conversion Cycle,196.0
+VINDHYATEL,Mar 2024,Cash Conversion Cycle,763.0
+VINDHYATEL,Mar 2025,Cash Conversion Cycle,200.0
+VINDHYATEL,Mar 2026,Cash Conversion Cycle,283.0
+VINDHYATEL,Mar 2015,Working Capital Days,100.0
+VINDHYATEL,Mar 2016,Working Capital Days,72.0
+VINDHYATEL,Mar 2017,Working Capital Days,96.0
+VINDHYATEL,Mar 2018,Working Capital Days,100.0
+VINDHYATEL,Mar 2019,Working Capital Days,121.0
+VINDHYATEL,Mar 2020,Working Capital Days,153.0
+VINDHYATEL,Mar 2021,Working Capital Days,192.0
+VINDHYATEL,Mar 2022,Working Capital Days,230.0
+VINDHYATEL,Mar 2023,Working Capital Days,136.0
+VINDHYATEL,Mar 2024,Working Capital Days,87.0
+VINDHYATEL,Mar 2025,Working Capital Days,100.0
+VINDHYATEL,Mar 2026,Working Capital Days,123.0
+VINDHYATEL,Mar 2015,ROCE %,19.0
+VINDHYATEL,Mar 2016,ROCE %,25.0
+VINDHYATEL,Mar 2017,ROCE %,17.0
+VINDHYATEL,Mar 2018,ROCE %,11.0
+VINDHYATEL,Mar 2019,ROCE %,15.0
+VINDHYATEL,Mar 2020,ROCE %,14.0
+VINDHYATEL,Mar 2021,ROCE %,12.0
+VINDHYATEL,Mar 2022,ROCE %,8.0
+VINDHYATEL,Mar 2023,ROCE %,8.0
+VINDHYATEL,Mar 2024,ROCE %,11.0
+VINDHYATEL,Mar 2025,ROCE %,8.0
+VINDHYATEL,Mar 2026,ROCE %,8.0
+VISHNU,Mar 2015,Debtor Days,78.0
+VISHNU,Mar 2016,Debtor Days,88.0
+VISHNU,Mar 2017,Debtor Days,69.0
+VISHNU,Mar 2018,Debtor Days,82.0
+VISHNU,Mar 2019,Debtor Days,64.0
+VISHNU,Mar 2020,Debtor Days,49.0
+VISHNU,Mar 2021,Debtor Days,62.0
+VISHNU,Mar 2022,Debtor Days,65.0
+VISHNU,Mar 2023,Debtor Days,47.0
+VISHNU,Mar 2024,Debtor Days,69.0
+VISHNU,Mar 2025,Debtor Days,74.0
+VISHNU,Mar 2026,Debtor Days,70.0
+VISHNU,Mar 2015,Inventory Days,230.0
+VISHNU,Mar 2016,Inventory Days,314.0
+VISHNU,Mar 2017,Inventory Days,269.0
+VISHNU,Mar 2018,Inventory Days,212.0
+VISHNU,Mar 2019,Inventory Days,201.0
+VISHNU,Mar 2020,Inventory Days,252.0
+VISHNU,Mar 2021,Inventory Days,243.0
+VISHNU,Mar 2022,Inventory Days,143.0
+VISHNU,Mar 2023,Inventory Days,142.0
+VISHNU,Mar 2024,Inventory Days,263.0
+VISHNU,Mar 2025,Inventory Days,242.0
+VISHNU,Mar 2026,Inventory Days,271.0
+VISHNU,Mar 2015,Days Payable,117.0
+VISHNU,Mar 2016,Days Payable,225.0
+VISHNU,Mar 2017,Days Payable,201.0
+VISHNU,Mar 2018,Days Payable,207.0
+VISHNU,Mar 2019,Days Payable,147.0
+VISHNU,Mar 2020,Days Payable,167.0
+VISHNU,Mar 2021,Days Payable,174.0
+VISHNU,Mar 2022,Days Payable,146.0
+VISHNU,Mar 2023,Days Payable,120.0
+VISHNU,Mar 2024,Days Payable,187.0
+VISHNU,Mar 2025,Days Payable,172.0
+VISHNU,Mar 2026,Days Payable,193.0
+VISHNU,Mar 2015,Cash Conversion Cycle,191.0
+VISHNU,Mar 2016,Cash Conversion Cycle,176.0
+VISHNU,Mar 2017,Cash Conversion Cycle,137.0
+VISHNU,Mar 2018,Cash Conversion Cycle,87.0
+VISHNU,Mar 2019,Cash Conversion Cycle,117.0
+VISHNU,Mar 2020,Cash Conversion Cycle,134.0
+VISHNU,Mar 2021,Cash Conversion Cycle,131.0
+VISHNU,Mar 2022,Cash Conversion Cycle,63.0
+VISHNU,Mar 2023,Cash Conversion Cycle,69.0
+VISHNU,Mar 2024,Cash Conversion Cycle,145.0
+VISHNU,Mar 2025,Cash Conversion Cycle,145.0
+VISHNU,Mar 2026,Cash Conversion Cycle,149.0
+VISHNU,Mar 2015,Working Capital Days,37.0
+VISHNU,Mar 2016,Working Capital Days,3.0
+VISHNU,Mar 2017,Working Capital Days,-70.0
+VISHNU,Mar 2018,Working Capital Days,-24.0
+VISHNU,Mar 2019,Working Capital Days,-3.0
+VISHNU,Mar 2020,Working Capital Days,2.0
+VISHNU,Mar 2021,Working Capital Days,6.0
+VISHNU,Mar 2022,Working Capital Days,10.0
+VISHNU,Mar 2023,Working Capital Days,21.0
+VISHNU,Mar 2024,Working Capital Days,54.0
+VISHNU,Mar 2025,Working Capital Days,67.0
+VISHNU,Mar 2026,Working Capital Days,66.0
+VISHNU,Mar 2015,ROCE %,21.0
+VISHNU,Mar 2016,ROCE %,14.0
+VISHNU,Mar 2017,ROCE %,16.0
+VISHNU,Mar 2018,ROCE %,17.0
+VISHNU,Mar 2019,ROCE %,14.0
+VISHNU,Mar 2020,ROCE %,12.0
+VISHNU,Mar 2021,ROCE %,24.0
+VISHNU,Mar 2022,ROCE %,30.0
+VISHNU,Mar 2023,ROCE %,20.0
+VISHNU,Mar 2024,ROCE %,18.0
+VISHNU,Mar 2025,ROCE %,16.0
+VISHNU,Mar 2026,ROCE %,
+VRLLOG,Mar 2015,Debtor Days,20.0
+VRLLOG,Mar 2016,Debtor Days,15.0
+VRLLOG,Mar 2017,Debtor Days,15.0
+VRLLOG,Mar 2018,Debtor Days,15.0
+VRLLOG,Mar 2019,Debtor Days,14.0
+VRLLOG,Mar 2020,Debtor Days,15.0
+VRLLOG,Mar 2021,Debtor Days,13.0
+VRLLOG,Mar 2022,Debtor Days,11.0
+VRLLOG,Mar 2023,Debtor Days,11.0
+VRLLOG,Mar 2024,Debtor Days,11.0
+VRLLOG,Mar 2025,Debtor Days,11.0
+VRLLOG,Mar 2026,Debtor Days,10.0
+VRLLOG,Mar 2015,Inventory Days,
+VRLLOG,Mar 2016,Inventory Days,
+VRLLOG,Mar 2017,Inventory Days,
+VRLLOG,Mar 2018,Inventory Days,
+VRLLOG,Mar 2019,Inventory Days,
+VRLLOG,Mar 2020,Inventory Days,
+VRLLOG,Mar 2021,Inventory Days,
+VRLLOG,Mar 2022,Inventory Days,
+VRLLOG,Mar 2023,Inventory Days,
+VRLLOG,Mar 2024,Inventory Days,
+VRLLOG,Mar 2025,Inventory Days,
+VRLLOG,Mar 2026,Inventory Days,
+VRLLOG,Mar 2015,Days Payable,
+VRLLOG,Mar 2016,Days Payable,
+VRLLOG,Mar 2017,Days Payable,
+VRLLOG,Mar 2018,Days Payable,
+VRLLOG,Mar 2019,Days Payable,
+VRLLOG,Mar 2020,Days Payable,
+VRLLOG,Mar 2021,Days Payable,
+VRLLOG,Mar 2022,Days Payable,
+VRLLOG,Mar 2023,Days Payable,
+VRLLOG,Mar 2024,Days Payable,
+VRLLOG,Mar 2025,Days Payable,
+VRLLOG,Mar 2026,Days Payable,
+VRLLOG,Mar 2015,Cash Conversion Cycle,20.0
+VRLLOG,Mar 2016,Cash Conversion Cycle,15.0
+VRLLOG,Mar 2017,Cash Conversion Cycle,15.0
+VRLLOG,Mar 2018,Cash Conversion Cycle,15.0
+VRLLOG,Mar 2019,Cash Conversion Cycle,14.0
+VRLLOG,Mar 2020,Cash Conversion Cycle,15.0
+VRLLOG,Mar 2021,Cash Conversion Cycle,13.0
+VRLLOG,Mar 2022,Cash Conversion Cycle,11.0
+VRLLOG,Mar 2023,Cash Conversion Cycle,11.0
+VRLLOG,Mar 2024,Cash Conversion Cycle,11.0
+VRLLOG,Mar 2025,Cash Conversion Cycle,11.0
+VRLLOG,Mar 2026,Cash Conversion Cycle,10.0
+VRLLOG,Mar 2015,Working Capital Days,-37.0
+VRLLOG,Mar 2016,Working Capital Days,-15.0
+VRLLOG,Mar 2017,Working Capital Days,-10.0
+VRLLOG,Mar 2018,Working Capital Days,-1.0
+VRLLOG,Mar 2019,Working Capital Days,6.0
+VRLLOG,Mar 2020,Working Capital Days,-15.0
+VRLLOG,Mar 2021,Working Capital Days,-21.0
+VRLLOG,Mar 2022,Working Capital Days,-18.0
+VRLLOG,Mar 2023,Working Capital Days,-16.0
+VRLLOG,Mar 2024,Working Capital Days,-25.0
+VRLLOG,Mar 2025,Working Capital Days,-23.0
+VRLLOG,Mar 2026,Working Capital Days,-26.0
+VRLLOG,Mar 2015,ROCE %,24.0
+VRLLOG,Mar 2016,ROCE %,24.0
+VRLLOG,Mar 2017,ROCE %,17.0
+VRLLOG,Mar 2018,ROCE %,22.0
+VRLLOG,Mar 2019,ROCE %,21.0
+VRLLOG,Mar 2020,ROCE %,16.0
+VRLLOG,Mar 2021,ROCE %,10.0
+VRLLOG,Mar 2022,ROCE %,22.0
+VRLLOG,Mar 2023,ROCE %,18.0
+VRLLOG,Mar 2024,ROCE %,11.0
+VRLLOG,Mar 2025,ROCE %,16.0
+VRLLOG,Mar 2026,ROCE %,18.0
+VSSL,Mar 2024,Debtor Days,58.0
+VSSL,Mar 2025,Debtor Days,54.0
+VSSL,Mar 2024,Inventory Days,129.0
+VSSL,Mar 2025,Inventory Days,113.0
+VSSL,Mar 2024,Days Payable,63.0
+VSSL,Mar 2025,Days Payable,47.0
+VSSL,Mar 2024,Cash Conversion Cycle,123.0
+VSSL,Mar 2025,Cash Conversion Cycle,120.0
+VSSL,Mar 2024,Working Capital Days,84.0
+VSSL,Mar 2025,Working Capital Days,68.0
+VSSL,Mar 2024,ROCE %,17.0
+VSSL,Mar 2025,ROCE %,
+VSTIND,Mar 2006,Debtor Days,4.0
+VSTIND,Mar 2007,Debtor Days,6.0
+VSTIND,Mar 2008,Debtor Days,5.0
+VSTIND,Mar 2009,Debtor Days,5.0
+VSTIND,Mar 2010,Debtor Days,11.0
+VSTIND,Mar 2006,Inventory Days,145.0
+VSTIND,Mar 2007,Inventory Days,186.0
+VSTIND,Mar 2008,Inventory Days,203.0
+VSTIND,Mar 2009,Inventory Days,271.0
+VSTIND,Mar 2010,Inventory Days,250.0
+VSTIND,Mar 2006,Days Payable,323.0
+VSTIND,Mar 2007,Days Payable,420.0
+VSTIND,Mar 2008,Days Payable,408.0
+VSTIND,Mar 2009,Days Payable,326.0
+VSTIND,Mar 2010,Days Payable,225.0
+VSTIND,Mar 2006,Cash Conversion Cycle,-173.0
+VSTIND,Mar 2007,Cash Conversion Cycle,-227.0
+VSTIND,Mar 2008,Cash Conversion Cycle,-200.0
+VSTIND,Mar 2009,Cash Conversion Cycle,-51.0
+VSTIND,Mar 2010,Cash Conversion Cycle,36.0
+VSTIND,Mar 2006,Working Capital Days,-80.0
+VSTIND,Mar 2007,Working Capital Days,-126.0
+VSTIND,Mar 2008,Working Capital Days,-135.0
+VSTIND,Mar 2009,Working Capital Days,-102.0
+VSTIND,Mar 2010,Working Capital Days,-78.0
+VSTIND,Mar 2006,ROCE %,42.0
+VSTIND,Mar 2007,ROCE %,35.0
+VSTIND,Mar 2008,ROCE %,26.0
+VSTIND,Mar 2009,ROCE %,34.0
+VSTIND,Mar 2010,ROCE %,
+VSTTILLERS,Mar 2023,Debtor Days,54.0
+VSTTILLERS,Mar 2024,Debtor Days,58.0
+VSTTILLERS,Mar 2025,Debtor Days,75.0
+VSTTILLERS,Mar 2026,Debtor Days,51.0
+VSTTILLERS,Mar 2023,Inventory Days,56.0
+VSTTILLERS,Mar 2024,Inventory Days,65.0
+VSTTILLERS,Mar 2025,Inventory Days,54.0
+VSTTILLERS,Mar 2026,Inventory Days,53.0
+VSTTILLERS,Mar 2023,Days Payable,68.0
+VSTTILLERS,Mar 2024,Days Payable,55.0
+VSTTILLERS,Mar 2025,Days Payable,53.0
+VSTTILLERS,Mar 2026,Days Payable,43.0
+VSTTILLERS,Mar 2023,Cash Conversion Cycle,42.0
+VSTTILLERS,Mar 2024,Cash Conversion Cycle,69.0
+VSTTILLERS,Mar 2025,Cash Conversion Cycle,76.0
+VSTTILLERS,Mar 2026,Cash Conversion Cycle,60.0
+VSTTILLERS,Mar 2023,Working Capital Days,50.0
+VSTTILLERS,Mar 2024,Working Capital Days,72.0
+VSTTILLERS,Mar 2025,Working Capital Days,76.0
+VSTTILLERS,Mar 2026,Working Capital Days,64.0
+VSTTILLERS,Mar 2023,ROCE %,18.0
+VSTTILLERS,Mar 2024,ROCE %,12.0
+VSTTILLERS,Mar 2025,ROCE %,14.0
+VSTTILLERS,Mar 2026,ROCE %,
+WENDT,Mar 2015,Debtor Days,68.0
+WENDT,Mar 2016,Debtor Days,85.0
+WENDT,Mar 2017,Debtor Days,77.0
+WENDT,Mar 2018,Debtor Days,91.0
+WENDT,Mar 2019,Debtor Days,68.0
+WENDT,Mar 2020,Debtor Days,66.0
+WENDT,Mar 2021,Debtor Days,97.0
+WENDT,Mar 2022,Debtor Days,70.0
+WENDT,Mar 2023,Debtor Days,70.0
+WENDT,Mar 2024,Debtor Days,86.0
+WENDT,Mar 2025,Debtor Days,107.0
+WENDT,Mar 2026,Debtor Days,84.0
+WENDT,Mar 2015,Inventory Days,154.0
+WENDT,Mar 2016,Inventory Days,152.0
+WENDT,Mar 2017,Inventory Days,145.0
+WENDT,Mar 2018,Inventory Days,153.0
+WENDT,Mar 2019,Inventory Days,165.0
+WENDT,Mar 2020,Inventory Days,207.0
+WENDT,Mar 2021,Inventory Days,181.0
+WENDT,Mar 2022,Inventory Days,165.0
+WENDT,Mar 2023,Inventory Days,175.0
+WENDT,Mar 2024,Inventory Days,160.0
+WENDT,Mar 2025,Inventory Days,162.0
+WENDT,Mar 2026,Inventory Days,220.0
+WENDT,Mar 2015,Days Payable,144.0
+WENDT,Mar 2016,Days Payable,154.0
+WENDT,Mar 2017,Days Payable,97.0
+WENDT,Mar 2018,Days Payable,139.0
+WENDT,Mar 2019,Days Payable,163.0
+WENDT,Mar 2020,Days Payable,162.0
+WENDT,Mar 2021,Days Payable,181.0
+WENDT,Mar 2022,Days Payable,135.0
+WENDT,Mar 2023,Days Payable,121.0
+WENDT,Mar 2024,Days Payable,112.0
+WENDT,Mar 2025,Days Payable,134.0
+WENDT,Mar 2026,Days Payable,136.0
+WENDT,Mar 2015,Cash Conversion Cycle,77.0
+WENDT,Mar 2016,Cash Conversion Cycle,83.0
+WENDT,Mar 2017,Cash Conversion Cycle,124.0
+WENDT,Mar 2018,Cash Conversion Cycle,105.0
+WENDT,Mar 2019,Cash Conversion Cycle,70.0
+WENDT,Mar 2020,Cash Conversion Cycle,111.0
+WENDT,Mar 2021,Cash Conversion Cycle,97.0
+WENDT,Mar 2022,Cash Conversion Cycle,100.0
+WENDT,Mar 2023,Cash Conversion Cycle,124.0
+WENDT,Mar 2024,Cash Conversion Cycle,134.0
+WENDT,Mar 2025,Cash Conversion Cycle,135.0
+WENDT,Mar 2026,Cash Conversion Cycle,168.0
+WENDT,Mar 2015,Working Capital Days,56.0
+WENDT,Mar 2016,Working Capital Days,74.0
+WENDT,Mar 2017,Working Capital Days,79.0
+WENDT,Mar 2018,Working Capital Days,71.0
+WENDT,Mar 2019,Working Capital Days,35.0
+WENDT,Mar 2020,Working Capital Days,44.0
+WENDT,Mar 2021,Working Capital Days,75.0
+WENDT,Mar 2022,Working Capital Days,52.0
+WENDT,Mar 2023,Working Capital Days,79.0
+WENDT,Mar 2024,Working Capital Days,85.0
+WENDT,Mar 2025,Working Capital Days,92.0
+WENDT,Mar 2026,Working Capital Days,102.0
+WENDT,Mar 2015,ROCE %,18.0
+WENDT,Mar 2016,ROCE %,16.0
+WENDT,Mar 2017,ROCE %,16.0
+WENDT,Mar 2018,ROCE %,16.0
+WENDT,Mar 2019,ROCE %,18.0
+WENDT,Mar 2020,ROCE %,10.0
+WENDT,Mar 2021,ROCE %,11.0
+WENDT,Mar 2022,ROCE %,23.0
+WENDT,Mar 2023,ROCE %,29.0
+WENDT,Mar 2024,ROCE %,25.0
+WENDT,Mar 2025,ROCE %,20.0
+WENDT,Mar 2026,ROCE %,8.0
+WHEELS,Mar 2016,Debtor Days,64.0
+WHEELS,Mar 2017,Debtor Days,73.0
+WHEELS,Mar 2018,Debtor Days,69.0
+WHEELS,Mar 2019,Debtor Days,62.0
+WHEELS,Mar 2020,Debtor Days,65.0
+WHEELS,Mar 2021,Debtor Days,112.0
+WHEELS,Mar 2022,Debtor Days,82.0
+WHEELS,Mar 2023,Debtor Days,60.0
+WHEELS,Mar 2024,Debtor Days,53.0
+WHEELS,Mar 2025,Debtor Days,62.0
+WHEELS,Mar 2026,Debtor Days,55.0
+WHEELS,Mar 2016,Inventory Days,84.0
+WHEELS,Mar 2017,Inventory Days,71.0
+WHEELS,Mar 2018,Inventory Days,78.0
+WHEELS,Mar 2019,Inventory Days,66.0
+WHEELS,Mar 2020,Inventory Days,81.0
+WHEELS,Mar 2021,Inventory Days,119.0
+WHEELS,Mar 2022,Inventory Days,101.0
+WHEELS,Mar 2023,Inventory Days,95.0
+WHEELS,Mar 2024,Inventory Days,89.0
+WHEELS,Mar 2025,Inventory Days,85.0
+WHEELS,Mar 2026,Inventory Days,73.0
+WHEELS,Mar 2016,Days Payable,104.0
+WHEELS,Mar 2017,Days Payable,108.0
+WHEELS,Mar 2018,Days Payable,103.0
+WHEELS,Mar 2019,Days Payable,97.0
+WHEELS,Mar 2020,Days Payable,99.0
+WHEELS,Mar 2021,Days Payable,195.0
+WHEELS,Mar 2022,Days Payable,136.0
+WHEELS,Mar 2023,Days Payable,124.0
+WHEELS,Mar 2024,Days Payable,121.0
+WHEELS,Mar 2025,Days Payable,135.0
+WHEELS,Mar 2026,Days Payable,131.0
+WHEELS,Mar 2016,Cash Conversion Cycle,44.0
+WHEELS,Mar 2017,Cash Conversion Cycle,37.0
+WHEELS,Mar 2018,Cash Conversion Cycle,44.0
+WHEELS,Mar 2019,Cash Conversion Cycle,31.0
+WHEELS,Mar 2020,Cash Conversion Cycle,46.0
+WHEELS,Mar 2021,Cash Conversion Cycle,36.0
+WHEELS,Mar 2022,Cash Conversion Cycle,46.0
+WHEELS,Mar 2023,Cash Conversion Cycle,31.0
+WHEELS,Mar 2024,Cash Conversion Cycle,21.0
+WHEELS,Mar 2025,Cash Conversion Cycle,12.0
+WHEELS,Mar 2026,Cash Conversion Cycle,-3.0
+WHEELS,Mar 2016,Working Capital Days,15.0
+WHEELS,Mar 2017,Working Capital Days,10.0
+WHEELS,Mar 2018,Working Capital Days,17.0
+WHEELS,Mar 2019,Working Capital Days,9.0
+WHEELS,Mar 2020,Working Capital Days,2.0
+WHEELS,Mar 2021,Working Capital Days,5.0
+WHEELS,Mar 2022,Working Capital Days,-3.0
+WHEELS,Mar 2023,Working Capital Days,-13.0
+WHEELS,Mar 2024,Working Capital Days,-8.0
+WHEELS,Mar 2025,Working Capital Days,-11.0
+WHEELS,Mar 2026,Working Capital Days,-18.0
+WHEELS,Mar 2016,ROCE %,15.0
+WHEELS,Mar 2017,ROCE %,15.0
+WHEELS,Mar 2018,ROCE %,16.0
+WHEELS,Mar 2019,ROCE %,8.0
+WHEELS,Mar 2020,ROCE %,4.0
+WHEELS,Mar 2021,ROCE %,11.0
+WHEELS,Mar 2022,ROCE %,11.0
+WHEELS,Mar 2023,ROCE %,12.0
+WHEELS,Mar 2024,ROCE %,16.0
+WHEELS,Mar 2025,ROCE %,19.0
+WHEELS,Mar 2026,ROCE %,
+WINDMACHIN,Mar 2015,Debtor Days,30.0
+WINDMACHIN,Mar 2016,Debtor Days,41.0
+WINDMACHIN,Mar 2017,Debtor Days,37.0
+WINDMACHIN,Mar 2018,Debtor Days,49.0
+WINDMACHIN,Mar 2019,Debtor Days,31.0
+WINDMACHIN,Mar 2020,Debtor Days,25.0
+WINDMACHIN,Mar 2021,Debtor Days,35.0
+WINDMACHIN,Mar 2022,Debtor Days,40.0
+WINDMACHIN,Mar 2023,Debtor Days,47.0
+WINDMACHIN,Mar 2024,Debtor Days,29.0
+WINDMACHIN,Mar 2025,Debtor Days,24.0
+WINDMACHIN,Mar 2026,Debtor Days,24.0
+WINDMACHIN,Mar 2015,Inventory Days,145.0
+WINDMACHIN,Mar 2016,Inventory Days,114.0
+WINDMACHIN,Mar 2017,Inventory Days,93.0
+WINDMACHIN,Mar 2018,Inventory Days,116.0
+WINDMACHIN,Mar 2019,Inventory Days,138.0
+WINDMACHIN,Mar 2020,Inventory Days,154.0
+WINDMACHIN,Mar 2021,Inventory Days,143.0
+WINDMACHIN,Mar 2022,Inventory Days,118.0
+WINDMACHIN,Mar 2023,Inventory Days,127.0
+WINDMACHIN,Mar 2024,Inventory Days,172.0
+WINDMACHIN,Mar 2025,Inventory Days,221.0
+WINDMACHIN,Mar 2026,Inventory Days,195.0
+WINDMACHIN,Mar 2015,Days Payable,91.0
+WINDMACHIN,Mar 2016,Days Payable,98.0
+WINDMACHIN,Mar 2017,Days Payable,90.0
+WINDMACHIN,Mar 2018,Days Payable,136.0
+WINDMACHIN,Mar 2019,Days Payable,131.0
+WINDMACHIN,Mar 2020,Days Payable,168.0
+WINDMACHIN,Mar 2021,Days Payable,157.0
+WINDMACHIN,Mar 2022,Days Payable,134.0
+WINDMACHIN,Mar 2023,Days Payable,132.0
+WINDMACHIN,Mar 2024,Days Payable,187.0
+WINDMACHIN,Mar 2025,Days Payable,127.0
+WINDMACHIN,Mar 2026,Days Payable,126.0
+WINDMACHIN,Mar 2015,Cash Conversion Cycle,84.0
+WINDMACHIN,Mar 2016,Cash Conversion Cycle,57.0
+WINDMACHIN,Mar 2017,Cash Conversion Cycle,39.0
+WINDMACHIN,Mar 2018,Cash Conversion Cycle,29.0
+WINDMACHIN,Mar 2019,Cash Conversion Cycle,37.0
+WINDMACHIN,Mar 2020,Cash Conversion Cycle,11.0
+WINDMACHIN,Mar 2021,Cash Conversion Cycle,21.0
+WINDMACHIN,Mar 2022,Cash Conversion Cycle,24.0
+WINDMACHIN,Mar 2023,Cash Conversion Cycle,42.0
+WINDMACHIN,Mar 2024,Cash Conversion Cycle,14.0
+WINDMACHIN,Mar 2025,Cash Conversion Cycle,118.0
+WINDMACHIN,Mar 2026,Cash Conversion Cycle,93.0
+WINDMACHIN,Mar 2015,Working Capital Days,38.0
+WINDMACHIN,Mar 2016,Working Capital Days,20.0
+WINDMACHIN,Mar 2017,Working Capital Days,50.0
+WINDMACHIN,Mar 2018,Working Capital Days,49.0
+WINDMACHIN,Mar 2019,Working Capital Days,19.0
+WINDMACHIN,Mar 2020,Working Capital Days,-92.0
+WINDMACHIN,Mar 2021,Working Capital Days,-94.0
+WINDMACHIN,Mar 2022,Working Capital Days,-56.0
+WINDMACHIN,Mar 2023,Working Capital Days,-41.0
+WINDMACHIN,Mar 2024,Working Capital Days,-46.0
+WINDMACHIN,Mar 2025,Working Capital Days,45.0
+WINDMACHIN,Mar 2026,Working Capital Days,24.0
+WINDMACHIN,Mar 2015,ROCE %,6.0
+WINDMACHIN,Mar 2016,ROCE %,22.0
+WINDMACHIN,Mar 2017,ROCE %,12.0
+WINDMACHIN,Mar 2018,ROCE %,9.0
+WINDMACHIN,Mar 2019,ROCE %,5.0
+WINDMACHIN,Mar 2020,ROCE %,1.0
+WINDMACHIN,Mar 2021,ROCE %,5.0
+WINDMACHIN,Mar 2022,ROCE %,6.0
+WINDMACHIN,Mar 2023,ROCE %,7.0
+WINDMACHIN,Mar 2024,ROCE %,3.0
+WINDMACHIN,Mar 2025,ROCE %,2.0
+WINDMACHIN,Mar 2026,ROCE %,3.0
+WONDERLA,Mar 2015,Debtor Days,1.0
+WONDERLA,Mar 2016,Debtor Days,1.0
+WONDERLA,Mar 2017,Debtor Days,1.0
+WONDERLA,Mar 2018,Debtor Days,2.0
+WONDERLA,Mar 2019,Debtor Days,2.0
+WONDERLA,Mar 2020,Debtor Days,1.0
+WONDERLA,Mar 2021,Debtor Days,5.0
+WONDERLA,Mar 2022,Debtor Days,3.0
+WONDERLA,Mar 2023,Debtor Days,1.0
+WONDERLA,Mar 2024,Debtor Days,2.0
+WONDERLA,Mar 2025,Debtor Days,4.0
+WONDERLA,Mar 2026,Debtor Days,2.0
+WONDERLA,Mar 2015,Inventory Days,134.0
+WONDERLA,Mar 2016,Inventory Days,178.0
+WONDERLA,Mar 2017,Inventory Days,138.0
+WONDERLA,Mar 2018,Inventory Days,89.0
+WONDERLA,Mar 2019,Inventory Days,76.0
+WONDERLA,Mar 2020,Inventory Days,89.0
+WONDERLA,Mar 2021,Inventory Days,554.0
+WONDERLA,Mar 2022,Inventory Days,201.0
+WONDERLA,Mar 2023,Inventory Days,78.0
+WONDERLA,Mar 2024,Inventory Days,102.0
+WONDERLA,Mar 2025,Inventory Days,101.0
+WONDERLA,Mar 2026,Inventory Days,118.0
+WONDERLA,Mar 2015,Days Payable,113.0
+WONDERLA,Mar 2016,Days Payable,228.0
+WONDERLA,Mar 2017,Days Payable,192.0
+WONDERLA,Mar 2018,Days Payable,136.0
+WONDERLA,Mar 2019,Days Payable,157.0
+WONDERLA,Mar 2020,Days Payable,117.0
+WONDERLA,Mar 2021,Days Payable,1138.0
+WONDERLA,Mar 2022,Days Payable,506.0
+WONDERLA,Mar 2023,Days Payable,213.0
+WONDERLA,Mar 2024,Days Payable,256.0
+WONDERLA,Mar 2025,Days Payable,306.0
+WONDERLA,Mar 2026,Days Payable,320.0
+WONDERLA,Mar 2015,Cash Conversion Cycle,22.0
+WONDERLA,Mar 2016,Cash Conversion Cycle,-49.0
+WONDERLA,Mar 2017,Cash Conversion Cycle,-52.0
+WONDERLA,Mar 2018,Cash Conversion Cycle,-45.0
+WONDERLA,Mar 2019,Cash Conversion Cycle,-79.0
+WONDERLA,Mar 2020,Cash Conversion Cycle,-28.0
+WONDERLA,Mar 2021,Cash Conversion Cycle,-580.0
+WONDERLA,Mar 2022,Cash Conversion Cycle,-301.0
+WONDERLA,Mar 2023,Cash Conversion Cycle,-133.0
+WONDERLA,Mar 2024,Cash Conversion Cycle,-152.0
+WONDERLA,Mar 2025,Cash Conversion Cycle,-201.0
+WONDERLA,Mar 2026,Cash Conversion Cycle,-200.0
+WONDERLA,Mar 2015,Working Capital Days,-44.0
+WONDERLA,Mar 2016,Working Capital Days,-52.0
+WONDERLA,Mar 2017,Working Capital Days,-72.0
+WONDERLA,Mar 2018,Working Capital Days,-64.0
+WONDERLA,Mar 2019,Working Capital Days,-61.0
+WONDERLA,Mar 2020,Working Capital Days,-11.0
+WONDERLA,Mar 2021,Working Capital Days,-59.0
+WONDERLA,Mar 2022,Working Capital Days,-34.0
+WONDERLA,Mar 2023,Working Capital Days,-7.0
+WONDERLA,Mar 2024,Working Capital Days,-15.0
+WONDERLA,Mar 2025,Working Capital Days,-12.0
+WONDERLA,Mar 2026,Working Capital Days,-13.0
+WONDERLA,Mar 2015,ROCE %,28.0
+WONDERLA,Mar 2016,ROCE %,21.0
+WONDERLA,Mar 2017,ROCE %,9.0
+WONDERLA,Mar 2018,ROCE %,8.0
+WONDERLA,Mar 2019,ROCE %,10.0
+WONDERLA,Mar 2020,ROCE %,8.0
+WONDERLA,Mar 2021,ROCE %,-8.0
+WONDERLA,Mar 2022,ROCE %,-2.0
+WONDERLA,Mar 2023,ROCE %,22.0
+WONDERLA,Mar 2024,ROCE %,20.0
+WONDERLA,Mar 2025,ROCE %,8.0
+WONDERLA,Mar 2026,ROCE %,6.0
+WSTCSTPAPR,Mar 2018,Debtor Days,25.0
+WSTCSTPAPR,Mar 2019,Debtor Days,30.0
+WSTCSTPAPR,Mar 2020,Debtor Days,21.0
+WSTCSTPAPR,Mar 2021,Debtor Days,33.0
+WSTCSTPAPR,Mar 2022,Debtor Days,26.0
+WSTCSTPAPR,Mar 2023,Debtor Days,25.0
+WSTCSTPAPR,Mar 2024,Debtor Days,21.0
+WSTCSTPAPR,Mar 2025,Debtor Days,31.0
+WSTCSTPAPR,Mar 2026,Debtor Days,33.0
+WSTCSTPAPR,Mar 2018,Inventory Days,137.0
+WSTCSTPAPR,Mar 2019,Inventory Days,159.0
+WSTCSTPAPR,Mar 2020,Inventory Days,167.0
+WSTCSTPAPR,Mar 2021,Inventory Days,128.0
+WSTCSTPAPR,Mar 2022,Inventory Days,85.0
+WSTCSTPAPR,Mar 2023,Inventory Days,88.0
+WSTCSTPAPR,Mar 2024,Inventory Days,117.0
+WSTCSTPAPR,Mar 2025,Inventory Days,136.0
+WSTCSTPAPR,Mar 2026,Inventory Days,113.0
+WSTCSTPAPR,Mar 2018,Days Payable,81.0
+WSTCSTPAPR,Mar 2019,Days Payable,67.0
+WSTCSTPAPR,Mar 2020,Days Payable,63.0
+WSTCSTPAPR,Mar 2021,Days Payable,64.0
+WSTCSTPAPR,Mar 2022,Days Payable,59.0
+WSTCSTPAPR,Mar 2023,Days Payable,54.0
+WSTCSTPAPR,Mar 2024,Days Payable,56.0
+WSTCSTPAPR,Mar 2025,Days Payable,52.0
+WSTCSTPAPR,Mar 2026,Days Payable,37.0
+WSTCSTPAPR,Mar 2018,Cash Conversion Cycle,82.0
+WSTCSTPAPR,Mar 2019,Cash Conversion Cycle,123.0
+WSTCSTPAPR,Mar 2020,Cash Conversion Cycle,124.0
+WSTCSTPAPR,Mar 2021,Cash Conversion Cycle,98.0
+WSTCSTPAPR,Mar 2022,Cash Conversion Cycle,52.0
+WSTCSTPAPR,Mar 2023,Cash Conversion Cycle,58.0
+WSTCSTPAPR,Mar 2024,Cash Conversion Cycle,81.0
+WSTCSTPAPR,Mar 2025,Cash Conversion Cycle,115.0
+WSTCSTPAPR,Mar 2026,Cash Conversion Cycle,109.0
+WSTCSTPAPR,Mar 2018,Working Capital Days,24.0
+WSTCSTPAPR,Mar 2019,Working Capital Days,18.0
+WSTCSTPAPR,Mar 2020,Working Capital Days,18.0
+WSTCSTPAPR,Mar 2021,Working Capital Days,7.0
+WSTCSTPAPR,Mar 2022,Working Capital Days,11.0
+WSTCSTPAPR,Mar 2023,Working Capital Days,13.0
+WSTCSTPAPR,Mar 2024,Working Capital Days,21.0
+WSTCSTPAPR,Mar 2025,Working Capital Days,50.0
+WSTCSTPAPR,Mar 2026,Working Capital Days,52.0
+WSTCSTPAPR,Mar 2018,ROCE %,27.0
+WSTCSTPAPR,Mar 2019,ROCE %,24.0
+WSTCSTPAPR,Mar 2020,ROCE %,2.0
+WSTCSTPAPR,Mar 2021,ROCE %,20.0
+WSTCSTPAPR,Mar 2022,ROCE %,53.0
+WSTCSTPAPR,Mar 2023,ROCE %,29.0
+WSTCSTPAPR,Mar 2024,ROCE %,11.0
+WSTCSTPAPR,Mar 2025,ROCE %,6.0
+WSTCSTPAPR,Mar 2026,ROCE %,
+XPROINDIA,Mar 2015,Debtor Days,57.0
+XPROINDIA,Mar 2016,Debtor Days,49.0
+XPROINDIA,Mar 2017,Debtor Days,66.0
+XPROINDIA,Mar 2018,Debtor Days,59.0
+XPROINDIA,Mar 2019,Debtor Days,60.0
+XPROINDIA,Mar 2020,Debtor Days,54.0
+XPROINDIA,Mar 2021,Debtor Days,65.0
+XPROINDIA,Mar 2022,Debtor Days,52.0
+XPROINDIA,Mar 2023,Debtor Days,37.0
+XPROINDIA,Mar 2024,Debtor Days,43.0
+XPROINDIA,Mar 2025,Debtor Days,53.0
+XPROINDIA,Mar 2026,Debtor Days,50.0
+XPROINDIA,Mar 2015,Inventory Days,58.0
+XPROINDIA,Mar 2016,Inventory Days,57.0
+XPROINDIA,Mar 2017,Inventory Days,52.0
+XPROINDIA,Mar 2018,Inventory Days,63.0
+XPROINDIA,Mar 2019,Inventory Days,52.0
+XPROINDIA,Mar 2020,Inventory Days,59.0
+XPROINDIA,Mar 2021,Inventory Days,57.0
+XPROINDIA,Mar 2022,Inventory Days,51.0
+XPROINDIA,Mar 2023,Inventory Days,49.0
+XPROINDIA,Mar 2024,Inventory Days,53.0
+XPROINDIA,Mar 2025,Inventory Days,57.0
+XPROINDIA,Mar 2026,Inventory Days,76.0
+XPROINDIA,Mar 2015,Days Payable,91.0
+XPROINDIA,Mar 2016,Days Payable,78.0
+XPROINDIA,Mar 2017,Days Payable,82.0
+XPROINDIA,Mar 2018,Days Payable,93.0
+XPROINDIA,Mar 2019,Days Payable,77.0
+XPROINDIA,Mar 2020,Days Payable,81.0
+XPROINDIA,Mar 2021,Days Payable,100.0
+XPROINDIA,Mar 2022,Days Payable,65.0
+XPROINDIA,Mar 2023,Days Payable,53.0
+XPROINDIA,Mar 2024,Days Payable,57.0
+XPROINDIA,Mar 2025,Days Payable,68.0
+XPROINDIA,Mar 2026,Days Payable,46.0
+XPROINDIA,Mar 2015,Cash Conversion Cycle,24.0
+XPROINDIA,Mar 2016,Cash Conversion Cycle,28.0
+XPROINDIA,Mar 2017,Cash Conversion Cycle,36.0
+XPROINDIA,Mar 2018,Cash Conversion Cycle,30.0
+XPROINDIA,Mar 2019,Cash Conversion Cycle,36.0
+XPROINDIA,Mar 2020,Cash Conversion Cycle,33.0
+XPROINDIA,Mar 2021,Cash Conversion Cycle,22.0
+XPROINDIA,Mar 2022,Cash Conversion Cycle,38.0
+XPROINDIA,Mar 2023,Cash Conversion Cycle,33.0
+XPROINDIA,Mar 2024,Cash Conversion Cycle,39.0
+XPROINDIA,Mar 2025,Cash Conversion Cycle,42.0
+XPROINDIA,Mar 2026,Cash Conversion Cycle,80.0
+XPROINDIA,Mar 2015,Working Capital Days,-53.0
+XPROINDIA,Mar 2016,Working Capital Days,-71.0
+XPROINDIA,Mar 2017,Working Capital Days,-34.0
+XPROINDIA,Mar 2018,Working Capital Days,-16.0
+XPROINDIA,Mar 2019,Working Capital Days,-3.0
+XPROINDIA,Mar 2020,Working Capital Days,-14.0
+XPROINDIA,Mar 2021,Working Capital Days,2.0
+XPROINDIA,Mar 2022,Working Capital Days,21.0
+XPROINDIA,Mar 2023,Working Capital Days,12.0
+XPROINDIA,Mar 2024,Working Capital Days,28.0
+XPROINDIA,Mar 2025,Working Capital Days,30.0
+XPROINDIA,Mar 2026,Working Capital Days,46.0
+XPROINDIA,Mar 2015,ROCE %,-2.0
+XPROINDIA,Mar 2016,ROCE %,-0.0
+XPROINDIA,Mar 2017,ROCE %,5.0
+XPROINDIA,Mar 2018,ROCE %,4.0
+XPROINDIA,Mar 2019,ROCE %,8.0
+XPROINDIA,Mar 2020,ROCE %,8.0
+XPROINDIA,Mar 2021,ROCE %,13.0
+XPROINDIA,Mar 2022,ROCE %,22.0
+XPROINDIA,Mar 2023,ROCE %,25.0
+XPROINDIA,Mar 2024,ROCE %,15.0
+XPROINDIA,Mar 2025,ROCE %,8.0
+XPROINDIA,Mar 2026,ROCE %,4.0
+YASHO,Mar 2021,Debtor Days,73.0
+YASHO,Mar 2022,Debtor Days,78.0
+YASHO,Mar 2023,Debtor Days,56.0
+YASHO,Mar 2024,Debtor Days,74.0
+YASHO,Mar 2025,Debtor Days,72.0
+YASHO,Mar 2026,Debtor Days,80.0
+YASHO,Mar 2021,Inventory Days,125.0
+YASHO,Mar 2022,Inventory Days,126.0
+YASHO,Mar 2023,Inventory Days,147.0
+YASHO,Mar 2024,Inventory Days,130.0
+YASHO,Mar 2025,Inventory Days,247.0
+YASHO,Mar 2026,Inventory Days,186.0
+YASHO,Mar 2021,Days Payable,72.0
+YASHO,Mar 2022,Days Payable,105.0
+YASHO,Mar 2023,Days Payable,45.0
+YASHO,Mar 2024,Days Payable,46.0
+YASHO,Mar 2025,Days Payable,61.0
+YASHO,Mar 2026,Days Payable,65.0
+YASHO,Mar 2021,Cash Conversion Cycle,126.0
+YASHO,Mar 2022,Cash Conversion Cycle,99.0
+YASHO,Mar 2023,Cash Conversion Cycle,158.0
+YASHO,Mar 2024,Cash Conversion Cycle,157.0
+YASHO,Mar 2025,Cash Conversion Cycle,259.0
+YASHO,Mar 2026,Cash Conversion Cycle,201.0
+YASHO,Mar 2021,Working Capital Days,4.0
+YASHO,Mar 2022,Working Capital Days,32.0
+YASHO,Mar 2023,Working Capital Days,43.0
+YASHO,Mar 2024,Working Capital Days,6.0
+YASHO,Mar 2025,Working Capital Days,53.0
+YASHO,Mar 2026,Working Capital Days,51.0
+YASHO,Mar 2021,ROCE %,23.0
+YASHO,Mar 2022,ROCE %,13.0
+YASHO,Mar 2023,ROCE %,7.0
+YASHO,Mar 2024,ROCE %,9.0
+YASHO,Mar 2025,ROCE %,
+YASHO,Mar 2026,ROCE %,
+ZOTA,Mar 2011,Debtor Days,75.0
+ZOTA,Mar 2012,Debtor Days,71.0
+ZOTA,Mar 2014,Debtor Days,79.0
+ZOTA,Mar 2015,Debtor Days,77.0
+ZOTA,Mar 2019,Debtor Days,95.0
+ZOTA,Mar 2020,Debtor Days,112.0
+ZOTA,Mar 2021,Debtor Days,99.0
+ZOTA,Mar 2022,Debtor Days,102.0
+ZOTA,Mar 2023,Debtor Days,73.0
+ZOTA,Mar 2024,Debtor Days,55.0
+ZOTA,Mar 2025,Debtor Days,51.0
+ZOTA,Mar 2026,Debtor Days,50.0
+ZOTA,Mar 2011,Inventory Days,122.0
+ZOTA,Mar 2012,Inventory Days,141.0
+ZOTA,Mar 2014,Inventory Days,134.0
+ZOTA,Mar 2015,Inventory Days,175.0
+ZOTA,Mar 2019,Inventory Days,208.0
+ZOTA,Mar 2020,Inventory Days,139.0
+ZOTA,Mar 2021,Inventory Days,140.0
+ZOTA,Mar 2022,Inventory Days,121.0
+ZOTA,Mar 2023,Inventory Days,183.0
+ZOTA,Mar 2024,Inventory Days,201.0
+ZOTA,Mar 2025,Inventory Days,277.0
+ZOTA,Mar 2026,Inventory Days,324.0
+ZOTA,Mar 2011,Days Payable,77.0
+ZOTA,Mar 2012,Days Payable,90.0
+ZOTA,Mar 2014,Days Payable,0.0
+ZOTA,Mar 2015,Days Payable,0.0
+ZOTA,Mar 2019,Days Payable,104.0
+ZOTA,Mar 2020,Days Payable,82.0
+ZOTA,Mar 2021,Days Payable,77.0
+ZOTA,Mar 2022,Days Payable,78.0
+ZOTA,Mar 2023,Days Payable,116.0
+ZOTA,Mar 2024,Days Payable,126.0
+ZOTA,Mar 2025,Days Payable,111.0
+ZOTA,Mar 2026,Days Payable,176.0
+ZOTA,Mar 2011,Cash Conversion Cycle,120.0
+ZOTA,Mar 2012,Cash Conversion Cycle,123.0
+ZOTA,Mar 2014,Cash Conversion Cycle,212.0
+ZOTA,Mar 2015,Cash Conversion Cycle,251.0
+ZOTA,Mar 2019,Cash Conversion Cycle,199.0
+ZOTA,Mar 2020,Cash Conversion Cycle,169.0
+ZOTA,Mar 2021,Cash Conversion Cycle,161.0
+ZOTA,Mar 2022,Cash Conversion Cycle,145.0
+ZOTA,Mar 2023,Cash Conversion Cycle,140.0
+ZOTA,Mar 2024,Cash Conversion Cycle,131.0
+ZOTA,Mar 2025,Cash Conversion Cycle,217.0
+ZOTA,Mar 2026,Cash Conversion Cycle,198.0
+ZOTA,Mar 2011,Working Capital Days,102.0
+ZOTA,Mar 2012,Working Capital Days,70.0
+ZOTA,Mar 2014,Working Capital Days,78.0
+ZOTA,Mar 2015,Working Capital Days,80.0
+ZOTA,Mar 2019,Working Capital Days,175.0
+ZOTA,Mar 2020,Working Capital Days,152.0
+ZOTA,Mar 2021,Working Capital Days,143.0
+ZOTA,Mar 2022,Working Capital Days,108.0
+ZOTA,Mar 2023,Working Capital Days,111.0
+ZOTA,Mar 2024,Working Capital Days,75.0
+ZOTA,Mar 2025,Working Capital Days,100.0
+ZOTA,Mar 2026,Working Capital Days,84.0
+ZOTA,Mar 2011,ROCE %,20.0
+ZOTA,Mar 2012,ROCE %,32.0
+ZOTA,Mar 2014,ROCE %,6.0
+ZOTA,Mar 2015,ROCE %,-2.0
+ZOTA,Mar 2019,ROCE %,15.0
+ZOTA,Mar 2020,ROCE %,-2.0
+ZOTA,Mar 2021,ROCE %,-7.0
+ZOTA,Mar 2022,ROCE %,-17.0
+ZOTA,Mar 2023,ROCE %,-8.0
+ZOTA,Mar 2024,ROCE %,
+ZOTA,Mar 2025,ROCE %,
+ZOTA,Mar 2026,ROCE %,

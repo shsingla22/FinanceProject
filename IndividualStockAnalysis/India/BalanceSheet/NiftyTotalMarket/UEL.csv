@@ -1,0 +1,32 @@
+,parent_line_item,Mar 2015,Mar 2016,Mar 2017,Mar 2018
+Equity Capital,,20.0,20.0,20.0,20.0
+Reserves,,153.0,172.0,179.0,195.0
+Borrowings,,110.0,104.0,117.0,138.0
+Other Liabilities,,80.0,196.0,213.0,197.0
+Total Liabilities,,363.0,491.0,529.0,551.0
+Fixed Assets,,183.0,176.0,181.0,174.0
+CWIP,,-0.0,-0.0,-0.0,-0.0
+Investments,,2.0,26.0,28.0,3.0
+Other Assets,,178.0,288.0,320.0,374.0
+Total Assets,,363.0,491.0,529.0,551.0
+Land,Fixed Assets,4.0,4.0,16.0,16.0
+Building,Fixed Assets,4.0,4.0,4.0,4.0
+Plant Machinery,Fixed Assets,187.0,187.0,186.0,187.0
+Equipments,Fixed Assets,1.0,1.0,3.0,3.0
+Computers,Fixed Assets,0.0,1.0,0.0,0.0
+Furniture n fittings,Fixed Assets,1.0,1.0,2.0,2.0
+Vehicles,Fixed Assets,2.0,2.0,2.0,2.0
+Other fixed assets,Fixed Assets,0.0,1.0,1.0,1.0
+Gross Block,Fixed Assets,200.0,200.0,214.0,215.0
+Accumulated Depreciation,Fixed Assets,16.0,24.0,33.0,41.0
+Long term Borrowings,Borrowings,99.0,89.0,78.0,68.0
+Short term Borrowings,Borrowings,0.0,4.0,28.0,60.0
+Other Borrowings,Borrowings,10.0,11.0,10.0,10.0
+Trade Payables,Other Liabilities,34.0,125.0,131.0,128.0
+Advance from Customers,Other Liabilities,1.0,13.0,14.0,14.0
+Other liability items,Other Liabilities,45.0,58.0,67.0,56.0
+Inventories,Other Assets,64.0,82.0,45.0,98.0
+Trade receivables,Other Assets,82.0,117.0,190.0,184.0
+Cash Equivalents,Other Assets,16.0,69.0,36.0,40.0
+Loans n Advances,Other Assets,0.0,0.0,10.0,11.0
+Other asset items,Other Assets,16.0,21.0,38.0,40.0
