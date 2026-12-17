@@ -1,0 +1,888 @@
+{
+ "symbol": "AEQUS",
+ "stamp": "f7b57d5503f7fc84c3b3bb9a9732610f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:31:02",
+ "usage": {
+  "input": 133193,
+  "output": 14257,
+  "seconds": 111
+ },
+ "cost_usd": 0.817912,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1498.0,
+   "sales_prev_ttm_cr": 1003.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 409.0,
+   "sales_growth_latest_quarter": 0.45035460992907805,
+   "opm_pct": 3.4,
+   "industry": "Aerospace & Defense",
+   "broad_industry": "Aerospace & Defense",
+   "market_value_rank": 420
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106834843",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106725136",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652503",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106520047",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-26",
+    "title": "Investor presentation",
+    "doc_id": "106828542",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106715420",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'Intimation under Regulation 6(1) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106465420",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'Intimation under Regulation 7(1) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )'.",
+    "doc_id": "106465421",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'Intimation under Regulation 30 (5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements Regulations), 2015 ( Listing Regulations )'.",
+    "doc_id": "106465422",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'Intimation under Regulation 8(2) of the Securities Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106465423",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106476550",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106479253",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Press Release — a press release dated January 10, 2026, titled \"Rajeev Kaul Recognized as Co-Founder of Aequs Limited\".",
+    "doc_id": "106493957",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'Change of Corporate Identification Number (\"CIN\") of the Company'.",
+    "doc_id": "106499031",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Agreements — Agreements",
+    "doc_id": "106499625",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106503698",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Aequs Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511345",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Aequs Limited Reports Strong Performance in Q3 & 9M FY26\".",
+    "doc_id": "106511412",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106514470",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106514531",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Agreements — Agreements",
+    "doc_id": "106536458",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106537903",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106542583",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106546565",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106551492",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — Clarification in respect of Exercise Price and Vesting Criteria for all the grants under Aequs Employee Stock Option Plan 2025 ( ESOP 2025 )",
+    "doc_id": "106564431",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Resignation — Resignation of Mr Dinesh Iyer as Chief Financial Officer of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106565896",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Agreements — Agreements",
+    "doc_id": "106570432",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106572470",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106574049",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106574138",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106577196",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106594001",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Awarding of order(s)/contract(s) — customer intent to cease to place purchase orders",
+    "doc_id": "106594528",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Amalgamation/Merger — Aequs Limited has approved the Scheme of Amalgamation between AeroStructures Manufacturing India Private Limited, Aequs Engineered Plastics Private Limited and Aequs Force Consumer Products Private Limited (Wholly owned subsidiaries of the Company) with the Aequs Limited.",
+    "doc_id": "106598522",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106609660",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Appointment — Appointment of Mr. Ravi Kumar Assudani as Head of Engineering Consumer Business and designated as Senior Management Personnel of the Company w.e.f. May 11, 2026.",
+    "doc_id": "106616484",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release, titled \"Aequs and IIT Dharwad Roll Out Advanced Materials R&D Ecosystem\".",
+    "doc_id": "106624185",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106635965",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Aequs Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641790",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Aequs Limited Reports Strong FY26 Performance. Achieves Record Quarterly Revenue\".",
+    "doc_id": "106641880",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — Aequs Consumer Products Private Limited, a wholly owned subsidiary of Aequs Limited ( the Company ) has been sanctioned incentives under Special Incentives Scheme for ESDM Sector 2020-2030 by the Government of Karnataka on June 01, 2026, in relation to establishing a manufacturing facility at Ittigatti Village, Dharwad District.",
+    "doc_id": "106652722",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106658810",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — 'Submission of Financial Results in Machine Readable Form for the quarter and year ended March 31, 2026, pursuant to the e-mail dated June 08, 2026, received from National Stock Exchange of India Limited.'",
+    "doc_id": "106658968",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106668407",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 29, 2026.",
+    "doc_id": "106715401",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \" Aequs Delivers Another Record Quarter, Revenue Grows 55% YoY to &#8377;3,955 Million \".",
+    "doc_id": "106715531",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Aequs Delivers Another Record Quarter, Revenue Grows 55% YoY to INR 3,955 Million\".",
+    "doc_id": "106715676",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Appointment — Appointment of Ms BMP & Co. LLP, Practising Company Secretaries as Other of the company w.e.f. April 01, 2026.",
+    "doc_id": "106730359",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — Intimation regarding dispatch of letters providing a web link including exact path to the Notice of AGM and Annual Report for the financial year 2025 26.",
+    "doc_id": "106741322",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Appointment — Appointment of Ms. Reenah Simon Joseph as Chief Financial Officer and Key Managerial Personnel of the company w.e.f. August 31, 2026.",
+    "doc_id": "106761513",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Aequs Limited has informed the Exchange that, Aequs Toys HongKong Private Limited (ATHPL), a step-down wholly owned subsidiary of the Company has been wound up and dissolved through Members Voluntary Winding Up mode with effect from September 17, 2026.",
+    "doc_id": "106784600",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 25, 2026.",
+    "doc_id": "106794487",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Preferential issue — The Board of Directors of Aequs Limited, at their meeting held today i.e. Friday, September 25, 2026, inter alia, approved the preferential issue of warrants convertible into equity shares of the Company.",
+    "doc_id": "106794574",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — Intimation under Regulation 30 (5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106794621",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Press Release — a press release dated September 25, 2026, titled \"Aequs Board Approves INR 650 Crore Equity Infusion through Warrants by Promoter Group; 50 per cent Payable Upfront\".",
+    "doc_id": "106794793",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — investment made in Ajna Aerospace & Defence Private Limited, a Joint Venture of the Company.",
+    "doc_id": "106812433",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Press Release — a press release dated October 12, 2026, titled \"Aequs Announces Long-Term Supply Agreements with Safran for Aerospace Applications\".",
+    "doc_id": "106814573",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Press Release (Revised) — a revised press release dated October 12, 2026, titled Aequs Announces Long-Term Supply Agreements with Safran for Aerospace Applications",
+    "doc_id": "106814929",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "General Updates — the receipt of order from Office of the Regional Director, South Western Region in respect of rejection of the Scheme of Amalgamation between Aequs Limited (Transferee Company) and AeroStructures Manufacturing India Private Limited, Aequs Engineered Plastics Private Limited and Aequs Force Consumer Products Private Limited ( Transferor Companies ) and their respective members and creditors under S",
+    "doc_id": "106816081",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 26, 2026",
+    "doc_id": "106828522",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a Press Release dated October 26, 2026, titled, Aequs Revenue Grows 45% YoY to INR 4,091 Million in Q2; First Half Revenue Rises 50%",
+    "doc_id": "106828551",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'shifting of Corporate Office of Registrar and Share Transfer Agent of the Company w.e.f. December 01, 2026'.",
+    "doc_id": "106841281",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Amalgamation/Merger — sanction of Scheme of Amalgamation between Aequs Limited (\"Transferee Company) and AeroStructures Manufacturing India Private Limited, Aequs Engineered Plastics Private Limited and Aequs Force Consumer Products Private Limited ( Transferor Companies ) and their respective members and creditors under Section 233 of the Companies Act, 2013",
+    "doc_id": "106851385",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Updates — , submission of financial results for the quarter and half year ended September 30, 2026, in Machine Readable Form/Searchable Form.",
+    "doc_id": "106855125",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Amalgamation/Merger — Intimation regarding filing of order of sanctioning the Scheme of Amalgamation between Aequs Limited (\"Transferee Company ) and AeroStructures Manufacturing India Private Limited, Aequs Engineered Plastics Private Limited and Aequs Force Consumer Products Private Limited ( Transferor Companies ) and their respective members and creditors under Section 233 of the Companies Act, 2013, with Registrar",
+    "doc_id": "106875222",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Aequs is a precision manufacturer with two segments, aerospace and consumer. Aerospace makes aerostructure, actuation, landing-gear and engine parts (5,978 products) for Airbus, Boeing, Safran, Collins and others, from a vertically integrated cluster at Belagavi plus units in France and the US. It made 86% of revenue in Q2 FY27 and 84% in H1 FY27. Consumer makes components for a large global consumer-electronics brand at Hubballi and plastic toys for Mattel, and holds a cookware joint venture with Tramontina; it made 14% of Q2 and 16% of H1 FY27 revenue. Exports were 87% of H1 FY27 sales.",
+  "new": [
+   {
+    "name": "Consumer electronics precision components (Advanced Technology Products, Hubballi)",
+    "kind": "business_line",
+    "what": "Aequs built a new plant at Hubballi that machines mechanical enclosures and components for portable computers and smart devices for one of the largest global consumer-electronics players. Commercial production started around Q3 FY26, and operating costs began hitting the profit and loss account from Q4 FY26. This is the main reason consumer revenue more than doubled in H1 FY27, and also the main reason for the segment's losses. In Q2 FY27 the ramp-up stalled: product-update qualifications took longer than planned and consumer utilisation fell to 17%, so management withdrew its target of consumer EBITDA breakeven in Q4 FY27.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Production of components for smart devices commenced in 2026 per the company history slide; the plant began commercial operations in Q3 FY26 and is 'less than a year' old as of October 2026.",
+    "numbers": {
+     "revenue_cr": 131.1,
+     "revenue_period": "H1 FY27 (whole consumer segment, including toys)",
+     "share_of_sales_pct": 16,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": "Consumer utilisation 'still are targeting 40% to 50%'; EBITDA breakeven at about 50% utilisation; consumer EBITDA breakeven (earlier Q4 FY27) is being recalibrated; consumer PAT positive by FY30; steady-state asset turn about 1.5x and 18-20% EBITDA margin",
+     "market": "Consumer addressable market of over USD 126 billion by 2030 (whole consumer segment)"
+    },
+    "numbers_note": "The company does not split consumer electronics from toys, so the revenue and share shown are for the whole consumer segment. Revenue is ₹1,311 million in H1 FY27 against ₹632 million in H1 FY26 ('more than doubled'); Q2 FY27 consumer revenue was ₹577 million, up 52% year on year but down from ₹734 million in Q1. The ₹500 crore is the original FY27 consumer capex plan, which management now says will be cut back. Consumer gross block was about ₹830 crore at May 2026.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The consumer segment is already 16% of H1 FY27 sales, about ₹131 crore of ₹805 crore. In May 2026 management said ₹1,330 crore of consumer gross block at a 1.5x asset turn could produce about ₹2,000 crore 'closer to in '29'. That is now doubtful because the extra ₹500 crore capex is being scaled back and the ramp has slipped, so a 10-25% share is the defensible band.",
+    "earnings_effect": "Heavily loss-making today. The consumer segment EBITDA loss was ₹40.1 crore in Q2 FY27 and ₹76.3 crore in H1 FY27, against ₹15.1 crore in H1 FY26. Consumer segment ROCE was -25% annualised. The company group's consolidated EBITDA margin fell from 16% to 6%, and management says most consumer losses come from consumer electronics. Breakeven needs about 50% utilisation against 17% in Q2. The long-term goal is an 18-20% EBITDA margin at 75-80% utilisation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The consumer electronics unit is a new facility that began operating less than a year ago. Our programs are qualified."
+     },
+     {
+      "doc": "T1",
+      "quote": "Given these factors, we are recalibrating our path to the consumer EBITDA breakeven, which we had earlier indicated that it will be for Q4 FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "From the scale of investment perspective, its majority is attributable to the ATP."
+     }
+    ],
+    "watch": "Utilisation fell from 22% to 17% in Q2. Every yearly product update needs requalification. Costs are largely fixed, so losses widen whenever volumes slip, and no new breakeven date has been given."
+   },
+   {
+    "name": "Hosur aero-engine and landing-gear ecosystem",
+    "kind": "capacity",
+    "what": "Aequs plans a second vertically integrated aerospace cluster on a 250-acre SEZ/DTA site at Hosur, Tamil Nadu. It will make aero-engine and landing-gear components in hard metals (titanium, superalloys, steels). It will add processes Aequs does not have at Belagavi: ingot-to-billet, ring rolling and testing labs, with its forging and surface-treatment JV partners expected to follow. An MoU was signed in February 2026, ground has been broken, and the new Safran agreements include landing-gear work for Hosur. The first phase of investment begins in Q4 FY27 and commercial production starts in FY29.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "MoU with Government of Tamil Nadu signed February 16, 2026; ground-breaking in Q2/Q3 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1900,
+     "target": "First phase of investment begins with Q4 FY27 and commercial production will start in FY29; goal 'to be the largest manufacturer of aero-engine components'",
+     "market": null
+    },
+    "numbers_note": "The ₹1,900 crore is spread over 10 years and includes investment in JVs. Part of the ₹650 crore promoter warrant money and about ₹800 crore of term loans will fund this and other capex.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target, order value or capacity figure for Hosur is given. Revenue only starts in FY29, roughly at the edge of a three-year view.",
+    "earnings_effect": "This is an investment phase that spends ahead of revenue. Management has said vertical integration into engine components should bring 'some margin expansion' over time.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In February 2026, we signed an MoU with the government of Tamil Nadu to invest INR1,900 crores for 10 years for a new vertically integrated aerospace manufacturing ecosystem within a new aerospace and defense park at Hosur, across 250 acres in the SIPCOT Shoolagiri Industrial Park."
+     },
+     {
+      "doc": "T1",
+      "quote": "On our indicative roadmap, the first phase of investment begins with Q4 FY '27 and commercial production will start in FY '29."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are winning programs faster than we had planned, and those wins need investments ahead of the revenue they generate."
+     }
+    ],
+    "watch": "Many Hosur capabilities are new and still have to be built and qualified with customers, so revenue timing and returns on ₹1,900 crore are unproven."
+   },
+   {
+    "name": "Fully integrated Airbus A320 wheels for Safran Landing Systems",
+    "kind": "order",
+    "what": "At Farnborough in July 2026 Aequs signed its first contract to deliver completely assembled A320 wheels, without tyres, to Safran Landing Systems. The wheels will be made end-to-end at Belagavi from India-sourced aerospace aluminium, covering forging, machining, surface treatment and assembly. It is a single-source agreement of more than 15 years. Safran is moving this work outside its own plants for the first time, and it moves Aequs from parts to a complete flight-critical landing-system product.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Signed at Farnborough, July 2026 (Q2 FY27)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Contract value not disclosed; it is included in the USD 1,096 million order book.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to give the contract value, and no revenue figure is stated.",
+    "earnings_effect": "Not quantified. The CEO said it uses every capability in the ecosystem and is 'a much larger margin to us' across the chain, but declined to give specific margins.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And we signed our first contract for fully integrated Airbus A320 wheels with Safran Landing Systems."
+     },
+     {
+      "doc": "T2",
+      "quote": "This is the first time ever the customer has moved this capability outside its own facilities, as it was previously managed in-house."
+     },
+     {
+      "doc": "P1",
+      "quote": "The Safran A320 aircraft wheels agreement marks our first serial-production contract with a tenure exceeding 15 years."
+     }
+    ],
+    "watch": "The size and ramp-up timing are not disclosed, and full surface finishing and assembly at Belagavi still have to be brought in-house."
+   },
+   {
+    "name": "Ajna Aerospace UAV joint venture (defence drones)",
+    "kind": "partnership",
+    "what": "In January 2026 Aequs formed a JV with Accel India and Vagus Defence Tech & Aerospace Fund. The JV will source and license UAV technology, develop its own IP, and manufacture and sell unmanned aerial vehicles, mainly for Indian defence. Aequs holds about one-third and has invested about ₹25.8 crore in two steps. This takes Aequs into system-level defence products, which it has not made before.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "JV agreement January 16, 2026; investments March and October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 25.76,
+     "target": "'we would like to be more of a system level contributor' in Indian defence",
+     "market": null
+    },
+    "numbers_note": "The ₹25.76 crore is the sum of ₹10.01 crore (March 2026) and ₹15.75 crore paid on partly paid shares (October 2026). Ajna is consolidated at a 33% share in the JV-inclusive figures.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or target figures are given. As an equity-accounted JV it would not add to consolidated sales.",
+    "earnings_effect": "Not stated. Results come through share of JV profit or loss.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "More recently, we have partnered with Accel India and Vagus Defense to enter the design and manufacturing of unmanned aerial vehicles, primarily for India defense requirements."
+     },
+     {
+      "doc": "F051",
+      "quote": "the Company has made a further investment of INR 15,75,00,000/- in Ajna Aerospace & Defence Private Limited, a Joint Venture of the Aequs Limited"
+     }
+    ],
+    "watch": "There are no products, orders or revenue disclosed yet, and success depends on winning Indian defence UAV programmes."
+   },
+   {
+    "name": "Mattel replacing Hasbro as the key toys customer",
+    "kind": "customer_class",
+    "what": "Hasbro told Aequs's plastics subsidiary in April 2026 that it would stop placing purchase orders. Aequs signed a long-term agreement with Mattel, which began shipping in Q3 FY26. Q2 FY27 was a transition quarter: Mattel products had to be developed to new specifications while the old customer phased out, and component shortages slowed output. Management expects toys revenue to be almost entirely Mattel by Q4 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Mattel deliveries started Q3 FY26; Hasbro exit notified April 20, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Mattel volumes expected to absorb the capacity impact from Hasbro; toys to be 'almost completely' Mattel by Q4 FY27",
+     "market": "USD 80 billion global toys market"
+    },
+    "numbers_note": "No toys revenue split is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company does not split toys from consumer electronics, and no Mattel volume or value is stated.",
+    "earnings_effect": "The transition and component shortages lowered consumer utilisation and widened consumer losses in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Volumes from an existing customer were phasing out while we ramped up our business with Mattel, our new key customer."
+     },
+     {
+      "doc": "F028",
+      "quote": "received a communication from Hasbro S A (“Hasbro”), customer of AEPPL, via email stating Hasbro’s intent to cease to place purchase orders with AEPPL."
+     }
+    ],
+    "watch": "Toys depends on a single key customer, and the Mattel ramp-up is not yet shown in the numbers."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-12",
+    "what": "Long-term supply agreements with Safran for critical aerospace components, expanding the relationship to six Safran entities and including landing-gear work for the Hosur ecosystem",
+    "customer": "Safran",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F052",
+    "quote": "today announced the signing of long-term supply agreements with Safran, a global leader in the aerospace industry for critical components."
+   },
+   {
+    "date": "2026-07-29",
+    "what": "First contract for fully assembled Airbus A320 wheels, single source, tenure over 15 years",
+    "customer": "Safran Landing Systems",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "And we signed our first contract for fully integrated Airbus A320 wheels with Safran Landing Systems."
+   },
+   {
+    "date": "2026-07-29",
+    "what": "Long-term agreements with two new aerostructures Tier-1 customers signed at Farnborough",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "During the quarter we signed long-term agreements with two new Aerostructures Tier-1 customers, expanding our global base."
+   },
+   {
+    "date": "2026-05-26",
+    "what": "Long-term toys manufacturing agreement replacing Hasbro volumes",
+    "customer": "Mattel",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Yes, we have signed a long-term agreement with Mattel and both sides are fully committed to scaling volumes."
+   }
+  ],
+  "order_book": {
+   "value_cr": 9316,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "Our Aerospace order book stood at USD 1,096 Mn, providing long-term revenue visibility."
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-16",
+    "kind": "joint_venture",
+    "with": "Accel India VIII (Mauritius), Vagus Defence Tech & Aerospace Fund I (Ajna Aerospace & Defence)",
+    "what": "JV to license, develop, manufacture and sell unmanned aerial vehicles",
+    "opens": "System-level defence UAV business in India",
+    "value_cr": 25.76,
+    "doc": "F009",
+    "quote": "Aequs Limited (“Aequs”) has executed a Joint Venture Agreement and Shareholders Agreement, with Accel India VIII (Mauritius) Ltd, Vagus Defence Tech & Aerospace Fund I and Ajna Aerospace & Defence Private Limited on January 16, 2026."
+   },
+   {
+    "date": "2026-02-16",
+    "kind": "mou",
+    "with": "Guidance, nodal agency of the Government of Tamil Nadu",
+    "what": "Non-binding MoU to set up a manufacturing unit at Hosur",
+    "opens": "Aero-engine and landing-gear components ecosystem",
+    "value_cr": 1900,
+    "doc": "F015",
+    "quote": "the Company has entered into a nonbinding Memorandum of Understanding (“MoU”) with the Guidance, the nodal agency of the Government of Tamil Nadu (GoTN) on February 16, 2026 for setting up a manufacturing unit in the State of Tamil Nadu."
+   },
+   {
+    "date": "2026-03-26",
+    "kind": "mou",
+    "with": "Government of Karnataka",
+    "what": "Non-binding MoU for facilitation of expansion at Belagavi SEZ (aerospace) and Hubballi (consumer)",
+    "opens": "More aerospace and consumer capacity in existing clusters",
+    "value_cr": 2856,
+    "doc": "F022",
+    "quote": "The estimated cumulative investment (including investments already made and proposed) in these projects is approximately INR 2,856 Crores over a period of five years from FY 2026."
+   },
+   {
+    "date": "2026-05-15",
+    "kind": "technology_tie_up",
+    "with": "Indian Institute of Technology Dharwad",
+    "what": "Advanced materials R&D ecosystem for material characterisation, failure analysis and process simulation",
+    "opens": "In-house materials science and process R&D capability",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "Aequs group and the Indian Institute of Technology Dharwad (IIT-D), have set up an advanced research and development ecosystem for materials science and manufacturing innovation at IIT-D campus."
+   },
+   {
+    "date": "2026-05-22",
+    "kind": "joint_venture",
+    "with": "Aequs Cookware Private Limited (JV with Tramontina)",
+    "what": "Further rights-issue investment in the cookware JV",
+    "opens": "Continued funding of the consumer durables (non-stick cookware) JV",
+    "value_cr": null,
+    "doc": "F033",
+    "quote": "the Company has made a further investment in Aequs Cookware Private Limited, a Joint Venture of the Company, through a rights issue."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Government incentives for electronics components: MeitY PLI approval under the electronic component manufacturing scheme for mechanical enclosures, plus Karnataka ESDM incentives sanctioned for the Hubballi facility",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "During the quarter, we received approval from MeitY for PLI incentives under the electronic component manufacturing scheme."
+   },
+   {
+    "condition": "Component shortages and weather-related logistics disruption held back consumer (toys) volumes in Q2 FY27",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Volumes in the quarter were also held back by supply chain constraints, mainly certain components shortages on select products and weather-related logistic disruption."
+   },
+   {
+    "condition": "West Asia crisis lengthened logistics, so Aequs is stocking aerospace material weeks ahead, raising inventory and working capital",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "We are bringing inventory almost four weeks to six weeks ahead of the time, so that we don't have any problem in delivering to our customer commitments in aerospace predominantly."
+   },
+   {
+    "condition": "Long lead times for aerospace metals force advance buying; material costs are largely passed through under long-term contracts",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "And titanium typically is 52 weeks lead time."
+   },
+   {
+    "condition": "Global aerospace OEMs diversifying supply chains towards India, though management says tariffs have not changed customer strategies",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "particularly as OEMs diversify supply chains to leverage India."
+   }
+  ],
+  "summary": "The biggest new thing at Aequs is its consumer-electronics precision-component plant at Hubballi, which supplies one of the largest global electronics brands. Together with toys, consumer made 16% of H1 FY27 sales, about ₹131 crore, but lost ₹76 crore at EBITDA, and this pulled the consolidated EBITDA margin down from 16% to 6%. In October 2026 management withdrew its target of consumer breakeven in Q4 FY27 because qualification and supply problems cut utilisation to 17%. It still targets 40-50% utilisation and says breakeven needs about 50%. In aerospace, the new step is into landing-gear and engine work: a 15-plus-year single-source Safran A320 wheels contract, new Safran agreements across six entities, and a ₹1,900 crore Hosur ecosystem with revenue only from FY29. A small UAV defence JV (Ajna) is at an early stage. The aerospace order book is USD 1,096 million, about ₹9,316 crore at 85 per USD. Funding comes from a ₹650 crore promoter warrant issue and about ₹800 crore of term loans, and net debt to equity rose to 0.5x. What remains unproven is whether consumer electronics can scale to profitability, and what the Safran and Hosur programmes will be worth, since no values are disclosed.",
+  "nothing_new_because": null
+ }
+}

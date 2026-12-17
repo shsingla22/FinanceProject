@@ -1,0 +1,719 @@
+{
+ "symbol": "RATNAMANI",
+ "stamp": "d5ab60fc9be44dfda24b71f52568734f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:21:22",
+ "usage": {
+  "input": 78451,
+  "output": 17223,
+  "seconds": 135
+ },
+ "cost_usd": 0.658264,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4471.0,
+   "sales_prev_ttm_cr": 5375.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1348.0,
+   "sales_growth_latest_quarter": 0.1308724832214765,
+   "opm_pct": 14.0,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 379
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856186",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106631431",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106442390",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106849987",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106730665",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'ESG rating by NSE Sustainability Ratings & Analytics Limited'.",
+    "doc_id": "106492834",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Ratnamani Metals & Tubes Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523591",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Updates — 'ESG Rating By SES ESG Research Private Limited'.",
+    "doc_id": "106557025",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Ratnamani Metals & Tubes Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106624835",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Updates — 'Communication to the Shareholders of the Company for Deduction of Tax at Source (TDS) on Dividend payment during the Financial Year 2026-27 and Updation of their PAN, Email Address, Mobile Number, Choice of Nomination and Bank Account details'.",
+    "doc_id": "106659834",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — Cut-off date / record date for remote e-voting for the ensuing 42nd Annual General Meeting.",
+    "doc_id": "106665895",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — 'Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 for the subscription to shares of Ratnamani Middle East Company, LLC at Dammam, Kingdom of Saudi Arabia (KSA).",
+    "doc_id": "106671321",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Ratnamani Metals & Tubes Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106730574",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106754135",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'ESG rating/score by CRISIL ESG Ratings & Analytics Limited '.",
+    "doc_id": "106761982",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Updates — 'Intimation under Regulation 30 (7) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 for release of Corporate Guarantee for Credit Facilities amounting to &#8377; 50 Crore granted to Ratnamani Finow Spooling Solutions Private Limited (Subsidiary Company)'.",
+    "doc_id": "106814191",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Updates — ESG Rating by NSE Sustainability Ratings & Analytics Limited ''.",
+    "doc_id": "106820104",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Ratnamani Metals & Tubes Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106849892",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ratnamani makes stainless steel tubes and pipes for high-end uses (heat exchangers, boilers, instrumentation, power, refinery, fertiliser, nuclear and aerospace) and carbon steel welded line and process pipes (LSAW, HSAW, ERW, CSAW, plus coating) for oil and gas, city gas and water pipelines. It sells in India and abroad. In FY26 consolidated sales were ₹4,494 crore, of which the standalone pipes-and-tubes business was ₹3,689 crore (about 82%). Two subsidiaries make up most of the rest: Ravi Technoforge (bearing rings, ₹377 crore in FY26) and Ratnamani Finow Spooling Solutions (nuclear pipe spools, ₹390 crore in FY26). At the latest call the standalone order book was about ₹1,000 crore stainless steel and ₹1,700 crore carbon steel.",
+  "new": [
+   {
+    "name": "Ratnamani Finow Spooling Solutions (RFSS): nuclear pipe spools, now with a ₹2,700 crore export order",
+    "kind": "business_line",
+    "what": "RFSS is a 51% joint venture with Technoenergy AG (parent of FINOW GmbH, Germany). It fabricates high-integrity pipe spools, hangers and supports, mainly for nuclear power plants, and is the only Indian facility approved by NPCIL for this work. In August 2026 it won export orders of USD 286 million (about ₹2,700 crore), which took its order book above ₹3,000 crore. That backlog is many times its FY26 revenue of ₹390 crore. Spool capacity is being expanded from 1,400 MT to 4,000 MT a year.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "JV formed in 2023; FY26 was its first full year of operations",
+    "numbers": {
+     "revenue_cr": 156.96,
+     "revenue_period": "Q2 FY27 (Jul–Sep 2026); FY26 full year ₹390 crore",
+     "share_of_sales_pct": 11.6,
+     "growth_pct": 42.2,
+     "order_book_cr": 3000,
+     "order_value_cr": 2700,
+     "capex_cr": null,
+     "target": "At full potential, depending on the material, INR1,200 crores-INR1,500 crores (revenue); long-term EBITDA margin 25%-30%",
+     "market": "Any 1 GW greenfield nuclear plant needs 4,000 to 5,000 tons of pipe spools; India's 100 GW nuclear vision plus approvals for projects in Egypt, Turkey and Hungary"
+    },
+    "numbers_note": "Share of sales is Q2 FY27 RFSS revenue of ₹156.96 crore over consolidated revenue of ₹1,347.51 crore. Growth is against ₹110.37 crore in Q2 FY26. The order value comes from the company's own conversion of USD 286 million to about ₹2,700 crore. In November 2025 management put subsidiary capex at ₹225–250 crore each for RTL and RFSS, but gave no separate figure for RFSS. Q2 EBITDA was ₹85.9 crore (54.7% margin) and PAT ₹64.74 crore; Ratnamani owns 51%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management sizes RFSS at full capacity at ₹1,200–1,500 crore of revenue. That is 27–34% of today's trailing consolidated sales of ₹4,471 crore, but 16–21% of the ₹7,000–7,500 crore consolidated sales management has said the group can reach in two to three years.",
+    "earnings_effect": "Higher margin than the core business. Q2 FY27 EBITDA margin was 54.7%, against a 12.6% standalone margin. Management guides that the long-term margin should settle at 25%-30% and will fluctuate with the material dispatched.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "RFSS has secured a new export order worth approximately INR2,700 crores, taking its order book to over INR3,000 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "At full potential, depending on the material, INR1,200 crores-INR1,500 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Sustainable, but long-term margin should be 25%-30% at EBITDA level."
+     }
+    ],
+    "watch": "Revenue is lumpy because of nuclear inspections, the big export order is partly sub-contracted and traded (which may dilute margins), and only 51% of the profit belongs to Ratnamani."
+   },
+   {
+    "name": "Induction bends and hangers & supports at RFSS",
+    "kind": "product",
+    "what": "As part of the RFSS expansion, two Schäfer hot induction bending machines are being installed, adding 2,500 MT a year of induction bend capacity and 500 MT of hangers and supports alongside 4,000 MT of spools. Part of the expansion is commissioned, and induction bend production is due to start in Q3 FY27. This widens RFSS from nuclear spools into bends and supports for power, oil and gas and data centres.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Equipment commissioned in 2026; production from Q3 2026-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "induction bend production will start from Q3 2026-27, with the balance equipment expected over the next two quarters",
+     "market": null
+    },
+    "numbers_note": "Capacity is stated in tonnes only. No revenue figure is given for induction bends separately.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give 2,500 MT of capacity but no revenue or price figure for induction bends alone. Their value is included within RFSS's overall ₹1,200–1,500 crore potential.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Part of the expansion project has been commissioned; induction bend production will start from Q3 2026-27, with the balance equipment expected over the next two quarters."
+     },
+     {
+      "doc": "P1",
+      "quote": "Post-expansion annual capacity of 7,000 MT: pipe spools 4,000 MT, induction bends 2,500 MT (two Schäfer hot induction bending machines) and hangers & supports 500 MT."
+     }
+    ],
+    "watch": "Production has not yet started, and no orders specific to induction bends are disclosed."
+   },
+   {
+    "name": "Ravi Technoforge (RTL): bearing rings",
+    "kind": "acquisition",
+    "what": "RTL forges and machines bearing rings, gear blanks and auto components for global bearing makers such as SKF and Schaeffler. About 40% of its sales are exports. Ratnamani first bought into RTL in 2022 and now holds 75%. Revenue grew 33% to ₹377 crore in FY26, helped by customers moving production from China and Europe to India.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "2022 (initial stake); stake raised to 75% in 2025",
+    "numbers": {
+     "revenue_cr": 98.61,
+     "revenue_period": "Q2 FY27; FY26 full year ₹377 crore",
+     "share_of_sales_pct": 7.3,
+     "growth_pct": 3.1,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "RTL this year, we can consider a growth of 10% to 15%; with current plus ongoing capex revenues of anywhere between INR 700 crores to INR 750 crores",
+     "market": "The bearing market is put at 7% to 8%, maximum 10% CAGR up to 2035"
+    },
+    "numbers_note": "Share of sales is Q2 FY27 revenue of ₹98.61 crore over consolidated revenue of ₹1,347.51 crore. Growth is against ₹95.6 crore in Q2 FY26. The FY27 growth guidance was cut in May 2026 from 15–20% to 10–15%. Q2 FY27 EBITDA margin was 11.8%, down from 13.2%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's ₹700–750 crore revenue potential after the ongoing capex equals about 16% of the trailing ₹4,471 crore sales, or about 10% of a ₹7,000–7,500 crore group.",
+    "earnings_effect": "Lower margin than the core business: EBITDA margin was about 12% in FY26 and 11.8% in Q2 FY27, against the 16–18% long-run group range.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "For the full year, revenue grew by 33% to INR377 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "Both put together we will be able to reach the revenues of anywhere between INR 700 crores to INR 750 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "So same, RTL this year, we can consider a growth of 10% to 15%."
+     }
+    ],
+    "watch": "Growth slowed sharply in Q2 FY27 (+3%), guidance has already been cut, and RTL is capacity-constrained until the new plant runs."
+   },
+   {
+    "name": "Gen 3 wheel-bearing hubs and auto drivetrain parts (Jayva project, RTL)",
+    "kind": "product",
+    "what": "RTL is building a greenfield plant at Rajkot with an automatic high-speed hot former. The plant will make 3rd-generation wheel-bearing hubs and other drivetrain components for EVs and new passenger vehicles. RTL has already developed the hubs, the project is 60% complete and the mother forging machine is installed.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Hubs developed and plant under construction in 2026; commissioning targeted for December 2026 / within 2026-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "targeted for commissioning in 2026-27",
+     "market": null
+    },
+    "numbers_note": "No revenue or capex figure is given for this product line alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated for the hubs on their own. They sit inside RTL's overall ₹700–750 crore potential.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Successfully developed hubs for the fast-growing market of 3rd generation wheel bearings, which are being installed in EVs and the latest passenger vehicles"
+     },
+     {
+      "doc": "P1",
+      "quote": "Jayva Project is now 60% complete; the mother forging machine has been installed and commissioned in record time"
+     },
+     {
+      "doc": "T2",
+      "quote": "However, next year, when the new capacity, which we are installing comes into play, then the new customer and the new segment of some auto parts is what we can cater to."
+     }
+    ],
+    "watch": "No customer orders for the hubs are disclosed, and the auto segment is new for RTL."
+   },
+   {
+    "name": "Aerospace tubes: five-year global supply agreement with Safran",
+    "kind": "customer_class",
+    "what": "Ratnamani itself, not RFSS, signed a five-year global frame agreement with Safran to supply aerospace tubes. It has already supplied a critical seamless tube of 138 x 1 mm for an aerospace project. Management describes aerospace and defence as segments it is entering in order to move up the value chain while competition rises in ordinary stainless tubes.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Agreement signed in Q2 FY27 (Jul–Sep 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "maybe year one can be X, year two will be 1.2X, 1.3X. Slow and steady, there will be an increase.",
+     "market": null
+    },
+    "numbers_note": "The value Safran indicated is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management did not disclose the indicated value of the frame agreement, so it cannot be sized against ₹4,471 crore of sales.",
+    "earnings_effect": "not stated, though management presents defence and aerospace as moving up the ladder against margin pressure in power tubes",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It is a five-year frame agreement with some value which they have indicated."
+     },
+     {
+      "doc": "P1",
+      "quote": "Signed a global supply agreement with SAFRAN for aerospace tubes"
+     },
+     {
+      "doc": "T2",
+      "quote": "However, we continue to enter new segments like defence, which is increasing for us, aerospace, which is increasing for us."
+     }
+    ],
+    "watch": "This is a frame agreement with no firm quantity, so actual call-offs may stay small."
+   },
+   {
+    "name": "Nuclear-grade tubes from the standalone business (HP heater, hairpin and steam generator tubes)",
+    "kind": "product",
+    "what": "The parent company won a significant order for HP heater cold-finished tubes for an international nuclear project. It also won its first order for hairpin heat-exchanger seamless tubes in grade UNS N04400 and a development order from NPCIL for steam generator tubes in grade UNS N08800. These take its stainless and nickel-alloy tubes into critical nuclear components.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Q2 FY27 (Jul–Sep 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No order values are disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "None of these orders has a disclosed value, and the steam generator order is only a development order.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Secured a significant order for HP heater cold finished tubes for an international nuclear project"
+     },
+     {
+      "doc": "T1",
+      "quote": "along with a development order for steam generator tubes from Nuclear Power Corporation of India Limited."
+     }
+    ],
+    "watch": "A development order must still pass qualification before it turns into volume business."
+   },
+   {
+    "name": "Approval for carbamate condenser U-tubes (fertiliser)",
+    "kind": "product",
+    "what": "Ratnamani received approval from a leading global technology licensor to supply stainless steel seamless U-tubes for carbamate condensers used in fertiliser plants. It earlier said some fertiliser grades are not made in India.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Q2 FY27 (Jul–Sep 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an approval only. No orders or revenue are stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In the fertilizer sector, we have received approval to supply stainless steel seamless U-tubes for carbamate condensers from a leading global technology licensor and engineering company."
+     }
+    ],
+    "watch": "An approval does not guarantee orders."
+   },
+   {
+    "name": "Saudi Arabia cold-finished stainless seamless plant (Ratnamani Middle East Company JV)",
+    "kind": "geography",
+    "what": "Ratnamani holds 75% of a JV with the SESCO group in Dammam to make cold-finished stainless steel seamless tubes in Saudi Arabia, using mother hollows exported from India. The aim is to be local in KSA/GCC before competitors arrive. Ratnamani subscribed to the JV's shares in June 2026. The schedule has slipped: the May 2026 call still targeted March 2027, but the Q1 FY27 presentation shows March 2028 (revised).",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "JV agreement April 2025; company incorporated August 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Projected timeline March 2028 (revised)",
+     "market": null
+    },
+    "numbers_note": "No capex or revenue figure for the Saudi plant is given in these documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management folds Saudi into a ₹6,000 crore standalone potential with Odisha and other capacity, but gives no figure for Saudi on its own.",
+    "earnings_effect": "Management says margins on Saudi-made product will be lower than serving the same orders from India; the rationale is market share.",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "The JV shall also fulfil the objective of manufacturing seamless products locally, which are presently being imported by the consumers of KSA / GCC."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, currently, we are supplying cold-finished tubes from India to Saudi. Definitely margins in India are better."
+     },
+     {
+      "doc": "T2",
+      "quote": "So as of now, we still remain confident that the project can be finished within March 2027. If there is any spillage, it can be of three months."
+     }
+    ],
+    "watch": "The timeline has already slipped by a year amid the Middle East conflict, and Saudi duties could change once local mother-hollow makers start up."
+   },
+   {
+    "name": "US export pipe orders shipped duty-paid (DDP)",
+    "kind": "geography",
+    "what": "As domestic demand for stainless welded and carbon ERW pipes stayed weak, export demand from the US picked up sharply. Ratnamani now ships these orders on a duty-paid basis, so the 50% tariff and freight are built into both revenue and expenses. In November 2025 management had said it did not supply much to the US. A year later, about 20% of the order book is US orders.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Visible in FY27, especially Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "For next 6-12 months, yes, it is going to remain.",
+     "market": null
+    },
+    "numbers_note": "Management said US orders are 'around 20%' of the order book. It gave no rupee figure, and revenue includes tariff and freight pass-through.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Around 20% of a ₹2,600+ crore order book is US-bound, but that figure is inflated by the 50% tariff and no revenue share is stated.",
+    "earnings_effect": "Per-tonne profit is described as similar to history. Reported margin percentages fall because duty and freight are grossed up into revenue, and management says domestic orders would carry a better margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "However, there is a huge pickup in the demand from the U.S."
+     },
+     {
+      "doc": "T1",
+      "quote": "I don't have that number offhand, but I think around 20%."
+     },
+     {
+      "doc": "T3",
+      "quote": "America at the moment, because of the high-duty not only tariffs, but also anti-dumping, so large diameter pipe, we are not very hopeful and neither do we supply much to the United States."
+     }
+    ],
+    "watch": "This business depends on US tariff policy and freight rates, and it inflates revenue more than profit."
+   },
+   {
+    "name": "New carbon steel capacity: 18 m spiral mill, Odisha HSAW plant and 3LPE coating",
+    "kind": "capacity",
+    "what": "Ratnamani upgraded Spiral Mill-3 at Kutch to make HSAW pipes up to 18 metres long (100,000 tonnes a year), started HSAW production at a new Odisha plant, and commissioned a 25 lakh sq m a year external 3LPE coating plant there. Management says this restores carbon steel capacity that was offline during the move between locations and supports its revenue recovery.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Odisha HSAW in 2025; 18 m mill and Odisha 3LPE commissioned around July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "with Orissa, Saudi and circumferential capacity, revenue of INR 6,000 crores on standalone basis at peak",
+     "market": "Carbon steel bidding pipeline of line pipes and in-plant piping close to INR5,000 crores plus"
+    },
+    "numbers_note": "No capex figures are given for these lines.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These lines are part of the ₹6,000 crore standalone peak potential, but no separate figure is given for them.",
+    "earnings_effect": "Management expects margins to improve as utilisation rises and fixed costs are absorbed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the capacity front, Spiral Mill-3 to manufacture pipes up to 18 meters with an annual capacity of 100,000 tons has been commissioned."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have also commissioned our external 3LPE coating plant with an annual capacity of 25 lakh square meters at Odisha."
+     }
+    ],
+    "watch": "Domestic water and oil and gas demand remains weak, so the new capacity may stay under-used."
+   },
+   {
+    "name": "Hydrogen-compliant carbon steel pipes for Europe",
+    "kind": "technology",
+    "what": "Ratnamani completed what it describes as India's first supply of hydrogen-compliant carbon steel welded pipes, for a pipeline in Europe. It is also developing carbon capture and clad pipes.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Supplied by Q2 FY26 (2025)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "One order has been supplied, but no value or further orders are stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We successfully pioneered supply of hydrogen-compliant carbon steel welded pipes to Europe."
+     }
+    ],
+    "watch": "No repeat orders are disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-24",
+    "what": "Export orders for supply of pipe spools and hangers to RFSS",
+    "customer": "International customers of RFSS",
+    "value_cr": 2700,
+    "new_segment": false,
+    "doc": "F009",
+    "quote": "has received Export Orders for supply of Spools / Hangers aggregating to USD 286 Million (Approx. INR 2,700 Crores)."
+   },
+   {
+    "date": "2025-11-10",
+    "what": "Domestic carbon steel order intake in Q2 FY26 (line pipes and process pipes; line pipes about 60% oil and gas, 40% water)",
+    "customer": null,
+    "value_cr": 750,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "The INR 750 crores of order which is booked in the carbon steel segment is a mix of both line pipes and process pipe."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Five-year global supply frame agreement for aerospace tubes",
+    "customer": "Safran",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "It is a five-year frame agreement with some value which they have indicated."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Significant order for HP heater cold-finished tubes for an international nuclear project",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "Secured a significant order for HP heater cold finished tubes for an international nuclear project"
+   },
+   {
+    "date": "2026-11-06",
+    "what": "First order for hairpin heat-exchanger seamless tubes in UNS N04400 for a nuclear project",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "Secured our first order for hairpin heat exchanger seamless tubes in grade UNS N04400 for a nuclear project"
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Development order for steam generator tubes",
+    "customer": "Nuclear Power Corporation of India Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "along with a development order for steam generator tubes from Nuclear Power Corporation of India Limited."
+   },
+   {
+    "date": "2025-11-10",
+    "what": "Supply of hydrogen-compliant carbon steel pipes for a European pipeline",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "We successfully pioneered supply of hydrogen-compliant carbon steel welded pipes to Europe."
+   }
+  ],
+  "order_book": {
+   "value_cr": 2600,
+   "as_of": "2026-11-06 (Q2 FY27 call); standalone only, RFSS separately over ₹3,000 crore",
+   "doc": "T1",
+   "quote": "the order book has increased to over INR2,600 crores, around 30% higher than the previous quarter."
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-23",
+    "kind": "joint_venture",
+    "with": "Saudi Electric Supply Company (SESCO group), 25% partner",
+    "what": "Ratnamani subscribed to shares of Ratnamani Middle East Company, LLC, its 75% JV in Dammam",
+    "opens": "Local manufacture of cold-finished stainless seamless tubes for Saudi Arabia and the GCC",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "The JV shall also fulfil the objective of manufacturing seamless products locally, which are presently being imported by the consumers of KSA / GCC."
+   },
+   {
+    "date": "2026-11-06",
+    "kind": "partnership",
+    "with": "Safran",
+    "what": "Global supply agreement for aerospace tubes",
+    "opens": "The aerospace end market",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Signed a global supply agreement with SAFRAN for aerospace tubes"
+   },
+   {
+    "date": "2025-11-10",
+    "kind": "acquisition",
+    "with": "Minority holders of Ratnamani Trade EU AG",
+    "what": "Bought the remaining 40% of the Swiss stock-and-sale subsidiary",
+    "opens": "Full control of the European stainless steel stock-and-sale channel with a German warehouse",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We have acquired the remaining 40% equity stake in our Switzerland-based entity, Ratnamani Trade EU, making it a wholly-owned subsidiary."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Geopolitical disruption has sharply raised ocean freight, local transport and gas costs. These costs cannot be passed through on existing fixed-price orders.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The key exception has been freight and forwarding expenses, which have increased significantly due to the prevailing geopolitical uncertainties and their impact on global logistics."
+   },
+   {
+    "condition": "The 50% US tariff on duty-paid exports inflates revenue and expenses and dilutes reported margins. US demand is nonetheless strong.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Tariff still continues to remain 50%."
+   },
+   {
+    "condition": "Strong demand for stainless steel tubes from new thermal power plants, US LNG plants and data centres",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The demand will continue to be strong, maybe not only for the remainder part of the year, but next two, three years in this segment."
+   },
+   {
+    "condition": "New pierced-seamless capacity from carbon steel and other players is raising competition in stainless tubes, including power tubes.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "now since we have competition from the players who manufacture through other process route also, yes, the intensity of competition is higher."
+   },
+   {
+    "condition": "Water pipeline demand remains weak because state government finances are strained.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I mean, until and unless the oil prices and everything stabilize, the availability of fund to maybe these water projects is becoming a challenge."
+   }
+  ],
+  "summary": "The genuinely new parts of Ratnamani are its two subsidiaries and a set of new high-end end markets. The largest is RFSS, the nuclear pipe-spool JV. It earned ₹390 crore in FY26 and ₹157 crore in Q2 FY27 at a 54.7% EBITDA margin, and its order book jumped above ₹3,000 crore after a ₹2,700 crore export win in August 2026. Management sizes RFSS at ₹1,200–1,500 crore at full capacity, with long-term margins of 25–30%. That is roughly 16–34% of group sales depending on the base, and it would lift group margins. Ravi Technoforge (bearing rings, ₹377 crore in FY26) could reach ₹700–750 crore, but its growth has slowed and its margins of about 12% are below the core business. In the parent business, aerospace (Safran frame agreement), nuclear-grade tubes, a fertiliser approval, US duty-paid exports and new 18 m spiral and Odisha capacity are real steps, though mostly unsized. The Saudi cold-finishing plant has slipped to March 2028. The core business is under pressure: standalone EBITDA margin fell to 12.6% in Q2 FY27 on freight and tariff costs. Standalone FY27 sales guidance has been cut from ₹4,800–5,000 crore (May 2026) to ₹4,000–4,200 crore, with consolidated guidance of ₹5,000–5,200 crore. Still unproven are how fast RFSS converts its partly sub-contracted backlog, whether its margins hold, and whether the new markets produce real volume.",
+  "nothing_new_because": null
+ }
+}

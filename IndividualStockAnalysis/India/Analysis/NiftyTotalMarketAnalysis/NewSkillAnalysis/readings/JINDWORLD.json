@@ -1,0 +1,338 @@
+{
+ "symbol": "JINDWORLD",
+ "stamp": "7993f2108349628ff82e977d3ee360bd",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:38:57",
+ "usage": {
+  "input": 94688,
+  "output": 4608,
+  "seconds": 38
+ },
+ "cost_usd": 0.470912,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2322.0,
+   "sales_prev_ttm_cr": 2343.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 595.0,
+   "sales_growth_latest_quarter": 0.03839441535776622,
+   "opm_pct": 6.0,
+   "industry": "Other Textile Products",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 868
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106442644",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Jindal Worldwide Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442689",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Jindal Worldwide Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534135",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'Regulation 30 Updates'. Boards comments on fine levied by the exchange due to one day delay in Integrated Finance [under Regulation 29(3) of SEBI (LODR) Regulations, 2015].",
+    "doc_id": "106534179",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Jindal Worldwide Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106639405",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — ''.",
+    "doc_id": "106679903",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 -Submission of Updates on expected export growth due to INDIA UK FREE TRADEAGREEMENT\".",
+    "doc_id": "106700309",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — 'Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Submission of Updates on Jindal Mobilitric Private Limited (Subsidiary of JWL) Commercial operation '.",
+    "doc_id": "106701599",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \"SUBMISSION OF NEWSPAPER PUBLICATIONS NOTICE FOR TRANSFER OF EQUITY SHARES OF THE COMPANY TO THE INVESTOR EDUCATION AND PROTECTION FUND (IEPF) \".",
+    "doc_id": "106714037",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Jindal Worldwide Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106719395",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Updates — 'Submission of Update on Progress of Financial Performance in the First Quarter of FY 2026 27under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations,2015.'.",
+    "doc_id": "106720621",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting Held on Friday, 07th August, 2026",
+    "doc_id": "106730935",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Press Release\".",
+    "doc_id": "106731141",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Updates — 'Submission of Business Responsibility and Sustainability Report for the Financial Year 2025-2026'.",
+    "doc_id": "106732986",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Agreements — Agreements",
+    "doc_id": "106761622",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Press Release — a press release dated August 31, 2026, titled \"Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 : Press Release\".",
+    "doc_id": "106762596",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Change in Management — change in Management.",
+    "doc_id": "106766589",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106803853",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Jindal Worldwide Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846966",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106847272",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106869729",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Change in Management — Supplementary clarification with reference to the XBRL Change in Management General & PDF filed on dated 02nd September, 2026 relating to the re-appointment of various Directors in the Company.",
+    "doc_id": "106877797",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106880678",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Jindal Worldwide is an Ahmedabad-based, vertically integrated textile maker. It sells denim (140 million metres a year of capacity), bottom-weight fabrics (30 million metres), premium shirting fabrics (30 million metres) and dyed yarn (1,550 tonnes) to dealers, garment makers, buying houses and retail brands. Consolidated revenue for FY2025-26 was ₹2,285.5 crore, flat on the year before. Domestic sales were 90.55% of revenue and exports 9.45%. The documents give no split of sales by product segment. Beyond fabric, it has two in-house fabric brands, RICCORA and LINEN GRAZIA, and an electric two-wheeler subsidiary, Jindal Mobilitric.",
+  "new": [
+   {
+    "name": "Jindal Mobilitric electric two-wheelers",
+    "kind": "business_line",
+    "what": "Through its 99.93%-owned subsidiary Jindal Mobilitric, the company is entering electric scooters. The base for this was the acquisition of Earth Energy in May 2022. It has unveiled the R.20 and R.40 models and built a plant in Ahmedabad with a stated capacity of 2.5 lakh vehicles a year. In July 2026 the R40 was in the final stages of homologation, with dispatches expected from July 2026 subject to approvals. By August 2026 the company said production was operational and it targeted about 40 showrooms by FY27 and about 100 by FY28. This business is unrelated to textiles and is the company's main diversification.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Earth Energy acquired May 2022; R40 commercial dispatches expected from July 2026; production stated as operational by 31 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Company targets ~40 showrooms by FY27, with the balance to be rolled out by FY28 (about 100 showrooms); annual production capacity of 2.5 lakh electric two-wheelers.",
+     "market": null
+    },
+    "numbers_note": "No revenue, selling price, volume or capex figure is given for the EV business. The 2.5 lakh capacity is called 'stated' in one place and 'planned' in another. The annual report also mentions 'market presence across 12 states and entry into Nepal'. The parent has guaranteed the subsidiary's credit facilities with JIO Credit, but the guarantee amount is not visible in the excerpt.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give a capacity of 2.5 lakh vehicles a year and a showroom target, but no price, revenue or volume. It therefore cannot be sized against the ₹2,322 crore of trailing sales without estimating.",
+    "earnings_effect": "Not stated. The business is at an early stage: commercial dispatches were only beginning in mid-2026, and the parent has given a corporate guarantee for the subsidiary's borrowings.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Jindal Mobilitric has stated an annual electric two-wheeler production capacity of 2.5 lakh vehicles."
+     },
+     {
+      "doc": "F008",
+      "quote": "The vehicle is currently undergoing the final stages of homologation, and the Company expects to commence commercial dispatches from this July, 2026, subject to the receipt of the necessary regulatory approvals."
+     },
+     {
+      "doc": "F016",
+      "quote": "Company targets ~40 showrooms by FY27, with the balance to be rolled out by FY28; production already operational and dealer network expanding across India"
+     }
+    ],
+    "watch": "There are no sales figures yet, and a textile company entering a competitive scooter market with debt-funded support could absorb capital before it earns anything."
+   },
+   {
+    "name": "RICCORA and LINEN GRAZIA consumer fabric brands",
+    "kind": "product",
+    "what": "In 2024 the company launched two in-house fabric brands. RICCORA offers formal, casual and Indo-western fabrics, and LINEN GRAZIA offers premium linen. Their purpose is to move the company closer to retailers and end consumers, away from a purely business-to-business mill model.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue or other figure for the brands.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or capacity is stated for the brands, so they cannot be sized against total sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Launched the in-house fabric brand RICCORA, strengthening the Company’s movement towards consumer-facing and lifestyle-led textile offerings."
+     },
+     {
+      "doc": "R1",
+      "quote": "RICCORA marks JWL’s entry into the fashion and retail landscape."
+     }
+    ],
+    "watch": "The brands are described only in qualitative terms, and nothing shows they are yet a measurable part of sales."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The India–UK Free Trade Agreement is expected to remove tariffs on Indian textiles and apparel. This helps the company's export business, which is currently 9.45% of revenue.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F007",
+    "quote": "The India–UK FTA is expected to eliminate tariffs on a wide range of Indian textile and apparel products, providing Indian manufacturers with a long-awaited level playing field in the UK market."
+   },
+   {
+    "condition": "Input-cost swings and competitive pressure in textiles. Consolidated EBITDA fell 27% in FY26 and the EBITDA margin fell to 6.29% from 8.63%.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Changing consumer preferences, input cost movements, global market shifts, competitive pressures and rising sustainability expectations required organisations to remain focused and resilient."
+   },
+   {
+    "condition": "Indian mobility is shifting towards electric vehicles, which supports the case for the new EV business.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "India’s mobility landscape is gradually moving towards cleaner, smarter and technology-led transportation."
+   }
+  ],
+  "summary": "The core textile business is mature. Sales were flat at about ₹2,286 crore in FY26 and EBITDA margin fell to 6.29%. The one genuinely new business is Jindal Mobilitric, an electric two-wheeler maker with a stated capacity of 2.5 lakh vehicles a year. It expected R40 dispatches from July 2026 and targets about 40 showrooms by FY27 and about 100 by FY28. The documents give no EV revenue, prices or capex, so its possible share of the ₹2,322 crore of sales cannot be sized, and its effect on earnings is not stated beyond the parent guaranteeing its borrowings. The 2024 fabric brands RICCORA and LINEN GRAZIA are an adjacent step towards consumers, also with no figures. The India–UK FTA is a possible export tailwind, though exports are under 10% of sales. Separately, the board approved a rights issue of up to ₹650 crore with an aim of being debt-free by FY27; this would strengthen the balance sheet but is not a new business. No call transcript or presentation was provided. The main unproven points are whether the EV venture sells at scale and at what cost.",
+  "nothing_new_because": null
+ }
+}

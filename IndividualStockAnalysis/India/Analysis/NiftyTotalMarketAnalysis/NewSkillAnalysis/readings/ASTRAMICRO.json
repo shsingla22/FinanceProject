@@ -1,0 +1,954 @@
+{
+ "symbol": "ASTRAMICRO",
+ "stamp": "264502d1c4f195c30881e93bd0d45e14",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:37:14",
+ "usage": {
+  "input": 141846,
+  "output": 20460,
+  "seconds": 159
+ },
+ "cost_usd": 0.976584,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1188.0,
+   "sales_prev_ttm_cr": 1082.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 263.0,
+   "sales_growth_latest_quarter": 0.22325581395348837,
+   "opm_pct": 33.0,
+   "industry": "Aerospace & Defense",
+   "broad_industry": "Aerospace & Defense",
+   "market_value_rank": 444
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106866167",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106746681",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106651276",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540003",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450049",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-12",
+    "title": "Investor presentation",
+    "doc_id": "106856696",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106734445",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Astra Microwave Products Limited has submitted to the Exchange, the Un-Audited financial results for the period ended September 30, 2025.",
+    "doc_id": "106441462",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Press Release on the Un-Audited Financial Results of the Company for the Second quarter and Half Year ended 30th September, 2025\".",
+    "doc_id": "106441485",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106448454",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106466115",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106467262",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106477907",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106491763",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Astra Microwave Products Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106531638",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 12, 2026.",
+    "doc_id": "106531656",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Change in Management — Change in the Key Managerial Personnel of the Company",
+    "doc_id": "106531724",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"Press Release on the Un-Audited Financial Results of the Company for the quarterand nine months ended December 31, 2025.\".",
+    "doc_id": "106531775",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 27, 2026.",
+    "doc_id": "106546495",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Press Release — Demerger of Space, Meteorology and Hydrology Business into a Separate Listed Entity.",
+    "doc_id": "106546517",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Press Release (Revised) — a revised press release dated February 27, 2026, titled \"Revised Press Release\".",
+    "doc_id": "106546945",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Updates — 'Disclosure of Information under Regulation 30 of SEBI (LODR) Regulations, 2015. '.",
+    "doc_id": "106551257",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — Intimation regarding Participation in Defence Conclave 2026.",
+    "doc_id": "106551617",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — Receipt of order by Astra Rafael Comsys Private Limited, Joint Venture Company.",
+    "doc_id": "106578001",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Resignation — Resignation of Mr. S. Gurunatha Reddy (DIN: 00003828) as Managing Director of the company w.e.f. September 30, 2026.",
+    "doc_id": "106579403",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106579406",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Press Release — a press release dated April 03, 2026, titled \"Press Release - Stepping down from the position of Managing Director of the Company.\".",
+    "doc_id": "106579407",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — Intimation regarding communication to shareholders under Second 100 Day Campaign Saksham Niveshak.\"",
+    "doc_id": "106611453",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Astra Microwave Products Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106640913",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Press Release on the Audited Financial Results of the Company for the quarter and yearended March 31, 2026.\".",
+    "doc_id": "106641538",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Demerger — Announcement of approval of the Scheme of Arrangement by the Board of Directors of Astra Microwave Products Limited ( AMPL / Demerged Company ) pursuant the Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulation ).",
+    "doc_id": "106659640",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Outcome of Board Meeting — Announcement of approval of the Scheme of Arrangement by the Board of Directors of Astra Microwave Products Limited ( AMPL / Demerged Company ) pursuant the Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulation )",
+    "doc_id": "106659682",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106717554",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Astra Microwave Products Limited has submitted to the Exchange, the Un-Audited financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106734194",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 10, 2026.",
+    "doc_id": "106734206",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106734226",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106734426",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106734458",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Press Release on the Un-Audited Financial Results of the Company for the first quarter ended 30th June, 2026\".",
+    "doc_id": "106734651",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106749796",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "General Updates — Letter to shareholders in relation to Notice and Annual Report of the Company for FY 2025-26",
+    "doc_id": "106753396",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Scheme of Arrangement — Receipt of Observation letter with no adverse observations/No Objection letter from the Stock Exchanges on the Scheme of Demerger.",
+    "doc_id": "106834546",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Astra Microwave Products Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106856365",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 12, 2026.",
+    "doc_id": "106856409",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Press Release on the Un-Audited Financial Results of the Company for the Second quarterand Half Year ended 30th September, 2026\".",
+    "doc_id": "106856838",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106882673",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — Conversion of 2013885 convertible warrants and Allotment of equal number of Equity Shares of the Company to warrant holders pursuant to exercise of right for conversion of warrants into equity shares.",
+    "doc_id": "106883642",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Conversion — Conversion of 2013885 convertible warrants and Allotment of equal number of Equity Shares of the Company to warrant holders pursuant to exercise of right for conversion of warrants into equity shares.",
+    "doc_id": "106883649",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — Submission of Certificate from Statutory Auditor in terms of Regulation 169(4) & (5) of theSecurities and Exchange Board of India (Issue of Capital and Disclosure Requirements) Regulations 2018.",
+    "doc_id": "106883713",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Agreements — Agreements",
+    "doc_id": "106884761",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106884764",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Astra Microwave designs and makes radio-frequency and microwave electronics for defence, space and weather uses: radar modules and antenna units, electronic-warfare and missile/telemetry subsystems, in-house MMIC chips, space payload electronics and Doppler weather radars. Its customers are mainly DRDO, BEL and other defence PSUs, HAL, ISRO/SAC and the India Meteorological Department, plus 'deemed exports' to its Rafael joint venture. In FY26 radar was nearly 60% of revenue and space plus meteorology about 16%. In Q2 FY27 the split was defence 82.7%, exports including deemed exports 6.2%, meteorology 5.8% and space 4.8%. Consolidated sales for the last four quarters were ₹1,188 crore.",
+  "new": [
+   {
+    "name": "Uttam radar AAAU production contract from HAL",
+    "kind": "order",
+    "what": "In July 2026 HAL ordered 122 active antenna array units and 121 interface frames for the Uttam AESA radar on the Tejas Mk1A. It is the largest order in the company's history and roughly doubled its order book. Astra moves from developing these units to multi-year serial production. Delivery runs 12 units by March 2028, then about 25 a year from FY29, rising to 33-34 a year.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Order received July 2026 (filing dated 2026-07-30)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1844,
+     "capex_cr": null,
+     "target": "12 numbers by March 2028; around 25 units in FY29 and 33-34 units a year thereafter",
+     "market": null
+    },
+    "numbers_note": "The documents give four values for this order. T1 says ₹1,844 crore. The exchange filing F026 says ₹2,205.23 crore including taxes and GST. T2 says about ₹1,870 crore without GST. P1 lists ₹1,878.8 crore. The first-12-units deadline moved from September 2027 (T2) to March 2028 (T1).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At 25 of 122 units in FY29, about ₹378 crore comes from ₹1,844 crore × 25/122. That is about 32% of current sales of ₹1,188 crore. Against the roughly ₹2,000 crore FY29 turnover management guides to, it is about 19%.",
+    "earnings_effect": "Management attributes record margins to production-order mix. It says production orders provide strong revenue visibility with healthy profitability. No order-specific margin is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the order book front, a key highlight during this period was securing a landmark order for the Uttam AAAU, valued at INR1,844 crores order from HAL."
+     },
+     {
+      "doc": "T1",
+      "quote": "But as for the contract, we need to deliver 12 numbers by March 2028."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, actually, around 25 units initially to begin with in FY29, and then thereafter we go to 33 to 34 units also."
+     }
+    ],
+    "watch": "Deliveries depend on HAL's Tejas Mk1A schedule, and the first-batch deadline has already slipped by six months."
+   },
+   {
+    "name": "Astra-branded counter-drone system (D4 radar, jammer, EM wall)",
+    "kind": "product",
+    "what": "Astra took a DRDO transfer of technology for a counter-drone radar and built a complete soft-kill system around it, with a jammer. It is integrating hard-kill options: remote weapons, gun mounts and kamikaze drones. In July 2026 it demonstrated an electromagnetic wall and a vehicle-mounted anti-drone system. It says it is the only one of seven ToT licensees, apart from BEL, actually making and selling the radar. This is the company's first own-IP system product line.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Demonstrations in July 2026; complete system ready by Diwali 2026; earlier generic version lost bids in 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "hopeful of a minimum 30% of the overall market that opens up",
+     "market": "INR3,000 crore-INR5,000 crores in the next five years timeframe (management projection); separately cited as INR30,000-50,000 crore for the whole government counter-drone space"
+    },
+    "numbers_note": "The market size is stated inconsistently in T1. The analyst repeated it as INR30-50 billion (₹3,000-5,000 crore), but management then said ₹30,000-50,000 crore for the entire government counter-drone space. No sales figure is given.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Taking 30% of a ₹3,000-5,000 crore five-year market gives about ₹180-300 crore a year, or 15-25% of today's ₹1,188 crore. I set the band lower because the bids are competitive, there are only first sales so far, and Astra lost three earlier bids on cost.",
+    "earnings_effect": "Not stated for this product. Management says new system solutions may trade a lower upfront margin for multi-year AMC and upgrade revenue, but overall should stay about as healthy as the current business.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We successfully realized counter-drone radar and delivered to DRDO for the final integration and trials."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have demonstrated our counter-drone radar and booked sales in that successfully out of the seven companies to whom the TOT was given."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are hopeful that at least we will get a minimum 30% of the overall market what it is opened up."
+     }
+    ],
+    "watch": "The business is won through competitive bids, and Astra was L2 and lost three counter-drone bids in 2025 because its product was too costly."
+   },
+   {
+    "name": "Own-IP bird detection radar and low-level lightweight radar",
+    "kind": "product",
+    "what": "Astra has two complete radars of its own design and brand. One is a bird detection radar, which is in demonstration and was bid in a first RFP. The other is a low-level lightweight radar with a 40-50 km range, built to an Army requirement, which will enter demonstrations in forthcoming tenders. They mark the shift from supplying subsystems to selling complete, IP-owned systems.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Promised in 2025; delivered as products by Diwali 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "bird detection radar: close to INR200-300 crore in the next two to three years; LLLR: visibility of at least close to INR1,000 crore in the next five years",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹200-300 crore over 2-3 years is about ₹70-150 crore a year. ₹1,000 crore over five years is about ₹200 crore a year. Together, at full run-rate, that would be roughly 10-25% of ₹1,188 crore. I set the band lower because neither radar has an order yet.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have an Astra-designed, Astra-branded bird detection radar, and we have a low-level lightweight radar with a range of about 40-50 km."
+     },
+     {
+      "doc": "T1",
+      "quote": "Overall business, we expect roughly around, for this particular radar alone, close to around INR200 crore-INR300 crores in the next two to three years."
+     },
+     {
+      "doc": "T1",
+      "quote": "This potential for this particular product, we have an visibility of at least close to around INR1,000 crores in the next five years timeframe"
+     }
+    ],
+    "watch": "Both radars still have to win field trials and competitive tenders before any revenue comes in."
+   },
+   {
+    "name": "Electronic mines",
+    "kind": "product",
+    "what": "Astra is developing new-age electronic mines, which management calls a high-potential global product. It cites P1's MoU with Premier Explosives under its expansion strategy. Management sized annual demand using an AI tool.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Mentioned as a driver in May 2026; development disclosed in November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "in excess of $750 million annually (about ₹6,375 crore at 85 per US$)"
+    },
+    "numbers_note": "The US$ figure is converted at 85 per US$; the documents give no rate. Management said the number was 'derived from Claude', not from a market study.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only figure is a global demand estimate. There is no order, target share or revenue plan.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are also developing, I must share with you, a very high-potential global product, which is in the new-age electronic mines."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think that number itself comes in excess of $750 million annually."
+     }
+    ],
+    "watch": "The product is unfinished and the market figure is not sourced from any study."
+   },
+   {
+    "name": "Su-30 EW suite (Angad) as DCPP/lead integrator, plus Virupaksha radar AAAU",
+    "kind": "technology",
+    "what": "Astra won a development-cum-production-partner role, as lead system integrator, for the Su-30 electronic-warfare suite. It is also developing the antenna array unit for the Su-30 Virupaksha radar. This moves it from subsystem supplier towards owning a full system on a fighter platform. It has delivered hardware for the first radar prototype.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "EW suite award reported November 2025 / Q3 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "at least INR3,000 crores worth of business coming in from Su-30, Virupaksha as well as Angad",
+     "market": null
+    },
+    "numbers_note": "The ₹3,000 crore figure is expected future order intake, not orders in hand.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Production orders are expected only around calendar 2029, so little production revenue falls within three years. Development revenue is not quantified.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We also secured strategically significant wins such as DcPP for EW suites for Su-30 platform"
+     },
+     {
+      "doc": "T2",
+      "quote": "and at least INR3,000 crores worth of business coming in from Su-30, Virupaksha as well as Angad."
+     },
+     {
+      "doc": "T1",
+      "quote": "Let's say, to answer his question, I think calendar year 2029 is when you should be looking at these orders."
+     }
+    ],
+    "watch": "Timing depends on DRDO qualification and user trials, which have repeatedly slipped."
+   },
+   {
+    "name": "AMCA radar AAAU development (lowest bidder)",
+    "kind": "order",
+    "what": "Astra emerged as L1 for developing the active antenna array unit of the AMCA fifth-generation fighter radar, with BEL as L2. This places it in the supply chain of India's next fighter programme. Production volumes are unknown.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "T1 does not mention this contract being received.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a development contract with no stated value, and management says it does not know the production numbers.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "I'm also pleased to announce that we have emerged as the lowest bidder in AAAU of AMCA program."
+     }
+    ],
+    "watch": "There is no confirmation yet that the contract was signed, and AMCA production is many years away."
+   },
+   {
+    "name": "QRSAM radar subsystems",
+    "kind": "order",
+    "what": "Astra supplies subsystems for BEL's QRSAM air-defence programme. First-of-production-model orders are being executed in Q3 and Q4 FY27. The main contract still awaits BEL's own award. This is mainly a large extension of its existing BEL subsystem business.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "FOPM orders received around Q4 FY26-Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "at least INR700 crores, INR800 crores worth of orders to be added from for QRSAM for the first 3 regiments",
+     "market": null
+    },
+    "numbers_note": "In November 2025 (T5) management expected QRSAM revenue to start in FY27. T1 now expects execution of the main order in Q4 FY28 or FY29.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹700-800 crore executed over roughly three to four years is about ₹200 crore a year. That is about 10% of the ~₹2,000 crore FY29 turnover management guides to.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So that will leave at least INR700 crores, INR800 crores worth of orders to be added from for QRSAM for the first 3 regiments only, at least for now."
+     },
+     {
+      "doc": "T1",
+      "quote": "So in all probability, execution will start for QRSAM, I think, maybe in FY28, last quarter or maybe in FY29."
+     }
+    ],
+    "watch": "This depends on BEL winning the main contract, which has slipped repeatedly."
+   },
+   {
+    "name": "Astra Rafael Comsys (ARC) software-defined radio JV scaling up",
+    "kind": "partnership",
+    "what": "Astra owns 50% of ARC, its joint venture with Israel's Rafael. ARC makes software-defined radios and related electronic-warfare and electro-optic products. ARC's sales are rising sharply on IAF and HAL orders. Astra earns a share of ARC's profit and also supplies it RF modules at about 40-45% gross margin.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "JV formed August 2019; sharp scale-up in FY26-FY27",
+    "numbers": {
+     "revenue_cr": 334,
+     "revenue_period": "H1 FY27 (ARC's own sales)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 913,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "over INR600 crores in FY27; next year targeting around INR1,000 crores",
+     "market": "next three years close to INR5,000 crore for airborne SDRs and close to INR3,000 crore for ground SDRs"
+    },
+    "numbers_note": "ARC is equity-accounted, so its sales are not in Astra's consolidated revenue; only its share of profit is. T1 also contains 'INR3,600 crores plus for the joint venture company', which conflicts with the ₹600-700 crore stated elsewhere in the same call. ARC's FY26 sales were ₹360 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Astra's own sales to ARC appear under exports and deemed exports, which were 11.9% of FY26 standalone revenue (via ARC and Aelius) and 6.2% in Q2 FY27. ARC is guided to grow from about ₹600 crore to ₹1,000 crore.",
+    "earnings_effect": "Astra expects at least about ₹20 crore share of profit in FY27, against about ₹8 crore in FY26. Supplies to ARC carry about 40-45% gross margin.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "It is expected to deliver a top line of over INR600 crores in FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "Next year, we are targeting around INR1,000 crores, as far as the JVC is concerned."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, basing on that, on INR600 crores top line, at least about INR20 crores plus of will be our share of profit for the entire year."
+     }
+    ],
+    "watch": "ARC missed the first phase of the Army manpack SDR order because of software bugs, and FY26 profit was hit by a forex provision."
+   },
+   {
+    "name": "MMIC chips sold to outside customers",
+    "kind": "product",
+    "what": "Astra's in-house MMIC chip unit, started in 2005, mostly feeds its own subsystems. It is now selling chips outside: a ₹45 crore BEL order for MMIC chipsets, plus leads from the US and Europe. Management expects export business in a couple of years.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "BEL chipset order in Q1 FY27; export leads in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 45,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Apart from one ₹45 crore domestic order, the documents give no revenue target or market size for external chip sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "During this quarter, we secured one good order from Bharat Electronics about INR45 crores worth of contract for all MMIC chipsets, proving our strong capabilities in radar core components."
+     },
+     {
+      "doc": "T1",
+      "quote": "At the component level, we are also seeing interest in our MMIC portfolio, with inquiries and leads emerging from markets such as in U.S. and Europe, which probably translate into the business in next couple of years."
+     }
+    ],
+    "watch": "Export chip leads have not yet turned into orders."
+   },
+   {
+    "name": "Space, meteorology and hydrology demerged into Astra Space Technologies (ASTL)",
+    "kind": "business_line",
+    "what": "Astra is demerging its space, weather and hydrology business into a separately listed company. Shareholders will get one ASTL share per Astra share. ASTL plans its own satellite constellation, space-data services and supply into global space supply chains. The NCLT application was filed on 7 December 2026. For Astra Microwave itself, this removes a higher-margin segment and leaves a pure defence company.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "In-principle approval February 2026; scheme approved June 2026; exchange no-objection October 2026; NCLT filing December 2026",
+    "numbers": {
+     "revenue_cr": 110.6,
+     "revenue_period": "FY26 (space electronics only)",
+     "share_of_sales_pct": 16,
+     "growth_pct": null,
+     "order_book_cr": 900,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "first-year guidance INR300-plus crores with at least 18%-20% PBT margin; around INR800-900 crores by FY31; INR2,250-2,500 crores cumulative over four years",
+     "market": "Indian space economy from about $8 billion to $44 billion by 2033 (as stated)"
+    },
+    "numbers_note": "The ~16% share is space and meteorology combined in FY26 (T3). ₹900 crore is the expected year-end carry-forward order book; the current space order book is ₹220 crore. ₹110.6 crore is space only (P1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "After the demerger this business leaves Astra Microwave's sales, so it shrinks the remaining company's revenue by about the ~10-16% it now contributes rather than adding to it.",
+    "earnings_effect": "Space margins are higher than defence, so the demerger removes a higher-margin segment from Astra Microwave. ASTL is guided to an 18-20% PBT margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "When the scheme is complete, every Astra shareholder will receive shares in ASTL, one ASTL share for every Astra share you hold."
+     },
+     {
+      "doc": "T1",
+      "quote": "With annual revenue, I would expect it to reach around INR800 crore-INR900 crores by FY31, based on our current visibility."
+     },
+     {
+      "doc": "T3",
+      "quote": "Definitely the space margins are better compared to even defence also, but when you look at the overall space sales contribution"
+     }
+    ],
+    "watch": "The demerger still needs NCLT approval, and ASTL's satellite and data plans have no orders yet."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-30",
+    "what": "122 AAAUs and 121 interface frames for the Uttam radar",
+    "customer": "Hindustan Aeronautics Limited",
+    "value_cr": 2205.23,
+    "new_segment": false,
+    "doc": "F026",
+    "quote": "has received an order for procurement of 122 (One Hundred and Twenty-Two) Nos. of AAAU and 121 (One Hundred and Twenty-One) Interface Frames for Uttam Radar for a total consideration of Rs. 2205.23 Crores inclusive of all applicable taxes and GST."
+   },
+   {
+    "date": "2026-01-08",
+    "what": "SDR integration on MiG-29 and 24 SDRs for LCA Mk-1A (order to the JV ARC)",
+    "customer": "Indian Air Force",
+    "value_cr": 275.27,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "has bagged Rs. 275.27 crores (including taxes) worth of order on 8th January, 2026 from Indian Air Force for Integration of Software Defined Radio (SDR) on MiG-29 aircraft"
+   },
+   {
+    "date": "2026-04-01",
+    "what": "Supply of software-defined radios (order to the JV ARC, part flows to Astra)",
+    "customer": "Hindustan Aeronautics Limited",
+    "value_cr": 250.58,
+    "new_segment": false,
+    "doc": "F017",
+    "quote": "has bagged Rs. 250.58 crores (including taxes) worth of order on 01st April, 2026 from Hindustan Aeronautics Limited (HAL) for Supply of Software Defined Radio (SDR) for HAL, Bangalore."
+   },
+   {
+    "date": "2025-12-11",
+    "what": "Six S-band polarimetric Doppler weather radars with AWS, disdrometers and 7-year CAMC",
+    "customer": "India Meteorological Department",
+    "value_cr": 171.38,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "has received an order for procurement of 06 (Six) Nos. of Klystron-based S-band Polarimetric Doppler Weather Radars (DWRs) along with associated systems including AWS and Disdrometers with 03 years warranty followed by 07 years CAMC for a total consideration of Rs.171.38 crores inclusive of all applicable taxes and GST."
+   },
+   {
+    "date": "2025-12-12",
+    "what": "Modules, cable assemblies and antennas for SDRs",
+    "customer": "Astra Rafael Comsys Private Limited (JV)",
+    "value_cr": 124,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "has received an order for Supply of Modules, Cable Assemblies and Antenna for SDR for a total consideration of Rs.124 crores inclusive of all applicable taxes from Astra Rafael Comsys Private Limited (Joint Venture company)."
+   },
+   {
+    "date": null,
+    "what": "MMIC chipsets",
+    "customer": "Bharat Electronics",
+    "value_cr": 45,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "During this quarter, we secured one good order from Bharat Electronics about INR45 crores worth of contract for all MMIC chipsets, proving our strong capabilities in radar core components."
+   }
+  ],
+  "order_book": {
+   "value_cr": 4708,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "As of 30th September 2026, our standalone order book stood at INR3,937 crores, while our consolidated order book stood at INR4,708 crores, including service orders of INR251 crores, which are typically more accretive to margins."
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-26",
+    "kind": "mou",
+    "with": "Bharat Electronics Limited",
+    "what": "MoU to jointly design, develop and make advanced modules, subsystems and systems",
+    "opens": "Deeper partnership with India's largest defence electronics PSU in EW and radar systems",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "To collaborate on the design, development and manufacturing of advanced electronic modules, subsystems and systems for defence electronics and aerospace, specifically targeting critical technology domains such as Electronic Warfare (EW), radar systems"
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "DRDO",
+    "what": "Transfer of technology for the counter-drone radar, optimised by Astra",
+    "opens": "A complete counter-drone system product line",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "The radar, as we mentioned earlier, we took TOT from DRDO, and we have optimized that to suit the customer requirement in specific and also to make it more competitive."
+   },
+   {
+    "date": "2026-12-11",
+    "kind": "acquisition",
+    "with": "Clear Communication Systems Limited",
+    "what": "Subscription to a 5% equity stake for ₹3 crore",
+    "opens": "A link to optical test and measurement equipment, including radio-over-optical-fibre products",
+    "value_cr": 3,
+    "doc": "F043",
+    "quote": "the Company proposes to subscribe to 1,23,839 equity shares of face value ₹10 each of CCSL, representing 5.00% of its paid-up equity share capital, at an issue price of ₹242.25 per equity share"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Space start-up companies (not named)",
+    "what": "Partnerships combining Astra's RF strength with propulsion and satellite technologies",
+    "opens": "Wider participation in the private space ecosystem, now going into ASTL",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We partnered with a couple of start-up companies to participate meaningfully in the evolving space ecosystem, combining our RF and microwave strength with advanced propulsion and satellite technologies to capture opportunities in both domestic and global markets."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Procurement rules favour domestic makers: up to 60% local content and 75% of capital acquisition budgets earmarked for domestic industry",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "the draft Defence Acquisition Procedure, introducing up to 60% local content mandates, and the earmarking of 75% of capital acquisition budgets for domestic industry provide long-term structural clarity."
+   },
+   {
+    "condition": "Defence budget allocation up 15%",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "The government's continued focus on defence modernization, Make in India and self-reliant is clearly reflected in the budget with allocation towards defence increasing by 15%."
+   },
+   {
+    "condition": "Fast-growing demand for counter-drone systems",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I believe the entire counter-drone space, the Government of India itself, there are indications and reports that they are talking about INR30,000 crore-INR50,000 crores, okay?"
+   },
+   {
+    "condition": "Geopolitics lengthening component lead times, forcing stockpiling and higher inventory",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Amit, adding to that, we have seen in the geopolitical situation, there are few components which they have increased the lead time to deliver."
+   },
+   {
+    "condition": "Government programmes slipping, pushing the addressable market out by two to three years",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So, the overall accessible market remains same, but only thing is we instead of FY28-FY29 may go up to FY30-FY31."
+   }
+  ],
+  "summary": "The biggest new fact is scale. HAL's Uttam radar AAAU order (about ₹1,844-2,205 crore depending on taxes) roughly doubled the order book to ₹4,708 crore consolidated. At its planned rate of about 25 units a year from FY29, it alone could be close to a fifth of guided FY29 sales of about ₹2,000 crore. The company is also moving from subsystems to its own branded systems: a counter-drone system built on a DRDO-licensed radar with first sales, a bird detection radar, a low-level lightweight radar, and electronic mines in development. Management sizes these at ₹200-300 crore, about ₹1,000 crore over five years, and a hoped-for 30% of a ₹3,000-5,000 crore counter-drone market, but none has a material order yet. Further out, it is lead integrator for the Su-30 EW suite and lowest bidder for AMCA radar AAAUs, with production orders not expected before about calendar 2029. The Rafael JV is scaling from about ₹600 crore to a targeted ₹1,000 crore of sales, which adds share of profit and high-margin module supply. Against this, the space and weather business, about 16% of FY26 sales and higher-margin, is being demerged into ASTL. Margins hit a record 33% in Q2 on production mix, guided at 26-28%. What remains unproven is execution timing: HAL deliveries, QRSAM and Su-30 have all slipped, working capital is heavy, and the new products still have to win competitive tenders.",
+  "nothing_new_because": null
+ }
+}

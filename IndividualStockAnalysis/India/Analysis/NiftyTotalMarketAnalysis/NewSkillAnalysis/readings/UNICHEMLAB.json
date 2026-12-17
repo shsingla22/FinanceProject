@@ -1,0 +1,405 @@
+{
+ "symbol": "UNICHEMLAB",
+ "stamp": "59431f7828b990a7215179e8d4b67db3",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:23:19",
+ "usage": {
+  "input": 89966,
+  "output": 6320,
+  "seconds": 50
+ },
+ "cost_usd": 0.48626400000000003,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2369.0,
+   "sales_prev_ttm_cr": 2226.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 640.0,
+   "sales_growth_latest_quarter": 0.10535405872193437,
+   "opm_pct": 12.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 927
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Unichem Laboratories Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106436824",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Updating results in Machine Readable Form '.",
+    "doc_id": "106438973",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — '4th Report On Re-Lodgement Of Transfer Requests Of Physical Shares For The Month Ended 31st October 2025.'.",
+    "doc_id": "106447664",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Updates — '5Th Report On Re-Lodgement Of Transfer Requests Of Physical Shares For The Month Ended 30th November 2025.'.",
+    "doc_id": "106468950",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — 'Final Report On Re-Lodgement Of Transfer Requests Of Physical Shares From 1St December 2025 Upto 6Th January 2026'.",
+    "doc_id": "106507816",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — update..",
+    "doc_id": "106508171",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'USFDA conducted an inspection at the Company s Kolhapur API facility'.",
+    "doc_id": "106516069",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Unichem Laboratories Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521539",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Appointment — Appointment of Dr. (Ms) Swati Patankar as Non- Executive Independent Director of the company w.e.f. February 05, 2026.",
+    "doc_id": "106521794",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Received an order from Deputy Commissioner of State Tax'.",
+    "doc_id": "106523808",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106562294",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-12",
+    "title": "Updates — 'Product recall'.",
+    "doc_id": "106587646",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Unichem Laboratories Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106636260",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — General Updates - Intimation of Transfer of Equity Shares to the IEPF Authority in respect of Unclaimed Dividend for the Financial Year 2018-19",
+    "doc_id": "106650993",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'BRSR report for FY 2026'.",
+    "doc_id": "106685206",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — ''.",
+    "doc_id": "106687237",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106715097",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Unichem Laboratories Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736441",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Updates — 'Extension Of The Exercise Period For The Options Granted And Vested Under Unichem Employee Stock Option Scheme 2018'.",
+    "doc_id": "106778867",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106785242",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Updates — USFDA Inspection At Goa Formulation Facility",
+    "doc_id": "106795829",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Unichem Laboratories Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106843995",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — General Updates - Unichem Pharmaceuticals (USA), Inc., a wholly-owned-subsidiary of the company has voluntarily (Class II) recalled its product distributed in USA",
+    "doc_id": "106885415",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Unichem Laboratories makes active pharmaceutical ingredients (APIs) and finished generic formulations at three formulation plants and three API plants in India, with R&D in Goa. It sells almost entirely abroad, mainly in the US, Europe and Brazil. Exports were 98.5% of consolidated FY2026 sales, and the US subsidiary alone contributed 65% of total revenue. Since 2023 it has been a subsidiary of Ipca Laboratories. Consolidated revenue from operations was ₹2,201.85 crore in FY2026, up 4.31%. Sales for the four quarters to September 2026 were ₹2,369 crore, and the latest quarter grew 10.5% at a 12% operating margin.",
+  "new": [
+   {
+    "name": "Technology and market access from parent Ipca",
+    "kind": "partnership",
+    "what": "Since Ipca acquired it in 2023, Unichem has used Ipca's chiral chemistry to develop and absorb APIs such as Sitagliptin, Mirabegron and Pregabalin. Ipca also helped improve processes for high-volume, low-margin APIs such as Amlodipine. Management expects Ipca's presence in other geographies to open rest-of-world markets to Unichem, and shareholders approved material related-party transactions between Ipca and Unichem's US subsidiary for FY2027. This sits next to the existing business: lower input costs and new markets for the same generic portfolio.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "After the acquisition in 2023 by Ipca",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue or cost-saving figure for the Ipca synergies or for the rest-of-world expansion.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or market-size figure is given for rest-of-world sales through Ipca or for the absorbed molecules, so the size cannot be judged against ₹2,369 crore of trailing sales.",
+    "earnings_effect": "The documents describe it as margin-supportive. They say absorbed technologies gave significantly lower raw-material cost than outsourced APIs, which helps Unichem products realise better margins, along with centralised procurement and lower logistics costs.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Some of the chiral technologies e.g. enzymatic transformations, asymmetric synthesis developed by Ipca are being leveraged for Unichem molecules where the economy of the scale is very crucial."
+     },
+     {
+      "doc": "R1",
+      "quote": "As Ipca is present in various geographies, your Company will be able to expand to new geographies, especially in the rest of the world (RoW) markets, aiding its revenue growth."
+     }
+    ],
+    "watch": "The rest-of-world expansion is stated as an expectation with no figures, and transactions with the parent depend on related-party terms staying at arm's length."
+   },
+   {
+    "name": "Pivot of R&D to complex generics and oncology",
+    "kind": "product",
+    "what": "To escape price erosion in plain oral generics, the company says it is redirecting R&D toward modified-release formulations, long-acting injectables and inhalation products. For the coming year it also plans to expand the portfolio into oncology. R&D spending rose to ₹107.02 crore, 7.58% of turnover, from ₹92.81 crore. However, only one ANDA was filed in FY2026, and no complex-generic or oncology product is reported as filed or launched.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Stated in the FY2026 annual report (May 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 8.46,
+     "target": null,
+     "market": "Global generics market approximately US$ 450 to US$ 500 billion, with high growth expected in oncology, cardiovascular and CNS therapeutic areas"
+    },
+    "numbers_note": "The ₹8.46 crore capex is total R&D capital spending for FY2026 (revenue R&D was ₹98.56 crore). It is not specific to complex generics.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No product filings, launch timelines or revenue targets are given for complex generics or oncology, so there is nothing to size them against ₹2,369 crore of sales.",
+    "earnings_effect": "The documents say these products offer higher barriers to entry and more stable margins. Higher R&D, ANDA fees and bioequivalence studies already raised costs in FY2026.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "To combat intense price erosion in traditional generics, your Company is pivoting R&D toward complex generics. These include modified-release formulations, long-acting injectables, and inhalation products which offer higher barriers to entry and more stable margins."
+     },
+     {
+      "doc": "R1",
+      "quote": "Your Company’s strategy for the coming year emphasizes vertical integration to control costs, expanding its portfolio including in oncology and investing in advanced, patient-friendly dosage forms."
+     }
+    ],
+    "watch": "This is a stated intent with no reported filings or approvals in these categories, and complex generics take years and heavy spending to reach market."
+   },
+   {
+    "name": "Expanded API capacity and new API molecules",
+    "kind": "capacity",
+    "what": "The company has invested in expanding API capacity and capitalised one of its Pithampur plants during FY2026. It is also pushing new API molecules: Montelukast, Ranolazine, Tadalafil and Tizanidine in sales, and Apremilast, Lacosamide and Memantine through registrations in regulated markets. This deepens the existing backward-integrated API business rather than opening a new one.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "FY2026 (Pithampur plant capitalised during the year)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "India is the third-largest producer of API accounting for an 8% share of the Global API Industry"
+    },
+    "numbers_note": "No capex amount or API revenue figure is given in the provided part of the report. The only API figure is that domestic business was 22% of API sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Neither the capacity added nor the expected revenue from the new molecules is quantified.",
+    "earnings_effect": "Depreciation is already higher because the Pithampur plant was capitalised. Management expects backward integration to strengthen the cost structure and improve operating leverage.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company has invested in capacity expansion of API facility, which is expected to augment its growth going forward."
+     },
+     {
+      "doc": "R1",
+      "quote": "business development initiatives taken with new molecules such as Montelukast, Ranolazine, Tadalafil, and Tizanidine are expected to provide fillip to your Company’s future growth."
+     }
+    ],
+    "watch": "The company itself envisages possible loss or inadequacy of profits while capacities are optimised, and emerging API markets face pricing pressure."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Ipca Laboratories Limited (parent)",
+    "what": "Shareholders approved, by postal ballot, material related-party transactions for FY2027 between Ipca and Unichem's US subsidiary.",
+    "opens": "Ipca products or supplies moving through Unichem's US distribution arm, and shared procurement.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Ipca Laboratories Limited with Unichem Pharmaceuticals USA Inc., wholly owned subsidiary of Unichem Laboratories Limited;"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Ipca Laboratories Limited (parent)",
+    "what": "Unichem absorbed Ipca's chiral technology for certain APIs and their intermediates.",
+    "opens": "Lower raw-material costs and new API molecules for Unichem.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Some molecules, e.g. Sitagliptin, Mirabegron, Pregabalin and their intermediates, were developed by Ipca chiral technology were absorbed by your Company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Sustained price erosion and loss of volumes in US generics, the company's largest market",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "During the year, the Company witnessed a modest revenue growth owing to pressures emanating from sustained price erosion and loss of volumes in select high-margin molecules in the US generics portfolio."
+   },
+   {
+    "condition": "The West Asia war is raising freight and supply-chain costs",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Nevertheless, the ongoing West Asia conflict may keep supply chain costs at elevated level in the near term, which may impact the margins."
+   },
+   {
+    "condition": "Tariff escalation is unsettling trade for exporters",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The year began with an escalation in tariffs, unsettling global trade patterns, particularly for export-oriented entities."
+   },
+   {
+    "condition": "Indian government programme to support domestic API manufacturing",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "In December 2025, India announced a ₹ 60,000 crores API push to boost domestic pharmaceutical manufacturing and to cut import dependence."
+   },
+   {
+    "condition": "Blockbuster drugs losing patent protection",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The Indian pharmaceutical sector has around US$ 10 billion opportunity by 2029 as various blockbuster drugs would be going off patent."
+   }
+  ],
+  "summary": "Little at Unichem is truly new. It remains an export-driven generics and API maker, with about 65% of revenue from its US subsidiary. The main changes are:\n- **Ipca integration:** the parent's chiral technologies are absorbed, procurement is shared, and Ipca's geographies are expected to open rest-of-world markets.\n- **R&D pivot:** a stated shift toward complex generics (modified-release, long-acting injectables, inhalation) and oncology.\n- **API capacity:** expansion including a newly capitalised Pithampur plant and a set of new API molecules.\n\nNone of these is given a revenue figure, target or market-share goal, so none can be sized against the ₹2,369 crore of trailing sales. Their earnings effect, as the company describes it, is mainly better margins through lower raw-material costs and more defensible products. Higher R&D and depreciation already weigh on costs, and the company warns profits may be inadequate while capacities are optimised. Sales growth has picked up to 10.5% in the latest quarter from 4.31% in FY2026, but the documents do not explain what drove it. US price erosion, recalls and USFDA observations at the Goa and Kolhapur plants remain the key risks. No call transcript was provided.",
+  "nothing_new_because": null
+ }
+}

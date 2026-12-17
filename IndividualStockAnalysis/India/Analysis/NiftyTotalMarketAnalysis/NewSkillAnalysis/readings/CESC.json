@@ -1,0 +1,810 @@
+{
+ "symbol": "CESC",
+ "stamp": "d4a6707833406e6c7c97a7b90215ca39",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:23:02",
+ "usage": {
+  "input": 49879,
+  "output": 14011,
+  "seconds": 112
+ },
+ "cost_usd": 0.47973599999999994,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 19193.0,
+   "sales_prev_ttm_cr": 17907.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5607.0,
+   "sales_growth_latest_quarter": 0.06455287640022789,
+   "opm_pct": 19.0,
+   "industry": "Integrated Power Utilities",
+   "broad_industry": "Power",
+   "market_value_rank": 385
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-09-18",
+    "title": "Investor presentation",
+    "doc_id": "106784662",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2025-11-29",
+    "title": "Investor presentation",
+    "doc_id": "106457429",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosures Requirements) Regulations, 2015 ( SEBI LODR Regulations )'.",
+    "doc_id": "106442458",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Updates — 'Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106469381",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosures Requirements) Regulations, 2015 ( SEBI LODR Regulations )'.",
+    "doc_id": "106469635",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Updates — 'Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106472587",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106476445",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106486304",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosures Requirements) Regulations, 2015 ( SEBI LODR Regulations )'.",
+    "doc_id": "106499912",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosures Requirements) Regulations, 2015'.",
+    "doc_id": "106503845",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — CESC Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523368",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106524076",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106531794",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106544812",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106556174",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106557118",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106559622",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106564433",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106566214",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI (Listing Obligations and DisclosuresRequirements) Regulations, 2015 ( SEBI LODR Regulations )'.",
+    "doc_id": "106591889",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — CESC Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106611411",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106611914",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106611981",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Appointment — Appointment of Mr Rajeev Chowdhury as Other of the company w.e.f. Jun 03, 2026.",
+    "doc_id": "106653833",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106679787",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106682214",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106694071",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — 'Issue of Debt Securities'.",
+    "doc_id": "106716092",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015, as amended ( Listing Regulations )'.",
+    "doc_id": "106719951",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — 'Issue of Debt Securities'.",
+    "doc_id": "106721536",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'Allotment of Debt Securities'.",
+    "doc_id": "106726614",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106728660",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106734146",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — CESC Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741240",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — Investor Update",
+    "doc_id": "106741608",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106745609",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106775275",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Updates — 'Voluntary Intimation Fire Incident at Panihati Distribution Sub-station'.",
+    "doc_id": "106780032",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — 'Issue of Debt Securities '.",
+    "doc_id": "106783593",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — 'Issue of Debt Securities'.",
+    "doc_id": "106787175",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Updates — 'Allotment of Debt Securities'.",
+    "doc_id": "106791001",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106793249",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106838200",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — CESC Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846401",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106847305",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106867755",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Updates — 'Commencement of Commercial Operation of 147 MW Solar Power Project by Deshraj Solar Energy Private Limited, a step-down subsidiary of the Company'.",
+    "doc_id": "106868154",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106870566",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106875949",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106877204",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106887831",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "CESC is an integrated power utility. It distributes electricity to about 4.9 million consumers across 7 areas: Kolkata, Noida, Chandigarh, three Rajasthan franchises (Kota, Bharatpur, Bikaner) and Malegaon. It also runs 2,140 MW of coal-fired plants, 78% of which supply its own distribution. FY26 consolidated revenue was ₹18,927 crore, with EBITDA of ₹4,707 crore and PAT of ₹1,618 crore. By unit, FY26 revenue was: Kolkata licence (which includes its embedded Budge Budge and Southern plants) ₹9,939 crore, about 53%; Noida Power ₹3,001 crore, about 16%; Chandigarh ₹1,007 crore, about 5%; the four distribution franchises about ₹2,851 crore, about 15%; Haldia ₹2,166 crore; and the Chandrapur plant ₹2,250 crore. These unit figures add to more than the consolidated total because sales between group companies are eliminated.",
+  "new": [
+   {
+    "name": "Purvah Green renewable energy platform (solar, wind, hybrid, round-the-clock power and battery storage)",
+    "kind": "business_line",
+    "what": "Through its subsidiary Purvah Green, CESC is building its own renewable generation. Before this it had only an 18 MW solar plant in Tamil Nadu. It now reports 4.8 GWp of contracted capacity: 3.5 GWp solar, 1.3 GW wind and 2.2 GWh of battery storage. This includes 1.4 GWp being acquired from ReNew (shown as a separate item). It states a medium-term aim of 10 GW. The first organic projects are running: a 300 MW solar plant supplying CESC Kolkata is shown as operational, and 147 MW of a 150 MW Bikaner solar plant began commercial operation on 21 November 2026. The other contracted projects are due between FY2027 and FY2030.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "PPAs for the first 1,600 MW were secured by November 2025 (P2). The first organic plants were operating by late 2026 (P1, F045).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 26000,
+     "target": "4.8 GWp contracted capacity translating to an annualized revenue of ~₹3,400+ crore and annualized EBITDA of ~₹3,000+ crore, on committed capex of ~₹26,000+ crore, by FY30; 10 GW medium-term vision",
+     "market": "India's record 51 GW of renewable additions in FY26, with tenders shifting to firm/dispatchable renewables; grid needs 321 GWh of battery storage by FY32"
+    },
+    "numbers_note": "The ₹3,400 crore annualized revenue includes about ₹600 crore from the ReNew acquisition, so the organic part is roughly ₹2,800 crore. The November 2025 deck (P2) targeted 3.2 GW by FY29 on ₹23,000+ crore of Phase-1 capex, and gave ~₹10,800 crore capex and ~₹1,500 crore annualized revenue for the first 1,600 MW. The September 2026 deck (P1) raises the contracted base to 4.8 GWp and the capex to ₹26,000+ crore. No current renewables revenue is disclosed.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹3,400 crore of stated annualized revenue against trailing sales of ₹19,193 crore is about 18%, or about 15% excluding the ₹600 crore acquisition. Most capacity is due by FY29–FY30, so the full run-rate may only arrive near the end of a three-year window.",
+    "earnings_effect": "The company presents this as high-margin: annualized EBITDA of ~₹3,000+ crore on ~₹3,400+ crore of revenue, against group EBITDA of ₹4,707 crore in FY26. It needs ₹26,000+ crore of capex, which is heavy investment relative to the group's size.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "(Solar 3.5 GWp , Wind 1.3 GW & BESS 2.2 GWh)"
+     },
+     {
+      "doc": "F045",
+      "quote": "(COD) of 147 MW out of its 150 MW Solar Power Project located at Village Karnisar"
+     },
+     {
+      "doc": "P2",
+      "quote": "Target to fully commission 1st Phase of 3,200 MW by Mar -2029"
+     }
+    ],
+    "watch": "Nearly all of the capacity is still under construction, so timely commissioning, battery procurement and the funding of ₹26,000+ crore of capex are unproven."
+   },
+   {
+    "name": "Acquisition of 1.4 GWp operating solar portfolio from ReNew",
+    "kind": "acquisition",
+    "what": "Purvah has signed to buy 100% of six project companies from ReNew Solar Power. They hold 1,411 MWp of operating solar capacity, more than 90% contracted with SECI at ₹2.18/kWh until FY2050, plus smaller Karnataka plants at about ₹4.8/kWh. The company says this turns Purvah from a developer into a business with contracted cash flows from day one. Completion has slipped several times and is now indicated for 11 January 2027.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Share purchase agreement signed 10 August 2026 (F031)",
+    "numbers": {
+     "revenue_cr": 600,
+     "revenue_period": "estimated annual revenue as stated by the company",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 4859,
+     "target": "Transaction expected to complete before 31st Oct'26 (P1), since revised to January 11, 2027 (F049)",
+     "market": null
+    },
+    "numbers_note": "₹4,859 crore is the stated enterprise value, entered here as capex. The ₹600 crore is the company's estimate of annual revenue, not revenue already earned.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹600 crore of estimated annual revenue against ₹19,193 crore of trailing sales is about 3%.",
+    "earnings_effect": "The company says it gives cash-generating capacity from day one to fund growth and improve returns. No profit figure is given.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Est. Annual Revenue ~ Rs. 600 Cr"
+     },
+     {
+      "doc": "P1",
+      "quote": "Transaction expected to complete before 31st Oct’26"
+     },
+     {
+      "doc": "F049",
+      "quote": "completion of the acquisition has been revised from December 15, 2026 to January 11, 2027"
+     }
+    ],
+    "watch": "Closing has been postponed three times, from October 2026 to January 2027, and the low ₹2.18/kWh SECI tariff limits upside."
+   },
+   {
+    "name": "3 GW solar cell and module manufacturing (Greater Noida, Uttar Pradesh)",
+    "kind": "capacity",
+    "what": "CESC is setting up a 3 GW integrated TOPCon+ solar cell and module plant on 100 acres in Greater Noida, with a research centre. Equipment vendors are finalised, long-lead orders are placed and site work has started. The plant would serve Purvah's own projects and outside buyers, as government rules increasingly require domestic cells. This is a manufacturing business the company has not been in before.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "LOI from the UP government by November 2025 (P2); MoU signed 20 January 2026 (F008)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3000,
+     "target": "3 GW Solar Cell & Module mfg. by 2027",
+     "market": "India's solar capacity rising from 150 GW to 817 GW by FY35, a 5.4× build-out (P1)"
+    },
+    "numbers_note": "The presentation gives ~₹3,000 crore of investment; the MoU with Uttar Pradesh states around ₹3,800 crore, which also covers a 60 MW solar plant and ancillary units.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or price figure for the plant's output, and part of it is meant for captive use, so its share of sales cannot be sized.",
+    "earnings_effect": "The company states an attractive payback of 5 years; no margin is given.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "attractive payback of 5 years"
+     },
+     {
+      "doc": "P1",
+      "quote": "LOA received from UP Govt. — attractive incentives"
+     },
+     {
+      "doc": "F008",
+      "quote": "Memorandum of Understanding (‘MoU’) on January 20, 2026 with the Governor of Uttar Pradesh for"
+     }
+    ],
+    "watch": "This is a new manufacturing technology for a utility, and a crowded domestic market could squeeze returns before the 2027 start."
+   },
+   {
+    "name": "Odisha solar cell, module and battery-pack complex",
+    "kind": "capacity",
+    "what": "CESC Green Power has in-principle approval and an MoU with Odisha for a further complex in Dhenkanal district. It would make 3 GW of solar cells, 3 GW of modules, 5 GWh of advanced-chemistry battery cell packs and solar components, with a 60 MW captive power plant. It is to be built in three phases. Batteries would be a new product line for the company.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "In-principle approval 13 November 2025 (F001); MoU 17 January 2026 (F007)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 4500,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹4,500 crore is the stated investment across three phases. The September 2026 presentation does not mention the Odisha project.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, timeline or capacity schedule beyond the MoU is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "Corporation of Odisha Limited (IPICOL), Government of Odisha for establishment of 3 GW Solar Cell, 3"
+     }
+    ],
+    "watch": "Only an MoU exists and the latest presentation is silent on it, so it may never be built."
+   },
+   {
+    "name": "Chandigarh distribution licence (CPDL)",
+    "kind": "geography",
+    "what": "CESC took over the Chandigarh distribution licence on 1 February 2025, adding 2.4 lakh consumers in a regulated business with an assured equity return. In its first full year it had revenue of ₹1,007 crore. T&D losses fell from 12.5% to 8.3%, and about ₹1,000 crore of network capex is planned over five years.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Takeover with effect from February 2025",
+    "numbers": {
+     "revenue_cr": 1007,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 5.3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1000,
+     "target": "Planned investment of ~ Rs.1,000 Cr over next 5 years",
+     "market": null
+    },
+    "numbers_note": "The share of sales is ₹1,007 crore divided by FY26 consolidated revenue of ₹18,927 crore. FY25 included only two months of operation (₹127 crore), so no like-for-like growth figure exists.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "It is already about 5% of sales, based on ₹1,007 crore against ₹19,193 crore of trailing sales.",
+    "earnings_effect": "Low margin so far: FY26 EBITDA was ₹61 crore and PAT ₹25 crore on ₹1,007 crore of revenue. Returns are regulated and capex should grow the regulated equity base.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Acquired 100% stake in CPDL wef. 01st Feb 2025"
+     },
+     {
+      "doc": "P2",
+      "quote": "Regulated Business: Assured post-tax equity return approved by JERC"
+     }
+    ],
+    "watch": "Profit is small, and earnings depend on the regulator approving its capex and loss trajectory."
+   },
+   {
+    "name": "Captive renewable power for industrial customers (Prism Johnson)",
+    "kind": "customer_class",
+    "what": "A Purvah subsidiary has signed a captive power purchase agreement with Prism Johnson. It will supply the customer's Satna cement plant from a 49.5 MW wind farm to be built in Ratlam, Madhya Pradesh. Prism Johnson will invest up to ₹40 crore for a 26.5% stake. This brings Purvah a corporate buyer, where its other contracts are with state agencies and group utilities.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "25 September 2026 (F040)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹40 crore is Prism Johnson's equity commitment, not project revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "A single 49.5 MW plant is small against ₹19,193 crore of sales; no revenue is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F040",
+      "quote": "INR 40 crores for 26.5% Equity and Redeemable Preference Shares of KUS Renewable Private"
+     }
+    ],
+    "watch": "It is one small contract, and the documents do not say whether more corporate customers will follow."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-04-16",
+    "what": "PPA for 300 MW of wind-solar hybrid power from Purvah to CESC Kolkata (518 MWp installed, tariff ₹3.75/kWh, COD FY2028 per P1). This is a contract between group companies.",
+    "customer": "CESC Limited (Kolkata licence), group company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F018",
+    "quote": "Purvah Green Power Private Limited, a subsidiary of the Company [300 MW];"
+   },
+   {
+    "date": "2025-12-24",
+    "what": "Letter of Award for 180 MW round-the-clock renewable power with storage (685 MWp, 900 MWh battery, tariff ₹4.35/kWh, COD FY2029 per P1)",
+    "customer": "REMC Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "of the Letter of Award dated December 23, 2025 issued by the REMC Limited (“REMC”) to"
+   },
+   {
+    "date": "2026-12-01",
+    "what": "Letter of Award for 215 MW of round-the-clock renewable power for 25 years from Purvah to Noida Power. This is a contract between group companies.",
+    "customer": "Noida Power Company Limited, group company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F047",
+    "quote": "(“NPCL”), another subsidiary of the Company, for supply of 215 MW Round-the-Clock (RTC)"
+   },
+   {
+    "date": "2026-02-12",
+    "what": "SECI Tranche-XIX award for a 250 MW wind project (tariff ₹3.69/kWh, COD FY2029 per P1)",
+    "customer": "Solar Energy Corporation of India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F011",
+    "quote": "Tariff Guidelines, for setting up of 250 MW GridConnected Wind Power Project under Tariff-based"
+   },
+   {
+    "date": "2026-08-06",
+    "what": "SECI Tranche-XX award for a 175 MW wind project (tariff ₹3.85/kWh, COD FY2030 per P1)",
+    "customer": "Solar Energy Corporation of India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F030",
+    "quote": "Tariff Guidelines, for setting up of 175 MW GridConnected Wind Power Project under Tariff-based"
+   },
+   {
+    "date": "2026-08-14",
+    "what": "SECI award for 70 MW of firm, dispatchable round-the-clock renewable power (278 MWp, 700 MWh battery, tariff ₹5.25/kWh per P1)",
+    "customer": "Solar Energy Corporation of India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F034",
+    "quote": "Supply of 70 MW of Firm and"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-10",
+    "kind": "acquisition",
+    "with": "ReNew Solar Power Private Limited",
+    "what": "Purchase of 100% of six project companies holding 1.4 GWp of operating solar capacity",
+    "opens": "Operating, contracted renewable cash flows that roughly double Purvah's contracted base",
+    "value_cr": 4859,
+    "doc": "F031",
+    "quote": "Sub – Acquisition of 1.4 GWp operational renewable power capacity by Purvah Green Power Private Limited, a subsidiary of"
+   },
+   {
+    "date": "2026-01-17",
+    "kind": "mou",
+    "with": "Industrial Promotion and Investment Corporation of Odisha (Government of Odisha)",
+    "what": "MoU for a solar cell, module and battery-pack manufacturing complex in Dhenkanal",
+    "opens": "Manufacturing of solar cells, modules and battery packs",
+    "value_cr": 4500,
+    "doc": "F007",
+    "quote": "Corporation of Odisha Limited (IPICOL), Government of Odisha for establishment of 3 GW Solar Cell, 3"
+   },
+   {
+    "date": "2026-01-21",
+    "kind": "mou",
+    "with": "Government of Uttar Pradesh",
+    "what": "MoU for a 3 GW solar cell/module plant, a 60 MW solar plant and an R&D lab",
+    "opens": "Solar cell and module manufacturing in Greater Noida",
+    "value_cr": 3800,
+    "doc": "F008",
+    "quote": "Memorandum of Understanding (‘MoU’) on January 20, 2026 with the Governor of Uttar Pradesh for"
+   },
+   {
+    "date": "2026-09-25",
+    "kind": "partnership",
+    "with": "Prism Johnson Limited",
+    "what": "Captive PPA plus equity of up to ₹40 crore for 26.5% of KUS Renewable, the Purvah subsidiary building a 49.5 MW wind plant",
+    "opens": "Captive renewable supply to industrial customers",
+    "value_cr": 40,
+    "doc": "F040",
+    "quote": "INR 40 crores for 26.5% Equity and Redeemable Preference Shares of KUS Renewable Private"
+   },
+   {
+    "date": "2026-07-31",
+    "kind": "acquisition",
+    "with": "RPSG Energy Services Limited",
+    "what": "Scheme of amalgamation of RPSG Energy Services into Purvah, subject to NCLT and shareholder approval",
+    "opens": "Not stated",
+    "value_cr": null,
+    "doc": "F027",
+    "quote": "approved a Scheme of Amalgamation of RPSG Energy Services Limited (“RPSG Energy” or"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Solar cells were brought under the government's approved list (ALMM List-II) from 1 June 2026, effectively mandating domestic cells",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Solar cells brought under Approved-List — de-facto 100% DCR for cells."
+   },
+   {
+    "condition": "Basic customs duty on imported modules and cells makes imports uncompetitive, favouring domestic makers. P2 had cited 27.5% on cells; P1 now cites 25%.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "40% BCD on modules · 25% BCD on cells — imports structurally uncompetitive"
+   },
+   {
+    "condition": "Record renewable additions, with tenders shifting toward firm/dispatchable power and storage",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Record 51 GW additions, bid pipelines pivoting to firm/dispatchable RE, and storage scale -up — a multi-year structural tailwind for renewable platforms"
+   },
+   {
+    "condition": "State distribution utilities moving toward privatisation, including in Uttar Pradesh",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Nine states, like Uttar Pradesh, are now \"immediately suitable\" for full privatization"
+   },
+   {
+    "condition": "Supreme Court order on tariff recovery and curbing new regulatory assets",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "The Supreme Court’s order on tariff recovery & curbing new regulatory assets will strengthen Discom cash flows"
+   }
+  ],
+  "summary": "CESC's main new thing is its push into renewable generation through Purvah Green. It now reports 4.8 GWp contracted, including 1.4 GWp being bought from ReNew, and aims for 10 GW. The company says this base translates into about ₹3,400 crore of annualized revenue and ₹3,000 crore of EBITDA by FY30 on ₹26,000+ crore of capex. That revenue would be roughly 18% of today's ₹19,193 crore of trailing sales, and the EBITDA would be large against group EBITDA of ₹4,707 crore. Today only about 0.4 GWp of organic capacity is operating, including the 300 MW Kolkata solar plant and 147 MW in Bikaner from November 2026. The ReNew acquisition, worth about ₹600 crore of annual revenue, has had its closing pushed back three times, now to January 2027. A second new business is solar cell and module manufacturing: a 3 GW plant in Greater Noida, under construction for about ₹3,000 crore, plus an Odisha complex that includes battery packs and is only at MoU stage. Neither has stated revenue, but new domestic-cell rules support them. The Chandigarh licence, taken over in February 2025, already adds about 5% of sales at thin margins. Execution, funding of heavy capex, and closing of the acquisition remain unproven.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,1056 @@
+{
+ "symbol": "MPSLTD",
+ "stamp": "c97aec11ed4bde2814df2c4489f90dc3",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:37:18",
+ "usage": {
+  "input": 117284,
+  "output": 16281,
+  "seconds": 129
+ },
+ "cost_usd": 0.794756,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 835.0,
+   "sales_prev_ttm_cr": 748.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 224.0,
+   "sales_growth_latest_quarter": 0.15463917525773185,
+   "opm_pct": 34.0,
+   "industry": "Printing & Publication",
+   "broad_industry": "Printing & Publication",
+   "market_value_rank": 877
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855235",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106715299",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106639876",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106544824",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106525048",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106843058",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-21",
+    "title": "Investor presentation",
+    "doc_id": "106705756",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — MPS Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106438701",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Resignation — Resignation of Mrs Geetika Hans as Other of the company w.e.f. December 15, 2025.",
+    "doc_id": "106468381",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — We wish to inform you that the Nomination and Remuneration Committee of the Board of Directors of the Company, at its meeting held today, 22 December 2025, has considered and approved the Grant of 28,906 Options under the \"MPS Limited- Employee Stock Options Scheme 2023\"",
+    "doc_id": "106473998",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 Re-Appointment of Independent Director and Shifting of Registered Office of the Company.",
+    "doc_id": "106476763",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Appointment — Intimation regarding Re-Appointment of Mr. Suhas Khullar as an Independent Non-Executive Director of the Company for a second term of five consecutive years, w.e.f. 01 January 2026 to 31 December 2030, subject to shareholders approval.",
+    "doc_id": "106476803",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Appointment — Intimation for the Appointment of Mrs. Papinani Radha Rani as the General Counsel and Senior Management Personnel of the Company, effective from 29 December 2025.",
+    "doc_id": "106480927",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Acquisition — Acquisition of Unbound Medicine, Inc., USA, by MPS North America LLC, a wholly owned subsidiary of the Company.",
+    "doc_id": "106514182",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Press Release — Press Release- MPS North America LLC Acquires 100% stake in Unbound Medicine, Inc., USA.",
+    "doc_id": "106514184",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — MPS Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106516001",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Intimation under Regulation 8(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106516466",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Resignation — Resignation of Ms Yamini Tandon as Non- Executive Director of the company w.e.f. close of business hours on February 02, 2026.",
+    "doc_id": "106516599",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Agreements — Funding arrangements for the proposed acquisition of Unbound Medicine, Inc., by MPS North America LLC, a wholly-owned subsidiary of MPS Limited.",
+    "doc_id": "106520547",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Acquisition — Completion of the acquisition of Unbound Medicine, Inc., USA, by MPS North America LLC, a wholly owned subsidiary of the Company.",
+    "doc_id": "106527406",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — 'Transcript of the Conference Call on the Acquisition of Unbound Medicine, Inc., USA'.",
+    "doc_id": "106544824",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Appointment — the appointment of Ms. Deepti Singh as Chief People Officer and Senior Management Personnel of the Company, effective from 23 March 2026.",
+    "doc_id": "106564399",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — Disclosure u/r Regulation 30 of SEBI Listing Regulations, w.r.t. Assessment Order/Demand Notice under the Income-tax Act, 1961, for the Assessment Year 2024 25.",
+    "doc_id": "106572482",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — the Re-constitution of the Stakeholders' Relationship Committee, Risk Management Committee and CSR Committee of the Company.",
+    "doc_id": "106576554",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — Disclosure u/r 30 of SEBI Listing Regulations, w.r.t. Assessment Order/ Demand Notice under Income Tax Act, 1961, for the Assessment Year 2023-24.",
+    "doc_id": "106604389",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "General Updates — MPS Limited has informed the Exchange of the 5th Grant of Options Pursuant to 'MPS Limited- Employee Stock Options Scheme 2023'",
+    "doc_id": "106608900",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Resignation — the resignation of Mr. Sreenivas Trichy Venkatraman as Chief Operating Officer of the Company. .",
+    "doc_id": "106610246",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106610249",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Resignation — Resignation of Mr Sreenivas Trichy Venkatraman as Other of the company w.e.f. August 03, 2026.",
+    "doc_id": "106611349",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106611378",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Voluntary De-Registration (Strike-off) of App-eLearn Pty Ltd (Australia), a step-down subsidiary of the Company, which had no active business operations.",
+    "doc_id": "106623595",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — MPS Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106624407",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Cessation — Cessation of Mr Raman Sapra as Company Secretary & Compliance Officer of the company w.e.f. August 28, 2026.",
+    "doc_id": "106648447",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106648473",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Appointment — Appointment of Mr. Atul Vohra (DIN: 11734775) as an Additional Director (Non-Executive Non-Independent), subject to the approval of the Shareholders of the Company.",
+    "doc_id": "106688089",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Resignation — Resignation of Ms Deepti Singh as Other of the company w.e.f. October 09, 2026.",
+    "doc_id": "106694516",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106694519",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — the First Motion Order passed by the Honble National Company Law Tribunal, Chennai Bench, in relation to the Scheme of amalgamation of ADI BPO Services Limited with MPS Limited.",
+    "doc_id": "106701659",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-19",
+    "title": "Updates — the First Motion Order passed by the Honble National Company Law Tribunal, Chennai Bench in relation to the Scheme of Amalgamation of ADI BPO Services Limited with MPS Limited.",
+    "doc_id": "106702853",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — The Board of Directors of the Company, at their meeting held today, i.e. 21 July 2026, inter-alia, approved and noted the following business(es):1. Approval of the Un-Audited Financial Results (Standalone and Consolidated) for the First Quarter (Q1) ended 30 June 2026. 2. Noting of the Limited Review Report. 3. Other Matters as per the attached Outcome of Board Meeting.",
+    "doc_id": "106705157",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Acquisition — Approval for incorporation of a Wholly Owned Subsidiary in Singapore.",
+    "doc_id": "106705256",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Appointment — the Appointment of Mrs. Papinani Radha Rani, General Counsel, as the Chief Risk Officer of the Company w.e.f. 21 July 2026.",
+    "doc_id": "106705293",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Scheme of Arrangement — Notice of Court Convened Meeting of Unsecured Creditors to be held on 22 August 2026 at 11:30 A.M. via VC/OAVM.",
+    "doc_id": "106707363",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — the Weblink Letter sent to the Shareholders for the Court Convened Meeting pursuant to the Order of NCLT, Chennai Bench.",
+    "doc_id": "106707386",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — the Meeting of the Board of Directors held today, i.e. 29 July 2026, to inter-alia, approved and noted the attached matters.",
+    "doc_id": "106716004",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Appointment — Re-appointment of Mr. Karthik Bhat Khandige as Non- Executive Independent Director of the Company w.e.f. July 30, 2026, for a second term of five consecutive years.",
+    "doc_id": "106716017",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Cessation — the completion of tenure of Ms. Ruvina Singh as Non- Executive Independent Director of the company w.e.f. closure of business hours on 29 July 2026.",
+    "doc_id": "106716036",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Reconstitution of the Board Committee(s) of the Company.",
+    "doc_id": "106716047",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Amalgamation/Merger — the Completion of the Merger of American Journal Experts, LLC, North Carolina, with and into American Journal Experts, LLC, Delaware.",
+    "doc_id": "106720496",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — the Addendum to the Notice of the Meeting of Equity Shareholders to be held on Saturday, 22 August 2026.",
+    "doc_id": "106727159",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — the Addendum to the Notice of the Meeting of Unsecured Creditors to be held on Saturday, 22 August 2026.",
+    "doc_id": "106727211",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Amalgamation/Merger — the Completion of the Merger of American Journal Experts, LLC, Delaware, with and into MPS North America, LLC.",
+    "doc_id": "106732500",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Agreements — the Amendment to Share Subscription and Shareholders Agreement with MPS Interactive Systems Limited, Mr. Rodney Charles Beach and the Company.",
+    "doc_id": "106733025",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — Weblink Letter sent to the Shareholders of the Company for the 56th Annual General Meeting.",
+    "doc_id": "106743023",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Updates — Proceedings of the NCLT-convened Meeting of Unsecured Creditors of MPS Limited held today i.e. Saturday, 22 August 2026..",
+    "doc_id": "106753514",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Updates — 'Voting Results and Scrutinizer's Report of the NCLT-convened Meeting of Unsecured Creditors of the Company held today i.e. Saturday, 22 August 2026.",
+    "doc_id": "106753549",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — designation of Key Managerial Personnel of the Company pursuant to Regulation 30(5) of the SEBI Listing Regulations for determining materiality of events or information and to make requisite disclosures to the Stock Exchange(s).",
+    "doc_id": "106755164",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Updates — 'Receipt of Unsolicited ESG Rating 2026'.",
+    "doc_id": "106770467",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "General Updates — the update on the Scheme of Amalgamation.",
+    "doc_id": "106785199",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Press Release — a press release dated September 30, 2026, titled \"MPS Earns ISO/IEC 42001:2023 Certification, Independent Proof of How It Governs AI\".",
+    "doc_id": "106801713",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — MPS Limited has submitted to the Exchange the financial results for the quarter and half year ended 30 September 2026.",
+    "doc_id": "106843020",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Appointment — Re-appointment of Ms. Divya Verma as Non- Executive Independent Director of the Company w.e.f. 24 January 2027.",
+    "doc_id": "106843040",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — the amendment to the Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information.",
+    "doc_id": "106843050",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — scheduled media interaction Of Chairman And CEO",
+    "doc_id": "106843312",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — the update on Media Interaction of Mr. Rahul Arora, Chairman and CEO of the Company with CNBC-TV18.",
+    "doc_id": "106844346",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Appointment — Appointment of Mr Ramneek Thukral as Chief Technology Officer of the company w.e.f. December 02, 2026.",
+    "doc_id": "106877021",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Change in Management — the change in designation of Mr. Vijendra Narendra Kumar",
+    "doc_id": "106877022",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Press Release — a press release dated December 02, 2026, titled \"Appointment of Mr. Ramneek Thukral as Chief Technology Officer of MPS Limited.\".",
+    "doc_id": "106877027",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Acquisition — Incorporation of MPS APAC PTE. Ltd.",
+    "doc_id": "106887589",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "MPS Limited sells content, production, peer-review, platform and learning services, increasingly AI-enabled, to large research publishers, US education companies, medical and nursing institutions, and corporate clients. It reports three segments. In Q2 FY27, Research Solutions was 57.9% of revenue, Education Solutions 30.6% (including the newly acquired Unbound Medicine) and Corporate Learning 11.5%. North America provided 47% of Q2 FY27 revenue and Europe 36%. Q2 revenue was ₹224.3 crore at a 34.3% EBITDA margin, and the company has zero debt.",
+  "new": [
+   {
+    "name": "Unbound Medicine: healthcare knowledge subscriptions",
+    "kind": "acquisition",
+    "what": "MPS bought Unbound Medicine, a US provider of subscription-based digital medical reference, clinical decision-support and nursing/medical education platforms (Nursing Central, uCentral, society portals, Unbound Intelligence AI). The deal closed on 9 February 2026. Unbound is reported inside Education. It added a long tail of institutional subscribers, roughly doubling the number of clients billed (839 vs 422). It is the company's first recurring, subscription-led healthcare business.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Acquisition completed February 2026; first full quarter was Q1 FY27",
+    "numbers": {
+     "revenue_cr": 41.64,
+     "revenue_period": "H1 FY27 (Apr–Sep 2026); Q2 FY27 alone ₹21.07 crore",
+     "share_of_sales_pct": 9.3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Revenue: 'doubling of revenue over the course of the next few years looks very doable' (Feb 2026). Margin: 'the next climb, into the 20s and beyond, which is coming from revenue growth and not cost cutting' (Nov 2026)",
+     "market": "Unbound's founder put the medical knowledge management market at $15 billion; management said the AI-driven knowledge management subsector is expected to grow from $3 billion to $102 billion by 2034"
+    },
+    "numbers_note": "₹4,164 lakh = ₹41.64 crore; H1 EBITDA ₹7.48 crore (17.96%). The 9.3% share is ₹41.64 crore divided by H1 revenue of ₹448.53 crore. The purchase price was USD 16.5 million, finally about USD 15.18 million. On margins, the February 2026 call promised early-20s margins from the second quarter and roughly 30% by the exit of FY27. The November call puts the margin at about 18%, with further gains to come from growth rather than cost cuts.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Unbound already makes up about 9.3% of H1 FY27 sales (₹41.64 crore of ₹448.53 crore). If revenue doubles as management says is doable, it would be about ₹167 crore a year, around 20% of today's trailing ₹835 crore. It would be about 11% if group revenue reaches the ₹1,500 crore FY28 target.",
+    "earnings_effect": "It lowers the group margin for now. Unbound earns about 18% EBITDA against a group margin of 34%, and Education's Q2 margin fell to 30.4% from 42.1%. Management says the royalty-based model carries a lower margin and expects the margin to rise into the 20s and beyond through growth.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Contributed INR 2,107 Lakhs of revenue and INR 382 Lakhs of EBITDA (18.13% margin). Its royalty-based content model carries a lower margin than our solutions base."
+     },
+     {
+      "doc": "T1",
+      "quote": "It is subscription revenue that renews year after year, and it contributed INR 41.6 crores in the half."
+     },
+     {
+      "doc": "T4",
+      "quote": "But doubling of revenue over the course of the next few years looks very doable from an Unbound perspective."
+     }
+    ],
+    "watch": "The margin path has already slipped against the ~30% FY27 exit promised at acquisition, and the hoped-for doubling depends on unproven expansion outside North America and into hospitals."
+   },
+   {
+    "name": "Healthcare workforce learning for hospitals (Unbound + Liberate)",
+    "kind": "customer_class",
+    "what": "MPS is taking Unbound's clinical content and platform from schools into hospitals and health systems. It is combining that content with Liberate's corporate learning design, for example a mobile companion app for nurses in their first year, aimed at reducing nurse turnover. The first joint Unbound–Liberate sale is a four-year programme with a large US university. Hospitals are a customer class neither business served this way before.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Synergy identified on a US roadshow in Q1 FY27; first joint win in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management says more than one in five new US hospital nurses leaves within the first year, at a replacement cost of about USD 60,000 each"
+    },
+    "numbers_note": "No revenue or contract value is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only one four-year university programme and no figures, so its size cannot be judged.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This year, we won a four-year program with a large US university that brings the two together for the first time."
+     },
+     {
+      "doc": "T1",
+      "quote": "The next step for Unbound is hospitals and health systems, where a clinical answer has to be right the first time."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, every nurse gets a mobile app which is a companion in their first year of work"
+     }
+    ],
+    "watch": "There is no disclosed revenue, and selling to hospitals is a new sales motion for both Unbound and Liberate."
+   },
+   {
+    "name": "Research integrity and peer-review / journal editorial office services",
+    "kind": "business_line",
+    "what": "These services check manuscripts for paper mills, fraud and image manipulation (Research Integrity Check) and run pre-acceptance peer review for publishers. The line scaled after the AJE acquisition. MPS says it is now the second-largest peer-review provider by volume. In Q2 FY27 a top-five publisher began moving more than 110,000 submissions a year onto its platform, and a research integrity mandate starts billing in November 2026.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Grew through FY26; large new mandates won in Q2 FY27, billing from November–December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 90,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'We are now the second largest peer-review provider in the industry by volume, and we aim to be the first by the end of this year.'",
+     "market": null
+    },
+    "numbers_note": "The growth figure is 'more than 90% growth in pre-acceptance services' on the B2B side, as stated for FY26 on the May 2026 call. No separate revenue is disclosed. Research excluding AJE grew 21.71% in Q2 FY27 to ₹104.0 crore at a 49.25% margin.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This line sits inside Research (57.9% of sales), but the documents give no revenue figure for it, so its share cannot be sized.",
+    "earnings_effect": "Higher margin. Management says this line's EBITDA margin is 'well above the segment average', and Research's margin reached 48.2%. The company is hiring ahead of the mandates, which held back Q2.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Annual submissions a top-five global publisher is moving to our Journal Editorial Office between September and December"
+     },
+     {
+      "doc": "T2",
+      "quote": "We are now the second largest peer-review provider in the industry by volume, and we aim to be the first by the end of this year."
+     },
+     {
+      "doc": "T3",
+      "quote": "EBITDA margin in this line is well above the segment average."
+     }
+    ],
+    "watch": "The new mandates have not yet billed a full quarter, and Q2 revenue was flat on Q1 while headcount rose 6%."
+   },
+   {
+    "name": "AI-enabled platforms and outcome-based pricing",
+    "kind": "technology",
+    "what": "MPS has moved production onto AI-enabled platforms. These are DigiCore/DigiCore Pro, THINK365 (now in live production), Rubriq and an in-house AI team of more than 200 engineers. The company now increasingly prices on outcomes or output rather than hours. Management credits this for revenue growing about 20% over six quarters while EBITDA grew about 53%. It was certified to ISO/IEC 42001 for AI governance in September 2026.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Built over the last two to three years; THINK365 live by May 2026; ISO 42001 in September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 25,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 25% is the share of revenue from outcome-based partnerships stated in July 2026; 45% of revenue was said to come from recurring themes.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management states 25% of revenue already comes from outcome-based partnerships and says the mix is deliberately tilting further that way.",
+    "earnings_effect": "Higher margin. Q2 FY27 EBITDA margin was 34.3% against 31.1% a year earlier, and Research margin was 48.2%. Product spend is not capitalised, so the investment is fully expensed.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "As I shared previously, 25% of our revenue is from outcome-based partnerships, and 45% of our revenue is coming from recurring themes."
+     },
+     {
+      "doc": "P1",
+      "quote": "Research work is priced on output, so the productivity AI brings shows up in margin"
+     },
+     {
+      "doc": "T3",
+      "quote": "Think365, the platform we have spent 2 years building, is now in live production and gaining commercial traction."
+     }
+    ],
+    "watch": "Customers expect to share productivity gains through lower prices, so margins depend on volume continuing to rise."
+   },
+   {
+    "name": "AJE Pre-Submission Peer Review and integrity-focused author services",
+    "kind": "product",
+    "what": "AJE, the author-editing business whose revenue has been shrinking as AI handles language editing, launched Pre-Submission Peer Review in April 2026. It was AJE's first genuinely new service in more than two years. More research-integrity author products are planned before the end of FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'before the end of FY'27, we will launch more author solutions that are built around research integrity and quality'",
+     "market": null
+    },
+    "numbers_note": "The service's revenue is not disclosed. All of AJE was about ₹25.8 crore in Q2 FY27, calculated as Research with AJE ₹12,982 lakh minus Research without AJE ₹10,400 lakh.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is no revenue figure for the service; all of AJE is about 11.5% of Q2 sales and is still shrinking.",
+    "earnings_effect": "not stated; AJE as a whole is said to earn upwards of 30% after rationalisation",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We launched Pre-Submission Peer Review in April, our first genuinely new service in more than two years, and demand has run well ahead of what we planned."
+     },
+     {
+      "doc": "T1",
+      "quote": "Pre-submission peer review was a service that we launched in April, and orders have come in steadily every month since then."
+     }
+    ],
+    "watch": "AJE revenue is still declining (Research grew 8.6% with AJE against 21.7% without), so the new services have yet to offset the core's erosion."
+   },
+   {
+    "name": "AI-enabled accessibility production for education and journals",
+    "kind": "product",
+    "what": "Education produces accessible learning media at scale with AI, generating more than 30 million auto-generated accessible assets a year. Revenue from this line roughly tripled in FY26 on two large new engagements, and a large journals rollout was being built toward.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Scaled in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "FY26 revenue 'roughly tripled'; no rupee figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is no revenue figure; the line sits inside Education (30.6% of sales).",
+    "earnings_effect": "Higher margin; described as 'a meaningful, high-margin business'.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "FY’26 revenue roughly tripled versus the prior year, anchored by two large new accessibility engagements with leading global knowledge organizations."
+     },
+     {
+      "doc": "T2",
+      "quote": "Second, our accessibility line, where we produce accessible learning media at scale with AI, kept building toward a large journals rollout later this year and remains a high-margin, high-growth business."
+     }
+    ],
+    "watch": "Growth rests on a few large engagements and on accessibility compliance deadlines staying in force."
+   },
+   {
+    "name": "Quality review of AI-generated instructional content",
+    "kind": "product",
+    "what": "Education clients now pay MPS to review and quality-check instructional content generated by AI. Management describes this as a service that did not exist for it a year earlier.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Within the year to July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "a service that did not exist for us a year ago and that they now want us to grow."
+     }
+    ],
+    "watch": "The documents give no scale, so it may stay a minor add-on."
+   },
+   {
+    "name": "Corporate Learning repositioned to AI and immersive solutions (BridgeAI, AR/VR, simulations)",
+    "kind": "technology",
+    "what": "Liberate Global has dropped low-margin compliance content in favour of AI-enabled translation (BridgeAI), chatbots, role-plays and AR/VR simulations embedded in clients' workflows. It is also adding new logos in Australia and APAC. The segment returned to growth after a 16.5% revenue fall in FY26.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Reset during FY26; growth resumed from Q4 FY26",
+    "numbers": {
+     "revenue_cr": 25.79,
+     "revenue_period": "Q2 FY27 (whole Corporate Learning segment)",
+     "share_of_sales_pct": 11.5,
+     "growth_pct": 17.01,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'In a steady state, the business should operate at a 30% EBITDA margin, and organic growth should be closer to 12%.'",
+     "market": "Management says the corporate learning market is growing at 12% to 13%"
+    },
+    "numbers_note": "The figures are for the whole segment (₹2,579 lakh); the AI and immersive part is not split out.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The segment is 11.5% of Q2 sales, but the documents do not size the AI and immersive portion within it.",
+    "earnings_effect": "Higher margin. Segment EBITDA margin was 24.7% in Q2 FY27 against 14.6% a year earlier, with a steady-state target of 30%.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Bridge AI, our multilingual translation engine, is now in active deployment with enterprise customers."
+     },
+     {
+      "doc": "P1",
+      "quote": "Revenue up 17.01% YoY to INR 2,579 Lakhs and EBITDA up 98.14% to INR 638 Lakhs."
+     }
+    ],
+    "watch": "Much of the margin gain came from cutting headcount by a third, and organic growth has trailed the market."
+   },
+   {
+    "name": "APAC expansion, including China publishers and a Singapore subsidiary",
+    "kind": "geography",
+    "what": "MPS has signed MOUs and started operations with some publishers in China. It is targeting Japan and wider APAC, is adding Corporate Learning logos in Australia, and incorporated MPS APAC Pte. Ltd. in Singapore on 15 December 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "China MOUs mentioned in May 2026; Singapore subsidiary approved July 2026 and incorporated December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Rest of the World was 17% of Q2 FY27 revenue, but APAC is not split out.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No APAC revenue or target is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We have already signed a few MOUs and initiated operations with some of the publishers in China."
+     },
+     {
+      "doc": "F062",
+      "quote": "the Company has completed the incorporation of MPS APAC PTE. Ltd. (“MPS APAC”) in Singapore"
+     }
+    ],
+    "watch": "The MOUs and the new entity have produced no disclosed revenue yet."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-04",
+    "what": "Move of more than 110,000 annual submissions onto the MPS peer review / Journal Editorial Office platform, between September and December 2026",
+    "customer": "One of the five largest companies in its market (a top-five global publisher)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "One of the five largest companies in our market is moving more than 110,000 submissions a year onto our peer review platform."
+   },
+   {
+    "date": "2026-11-04",
+    "what": "Large new production mandate plus a research integrity mandate billing from November 2026",
+    "customer": "One of MPS's biggest customers",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In the quarter, one of our biggest customers gave us a large new production mandate and a research integrity mandate that bills from November."
+   },
+   {
+    "date": "2026-11-03",
+    "what": "42 new journals awarded in Q2 FY27, with 25 more due to onboard in Q3",
+    "customer": "MPS's largest customer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "With 25 more journals due to onboard in Q3, and a new research integrity mandate billing from November"
+   },
+   {
+    "date": "2026-11-04",
+    "what": "Four-year programme combining Unbound content and Liberate learning design, the first joint sale",
+    "customer": "A large US university",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "This year, we won a four-year program with a large US university that brings the two together for the first time."
+   },
+   {
+    "date": "2026-02-02",
+    "what": "Long-term contract with an expected 7-figure annual spend, ramping from Q4 FY26",
+    "customer": "A major higher education client",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "we landed another major higher education client in Q3 on a long-term contract, and the expectation of that client is a 7-figure annual spend, which will begin to ramp in Q4."
+   },
+   {
+    "date": "2026-11-03",
+    "what": "Education bookings for Florida's upcoming math adoption",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Q2 bookings were led by work for Florida's upcoming math adoption, positioning us for the next wave of US state adoptions."
+   },
+   {
+    "date": "2026-02-02",
+    "what": "AJE selected as a preferred vendor",
+    "customer": "One of the top international publishers",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "We have newly been selected as a preferred vendor for one of the top publishers, top international publishers."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-30",
+    "kind": "acquisition",
+    "with": "Unbound Medicine, Inc., USA",
+    "what": "Purchase of 100% by MPS North America LLC for USD 16.5 million, about ₹140 crore at 85 per US$ (the company's own rupee figure is not stated). The price was finally adjusted to about USD 15.18 million. The deal was funded by internal accruals and debt, and that debt was repaid in August 2026.",
+    "opens": "Subscription-based medical and nursing knowledge platforms and an institutional healthcare customer base",
+    "value_cr": 140.25,
+    "doc": "F007",
+    "quote": "for the acquisition of 100% stake in Unbound Medicine, Inc., Delaware, USA, for a total consideration of USD 16.50 Million (subject to customary adjustments)"
+   },
+   {
+    "date": "2026-05-18",
+    "kind": "mou",
+    "with": "Publishers in China",
+    "what": "A few MOUs signed and operations started",
+    "opens": "The Chinese research publishing market",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We have already signed a few MOUs and initiated operations with some of the publishers in China."
+   },
+   {
+    "date": "2026-02-18",
+    "kind": "partnership",
+    "with": "Johns Hopkins (via Unbound)",
+    "what": "Unbound's existing partnership integrating the Hopkins Antibiotic Guide into stewardship programmes, which came with the acquisition",
+    "opens": "Clinical authority within hospital workflows",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "In the clinical world, they partner with marquee institutions like Johns Hopkins to integrate specialized tools like the Hopkins Antibiotic Guide directly into local stewardship programs."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Paper mills and machine-written papers are making research integrity checks a priority for large publishers",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Paper mills and machine-written papers have made managing research quality and integrity at scale a top priority for every large research company we work with."
+   },
+   {
+    "condition": "Large publishers are consolidating their vendors toward trusted, scaled partners",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "When the largest companies in our market consolidate their partners, they move towards the ones they trust most."
+   },
+   {
+    "condition": "Customers expect AI productivity gains to be passed on in prices",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "With pricing as well, you know, customers expect to share in our productivity, and they do, but we make that up through more volume, and that's where the margin comes from."
+   },
+   {
+    "condition": "AI is taking over basic language editing, eroding AJE's legacy demand",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "AI is increasingly helping with language editing, and what authors need now is moving towards research integrity and quality."
+   },
+   {
+    "condition": "US budget requests have proposed cuts to NIH research and nursing workforce funding; management argues a Democratic Congress makes deep cuts less likely",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The budget request this year again asks for a cut of 20%."
+   }
+  ],
+  "summary": "The biggest new thing at MPS is Unbound Medicine, a US medical and nursing knowledge subscription business bought in February 2026. It already brings in ₹41.6 crore of revenue in H1 FY27, about 9% of sales. Management says its revenue can double over a few years, which would take it to roughly 10–20% of today's sales. It earns about 18% EBITDA against the group's 34%, so for now it dilutes margins, and the margin target set at acquisition (about 30% by the exit of FY27) has quietly slipped to 'into the 20s and beyond'. Inside Research, AI-enabled peer review and research-integrity services are scaling on large new mandates, including more than 110,000 submissions a year from a top-five publisher and an integrity mandate billing from November. Together with outcome-based pricing, which already covers about 25% of revenue, these are lifting margins (Research at 48%) and support a raised FY27 EBITDA floor of at least ₹310 crore. Smaller new threads have no disclosed figures: nurse-workforce learning for hospitals (one four-year university win), AJE's new pre-submission peer review, AI-content review and accessibility work, AI and immersive corporate learning, and an APAC push with China MOUs and a new Singapore subsidiary. What remains unproven is how fast the new mandates bill (Q2 revenue was flat on Q1), whether Unbound grows outside North America, and the still-unannounced acquisition needed for the ₹1,500 crore FY28 revenue target.",
+  "nothing_new_because": null
+ }
+}

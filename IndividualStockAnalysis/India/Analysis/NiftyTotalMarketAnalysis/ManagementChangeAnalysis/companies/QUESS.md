@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## QUESS — Quess Corp Ltd.
 
@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chief Executive Officer and Key Managerial Personnel** | Guruprasad Srinivasan (moved to another role in the company or group; last day 2025-12-31) | Lohit Bhatia (internal; from 2026-01-01) | effective | 2025-12-05 |
+| **Chief Executive Officer and Key Managerial Personnel of the Company** | Guruprasad Srinivasan (moved to another role in the company or group; last day 2025-12-31) | Lohit Bhatia (internal; from 2026-01-01) | effective | 2025-12-05 |
 
-- **Why Guruprasad Srinivasan is leaving, in the filing's words:** “a leadership realignment designed to bring sharper market focus and strengthen long-term succession planning” Stays on as: Executive Director and Key Managerial Personnel (later resigned as Executive Director w.e.f. close of business hours on May 31, 2026, to continue in an advisory role).
-- In the documents: “Elevation in the role of Mr. Lohit Bhatia , President -India and Global Operations, to the role of the Chief Executive Officer and Key Managerial Personnel of the Company w.e. f. January 01, 202 6.” — [2026-03-16 Change in Director(s)](https://nsearchives.nseindia.com/corporate/Quesscorp_16032026195513_Outcome_signed.pdf) · [2026-03-16 General Updates](https://nsearchives.nseindia.com/corporate/Quesscorp_16032026200110_Outcome_signed.pdf) · [2025-12-05 Change in Management](https://nsearchives.nseindia.com/corporate/Quesscorp_05122025174420_SE_Intimation_Change_in_KMP_final.pdf) · +1 more
+- **Why Guruprasad Srinivasan is leaving, in the filing's words:** “Change in designation from 'Executive Director & Group Chief Executive Officer' to the 'Executive Director' of the Company.” Stays on as: Executive Director and Key Managerial Personnel (resigned as Executive Director w.e.f. close of business hours on May 31, 2026; Company to engage him for strategic consultancy and advisory support thereafter).
+- In the documents: “Elevation in the role of Mr. Lohit Bhatia, President -India and Global Operations, to the role of the Chief Executive Officer and Key Managerial Personnel of the Company w.e.f. January 01, 2026.” — [2026-03-16 Change in Director(s)](https://nsearchives.nseindia.com/corporate/Quesscorp_16032026195513_Outcome_signed.pdf) · [2026-03-16 General Updates](https://nsearchives.nseindia.com/corporate/Quesscorp_16032026200110_Outcome_signed.pdf) · [2025-12-05 Change in Management](https://nsearchives.nseindia.com/corporate/Quesscorp_05122025174420_SE_Intimation_Change_in_KMP_final.pdf) · +1 more
 
 *All 6 filing(s) read for the seats:* [2026-04-07 Shareholders meeting](https://nsearchives.nseindia.com/corporate/Quesscorp_07042026184019_SE_PostalBallot_signed.pdf) · [2026-03-16 Change in Director(s)](https://nsearchives.nseindia.com/corporate/Quesscorp_16032026195513_Outcome_signed.pdf) · [2026-03-16 General Updates](https://nsearchives.nseindia.com/corporate/Quesscorp_16032026200110_Outcome_signed.pdf) · [2025-12-05 Change in Management](https://nsearchives.nseindia.com/corporate/Quesscorp_05122025174420_SE_Intimation_Change_in_KMP_final.pdf) · [2025-12-05 Press Release](https://nsearchives.nseindia.com/corporate/Quesscorp_05122025175433_SE_Intimation_Press_Release.pdf) · [2025-10-10 General Updates](https://nsearchives.nseindia.in/corporate/Quesscorp_10102025193256_SE_Intimation-KL.pdf)
 
@@ -21,8 +21,8 @@
 |---|---:|---:|---:|
 | Sales (₹ cr) | 17,158 | 13,695 | 14,967 |
 | Sales growth (%) | 25.3 | -20.2 | 9.3 |
-| Operating profit (₹ cr) | 589 | 237 | 263 |
-| Operating profit margin (%) | 3.4 | 1.7 | 1.8 |
+| Operating profit (₹ cr) | 589 | 237 | 321 |
+| Operating profit margin (%) | 3.4 | 1.7 | 2.1 |
 | PAT (₹ cr) | 223 | 280 | 46.0 |
 | PAT growth (%) | -11.2 | 25.6 | -83.6 |
 | PAT margin (%) | 1.3 | 2.0 | 0.3 |
@@ -37,11 +37,9 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/QUESS.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹204.59 on 2025-12-04 (the close before) → ₹326.35 on 2026-11-26: **+59.5%**; Nifty 500 +1.5% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
-**Guruprasad Srinivasan** — Chief Executive Officer and Key Managerial Personnel, date of taking the seat not on file.
+**Guruprasad Srinivasan** — Chief Executive Officer and Key Managerial Personnel of the Company, date of taking the seat not on file.
 
 When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
 
@@ -57,18 +55,18 @@ When they took the seat is not in the documents or annual reports on file, so no
 
 ### 4. Track record — the incoming management
 
-**Lohit Bhatia** — Chief Executive Officer and Key Managerial Personnel. from: internal; experience: over 28 years.
+**Lohit Bhatia** — Chief Executive Officer and Key Managerial Personnel of the Company. from: internal; experience: over 28 years.
 
-The filing's own profile: “Mr. Lohit Bhatia brings over 28 years of multi -industry leadership across Textiles, Auto Components, and Services, with deep expertise in sales, product and service strategy, business development, and large -scale manpower outsourcing, particularly managed services across sectors.”
+The filing's own profile: “Mr. Lohit Bhatia brings over 28 years of multi-industry leadership across Textiles, Auto Components, and Services, with deep expertise in sales, product and service strategy, business development, and large-scale manpower outsourcing, particularly managed services across sectors. Lohit joined Quess Corp in 2011 as General Manager – Sales (Staffing) and today serves as the President – India & Global Operations, leading one of the region's largest workforce and business services platforms. Over the past 15 years, he has been instrumental in scaling the Staffing business from 13,000 to over 470,000 associates, making Quess India's No. 1 staffing enterprise and the world's No. 4”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| President – India and Global Operations | Quess Corp (QUESS) | — | 2025 |
 | General Manager – Sales (Staffing) | Quess Corp (QUESS) | 2011 | — |
+| President – India and Global Operations | Quess Corp (QUESS) | — | 2025 |
 
 ### 5. On the calls
 
-11 passage(s) from 3 call(s) in the window, oldest first — each question with every answer to it, as the transcript prints it.
+10 passage(s) from 3 call(s) in the window, oldest first — each question with every answer to it, as the transcript prints it.
 
 #### Nov 2025 — about the seat
 
@@ -101,10 +99,6 @@ The filing's own profile: “Mr. Lohit Bhatia brings over 28 years of multi -ind
 **From the prepared remarks**
 
 > **Guruprasad Srinivasan:** Thank you, Kushal. Good morning, everyone, and thank you for joining us today for Quess Corp's Q3 FY'26 Earnings Call. Before moving to quarterly performance, I'd like to briefly outline the strength ening of one leadership team at Quess. The Board has elevated Lohit Bhatia to the role of Chief Executive Officer effective 1st of January 2026. Lohit has completed over 15 years at Quess and has been responsible for India and global operations for several years and been directly accountable for execution of General and Professional Staffing in India and international markets, including managed services. In addition, Neeraj Jain has joined us as Chief Financial Officer on 3rd of December 2025. Neeraj brings in deep experience in global finance, business restructuring and transformation. Overall, this is a planned succession, reflecting leadership depth within the organization. It is designed to sharpen execution while maintaining consistency on strategy, mar gin, cash flows and governance. Quess Corp Limited . January 29, 2026 With that, I'll hand it over to Lohit, who will take you through detailed quarterly business update, followed by Neeraj covering on finance update. We all will be available later in the call for question and answers. Over to you, Lohit.
-
-**From the prepared remarks**
-
-> **Lohit Bhatia:** To summarize, the Q3 FY '26 reflects consistent execution, margin expansion and strong cash discipline. Even as we navigate near -term demand variability in select segments. Our diversified business model, leadership in staffing and increased share of high -margin business positions us well for sustainable, profitable growth. With that, I will now hand over to our Chief Financial Officer, Neeraj Jain, to talk us through the financial performance of this quarter.
 
 #### May 2026 — about the seat
 

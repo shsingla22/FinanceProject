@@ -1,0 +1,674 @@
+{
+ "symbol": "WEBELSOLAR",
+ "stamp": "5fb0e7678d6c7d8527a1d5a37a3efe2f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:06:35",
+ "usage": {
+  "input": 114969,
+  "output": 13830,
+  "seconds": 110
+ },
+ "cost_usd": 0.736476,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1396.0,
+   "sales_prev_ttm_cr": 707.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 361.0,
+   "sales_growth_latest_quarter": 1.1488095238095237,
+   "opm_pct": 35.0,
+   "industry": "Other Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 996
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854324",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748780",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106611679",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106522405",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845938",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106735930",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Press Release — a press release dated November 15, 2025, titled \"PRESS RELEASE\".",
+    "doc_id": "106446794",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Updates — 'Investors Meet- Update on Non-Deal Roadshow'.",
+    "doc_id": "106458289",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Press Release — a press release dated December 02, 2025, titled \"MoU with Linton to explore PV ingot and wafer manufacturing in India\".",
+    "doc_id": "106459094",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Disclosure of material issue — Websol Energy System Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106475842",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Press Release — a press release dated January 11, 2026, titled \"Government of Andhra Pradesh approves Websol s proposal for a 4 GW solar cell and module expansion plant at MPSEZ Naidupeta\".",
+    "doc_id": "106494076",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Websol Energy System Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511911",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Q3 and 9M FY26 Press Release\".",
+    "doc_id": "106512227",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106545153",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 13, 2026.",
+    "doc_id": "106556861",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Websol Energy System Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106601636",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"Q4 and FY26 Press Release\".",
+    "doc_id": "106602038",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106649836",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106649847",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Websol Energy System Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106735129",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106735170",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106735321",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Press Release on the Unaudited Financial Results (Standalone & Consolidated) of the Company, for the quarter ended 30th June, 2026\".",
+    "doc_id": "106735680",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106735901",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — Websol Energy System Limited has submitted BRSR for the financial year ended 31st March 2026",
+    "doc_id": "106764842",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — the Chairman & Executive Director's Speech delivered at the 36th AGM",
+    "doc_id": "106788191",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Press Release — a press release dated September 23, 2026, titled \"West Bengal Government Allots Land to Websol for Greenfield 4 GW Solar Cell and Module Facility\".",
+    "doc_id": "106790169",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106791868",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — Websol Energy System Limited has informed the Exchange that the Board of Directors of Websol Renewables Private Limited, Wholly Owned Subsidiary of the Company, approved the appointment of Mr. Vinay Vyas as the Chief Executive Officer of Websol Renewables Private Limited",
+    "doc_id": "106825344",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Websol Renewables Pvt. Ltd. A Wholly Owned Subsidiary of Websol Energy System Limited, Appoints Vinay Vyas as CEO\".",
+    "doc_id": "106825357",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Websol Energy System Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845665",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — subscription of 40% of the Equity Share Capital of Bright Earth Cell Private Limited which will be engaged in the energy trading business",
+    "doc_id": "106845711",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Websol Energy Q2FY27 PAT Jumps 73% YoY to &#8377;80 CroreRevenue More Than Doubles to &#8377;361 Crore (YoY)\".",
+    "doc_id": "106845933",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — incorporation of wholly-owned subsidiary",
+    "doc_id": "106875852",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "General Updates — incorporation of wholly-owned subsidiary",
+    "doc_id": "106880098",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Websol Energy System makes Mono PERC solar cells and solar modules at one plant in the Falta Special Economic Zone, West Bengal. It has 1.2 GW of cell capacity and 550 MW of module capacity. It sells domestic-content (DCR, ALMM-listed) cells to other module makers, and DCR modules mainly to solar-pump and rooftop players who serve PM-KUSUM and PM Surya Ghar. The company does not report sales by segment. Its ₹1,280 crore order book at 30 September 2026 was about 55% cells (₹701 crore) and 45% modules (₹579 crore). In Q1 FY27 it sold about 153 MW of the 259 MW of cells it produced to outside customers and used the rest in its own modules.",
+  "new": [
+   {
+    "name": "Mono PERC to TOPCon line conversion (600 MW to 750 MW)",
+    "kind": "technology",
+    "what": "Websol is converting one of its two 600 MW Mono PERC cell lines to TOPCon. The line will become 750 MW, total cell capacity will reach 1.35 GW, and target cell efficiency is about 25%. The equipment has been ordered and mostly shipped, civil work is being completed, and commercial production is targeted for March 2027 (Q4 FY27). Management calls this the learning platform for its later TOPCon greenfield plant.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Project started around March 2026 (civil work from March 2026; equipment ordering from June 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 270,
+     "target": "We had announced that we will commercialize by March 2027, which is the last quarter of the current financial year, and our plan still holds good",
+     "market": null
+    },
+    "numbers_note": "Earlier calls gave the capex as ₹250-270 crore; the August and November documents state about ₹270 crore. The CFO said TOPCon cells sell for about 1 cent per watt more than Mono PERC cells. Payback is guided at 2 to 3 years.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The upgrade adds 150 MW to 1,200 MW of cell capacity, a 12.5% rise. It also lifts output per cell from about 7.6-7.8 Wp to about 9.3-9.5 Wp and earns a higher price per watt. The full TOPCon line would be about 55% of cell capacity, but only the increment is new sales.",
+    "earnings_effect": "Management expects TOPCon to earn better margins than PERC and guides a 2-3 year payback on the ₹270 crore capex. There is about 15 days of lost output on the converted line, plus a ramp-up of about 2 months.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are moving from a 600 megawatt line to a planned 750 megawatt of TOPCon line, which is targeted towards the end of this financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Most of this equipment have been shipped and are on the way to reach our facility."
+     },
+     {
+      "doc": "T2",
+      "quote": "The project entails an estimated capital expenditure of approximately INR270 crores."
+     }
+    ],
+    "watch": "This is the company's first TOPCon line, so the efficiency, yield and 2-month ramp-up are unproven, and the TOPCon price premium could narrow."
+   },
+   {
+    "name": "4 GW integrated TOPCon cell-and-module greenfield plant at Falta",
+    "kind": "capacity",
+    "what": "Websol plans a new 4 GW integrated TOPCon cell and module plant, built in two 2 GW phases on 54.20 acres the West Bengal government allotted in September 2026 at Falta Industrial Park. The plant sits next to the existing plant. Phase 1 costs about ₹1,350 crore, ₹27.13 crore has been paid for land, and land development is underway. Civil work is due from January 2027 and trial runs or start-up by Q3 FY28 (around December 2027). On a capacity basis, Phase 1 alone would add more cell capacity than the company has today and nearly four times its module capacity.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced in September 2025, first in Andhra Pradesh. The site moved to West Bengal in August 2026 and land was allotted on 23 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1350,
+     "target": "So the first 2 gigawatt is expected to come live by quarter 3 of financial year 2027-28.",
+     "market": null
+    },
+    "numbers_note": "₹1,350 crore is for Phase 1 (2 GW) only. Earlier calls gave ₹1,600-1,700 crore for Phase 1 at the Andhra Pradesh site with a June 2027 target. The latest call cuts the cost and moves start-up to Q3 FY28. The funding plan is about 30% internal accruals (₹400-500 crore) and 70% debt. The November press release describes it as 4 GW of cell capacity; the September filing says 4 GW cell and 4 GW module.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Phase 1 adds 2 GW of cells and 2 GW of modules. Today's base is 1.2 GW of cells and 0.55 GW of modules, which produced ₹1,396 crore of sales in the last four quarters. Partial output from Phase 1 within three years would still be well over a quarter of company sales.",
+    "earnings_effect": "Debt of about 70% of the cost will raise finance costs, and depreciation will also rise. The CFO said 'considering the new capex is coming on, we do believe, some moderation will be there in the EBITDA margins'. An integrated, module-heavy mix carries lower percentage margins than cells.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And with respect to funding, we are anticipating, or rather estimating a project cost of INR 1,350 crores for the first phase of 2 gigawatts."
+     },
+     {
+      "doc": "P1",
+      "quote": "54.20 acres allotted at Falta Industrial Park. Integrated capacity to come up in two 2 GW phases, de-risking any change in technology."
+     },
+     {
+      "doc": "T1",
+      "quote": "So the first 2 gigawatt is expected to come live by quarter 3 of financial year 2027-28."
+     }
+    ],
+    "watch": "The timeline has already slipped from June 2027 to Q3 FY28 after the site change. The plant also depends on raising about ₹900+ crore of debt and on DCR cell and module prices holding as industry capacity grows."
+   },
+   {
+    "name": "Modules becoming a large part of the business",
+    "kind": "product",
+    "what": "Websol was historically a cell maker. It now feeds one 600 MW cell line into its own 550 MW module line and sells finished DCR modules. Module production rose from 50 MW in Q1 FY26 to 103 MW in Q1 FY27, then 88 MW in Q2 FY27. Modules made up 45% (₹579 crore) of the Q2 FY27 order book, and management attributes the fall in percentage margins to the heavier module mix.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Module production of 50 MW in Q1 FY26 is the earliest stated. Module utilization rose from 39% in Q1 FY26 to 81% in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 579,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "DCR modules for PM-KUSUM and PM Surya Ghar"
+    },
+    "numbers_note": "The company does not disclose module revenue or segment margins. The module share comes from the order-book split in the Q2 FY27 presentation.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Modules are already 45% of the ₹1,280 crore order book. All future greenfield capacity is integrated and will be sold as modules.",
+    "earnings_effect": "Lower margin than cells. EBITDA margin fell from 47.3% in Q1 FY26 to 33.7% in Q1 FY27, mainly on the module mix, even though absolute EBITDA rose 21%.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Module production more than doubled from 50 megawatt to 103 megawatt, and module utilization moved from 39% to 81%."
+     },
+     {
+      "doc": "T2",
+      "quote": "We sold substantially more modules during the quarter, and module margins are lower than cell margins."
+     },
+     {
+      "doc": "P1",
+      "quote": "Module production was 88 MW during Q2FY27, with capacity utilization of 68%."
+     }
+    ],
+    "watch": "Modules dilute percentage margins, tie up more inventory, and saw higher material costs from the West Asia war."
+   },
+   {
+    "name": "Backward integration into ingots and wafers (with Linton)",
+    "kind": "business_line",
+    "what": "Websol plans a new ingot and wafer plant, separate from the Falta greenfield site, using equipment and training from Linton Crystal Technologies under a December 2025 MoU. An earlier call said the first line would be 2.5 GW. The aim is to be ready for the ALMM List-III mandate for Indian-made wafers, stated as June 2028. The company currently buys all its wafers from China.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "MoU with Linton signed 2 December 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The target is to commission ahead of the ALMM List 3 deadline of June 2028",
+     "market": null
+    },
+    "numbers_note": "Capex has not been disclosed. The CFO said it would be confirmed by next quarter.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capex, revenue or timeline has been committed. Output would mainly be used in-house for the company's own cells, so its contribution to external sales cannot be sized.",
+    "earnings_effect": "The company says in-house ingot and wafer production 'adds upstream control and improves margins'. Funding is not yet decided and may need extra debt or equity.",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "Websol intends to acquire PV ingot and wafer manufacturing equipment from Linton."
+     },
+     {
+      "doc": "T4",
+      "quote": "To begin with, we have planned a 2.5 GW line which we will further expand in time to come."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we are just waiting on clarity of the deadlines before we can commit any capital to this project."
+     }
+    ],
+    "watch": "No capital has been committed, the technology is new to India, and the timing depends on the ALMM List-III deadline holding."
+   },
+   {
+    "name": "EPC, solar IPP and solar parks",
+    "kind": "business_line",
+    "what": "On 4 November 2026 the Board approved entry into solar EPC, solar independent power production and solar parks. These will be run through separate subsidiaries, and two wholly owned subsidiaries (Websol Engineering and Websol Power Infra) were incorporated in December 2026. Management describes EPC as captive and capital-light: a channel for the company's own cells and modules, used to build its own IPP and park projects and to serve customers who want turnkey supply.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval on 4 November 2026; subsidiaries incorporated on 1 and 6 December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says it is premature to project revenues and gives no order, capex or target.",
+    "earnings_effect": "Management intends it as a sales channel, 'not a profit center that will touch our manufacturing margins'. It says it will use no manufacturing capital and report the business separately once material.",
+    "evidence": [
+     {
+      "doc": "F026",
+      "quote": "The Board also approved entry into EPC, Solar IPP, including solar parks, energy trading business, marking expansion across the broader solar energy value chain."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are expecting that this will serve as a channel for cells and modules and not a profit center that will touch our manufacturing margins."
+     },
+     {
+      "doc": "F028",
+      "quote": "We would like to inform that Websol Engineering Private Limited has been incorporated as a whollyowned subsidiary of the company."
+     }
+    ],
+    "watch": "The company has no EPC or power-project experience, and IPP projects can absorb capital despite the 'capital light' intent."
+   },
+   {
+    "name": "Energy trading via 40% of Bright Earth Cell",
+    "kind": "acquisition",
+    "what": "The Board approved subscribing to 40% of the equity of Bright Earth Cell Private Limited, which will carry out energy trading. This is a business Websol has never been in. Management calls it early-stage.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval on 4 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No investment amount is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value, revenue or plan is given. As a 40% holding, it may not be consolidated into sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F026",
+      "quote": "the board approved subscribing to the extent of 40% of the Equity Share Capital of Bright Earth Cell Private Limited which will be engaged in the energy trading business"
+     },
+     {
+      "doc": "T1",
+      "quote": "It has also approved the proposed subscription to 40% of Bright Earth Cell Private Limited for the energy trading opportunity."
+     }
+    ],
+    "watch": "Nothing is disclosed about the partner, the investment or the economics."
+   },
+   {
+    "name": "Solar kits and flexible modules",
+    "kind": "product",
+    "what": "The Q1 and Q2 FY27 presentations list the launch of solar kits for different uses and the development of flexible modules, aimed at widening the company's markets and customer base. No sales or other figures are given.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First mentioned in the Q1 FY27 presentation (August 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Q2 FY27 shows ₹1 crore of purchases of stock-in-trade, but the documents do not link it to the kits.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or target for these products.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Launch of solar kits for diverse applications and development of flexible modules - expanding addressable markets & customer base"
+     }
+    ],
+    "watch": "No sign yet that these products sell in meaningful volume."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-04-28",
+    "what": "New confirmed orders taken during Q4 FY26 (aggregate of cell and module orders), lifting the order book to ₹1,161 crore",
+    "customer": null,
+    "value_cr": 412,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "In addition, we have secured new orders of INR 412 crores as I just mentioned and it takes our order book to a strong INR 1,161 crores as of now."
+   },
+   {
+    "date": "2026-02-26",
+    "what": "Three purchase orders totalling 85.5 MW of solar modules, for delivery by May 2026",
+    "customer": "Bekem Infra Projects, Sri Avantika Contractors and Kosol Energie",
+    "value_cr": 172,
+    "new_segment": false,
+    "doc": "F008",
+    "quote": "These orders, valued at Rs. 172 crores, are currently in production and are scheduled for delivery by May’26."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1280,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "The outstanding order book stood at ₹1,280 crore as of 30 September 2026."
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-04",
+    "kind": "acquisition",
+    "with": "Bright Earth Cell Private Limited",
+    "what": "Board-approved subscription to 40% of its equity",
+    "opens": "Energy trading, a business new to the company",
+    "value_cr": null,
+    "doc": "F026",
+    "quote": "the board approved subscribing to the extent of 40% of the Equity Share Capital of Bright Earth Cell Private Limited which will be engaged in the energy trading business"
+   },
+   {
+    "date": "2025-12-02",
+    "kind": "mou",
+    "with": "Linton Crystal Technologies",
+    "what": "MoU to buy ingot and wafer equipment and receive technical expertise and staff training",
+    "opens": "Backward integration into PV ingots and wafers for ALMM List-III compliance",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "Websol intends to acquire PV ingot and wafer manufacturing equipment from Linton."
+   },
+   {
+    "date": "2025-11-15",
+    "kind": "mou",
+    "with": "Andhra Pradesh Economic Development Board (APEDB)",
+    "what": "MoU, followed by a state Government Order with an incentive package, for the 4 GW plant at MPSEZ Naidupeta. The project was later moved to West Bengal, and the company says no money was spent on the Andhra Pradesh land.",
+    "opens": "Originally the site for the 4 GW expansion; superseded by the Falta land allotment",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "has entered into a Memorandum of Understanding (MoU) with APEDB."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The ALMM List-II mandate requiring domestically made cells favors domestic cell makers. Its deadline was deferred from June 2026 to December 2026, and a limited commissioning window has been allowed.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The ALMM List 2 framework is important because it encourages more domestic cell manufacturing."
+   },
+   {
+    "condition": "India's cell capacity remains far below its module capacity, which supports demand and pricing for a cell-heavy maker like Websol.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As you correctly pointed out that the cell and the module gap is quite immense as on date."
+   },
+   {
+    "condition": "Silver prices have moderated after an earlier spike, and the company has cut silver use, easing cell cost pressure.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The moderation in silver prices, together with our efforts to optimize silver consumption, has supported cost management and helped us maintain our overall blended margins."
+   },
+   {
+    "condition": "As industry capacity grows and the company's own capex comes on, management expects EBITDA margins to moderate from about 35% toward about 30%.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We expect, EBITDA margin to stabilize in the range of 30% in this financial year."
+   },
+   {
+    "condition": "China has restricted exports of certain TOPCon equipment, mainly furnaces. Management says it has suppliers outside China, including a German company, and is not constrained.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So actually, China has put an embargo on certain equipment which are, you know, mainly furnaces."
+   }
+  ],
+  "summary": "Websol's numbers today come from Mono PERC cells and a fast-growing module line. Modules now make up 45% of the ₹1,280 crore order book and have pulled the EBITDA margin down from the mid-40s to about 35%, even as sales roughly doubled to ₹1,396 crore over the last four quarters. The largest new item is capacity. A ₹270 crore conversion of one cell line to TOPCon is due by March 2027 and adds 150 MW of higher-priced cells. A 4 GW integrated TOPCon plant at Falta follows, with Phase 1 (2 GW, ₹1,350 crore, about 70% debt) targeted for Q3 FY28. Phase 1 alone would add more capacity than the company runs today, so it could exceed a quarter of sales within three years if built on time. Management expects some margin moderation from this capex and from module-heavy integrated output. Genuinely new businesses are at an early stage: ingot and wafer backward integration with Linton has no capex committed yet; EPC, solar IPP and parks exist only as Board approval and newly incorporated subsidiaries; and energy trading is a planned 40% stake in Bright Earth Cell. None of these has revenue, orders or targets. The greenfield plant has already moved from Andhra Pradesh to West Bengal, its cost was cut and its start-up slipped, so execution, debt funding and DCR pricing as industry capacity grows remain unproven.",
+  "nothing_new_because": null
+ }
+}

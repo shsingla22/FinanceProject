@@ -141,7 +141,7 @@ From the documents:
 - *filing of 12 Feb 2026* — “Government Order (GO) from the Government of Tamil Nadu in granting the incentive scheme for”
 - *filing of 3 Mar 2026* — “meeting growing customer demand for integrated and high-density electronic”
 
-**Across the industry** (Aerospace & Defense): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Aerospace & Defense): of the 21 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

@@ -205,7 +205,7 @@ From the documents:
 - *call of 6 Nov 2026* — “The global API and CDMO market continue to benefit from rising outsourcing with 73% of novel drugs approval in 2025 involving outsourced API manufacturing.”
 - *filing of 28 Jan 2026* — “we are pleased to inform that the Government of India and the European Union (EU) have signed a trade agreement.”
 
-**Across the industry** (Pharmaceuticals): of the 18 other companies read, 89% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

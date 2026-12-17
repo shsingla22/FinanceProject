@@ -1,0 +1,1059 @@
+{
+ "symbol": "CLEANMAX",
+ "stamp": "cdf7dfb0cfb64c4d4e1f718e18cde372",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:32:17",
+ "usage": {
+  "input": 164032,
+  "output": 15233,
+  "seconds": 120
+ },
+ "cost_usd": 0.960788,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2539.0,
+   "sales_prev_ttm_cr": 1753.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 728.0,
+   "sales_growth_latest_quarter": 0.3709981167608287,
+   "opm_pct": 72.0,
+   "industry": "Power Generation",
+   "broad_industry": "Power",
+   "market_value_rank": 423
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106851254",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106730597",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106628545",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-03-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106563352",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106843015",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-31",
+    "title": "Investor presentation",
+    "doc_id": "106720173",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Updates — 'Contact details of Key Managerial Personnel of the Company for the purpose of determining materiality of an event or information and for the purpose of making requisite disclosure to the Stock Exchange(s) under Regulation 30(5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended'.",
+    "doc_id": "106550276",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Agreements — execution of Share Purchase Agreement for sale of shares held by the Company in its wholly owned subsidiary, Clean Max Hana Private Limited to TCPL Packaging Limited",
+    "doc_id": "106553339",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Agreements — execution of Share Purchase Agreement for sale of shares held by the Company in its wholly owned subsidiary, Clean Max Andes Private Limited to Web Werks India Private Limited",
+    "doc_id": "106554367",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — notice given to Debenture Trustee and the Debenture Holders intimating the intent of exercising the right of Early Redemption",
+    "doc_id": "106556260",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Acquisition — Acquisition of 100% equity shares of Kintech Solarbikaner Private Limited",
+    "doc_id": "106558828",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Outcome of Board Meeting — Clean Max Enviro Energy Solutions Limited has submitted to the Exchange, the financial results for the period ended 31 December 2025.",
+    "doc_id": "106559661",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Press Release — a press release dated 17 March 2026",
+    "doc_id": "106559670",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106559671",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — Shareholders Letter dated Q3 FY2026",
+    "doc_id": "106559919",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — 'change of Corporate Identification Number of the Company'.",
+    "doc_id": "106560581",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"CleanMax and STT GDC India Scale Renewable Energy Partnership Beyond 130 MW to Power India s Sustainable, AI-Ready Digital Infrastructure\".",
+    "doc_id": "106576623",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — full early redemption of Senior, Rated, Listed, Redeemable, Non-Convertible Debentures",
+    "doc_id": "106578857",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Agreements — Intimation for sale of shares held by Clean Max Enviro Energy Solutions Limited in its wholly owned subsidiary, Clean Max Ahhope Private Limited to Hindustan Coca-Cola Beverages Private Limited",
+    "doc_id": "106579495",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Press Release — a press release dated April 07, 2026, titled \"CleanMax Commissions 185 MW Wind-Solar Hybrid Project in Kalavad, Strengthening Its Renewable Portfolio in Gujarat\".",
+    "doc_id": "106582137",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Press Release — a press release dated April 15, 2026, titled \"CleanMax Expands Its Footprint in Rajasthan to Decarbonize Industrial Operations; Partners with Sangam India Limited for 30 MWp Solar and 20 MW Wind Hybrid Renewable Project\".",
+    "doc_id": "106589647",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "General Updates — Notice of Postal Ballot",
+    "doc_id": "106593322",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "General Updates — Newspaper Advertisement",
+    "doc_id": "106593485",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Press Release — a press release dated April 21, 2026, titled \"CleanMax to supply hybrid renewable power to Shell s LNG terminal and technology centre in India\".",
+    "doc_id": "106595002",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Action(s) initiated or orders passed — Intimation regarding receipt of an Assessment Order from Income Tax Department for Assessment Year 2023-24",
+    "doc_id": "106602410",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Addendum — Addendum to the Shareholders Letters dated 18 March 2026 for Q3 FY2026",
+    "doc_id": "106603203",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — Intimation for sale of shares held by Clean Max Enviro Energy Solutions Limited in its wholly owned subsidiaries, Clean Max Solomon Private Limited and Clean Max Ilgohp Private Limited",
+    "doc_id": "106603319",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — Intimation for sale of 2,600 shares held by Clean Max Enviro Energy Solutions Limited in its wholly owned subsidiary, Clean Max Yuhdul Private Limited to TATA Communications Limited",
+    "doc_id": "106608983",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended from time to time",
+    "doc_id": "106612165",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled Apple and CleanMax Partner to Boost Renewable Energy in India with approximately INR 100 Crore Investment.",
+    "doc_id": "106612406",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106613719",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106613810",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — General Updates that the Company has completed the sale of equity shares of Clean Max Sapphire Private Limited to Clean Max Taurus Private Limited on 11 May 2026.",
+    "doc_id": "106617515",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Clean Max Enviro Energy Solutions Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106619404",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"Press Release\".",
+    "doc_id": "106619420",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — General Updates Re-appointment of Mr. Murzash Manekshana (DIN:00207311) Director of the Company, liable to retire by rotation",
+    "doc_id": "106619429",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — General Updates - Shareholders Letter for FY2026 dated 12 May 2026",
+    "doc_id": "106619452",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Sale or disposal — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended from time to time",
+    "doc_id": "106623857",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"CleanMax Secures Credit Rating Upgrade to AA-/Stable from CARE Ratings Limited\".",
+    "doc_id": "106631391",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026",
+    "doc_id": "106641735",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — commissioning of 351.4 MWp by Clean Max Celestial Private Limited (Wholly Owned Subsidiary of Clean Max Enviro Energy Solutions Limited) in Bikaner Solar Park.",
+    "doc_id": "106642222",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Press Release — a press release dated Jun 03, 2026, titled \"Cleanmax and Gujarat Alkalies and Chemicals Limited partner to accelerate Industrial Decarbonisation through 75.90 MW Wind and 84.34 MWp Solar Power Project in Gujarat\".",
+    "doc_id": "106653241",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Press Release — a press release dated Jun 10, 2026, titled \"Meta and CleanMax Partner on Approx 900 MW of Renewable Energy Capacity in India\".",
+    "doc_id": "106659396",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on June 29, 2026.",
+    "doc_id": "106679695",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — dispatch of letter to Shareholder whose e-mail addresses are not registered with the Company/ Registrar to an Issue and Share Transfer Agent/Depositories/ Depository Participants",
+    "doc_id": "106683673",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Sale or disposal — Sale of equity shares of wholly owned subsidiaries.",
+    "doc_id": "106686473",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Press Release — a press release dated July 07, 2026, titled \"CleanMax Delivers Record Commissioning Of Over 500 MW In A Single Quarter Q1 FY27; Operational Renewable Energy Portfolio Stands At 4.2 GW\".",
+    "doc_id": "106688342",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106710478",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106710479",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Clean Max Enviro Energy Solutions Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106719994",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106720049",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026",
+    "doc_id": "106720065",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — shareholders letter for Q1 FY 2026-27",
+    "doc_id": "106720186",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — In-Principle Approval received from BSE Limited for Modification in terms of Non-Convertible Debentures'.",
+    "doc_id": "106745992",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Sale or disposal — Sale of shares held by Clean Max Enviro Energy Solutions Limited in its wholly owned subsidiaries, Clean Max Muoi Private Limited and Clean Max Chin Private Limited",
+    "doc_id": "106746763",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106757238",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106760763",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Press Release — a press release dated September 08, 2026, titled Crisil Ratings Assigns CRISIL AA/Stable Corporate Credit Rating to CleanMax Affirms Market Leadership and Prudent Financial Discipline.",
+    "doc_id": "106774002",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106776422",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — 'Clarification/Corrigendum to the Postal Ballot Notice of Clean Max EnviroEnergy Solutions Limited (Formerly known as Clean Max Enviro EnergySolutions Private Limited) ( the Company )'.",
+    "doc_id": "106781089",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106785968",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Appointment — Appointment of Mr Vipin Balan as Head - Projects of the company w.e.f. September 21, 2026.",
+    "doc_id": "106785985",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Press Release — a press release dated September 28, 2026, titled \"AA Rated CleanMax Raises Rs. 2500 Crore Through India's First Green Bond Issuance for the C&I Renewable Sector\".",
+    "doc_id": "106797617",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Press Release — a press release dated September 29, 2026, titled \"CleanMax and Nuvoco Partner on 46.4 MW Wind-Solar Hybrid Project to Power Nuvoco's Cement Operations with Clean Energy\".",
+    "doc_id": "106799879",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'Intimation of Listing Approval of Non Convertible Debentures Received from BSE Limited'.",
+    "doc_id": "106803054",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Intimation of Final Approval for change in NCD terms received from BSE Limited'.",
+    "doc_id": "106805362",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Acquisition — Acquisition of Massmunch Company Limited by Cleanmax Energy (Thailand) Company Limited and Cleanmax IHQ (Thailand) Company Limited, both are wholly owned subsidiaries of Cleanmax Solar MENA FZCO (Dubai), which is a wholly owned subsidiary of Clean Max Enviro Energy Solutions Limited ( the Company )",
+    "doc_id": "106812992",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106820555",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — Outcome of The Risk Management Committee Held on 21 October 2026",
+    "doc_id": "106823851",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Sale or disposal — sale of 2,600 shares consisting of 26% of the total paid-up share capital of Clean Max Alps Private Limited to Bayer Vapi Private Limited",
+    "doc_id": "106837437",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — the Intimation under Regulation 30 of SEBI Listing Regulations",
+    "doc_id": "106842541",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Clean Max Enviro Energy Solutions Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106843007",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026 for Q2 FY 2027 Financials.",
+    "doc_id": "106843023",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Financial Results for quarter and half year ended 30 September 2026",
+    "doc_id": "106843089",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Shareholders Letter for Q2 FY 2026-27",
+    "doc_id": "106843128",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Acquisition — Incorporation of a wholly owned subsidiary of the Company at the International Financial ServicesCentre (IFSC) in Gujarat Finance Tec-City (GIFT City), Gujarat, India",
+    "doc_id": "106843243",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"CleanMax Signs MoU with Andhra Pradesh to Invest Approx INR 50,000 crore in an Integrated Clean Energy Complex to Power a 2 GW Compute Factory\".",
+    "doc_id": "106856780",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Acquisition — Acquisition of GSB Energy Company Limited by Cleanmax Energy (Thailand) Company Limited and Cleanmax IHQ (Thailand) Company Limited, both are wholly owned subsidiaries of Cleanmax Solar MENA FZCO (Dubai), which is a wholly owned subsidiary of Clean Max Enviro Energy Solutions Limited ( the Company )",
+    "doc_id": "106864629",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Sale or disposal — Sale of 2,600 shares of Clean Max Etna Private Limited",
+    "doc_id": "106867801",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106869492",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 01, 2026.",
+    "doc_id": "106875754",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Press Release — a press release dated December 03, 2026, titled \"CleanMax Expands Renewable Energy Partnership with Saint-Gobain India to Approx. 119 MW of Hybrid Wind-Solar Capacity in Tamil Nadu\".",
+    "doc_id": "106877493",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "CleanMax describes itself as India's largest commercial-and-industrial (C&I) renewable energy provider. It builds solar, wind and hybrid plants and sells their power to corporate customers under long-term contracts averaging about 23 years. Its RE Power Sales segment had 3.6 GW operating and 2.6 GW contracted but not yet built as of 30 September 2026. In H1 FY27 this segment produced ₹1,132 crore of ₹1,560 crore revenue from operations, about 73%. The smaller RE Services segment builds and maintains plants that customers own themselves, plus carbon services, and produced ₹424 crore, about 27%. About 41% of contracted power-sales capacity is for Data & AI customers (data centres and global hyperscalers); the other 59% is conventional industrial and commercial customers.",
+  "new": [
+   {
+    "name": "Data & AI and hyperscaler customers (including attribute-purchase contracts)",
+    "kind": "customer_class",
+    "what": "Over about two years the company has made data-centre operators and global technology companies its largest growth customer class. Two kinds of contract are involved. Data-centre operators such as STT, NTT, Equinix and Iron Mountain take direct power supply. Hyperscalers such as Meta, Google, Amazon and Apple mostly sign 'environmental attribute purchase agreements' (EAPAs). Under these, the power is sold on the exchange and the customer tops it up to a fixed tariff, so the company gets a fixed price either way. Contracted Data & AI capacity rose from about 260 MW in April 2024 to about 2,400 MW. Management claims about 35% of hyperscaler clean-energy deals in India.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Grew from 14% of contracted capacity on 1 April 2024 to 42% by March 2026, and 41% at 30 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No numeric target; management says demand and conversation volume with hyperscalers and colo data centres is 'higher than ever before'",
+     "market": "Management says 1 GW of data-centre capacity needs about 3 GW wind, 3 GW solar and 2.5-3 GW storage, about INR 40,000 crore of capex. Analysts' figure of 5-10 GW of new data centres in five years implies 30,000-60,000 MW of renewables."
+    },
+    "numbers_note": "The documents give the share of contracted capacity (41% of 6,270 MW), not revenue, for this segment. They give the growth as 9.8x in contracted capacity from FY24 to H1 FY27. Hyperscalers are about 27-28% of contracted capacity.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Data & AI is already 41% of the 6,270 MW contracted power-sales capacity and about 28% is hyperscalers. Power sales are about 73% of H1 FY27 revenue, so even with a lag in commissioning this customer class should be well over a quarter of sales within about three years. Revenue by customer class is not stated.",
+    "earnings_effect": "Tariffs on EAPA contracts are fixed for 20-25 years, so the company carries no merchant-price exposure. Tariffs are said to be about INR 3.7 per unit or thereabouts, against INR 4 for the whole under-execution book. The documents give no separate margin for this business.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Out of 6,200 megawatts, roughly 27%-28% is with hyperscaler clients."
+     },
+     {
+      "doc": "T2",
+      "quote": "We had 42% of our capacity in Data and AI in terms of our contracted capacity, 42% is Data and AI, and we have about 10x growth in the last 2 years."
+     },
+     {
+      "doc": "T1",
+      "quote": "I'll begin with some numbers, which is it continues to be about 41%-42% of our overall volume."
+     }
+    ],
+    "watch": "Hyperscaler deals are large and lumpy ('not more than one deal announcement in a year'), customer bargaining power is high, and management itself expects its 35% share to come down as larger rivals compete."
+   },
+   {
+    "name": "Large CTU-connected (inter-state grid) projects",
+    "kind": "capacity",
+    "what": "Until FY26 the business was almost entirely state-grid (STU) and rooftop projects. The company has now begun building large inter-state-grid (CTU) projects of roughly 500 MW each, mainly to serve hyperscalers. The first, Bikaner-II (525 MWp solar, Rajasthan), was commissioned around March 2026 and has suffered heavy grid curtailment. Koppal in Karnataka (about 543 MW, mostly wind) begins commissioning from December 2026 through two grid bays. CTU projects are 50% (1,384 MW) of the capacity contracted but not yet built. All CTU capacity up to September 2028 is already sold.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First CTU plant (Bikaner-II, 525 MWp) commissioned around March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About one CTU site a year, about 500 MW a year. Koppal's first bay (about 220 MW) is due in the October-December 2026 quarter and its second bay (300 MW) within FY27.",
+     "market": null
+    },
+    "numbers_note": "Bikaner-II is 13% of FY26 run-rate EBITDA (INR 239 crore). CTU makes up 1,909 MW of the 7,100 MW total portfolio. This capacity largely overlaps with the Data & AI customer class.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Bikaner alone is 13% of FY26 run-rate EBITDA. CTU is 27% of the 7,100 MW operating-plus-contracted portfolio and half of the unbuilt book. Once Koppal and later sites run, CTU should be roughly 10-25% of sales.",
+    "earnings_effect": "Curtailment at Bikaner cost about 5% of H1 FY27 EBITDA (growth of 56% instead of 61%). The customer does not pay for power the grid curtails. Curtailment fell to 26% in October 2026.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Represents 13% (INR 239 Cr) of FY26 RunRate EBITDA"
+     },
+     {
+      "doc": "T1",
+      "quote": "And therefore, because all of our CTU-connected capacity till September 2028 is already sold out, we have been applying for more and replenishing our stock of available capacity."
+     },
+     {
+      "doc": "T2",
+      "quote": "and we've now started building CTU capacities as well, maybe like one CTU site a year, so about 500 megawatt a year."
+     }
+    ],
+    "watch": "When the Bikaner transmission bottleneck will be fixed is 'tough to really forecast', and the grid's earlier September 2026 target slipped."
+   },
+   {
+    "name": "Battery storage (BESS) and BESS-as-a-service",
+    "kind": "business_line",
+    "what": "The company has approved its first battery-storage investment, a state-grid project in Rajasthan. It has signed MoUs with three clients and holds a few storage contracts in Maharashtra. It is targeting three uses: solar-only states, states that price evening peak power higher, and customer tenders for BESS-as-a-service. Management sees wind plus solar plus storage as the winning package for data centres, which need round-the-clock supply.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Greenlit around mid-2026 (Q1 FY27 call)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management will report it separately once it crosses '5% or 10% of the overall P&L'. It expects INR 3-4 per unit for BESS-as-a-service, excluding the cost of generation.",
+     "market": null
+    },
+    "numbers_note": "Storage in the contracted book was about 5-7 MW out of 2,600 MW in May 2026.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Storage was only 5-7 MW of 2,600 MW contracted, and management says it is too small to report. Nothing stated sizes it beyond that within three years.",
+    "earnings_effect": "Not stated, beyond an expected service tariff of INR 3-3.5 or more per unit.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we have greenlit our first BESS investment already, right, which is our STU project in Rajasthan and have also signed MOUs with three clients in the past one month alone"
+     },
+     {
+      "doc": "T1",
+      "quote": "Although to be honest, today the scale is such that it does not warrant reporting BESS as a separate business line item."
+     }
+    ],
+    "watch": "No signed large storage contract has been disclosed, and the economics of storage at scale are unproven for the company."
+   },
+   {
+    "name": "Andhra Pradesh integrated clean-energy complex for a 2 GW compute factory",
+    "kind": "business_line",
+    "what": "In November 2026 the company signed an MoU with the Andhra Pradesh government to invest about ₹50,000 crore in an integrated clean-energy complex to power a 2 GW 'compute factory' (AI data centre). This is far larger than anything it has built. Management argues AI compute is moving to India because it is hard to build in the US, Europe and the Middle East.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "MoU announced 12 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 50000,
+     "target": null,
+     "market": "About INR 40,000 crore of capex per 1 GW of data-centre capacity (3 GW wind, 3 GW solar, 2.5-3 GW storage)"
+    },
+    "numbers_note": "₹50,000 crore is a stated investment intent under an MoU, not a contract. It is about 3x the gross block of ₹15,182 crore at 30 September 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only an MoU with a state government. No customer, power contract, timeline or revenue is stated, so it cannot be sized against ₹2,539 crore of annual sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F071",
+      "quote": "CleanMax Signs MoU with Andhra Pradesh to Invest ~₹50,000 crore in an Integrated Clean Energy Complex to Power a 2 GW Compute Factory"
+     },
+     {
+      "doc": "T1",
+      "quote": "one gigawatt of data center capacity requires about three gigawatts of wind power, three gigawatts of solar power, and about two and half gigawatts to three gigawatts of energy storage as well"
+     }
+    ],
+    "watch": "An MoU binds no customer, and the investment would need financing many times the current balance sheet."
+   },
+   {
+    "name": "Shift to wind-heavy hybrids and a 1,550 MW turbine procurement",
+    "kind": "capacity",
+    "what": "Through FY26 the portfolio was mostly solar: 80% of operating capacity and a 70:30 solar-wind mix in the build book. Wind is now 48% of the capacity contracted but not yet built, and 41% of the total contracted portfolio. In August 2026 the company approved a term sheet with Envision to buy 310 wind turbines of 5 MW each (1,550 MW). Management says the under-execution book of about 50% wind earns about INR 4 per unit, and that wind returns equal or beat solar.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Mix shift visible from FY27; turbine term sheet approved 28 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Minimum 1,500 MW of capacity added in FY27 and a minimum reported EBITDA of INR 3,000 crore in FY28",
+     "market": null
+    },
+    "numbers_note": "Wind capex is stated at INR 7.8 crore per MW. The value of the turbine term sheet is not stated.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "1,325 MW of wind (48%) sits in the 2,758 MW build book, and wind EBITDA is INR 100-110 lakh per MW against INR 50-55 lakh per MWp for solar. On those stated figures, wind-led additions are a large part of the guided rise to at least ₹3,000 crore EBITDA in FY28.",
+    "earnings_effect": "Management says wind tariffs are 'quite higher than solar' and its returns are equal to or better than solar.",
+    "evidence": [
+     {
+      "doc": "F051",
+      "quote": "Under the Term Sheet, the Company proposes to procure 310 (Three Hundred and Ten) Wind Turbine Generators (\"WTGs\") of 5 MW each together with supervision, technical support for installation, and commissioning services."
+     },
+     {
+      "doc": "T1",
+      "quote": "I'm quite delighted that our capacity under execution, the tariff is still around INR4, which for a capacity which is 50% solar and 50% wind is industry leading."
+     }
+    ],
+    "watch": "This is an extension of the existing business rather than a new one, and wind projects take longer to build (about 15 months) and depend on land and evacuation."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-06-10",
+    "what": "Partnership on about 900 MW of renewable energy capacity in India",
+    "customer": "Meta",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F037",
+    "quote": "Meta and CleanMax Partner on ~900 MW of Renewable Energy Capacity in India"
+   },
+   {
+    "date": "2026-06-03",
+    "what": "75.90 MW wind and 84.34 MWp solar project in Gujarat",
+    "customer": "Gujarat Alkalies and Chemicals Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F036",
+    "quote": "Cleanmax & Gujarat Alkalies and Chemicals Limited partner to accelerate Industrial Decarbonisation through 75.90 MW Wind & 84.34 MWp Solar Power Project in Gujarat"
+   },
+   {
+    "date": "2026-04-01",
+    "what": "Data-centre renewable partnership scaled beyond 130 MW",
+    "customer": "STT GDC India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F011",
+    "quote": "CleanMax and STT GDC India Scale Renewable Energy Partnership Beyond 130 MW"
+   },
+   {
+    "date": "2026-12-03",
+    "what": "Partnership expanded to about 119 MW of hybrid wind-solar capacity in Tamil Nadu",
+    "customer": "Saint-Gobain India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F076",
+    "quote": "CleanMax Expands Renewable Energy Partnership with Saint-Gobain India to ~119 MW of Hybrid Wind-Solar Capacity in Tamil Nadu"
+   },
+   {
+    "date": "2026-04-15",
+    "what": "30 MWp solar and 20 MW wind hybrid project in Rajasthan, a newer state for the company",
+    "customer": "Sangam India Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F015",
+    "quote": "Partners with Sangam India Limited for 30 MWp Solar and 20 MW Wind Hybrid Renewable Project"
+   },
+   {
+    "date": "2026-09-29",
+    "what": "46.4 MW wind-solar hybrid project for cement operations",
+    "customer": "Nuvoco Vistas",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F058",
+    "quote": "CleanMax and Nuvoco Partner on 46.4 MW Wind-Solar Hybrid Project to Power Nuvoco's Cement Operations with Clean Energy"
+   },
+   {
+    "date": "2026-04-21",
+    "what": "Hybrid renewable power supply to an LNG terminal and technology centre",
+    "customer": "Shell",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F018",
+    "quote": "CleanMax to supply hybrid renewable power to Shell"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "RE Power Sales Capacity Contracted under execution (as of September 30, 2026)"
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-12",
+    "kind": "mou",
+    "with": "Government of Andhra Pradesh",
+    "what": "MoU to invest about ₹50,000 crore in an integrated clean-energy complex powering a 2 GW compute factory",
+    "opens": "Very large, storage-integrated supply for an AI data centre in a new state",
+    "value_cr": 50000,
+    "doc": "F071",
+    "quote": "CleanMax Signs MoU with Andhra Pradesh to Invest ~₹50,000 crore in an Integrated Clean Energy Complex to Power a 2 GW Compute Factory"
+   },
+   {
+    "date": "2026-05-07",
+    "kind": "joint_venture",
+    "with": "Apple India Private Limited",
+    "what": "Second joint venture with Apple (Clean Max Taurus); Apple takes 49% of 150 MW of projects as a financial investor",
+    "opens": "Outside equity that reduces the company's own equity need, and a deeper tie with a global tech customer",
+    "value_cr": 104,
+    "doc": "T3",
+    "quote": "Apple is investing INR104 crores of equity for a 49% equity stake in 150 MW of projects."
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Osaka Gas",
+    "what": "CORE joint venture, 51% CleanMax and 49% Osaka Gas, to build about 400 MW or more over three years",
+    "opens": "Access to JBIC development finance and global capital; more equity-efficient growth",
+    "value_cr": 176,
+    "doc": "T4",
+    "quote": "Our intention is to build about 400 MW or more in this joint venture over three years and we have already received in the third quarter of FY26 equity contribution of INR 176 crores from Osaka Gas for their 49% stake."
+   },
+   {
+    "date": "2026-10-09",
+    "kind": "acquisition",
+    "with": "Massmunch Company Limited (Thailand)",
+    "what": "Acquisition of 100% through the company's Thai subsidiaries",
+    "opens": "A larger overseas onsite-solar presence; Thailand already had 47 MWp",
+    "value_cr": null,
+    "doc": "F061",
+    "quote": "for acquisition of 100% share capital of Massmunch Company Limited."
+   },
+   {
+    "date": "2026-11-18",
+    "kind": "acquisition",
+    "with": "GSB Energy Company Limited (Thailand)",
+    "what": "Acquisition of 100% through the company's Thai subsidiaries",
+    "opens": "Further overseas expansion in Thailand",
+    "value_cr": null,
+    "doc": "F072",
+    "quote": "for acquisition of 100% share capital of GSB Energy Company Limited."
+   },
+   {
+    "date": "2026-03-17",
+    "kind": "acquisition",
+    "with": "Kintech Synergy Private Limited",
+    "what": "Acquisition of 100% of Kintech Solarbikaner Private Limited",
+    "opens": "Not stated",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "for the acquisition of 100% equity shares of Kintech Solarbikaner Private Limited."
+   },
+   {
+    "date": "2026-11-23",
+    "kind": "joint_venture",
+    "with": "Gujarat Alkalies and Chemicals Limited",
+    "what": "Shareholders' agreement for the Clean Max Gangotri captive project, with GACL taking 26%",
+    "opens": "A routine group-captive structure for a large industrial customer",
+    "value_cr": 214.49,
+    "doc": "F074",
+    "quote": "the Company will subscribe to equity shares of Clean Max Gangotri Private Limited in one or more tranches of up to INR 214.49 crore"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Rising AI and data-centre demand for clean power in India",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The demand and conversation volume with both hyperscalers and colo data centers is higher than ever before."
+   },
+   {
+    "condition": "Transmission congestion causing curtailment of inter-state (CTU) projects, especially in Rajasthan",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the grid curtailment cost us about 5% of our EBITDA"
+   },
+   {
+    "condition": "Domestic-cell (ALMM) rule raising solar module costs; management says it is passed on in tariffs",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "The price difference is about INR60 lakhs per megawatt between Indian-made cells and imported cells."
+   },
+   {
+    "condition": "Rising interest rates; more than half of debt is now fixed-rate",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "we all know that there is some hardening of interest rate expected over the next few quarters."
+   },
+   {
+    "condition": "State rules stopping banked daytime solar from being used at night, as in Maharashtra",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "the risk to EBITDA was only 2%"
+   }
+  ],
+  "summary": "The genuinely new element at CleanMax is its pivot towards data-centre and hyperscaler customers. This customer class grew about tenfold in two years to 41% of the 6,270 MW contracted power-sales capacity, with hyperscalers alone at about 28%. To serve it, the company has started building large inter-state-grid projects. The first, Bikaner-II, is 13% of FY26 run-rate EBITDA but lost about 5% of H1 FY27 EBITDA to grid curtailment; half the unbuilt book is now such projects, and Koppal starts in December 2026. Battery storage has started with a first approved project in Rajasthan and client MoUs, but is too small to report. A ₹50,000 crore MoU with Andhra Pradesh for a 2 GW compute-factory energy complex is only an announcement. The build book is also shifting towards wind, backed by a 1,550 MW turbine term sheet, at tariffs of about ₹4 per unit. Management guides to at least 1,500 MW of additions in FY27 and at least ₹3,000 crore of reported EBITDA in FY28, about 2.3x FY26. Still unproven: when the CTU grid bottlenecks clear, how lumpy and competitive hyperscaler wins will be, whether storage scales, and whether the Andhra MoU turns into contracts and financing.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,768 @@
+{
+ "symbol": "SJS",
+ "stamp": "81af3e7354dc7d5cd742900912fb1273",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:25:28",
+ "usage": {
+  "input": 128352,
+  "output": 13273,
+  "seconds": 103
+ },
+ "cost_usd": 0.778868,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1048.0,
+   "sales_prev_ttm_cr": 832.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 283.0,
+   "sales_growth_latest_quarter": 0.16942148760330578,
+   "opm_pct": 29.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 682
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854130",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736511",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106616464",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517591",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844113",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106728556",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Agreements — Signing of Technology License Cum Exclusive Supply Agreement ( TLA ) between S.J.S. Enterprises Ltd and BOE Varitronix Limited",
+    "doc_id": "106471517",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Press Release — a press release dated December 23, 2025, titled \"SJS Enterprises Announces signing of Technology License cum Supply Agreement (TLA) for Optical Bonding of Automotive Displays with BOE Varitronix Limited\".",
+    "doc_id": "106475339",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Compliance Certificate under Regulation 74 (5) of (DP) Reg, 2018.'.",
+    "doc_id": "106487858",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "General Updates — allotment of 26,875 Equity Shares pursuant to exercise of vested Employee Stock Options under ''SJS Enterprises-Employee Stock Option Plan 2021''.",
+    "doc_id": "106490688",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Board meeting held on January 28, 2026.",
+    "doc_id": "106509575",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — S.J.S. Enterprises Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509582",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"SJS delivers another quarter of record-breaking performance in Q3FY2026, outperforms Automotive (2W+PV) Industry for 25th Consecutive Quarter\".",
+    "doc_id": "106509636",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Acquisition — entering into Share Purchase, Shareholders Agreement and Energy Purchase Agreement with M/s. Doddanavar Global Energy Private Limited and M/s. DB Renews Private Limited, for supply of wind power.",
+    "doc_id": "106546601",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "General Updates — the approval of Scheme of Amalgamation between subsidiaries of the company by the ROC.",
+    "doc_id": "106557656",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — the allotment of 20,500 Equity shares pursuant to exercise of vested Employee Stock options under SJS Enterprises Employee Stock Option Plan 2021 .",
+    "doc_id": "106559135",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Change in Management — change in Management due to retirement of Chief Operating Officer of the Company.",
+    "doc_id": "106594605",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — S.J.S. Enterprises Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106609670",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Change in Management — change in Management (Appointment/Reappointment/Cessation)",
+    "doc_id": "106609762",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"SJS delivers highest ever quarterly revenue at Rs. 2,601.2 Mn & EBITDA at Rs 807.6 Mn\".",
+    "doc_id": "106609824",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'Book Closure for the purpose of Dividend'.",
+    "doc_id": "106609927",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — newspaper publication of the financial results for the quarter & financial year ended 31st March, 2026.",
+    "doc_id": "106612398",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106654036",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — the allotment of 8,375 Equity shares pursuant to exercise of vested Employee Stock options under SJS Enterprises Employee Stock Option Plan 2021.",
+    "doc_id": "106654056",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — Business Responsibility and Sustainability Report for FY 2025-26",
+    "doc_id": "106660223",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — Letter sent to Shareholders providing web-link of Annual Report for FY 2025-26.",
+    "doc_id": "106661145",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — Sale of land & building under Regulation 30 of the SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106663523",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "General Updates — ESG rating by CRISIL",
+    "doc_id": "106710952",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "General Updates — the allotment of 21,500 Equity shares pursuant to exercise of vested Employee Stock options under SJS Enterprises Employee Stock Option Plan 2021",
+    "doc_id": "106710962",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-26",
+    "title": "General Updates — ESG Rating-SES",
+    "doc_id": "106711271",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — capacity expansion by SJS Decoplast Private Ltd ('Wholly Owned Subsidiary\") of the Company.",
+    "doc_id": "106724368",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Acquisition — update on Acquisition",
+    "doc_id": "106726954",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — S.J.S. Enterprises Limited has submitted to the Exchange, the unaudited financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106728453",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"27th consecutive quarter of outperforming the automotive industry, SJS delivers highest ever quarterly revenue at Rs. 2,610.0 Mn, growth of 24.5% YoY EBITDA up 36.2% YoY and PAT rises 115.0% YoY in Q1 FY2027\".",
+    "doc_id": "106728550",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Update on incorporation of Wholly owned subsidiary Company.",
+    "doc_id": "106762750",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — the allotment of 2,22,875 Equity shares pursuant to exercise of vested Employee Stock options under SJS Enterprises Employee Stock Option Plan 2021'.",
+    "doc_id": "106768286",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — investment through Rights Issue in SJS Display Electronics Private Limited ( SDEPL ), a wholly owned subsidiary of the Company.",
+    "doc_id": "106803053",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106810303",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-11",
+    "title": "Capacity addition — Capacity addition At Walter Pack Automotive Products India Pvt Ltd The Wholly Owned Subsidiary Of The Company",
+    "doc_id": "106813768",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-11",
+    "title": "Capacity addition — Capacity addition At SJS Display Electronics Pvt Ltd The Wholly Owned Subsidiary Of The Company by setting up new manufacturing facility.",
+    "doc_id": "106813769",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — S.J.S. Enterprises Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106844048",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release for the quarter & half-year ended 30th September, 2026\".",
+    "doc_id": "106844087",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Resignation — Resignation of Resignation of SMP as CMO of the company w.e.f. November 30, 2026.",
+    "doc_id": "106868225",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106868229",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106868242",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — 'Submission of outcome of the Board Meeting dated 4th November, 2026, in machine readable format as per the email communication by NSE'.",
+    "doc_id": "106869050",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "SJS Enterprises makes decorative and aesthetic parts for vehicle and appliance makers in India and abroad. Its products include decals, dials, overlays, 3D and aluminium badges and logos, in-mould decorated parts, optical plastics and chrome-plated plastic parts. In Q2 FY27, passenger vehicles were 43.3% of revenue, two-wheelers 38.9%, and consumer and others 17.8%. By business, the parent SJS was 54.3%, the chrome-plating subsidiary SJS Decoplast 28.1% and Walter Pack India 17.6%; exports were 10.0%. Sales over the last four quarters were ₹1,048 crore against ₹832 crore a year earlier, and the Q2 EBITDA margin was 31.0%.",
+  "new": [
+   {
+    "name": "Automotive display and cover glass business (SJS Display Electronics, with BOE Varitronix)",
+    "kind": "business_line",
+    "what": "Under a technology licence and exclusive supply agreement with BOE Varitronix of Hong Kong, SJS plans to make cover glass and to optically bond and assemble four-wheeler displays in India. It has set up a wholly owned subsidiary, SJS Display Electronics, and has put in ₹5 crore of an approved ₹10 crore. It has also signed a build-to-suit lease for a plant in Pune due to start by September 2027 (Q2 FY28). This plant was earlier described as a Hosur facility. BOE leads technical development and customer sampling. SJS will localise roughly 50% of display value; the TFT screen stays imported. The business takes the company into automotive electronics.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Agreement signed December 18, 2025; subsidiary incorporated August 31, 2026; plant lease signed October 11, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 65,
+     "target": "maybe a Rs. 500 crore or a Rs. 700 crore revenue coming out of displays by 2031 (internal target of at least 10% of the market); expected asset turn of 4x-5x for bonding and 2-3x for glass, about 3.5x on average",
+     "market": "Rs. 5,000 crore - Rs. 7,000 crore display market by 2030-31 (T1); the Q3 FY26 call (T4) had put it at Rs. 3,000-4,000 crore by FY30"
+    },
+    "numbers_note": "Capex is ₹25 crore for bonding plus ₹40 crore for glass. The market estimate was raised between the January 2026 call and the later calls.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹65 crore of capex at the stated average asset turn of about 3.5x implies roughly ₹225 crore of annual revenue at full use. That is about 20% of the current ₹1,048 crore sales, but output only starts in late 2027, so three years out it is likely to be partly ramped. The ₹500-700 crore target is for 2031, beyond the three-year horizon.",
+    "earnings_effect": "Management has not fixed a margin. It said the business could earn 10%, 15% or 20% and that 'the margins could be a little lower' than the group's, while asset turn and ROCE should be high. Start-up costs fall before revenue arrives.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "SJS Display Electronics Private Limited is setting up an automotive display facility in Pune, which will become operational in Q2 of FY 2028."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, maybe a Rs. 500 crore or a Rs. 700 crore revenue coming out of displays by 2031 is something that we have set an internal target for ourselves."
+     },
+     {
+      "doc": "T2",
+      "quote": "Now, whether it will be a 10% margin business, 15% margin business or 20% margin business is a call that we can answer that question a little better when we get into manufacturing."
+     }
+    ],
+    "watch": "No purchase orders have been disclosed, the start date has moved from early FY28 (and an earlier Hosur location) to September 2027 in Pune, and the business depends on BOE winning the customer programmes."
+   },
+   {
+    "name": "New chrome plating and painting plant at SJS Decoplast, Pune",
+    "kind": "capacity",
+    "what": "SJS Decoplast's new greenfield chrome-plating plant in Pune began operating in August 2026. It roughly doubles capacity at a business that was running at 95-97% utilisation and turning orders away. The new capacity is being used to win new customers: Tata Motors as a chrome-plating customer and Toyota Middle East (TADME) as an export customer, which shipped tooling to SJS within a week of the plant being ready.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commercial operations began August 2026",
+    "numbers": {
+     "revenue_cr": 240,
+     "revenue_period": "FY26 (chrome plating business)",
+     "share_of_sales_pct": 28.1,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "potentially we could go to about Rs. 500 crore with this new capacity addition; double SJS Decoplast sales in the next three to four years; 85%-90% utilisation in three years",
+     "market": null
+    },
+    "numbers_note": "The 28.1% is SJS Decoplast's share of Q2 FY27 consolidated revenue. Q2 calls described the new capacity as worth about ₹200-250 crore of additional revenue.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The stated incremental revenue is ₹200-250 crore (from about ₹240 crore to about ₹500 crore). That equals roughly 19-24% of the current ₹1,048 crore sales, reached over three to four years.",
+    "earnings_effect": "The plant breaks even at an asset turn of about 1-1.25x against a 2-2.5x target. Depreciation rises from Q3 FY27. Management says Decoplast's EBITDA margin rose from 12% to about 20% under SJS, which is below the group's 31%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have added 2x in terms of capacity, so potentially we could go to about Rs. 500 crore with this new capacity addition. We finished last year about Rs. 240 crore, so we will almost double capacity"
+     },
+     {
+      "doc": "T3",
+      "quote": "We are setting a greenfield project for INR100 crores, which is Mr. Thapar said it is on final commissioning level."
+     },
+     {
+      "doc": "T2",
+      "quote": "We will be break even somewhere 1-1.25 times asset turn."
+     }
+    ],
+    "watch": "Q2 showed little revenue lift from the plant, and filling it depends on deals still in negotiation."
+   },
+   {
+    "name": "Export expansion to global OEMs",
+    "kind": "geography",
+    "what": "Exports have grown quickly on global programmes: Stellantis badging across North America, Latin America and Europe, plus Whirlpool, Nissan via Orafol, and Autoliv USA. In Q2 FY27 the company added Toyota Middle East and HARMAN and won Stellantis orders for a new product, decals. It is also building sales presence in ASEAN, Europe, Turkey, Brazil, South Korea and Germany. Its non-compete with Walter Pack Spain ends in January 2027.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Global programmes such as Stellantis began supplying in late 2025; FY26 was a record export year",
+    "numbers": {
+     "revenue_cr": 28.25,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 10.0,
+     "growth_pct": 23.1,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "14%-15% export revenue share by FY 2028",
+     "market": "USD 4 billion market"
+    },
+    "numbers_note": "FY26 exports were ₹91.14 crore, up 60.5%. H1 FY27 exports grew 45.8%. The USD 4 billion market is not converted because the document gives no rate.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management targets exports at 14-15% of consolidated revenue by FY28, up from 10% now.",
+    "earnings_effect": "Higher margin: management says export business gives more margin and is one reason margins are expanding.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Exports grew 23.1% year-on-year to Rs. 282.5 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "We remain confident of achieving our 14%-15% export revenue share by FY 2028."
+     },
+     {
+      "doc": "T3",
+      "quote": "But as the strategy, we find that export business will give us more margin, and that is one reason why our margins are expanding."
+     }
+    ],
+    "watch": "Export growth slowed from 83% in Q1 to 23% in Q2, and the West Asia war has hit a large new consumer export programme."
+   },
+   {
+    "name": "New-generation products (illuminated logos, IML/IMD, in-mould electronics)",
+    "kind": "product",
+    "what": "Premium products include illuminated logos (supplied to Tata and Mahindra), in-mould decorated and labelled parts, optical plastics and in-mould electronics. In-mould electronics is still at demo-sample stage with customers. Together these new-generation products already make up about a quarter of revenue and lift content per vehicle.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Built up over recent years; about 23-24% of revenue since FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 24,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "anywhere between 25% to 30% over the next 5 years",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The category is already about 24% of sales, and management expects 25-30% within five years.",
+    "earnings_effect": "Management credits the better product mix and new-generation products for the margin rise from about 24% to 30%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "New generation products contributed 24% of total revenue."
+     },
+     {
+      "doc": "T3",
+      "quote": "So it would be anywhere between 25% to 30% over the next 5 years."
+     },
+     {
+      "doc": "T4",
+      "quote": "So many customers, we've given demo samples, and we are continuing to engage with them, not just in the automotive segment, but also for the consumer segment."
+     }
+    ],
+    "watch": "Its share has stayed flat at about 24% for several quarters, and in-mould electronics has no customer launch yet."
+   },
+   {
+    "name": "Walter Pack India: full ownership and consolidated larger plant",
+    "kind": "capacity",
+    "what": "SJS bought the remaining 9.9% of Walter Pack India, making it wholly owned. It is moving Walter Pack's three Ranjangaon plants into one larger build-to-suit facility due by May 2027, nearly doubling built-up area. The non-compete with Walter Pack Spain covering BMW and Mercedes-Benz ends in January 2027, which may open European OEMs to the business.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Stake bought in Q2 FY27; sub-lease signed October 11, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 17.6,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 19.92,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹19.92 crore is the price paid for the 9.9% stake (Rs. 199.22 million). The 17.6% is Walter Pack's share of Q2 FY27 revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target is given. Built-up area rises from 64,273 sq ft (75% utilised) to about 127,359 sq ft.",
+    "earnings_effect": "Management cites efficiency gains. Walter Pack shed low-margin consumer SKUs, which helped group margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "With full ownership, Walter Pack is consolidating three Ranjangaon plants into one large facility for efficiency and growth, and it is expected to commence operations by May 2027."
+     },
+     {
+      "doc": "P1",
+      "quote": "Proposed: ~1,27,359 sq. ft. built-up area (net addition of 63,086 sq. ft.)"
+     },
+     {
+      "doc": "T2",
+      "quote": "We have an agreement with Walter Pack Spain on non-compete till January of 2027."
+     }
+    ],
+    "watch": "Walter Pack's consumer business has been flat after a large low-margin customer was dropped and its replacement was hit by the West Asia war."
+   },
+   {
+    "name": "SJS Bangalore capacity expansion",
+    "kind": "capacity",
+    "what": "The parent plant in Bengaluru added about 20% capacity, roughly 40,000 sq ft built on top of an existing building. It serves Hero MotoCorp models and consumer overlay exports. The added capacity is ready, and commercial production starts in Q3 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Completed October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 45,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity rises about 20% on a plant making roughly 30 crore parts a year. Utilisation drops to about 60%, against about 80-85% practical capacity. No revenue figure is given.",
+    "earnings_effect": "Not stated, beyond higher depreciation from Q3 FY27.",
+    "evidence": [
+     {
+      "doc": "F032",
+      "quote": "The additional capacity is ready, and commercial production is expected to commence in Q3 FY27."
+     },
+     {
+      "doc": "T3",
+      "quote": "we are investing INR45 crores into the SJS Bangalore facility, which will give us another 20% kind of a capacity expansion."
+     }
+    ],
+    "watch": "Standalone growth was only about 8.7% in Q2, so whether demand fills the plant is untested."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-05",
+    "what": "New export customer for chrome-plated plastic parts from the new Decoplast plant, alongside new customer HARMAN",
+    "customer": "TADME (Toyota Middle East); HARMAN",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We also added HARMAN and TADME, which is Toyota Middle East, as our new customers and secured export orders from global OEMs like Stellantis, Whirlpool in North America, and TADME, Toyota Middle East."
+   },
+   {
+    "date": "2026-11-05",
+    "what": "Export orders from Stellantis for a new product category, decals",
+    "customer": "Stellantis",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We've won new export orders from Stellantis for a new category of products, which is decals."
+   },
+   {
+    "date": "2026-11-04",
+    "what": "New export orders in North America",
+    "customer": "Stellantis and Whirlpool",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Secured new export orders from Stellantis and Whirlpool in North America"
+   },
+   {
+    "date": "2026-11-05",
+    "what": "Tata Motors added as a chrome-plating customer of SJS Decoplast",
+    "customer": "Tata Motors",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "SJS Decoplast added Tata Motors as a chrome plating customer, further increasing our cross-selling opportunities across the SJS portfolio."
+   },
+   {
+    "date": "2026-05-06",
+    "what": "Hero MotoCorp and several US customers added during FY26",
+    "customer": "Hero MotoCorp, Autoliv USA, FCA USA, Orafol USA (for Nissan), Yazaki, River",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Furthermore, during the year FY26, we added Hero MotoCorp, Autoliv USA, FCA USA, Orafol USA (for Nissan), Yazaki, River and many other customers."
+   },
+   {
+    "date": "2026-11-05",
+    "what": "New business wins in Q2 FY27 across auto and appliance OEMs",
+    "customer": "TVS, Mahindra & Mahindra, Hero MotoCorp, Stellantis, Maruti Suzuki, Bajaj Auto, Royal Enfield, Whirlpool, Godrej",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "During the quarter, we won several new businesses from TVS, Mahindra & Mahindra, Hero MotoCorp, Stellantis, Maruti Suzuki, Bajaj Auto, Royal Enfield, Whirlpool, Godrej, amongst others."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2026-11-04",
+   "doc": "P1",
+   "quote": "Current order book to be executed in FY27 is over 90% of FY27 forecasted revenue"
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-18",
+    "kind": "licence",
+    "with": "BOE Varitronix Limited, Hong Kong",
+    "what": "Technology licence and exclusive supply agreement for optical bonding and assembly of automotive displays in India, including localising cover glass and backlight units",
+    "opens": "Automotive display systems and cover glass, a new electronics business, with exclusivity for four-wheelers",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "SJS and BOEVX have executed a Technology License Cum Exclusive Supply Agreement (“TLA”) on December 18, 2025."
+   },
+   {
+    "date": "2026-11-05",
+    "kind": "acquisition",
+    "with": "Minority holders of Walter Pack India",
+    "what": "Purchase of the remaining 9.9% stake, making Walter Pack India wholly owned",
+    "opens": "Full control of Walter Pack's in-mould decoration business and its plant consolidation",
+    "value_cr": 19.92,
+    "doc": "T1",
+    "quote": "During the quarter, we also acquired the remaining 9.9% stake in Walter Pack India for Rs. 199.22 million, making WPI a wholly-owned subsidiary of SJS."
+   },
+   {
+    "date": "2026-08-05",
+    "kind": "acquisition",
+    "with": "DB Renews Private Limited",
+    "what": "2.08% equity subscription tied to a wind power purchase of up to 36 lakh units a year",
+    "opens": "Renewable power supply; does not change the business",
+    "value_cr": 0.72,
+    "doc": "F026",
+    "quote": "the Company has now subscribed to the 28,800 (Twenty-Eight Thousand and Eight Hundred Only) Equity Shares of M/s. DB Renews Private Limited."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Strong vehicle production, led by passenger vehicles",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "India's automotive industry grew production volumes by 17.8% in Q2FY2027, led by passenger vehicles at 24.9% and two-wheelers at 16.5%."
+   },
+   {
+    "condition": "Two-wheeler growth shifting to scooters, where SJS has little presence",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In addition, the growth divergence between scooters and motorcycles within the two-wheeler industry continues to widen, and our portfolio is predominantly weighted towards motorcycles with relatively limited exposure to scooters."
+   },
+   {
+    "condition": "Elevated commodity prices and pricing pressure hurting consumer OEM sales",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In a volatile environment marked by elevated commodity prices, subdued sentiment, pricing pressure across the industry has intensified to some extent and dampened consumer sentiment, resulting in dropping sales for consumer OEMs."
+   },
+   {
+    "condition": "West Asia war cutting a new high-margin consumer export programme",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Unfortunately, the war in West Asia dampened that requirement, so that export business was impacted, which I think now should come back with improving sentiment."
+   },
+   {
+    "condition": "Spread of digital displays across passenger vehicles",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "my expectation is by FY30, almost 100% of passenger vehicles would use displays in one form or the other."
+   }
+  ],
+  "summary": "The only business genuinely new to SJS is automotive displays and cover glass, under its December 2025 licence with BOE Varitronix. A ₹65 crore Pune plant is due in September 2027, and management targets ₹500-700 crore of display revenue by 2031. At the stated asset turn of about 3.5x, the plant alone could add roughly a fifth of today's ₹1,048 crore sales, but likely at lower margins than the group's 31%, and no customer orders have been disclosed. The other new items extend the existing business. The new Decoplast chrome plant began in August 2026 and could lift chrome revenue from about ₹240 crore to about ₹500 crore over three to four years. Exports are 10% of sales, targeted at 14-15% by FY28, with new customers such as Toyota Middle East and Stellantis decals. New-generation products are already about 24% of revenue. In the latest call management cut its FY27 growth guidance to 1.2-1.5x the PV-plus-motorcycle industry, from 1.5-2x. It blamed weak consumer exports hit by the West Asia war and its low exposure to scooters, while raising EBITDA margin guidance to 29-30% from 27-28%. Still unproven: whether the new capacities fill quickly and whether the display business wins orders at acceptable margins.",
+  "nothing_new_because": null
+ }
+}

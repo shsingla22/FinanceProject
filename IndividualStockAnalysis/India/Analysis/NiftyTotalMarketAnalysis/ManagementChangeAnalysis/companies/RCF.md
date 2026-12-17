@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## RCF — Rashtriya Chemicals & Fertilizers Ltd.
 
@@ -8,11 +8,11 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chairman & Managing Director (CMD) — additional charge** | S C Mudgerikar (retirement; last day 2025-12-31) | Nazhat J. Shaikh (interim; internal; from 2026-01-01) | effective | 2025-11-25 |
-| **Chairman & Managing Director (CMD)** | Nazhat J. Shaikh (interim holder replaced; last day 2026-02-13) | Shivakumar Subramaniam (internal; from 2026-02-13) | effective | 2026-02-13 |
+| **Chairman & Managing Director (CMD)** | S C Mudgerikar (retirement; last day 2025-12-31) | Nazhat J. Shaikh (interim; internal; from 2026-01-01) | effective | 2025-11-25 |
+| **Chairman & Managing Director (CMD)** | Nazhat J. Shaikh (interim holder replaced; last day 2026-02-12) | Shivakumar Subramaniam (internal; from 2026-02-13) | effective | 2026-02-13 |
 
-- **Why S C Mudgerikar is leaving, in the filing's words:** “has superannuated from services of the Company on December 31, 2025 (closure of business hours)”
-- In the documents: “Shri. S C Mudgerikar [DIN: 03498837] has superannuated from services of the Company on December 31, 2025 (closure of business hours) and accordingly has ceased to be Chairman & Managing Director of the Company w.e.f. 1st January, 2026.” — [2026-02-13 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RCF_13022026180122_SE_SS_NZ.pdf) · [2026-02-13 General Updates](https://nsearchives.nseindia.com/corporate/RCF_13022026180219_SE_SS_NZ.pdf) · [2026-01-01 Updates](https://nsearchives.nseindia.com/corporate/RCF_01012026113452_CMD.pdf) · +1 more
+- **Why S C Mudgerikar is leaving, in the filing's words:** “has superannuated from services of the Company on December 31, 2025 (closure of business hours) and accordingly has ceased to be Chairman & Managing Director of the Company w.e.f. 1st January, 2026”
+- In the documents: “In continuation to our letter dated November 25,2025 regarding entrustment of Additional charge of post of Chairman & Managing Director (CMD) to Ms. Nazhat J. Shaikh (DIN: 07348075), Director (Finance) of the Company, according she has assumed charge of CMD of the Company w.e.f. 1st January, 2026 (FN).” — [2026-02-13 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RCF_13022026180122_SE_SS_NZ.pdf) · [2026-02-13 General Updates](https://nsearchives.nseindia.com/corporate/RCF_13022026180219_SE_SS_NZ.pdf) · [2026-01-01 Updates](https://nsearchives.nseindia.com/corporate/RCF_01012026113452_CMD.pdf) · +1 more
 - **Why Nazhat J. Shaikh is leaving, in the filing's words:** “entrustment of additional charge to Ms. Nazhat J. Shaikh (DIN: 07348075) as Chairman &Managing Director (CMD) of the Company, the same stands ceased with effect from February 13,2026” Stays on as: Director (Finance) & Chief Financial Officer (CFO).
 - In the documents: “This is to inform you that Board of Directors of the Company at its meeting held on February 13,2026 approved the appointment of Shri. Shivakumar Subramaniam (DIN: 10784187) as Chairman & Managing Director (CMD) of the Company from date of assumption of charge of post i.e February 13, 2026 till date of his superannuation i.e., July 31,2030, or until further orders, whichever is earlier, in line with order no. 78/0212024-HR-(PSU) (e-37817), dated February 13, 2026 issued by Department of Fertilizers, Ministry of Chemicals & Fertilizers, Government of India.” — [2026-02-13 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RCF_13022026180122_SE_SS_NZ.pdf) · [2026-02-13 General Updates](https://nsearchives.nseindia.com/corporate/RCF_13022026180219_SE_SS_NZ.pdf) · [2026-01-01 Updates](https://nsearchives.nseindia.com/corporate/RCF_01012026113452_CMD.pdf) · +1 more
 
@@ -24,8 +24,8 @@
 |---|---:|---:|---:|
 | Sales (₹ cr) | 16,981 | 16,934 | 18,480 |
 | Sales growth (%) | -20.8 | -0.3 | 9.1 |
-| Operating profit (₹ cr) | 520 | 681 | 938 |
-| Operating profit margin (%) | 3.1 | 4.0 | 5.1 |
+| Operating profit (₹ cr) | 520 | 681 | 956 |
+| Operating profit margin (%) | 3.1 | 4.0 | 5.2 |
 | PAT (₹ cr) | 225 | 242 | 427 |
 | PAT growth (%) | -76.7 | 7.6 | 76.4 |
 | PAT margin (%) | 1.3 | 1.4 | 2.3 |
@@ -40,11 +40,9 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/RCF.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹144.36 on 2025-11-24 (the close before) → ₹102.97 on 2026-11-26: **-28.7%**; Nifty 500 +1.7% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
-**S C Mudgerikar** — Chairman & Managing Director (CMD) — additional charge, date of taking the seat not on file.
+**S C Mudgerikar** — Chairman & Managing Director (CMD), date of taking the seat not on file.
 
 When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
 
@@ -64,17 +62,18 @@ When they took the seat is not in the documents or annual reports on file, so no
 
 ### 4. Track record — the incoming management
 
-**Nazhat J. Shaikh** — Chairman & Managing Director (CMD) — additional charge (interim). from: internal; experience: more than 30 years in the fertilizer industry; qualifications: Bachelor's degree in Commerce from Mumbai University and is a qualified Chartered Accountant. She is a certified SAP FI Consultant..
+**Nazhat J. Shaikh** — Chairman & Managing Director (CMD) (interim). from: internal; experience: more than 30 years in the fertilizer industry; qualifications: Bachelor's degree in Commerce from Mumbai University and is a qualified Chartered Accountant. She is a certified SAP FI Consultant..
 
-The filing's own profile: “Ms. Nazhat J Shaikh holds a Bachelor's degree in Commerce from Mumbai University and is a qualified Chartered Accountant. She is a certified SAP FI Consultant. She started her career with RCF in the year 1989 as Accounts Officer. She was entrusted with various responsibilities relating to Finance in Trombay, Fertilizer Marketing & Corporate during her service period in RCF.”
+The filing's own profile: “She started her career with RCF in the year 1989·as Accounts Officer. She was entrusted with various responsibilities relating to Finance in Trombay, Fertilizer Marketing & Corporate during her service period in RCF. She was also given charge of IT responsibilities during the crucial period of SAP ERP implementation/upgrade. She was selected as Director (Finance) in National Film Development Corporation, a CPSE under the administrative Ministry of Information & Broadcasting and joined on 24th November 2015, after taking lien from Rashtriya Chemicals and Fertilizers Ltd. She re-joined RCF as Executive Director (Finance) on 1 st August 2019. She has a rich experience of more than 30 years in the fertilizer industry.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Accounts Officer | Rashtriya Chemicals and Fertilizers Limited | 1989 | — |
-| Director (Finance); also held additional charge of the responsibilities of Managing Director for a brief period | National Film Development Corporation | 2015 | — |
-| Executive Director (Finance) | Rashtriya Chemicals and Fertilizers Limited | 2019 | — |
-| Director (Finance) — additional charge | Projects & Development India Limited (PDIL) | 2022 | 2024 |
-| Director (Finance) | Rashtriya Chemicals and Fertilizers Limited | — | — |
+| Accounts Officer | Rashtriya Chemicals and Fertilizers Ltd. | 1989 | — |
+| Director (Finance) | National Film Development Corporation | 2015 | — |
+| additional charge of the responsibilities of Managing Director | National Film Development Corporation | — | — |
+| Executive Director (Finance) | Rashtriya Chemicals and Fertilizers Ltd. | 2019 | — |
+| additional charge as Director (Finance) | Projects & Development India Limited (PDIL) | 2022 | 2024 |
+| Director (Finance) | Rashtriya Chemicals and Fertilizers Ltd. | — | — |
 
 **Shivakumar Subramaniam** — Chairman & Managing Director (CMD). from: internal; experience: more than 27 years' experience in Fertilizer Industry; qualifications: Bachelor's degree in Commerce, MBA (Finance). He is a certified Costing Module-Consultant..
 
@@ -82,7 +81,7 @@ The filing's own profile: “Shri S. Shivakumar holds a Bachelor's degree in Com
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Senior Officer (Finance) | Rashtriya Chemicals and Fertilizers Limited | 1998 | — |
+| Senior Officer (Finance) | Rashtriya Chemicals and Fertilizers Ltd. | 1998 | — |
 
 ### 5. On the calls
 

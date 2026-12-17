@@ -1,0 +1,1050 @@
+{
+ "symbol": "MOIL",
+ "stamp": "8d821970d603c652482d80b018825f82",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:47:07",
+ "usage": {
+  "input": 78864,
+  "output": 17368,
+  "seconds": 135
+ },
+ "cost_usd": 0.6628160000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1341.0,
+   "sales_prev_ttm_cr": 964.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 369.0,
+   "sales_growth_latest_quarter": 0.10810810810810811,
+   "opm_pct": 30.0,
+   "industry": "Industrial Minerals",
+   "broad_industry": "Minerals & Mining",
+   "market_value_rank": 842
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106874212",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-03-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106562517",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-26",
+    "title": "Investor presentation",
+    "doc_id": "106871851",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-03-17",
+    "title": "Investor presentation",
+    "doc_id": "106559100",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — MOIL Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106436854",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106446584",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106452080",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — Imposition of Fine by NSE and BSE for the Quarter ended 30th September, 2025.",
+    "doc_id": "106457025",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "General Updates — fixation of price of different grades of Manganese Ore.",
+    "doc_id": "106458375",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Press Release — a press release dated December 03, 2025, titled \"MOIL achieves Best-Ever November Production and Sales Performance\".",
+    "doc_id": "106459985",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106482428",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106483632",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Cessation — Cessation of Chairman-cum-Managing Director of the company w.e.f. January 01, 2026.",
+    "doc_id": "106485018",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — fixation of price of different grades of Manganese Ore.",
+    "doc_id": "106485215",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Press Release — a press release dated January 05, 2026, titled \"MOIL achieves best ever Q3 & 9 months production in FY 26\".",
+    "doc_id": "106487887",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Appointment — Appointment of Mr Vishwanath Suresh as Chairman & Managing Director of the company w.e.f. January 07, 2026.",
+    "doc_id": "106490702",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — MOIL Limited has submitted to the Exchange, the unaudited financial results for the period ended December 31, 2025.",
+    "doc_id": "106512833",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Agreements — Disclosure of approval of proposal for formation of Joint Venture (JV) between MOIL Ltd. and MPSMCL.",
+    "doc_id": "106514410",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "General Updates — fixation of price of different grades of Manganese Ore for the month of February 2026",
+    "doc_id": "106515188",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106541768",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "General Updates — Imposition of fine by NSE and BSE for the quarter ended 31st Dec., 2025.",
+    "doc_id": "106547276",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "General Updates — fixation of price of different grades of Manganese Ore.",
+    "doc_id": "106547619",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Cessation — Cessation of Mr Iqbal Singh Chahal (Govt. Nominee Director) as Non- Executive Director of the company w.e.f. January 31, 2026.",
+    "doc_id": "106550250",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — fixation of prices of Manganese Ore w.e.f.01.03.2026- Revised",
+    "doc_id": "106550639",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106577113",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106577268",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — Information relating to fixation of price of different grades of Manganese Ore.",
+    "doc_id": "106579212",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106579609",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of March 2026",
+    "doc_id": "106579774",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Change in Management — Cessation of Director",
+    "doc_id": "106589956",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — MOIL Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106604489",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "General Updates — Information relating to fixation of price of different grades of Manganese Ore.",
+    "doc_id": "106607485",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — 'action taken by Board on non-compliance'.",
+    "doc_id": "106645044",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — fine imposed by stock exchanges.",
+    "doc_id": "106645050",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — Information relating to fixation of price of different grades of Manganese Ore.",
+    "doc_id": "106651212",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "General Updates — incorporation of Joint Venture.",
+    "doc_id": "106656916",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Cessation — Cessation of Usha Singh as Executive Director of the company w.e.f. July 01, 2026.",
+    "doc_id": "106682706",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106682710",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Information relating to fixation of price of different grades of Manganese Ore.",
+    "doc_id": "106683081",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106686858",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — Quaterly Business Update",
+    "doc_id": "106688475",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106698281",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106699072",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106699084",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106700539",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — MOIL Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715470",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"MOIL Reports Strong Performance in Q1 FY 2026-27; Profit After Tax Up by 70%\".",
+    "doc_id": "106716408",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106720490",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — Information relating to fixation of price of different grades of Manganese Ore.",
+    "doc_id": "106720763",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106721876",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Appointment — Appointment of Mr Lokesh Chandra , IAS, Additional Chief Secretary (Mines), Government of Maharashtra, as a Government Nominee Director of the company w.e.f. August 06, 2026.",
+    "doc_id": "106730559",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106758424",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Action(s) initiated or orders passed — MOIL Limited has informed about short recovered chages with interest and service chages.",
+    "doc_id": "106761568",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Cessation — Cessation of Shri M.M. Abdulla as Executive Director of the company w.e.f. September 01, 2026.",
+    "doc_id": "106763640",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — information relating to fixation of price of different grades of Manganese Ore",
+    "doc_id": "106763980",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Change in Management — extension of additional charge of the Director (Human Resource) to Chairman-cum-Managing Director",
+    "doc_id": "106787779",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — ESG rating by SES ESG Research Pvt. Ltd",
+    "doc_id": "106794728",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — information relating to fixation of price of different grades of Manganese Ore",
+    "doc_id": "106805342",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of September 2026",
+    "doc_id": "106806162",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106808196",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106812931",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — ESG Rating by Crisil ESG Ratings & Analytics Limited",
+    "doc_id": "106813989",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "General Updates — the Updated Information of Joint Venture Company.",
+    "doc_id": "106821236",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "General Updates — MOIL Limited has informed the Exchange fixation of price of different grades of Manganese Ore",
+    "doc_id": "106838863",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — MOIL Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106839743",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — approval of incorporation of a wholly owned subsidiary of MOIL Limited as IFSC company in GIFT City (Gujarat International Finance Tec-City)",
+    "doc_id": "106839788",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release titled \"MOIL achieves remarkable growth in H1 FY 27: Net Profit Surges 22.5%\".",
+    "doc_id": "106841402",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Information in respect of insider trading activities '.",
+    "doc_id": "106856936",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Appointment — Appointment of Mr Santosh Kumar as Other of the company w.e.f. November 23, 2026.",
+    "doc_id": "106869188",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — MOIL Limited has informed about receipt of Penalty letter",
+    "doc_id": "106873743",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'fixation of price of different grades of Manganese Ore '.",
+    "doc_id": "106875595",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Change in Management — Appointment of Shri Ravindra Prabhakar Ghattuwar as Director (Production and Planning) of the Company",
+    "doc_id": "106879027",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106880624",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "MOIL is a Government of India company under the Ministry of Steel. It mines manganese ore from 10 mines in Madhya Pradesh and Maharashtra: 7 underground and 3 opencast, with about 70% of production coming from underground. The ore is sold mainly to ferroalloy and steel makers, chiefly in central India. Management says MOIL produces about 50% of India's manganese ore, and FY26 production was 19.07 lakh tonnes. It also makes small volumes of electrolytic manganese dioxide (EMD, 1,350 tonnes in FY25) and ferro manganese (12,000 tonnes a year of capacity), but the documents give no share of sales for these segments. Sales for the four quarters to September 2026 were ₹1,341 crore, and the latest quarter's operating margin was 30%.",
+  "new": [
+   {
+    "name": "Overseas mineral assets (Ghana, Zambia, Namibia, Gabon) including gold, copper, nickel and graphite",
+    "kind": "geography",
+    "what": "MOIL has started looking for mines outside India, including metals other than manganese. Ghana is at pre-feasibility stage and studies in Zambia have just begun. The board has also approved a wholly owned subsidiary in GIFT City, subject to government approvals. Management says a gold opportunity is close but bound by non-disclosure, and that it could be substantial on a two-year horizon. This would turn MOIL from a single-mineral domestic miner into a multi-mineral company.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Clearance to invest outside India was received around June 2026. In March 2026 ₹275 crore had been earmarked for overseas acquisition.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 275,
+     "target": "it would be substantially higher when we maybe say on a 2-year horizon, yes, it would be substantial",
+     "market": null
+    },
+    "numbers_note": "The ₹275 crore was an FY26 earmark stated in the March 2026 call. The November 2026 call gives no figure and says funding would be mostly from internal accruals, not loans. The ₹400 crore yearly domestic capex excludes overseas acquisitions.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, reserve or production figure is given for any overseas asset. Management only calls the gold opportunity potentially substantial within two years.",
+    "earnings_effect": "Not stated. It will need investment funded from internal accruals.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are setting our presence in Ghana, Zambia, Namibia and Gabon. Other than manganese, we are looking for nickel and gold, copper, graphite."
+     },
+     {
+      "doc": "T1",
+      "quote": "It is at a very preliminary stage. We are going in, and we have started with some pre-feasibility studies and other things, as far as Ghana is concerned."
+     },
+     {
+      "doc": "T2",
+      "quote": "And INR275 crores we have marked for the overseas acquisition."
+     }
+    ],
+    "watch": "No asset has been named or bought, and the projects are mostly greenfield in Africa, so production is likely years away."
+   },
+   {
+    "name": "Low-grade ore supply MOU for a beneficiation plant, plus in-house beneficiation",
+    "kind": "customer_class",
+    "what": "MOIL has accumulated low-grade (about 20% manganese) ore that it books as production but sells slowly. It has now committed 9 lakh tonnes of this ore under an MOU to a plant being set up near its mines, with supply over 4 to 5 years. It is also planning its own beneficiation units and briquetting, and says R&D has upgraded 15% ore to 37%. This turns stockpiled low-value ore into sales and is the main explanation management gives for the gap between production and sales.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "In March 2026 an MOU was expected 'shortly'. By November 2026 it had been signed.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "this year we committed 9 lakh tons resource and we entered into an MOU for supplying low grade",
+     "market": "Low-grade sales are about 6 lakh tons per annum and growing about 30%"
+    },
+    "numbers_note": "No rupee value is given for the MOU. A 20% grade price of about ₹2,500 per tonne was stated in March 2026.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "9 lakh tonnes at the stated price of about ₹2,500 per tonne is about ₹225 crore over 4 to 5 years. That is roughly ₹45 to 56 crore a year, or about 3 to 4% of ₹1,341 crore of sales.",
+    "earnings_effect": "The ore is a low-cost by-product whose cost is already incurred, so sales add to profit. Management says beneficiating 20% ore to 32% grade lifts the price per unit of manganese from about ₹100 to about ₹400, more than offsetting yield loss.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So I'm glad to share with the group that this year we committed 9 lakh tons resource and we entered into an MOU for supplying low grade, which is 20% basically."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have reached a stage where we have beneficiated from 15% to 37% also."
+     },
+     {
+      "doc": "T2",
+      "quote": "Like 20% will be let's say about maybe around INR2500 per ton and 46% will be about INR23,000, INR24,000 per ton."
+     }
+    ],
+    "watch": "The counterparty and price are not disclosed, and the buyer's plant is still being built."
+   },
+   {
+    "name": "Exports of manganese ore as the State Trading Enterprise, and of its own low grades",
+    "kind": "customer_class",
+    "what": "The government appointed MOIL as the state trading enterprise for all manganese ore exports from India. It started exporting in June 2025 and has shipped three cargoes. It has also booked a 60,000-tonne parcel of its own low-grade ore for export. This opens overseas buyers, such as importers in China and Indonesia, for ore that has little local demand.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "The appointment order came in February 2024, and exports started in June 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "China and Indonesia are importing lot of low-grade material"
+    },
+    "numbers_note": "The 60,000-tonne parcel's value is not stated. Management says export ex-mine prices equal domestic prices.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The only sized item is the 60,000-tonne parcel. At about ₹2,500 per tonne for 20% grade this is roughly ₹15 crore, about 1% of ₹1,341 crore of sales.",
+    "earnings_effect": "Not stated beyond the export price equalling the domestic ex-mine price.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "In fact, government had appointed MOIL as the state trading enterprise for all exports of manganese ore from the country."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have recently booked in fact one parcel of 60,000 tons of low grade of our own ore for exports."
+     }
+    ],
+    "watch": "Management had not decided between exporting and selling domestically, and the latest call does not mention exports."
+   },
+   {
+    "name": "High-speed shafts at Gumgaon and Balaghat",
+    "kind": "capacity",
+    "what": "Two new deep shafts, about 350 m at Gumgaon and 650 to 660 m at Balaghat, hoist at 6 m per second against 2.5 m per second for old shafts. Management says this gives 2.5 to 3 times the hoisting capacity. Gumgaon production is targeted from January 2027 and Balaghat from about March to May 2027. Balaghat is MOIL's high-grade mine: it produces about 3.5 lakh tonnes now and could reach about 8 lakh tonnes over five to six years. Management ties its 25 to 29 to 31 to 35 lakh tonne production path mainly to these mines.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "These are long-running projects delayed by Chinese visa and COVID issues. In March 2026 Balaghat was guided for about six months into FY27; in November 2026 this moved to March or April 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are going to increase from 25 to 29 and then to 31, and then to 35 lakh tons",
+     "market": "There is room to grow by another 1.5 million tons within the Central region (March 2026)"
+    },
+    "numbers_note": "FY26 production was 19.07 lakh tonnes. The FY27 target is 25.85 lakh tonnes, but management expects close to 25. The CMD separately said FY28 would be 'more towards 3' million tonnes.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Balaghat alone rising from about 3.5 to about 8 lakh tonnes is about 4.5 lakh tonnes more, roughly 24% of FY26 production of 19.07 lakh tonnes, of high-grade ore, though over five to six years. Management guides 15 to 20% yearly volume growth with the major part from these mines.",
+    "earnings_effect": "Management says cost per tonne will not rise and may fall as volume absorbs inflation. Higher-grade Balaghat ore lifts realisation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So from December end, otherwise 1st January is our target to start production from there."
+     },
+     {
+      "doc": "T1",
+      "quote": "Balaghat high-speed shaft is almost ready for commissioning. Expected date is March, if not March maybe April at best."
+     },
+     {
+      "doc": "T2",
+      "quote": "The highest possible that will be around 8 lakh tons."
+     }
+    ],
+    "watch": "Both shafts have repeatedly slipped, and management says full capacity takes about five years."
+   },
+   {
+    "name": "New shafts and declines at Dongri Buzurg (opencast to underground), Kandri and Chikla",
+    "kind": "capacity",
+    "what": "Three production shafts and two ventilation shafts have been awarded for ₹664.12 crore, with completion in 2029 to 2030. Dongri Buzurg, the biggest opencast mine, will become an underground mine designed with AI and digital features. Declines (ramps) are being added so production can start before the shafts are finished.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Tenders were awarded before March 2026. These are 4 to 4.5 year projects.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 664.12,
+     "target": "I think by 2029, 2030, all these shafts will be in place.",
+     "market": null
+    },
+    "numbers_note": "₹664.12 crore is the awarded cost excluding GST.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No mine-level output is given for these shafts, and they finish in 2029 to 2030, around or beyond the three-year horizon.",
+    "earnings_effect": "Investment phase. Management says underground mining is costlier than opencast, at about ₹4,200 per tonne opencast against about ₹5,500 per tonne average.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I think by 2029, 2030, all these shafts will be in place."
+     },
+     {
+      "doc": "T1",
+      "quote": "Dongri Buzurg is an opencast mine for us. We are going to convert it into an underground mine."
+     }
+    ],
+    "watch": "These are long-dated shaft projects in a company whose earlier shafts ran well behind schedule."
+   },
+   {
+    "name": "Mechanisation and switch to long-hole open stoping",
+    "kind": "technology",
+    "what": "After about 125 years of manual cut-and-fill mining, MOIL is moving to mechanised long-hole open stoping, where large blocks of ore are blasted at once and moved by remote-controlled loaders. It is also adding digital and AI systems. Management says productivity rises 5 to 10 times. Manpower is about 48% of production cost, and headcount has fallen from about 6,000 to about 5,200.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Trials were going on in March 2026, and the shift began this year (2026) per the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 400,
+     "target": "the productivity increases by a factor of almost 10",
+     "market": null
+    },
+    "numbers_note": "₹400 crore is total yearly domestic capex: about ₹150 crore sustenance and ₹250 to 300 crore growth. It is not mechanisation alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost and volume lever for existing ore, not a separate revenue line, and no tonnage is attributed to it.",
+    "earnings_effect": "Management expects lower cost per tonne. Cost was about ₹5,500 per tonne ex-royalty in FY25 and about ₹5,300 in FY26, with no upward movement expected despite the coming wage revision.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Now this year, we are shifting from that to open stropping method, whereby big chunks of ore are blasted in one go."
+     },
+     {
+      "doc": "T2",
+      "quote": "So the cost of production will go down because at the moment the biggest portion of our cost of production is our manpower, which is almost around 48% something."
+     }
+    ],
+    "watch": "The productivity gains are not yet visible in the numbers: H1 FY27 production grew only about 2%."
+   },
+   {
+    "name": "Battery-grade EMD for EV and other batteries",
+    "kind": "product",
+    "what": "MOIL runs India's only EMD plant at Dongri Buzurg, which mines dioxide-grade ore, but the plant cannot yet make battery grade. It is seeking a partner for the R&D needed and wants to replace India's EMD imports. It is also exploring electrolytic manganese metal of 99.7% purity for defence use, looking at technology from Russia or Japan.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Discussed in the November 2026 call. No partner has been signed.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "then we will be interested to substitute entire imports of EMD",
+     "market": "battery-grade manganese ore is around 7,000 ton per annum currently when we are not making any EV batteries in India"
+    },
+    "numbers_note": "The EMD basic price is ₹1,80,000 per tonne (August 2026). FY25 EMD output was 1,350 tonnes.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Replacing all 6,000 to 7,000 tonnes of imports at ₹1.8 lakh per tonne would be about ₹108 to 126 crore, or 8 to 9% of sales. Present output of about 1,350 tonnes is only about ₹24 crore, so a 2 to 5% share is more realistic without new capacity.",
+    "earnings_effect": "Not stated. The analyst on the call called it a high-value product that could lift margins, but management gave no figure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So that currently, we are not able to make the battery grade in that plant. So we are already looking for a partner who can help us in whatever R&D is required, do that and start making battery grade."
+     },
+     {
+      "doc": "F045",
+      "quote": "The basic price Rs.1,80,000/- PMT of EMD and the basic price Rs.1,71,000/- of EMD flakes has been continued for the month of August,2026."
+     }
+    ],
+    "watch": "There is no partner or technology yet, and EMD output fell in FY26 (746 tonnes in 9M against 1,007)."
+   },
+   {
+    "name": "New manganese blocks through state joint ventures (Madhya Pradesh, Gujarat, Chhattisgarh)",
+    "kind": "partnership",
+    "what": "A joint venture company with Madhya Pradesh State Mining Corporation, MOIL MPSMCL Mining Limited, was incorporated on 4 June 2026. It is meant to mine the Bhudkum and Selva blocks, where MOIL has established ore bodies. In Gujarat, MOIL found 9.51 million tonnes of ore (10% Mn or more) in GMDC's Pani area, and the lease file is with the Ministry of Mines. Chhattisgarh drilling has been suspended because of local issues.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "The MP MOU dates from October 2016 and the JV agreement from October 2024. Ministry approval came in January 2026 and the JV was incorporated in June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "MOIL discovered 9.51 MT manganese ore (≥10% Mn) in Pani area."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No production plan, capex or timeline is given for any of these blocks.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F032",
+      "quote": "has intimated about incorporation of a Joint Venture Company, viz MOIL MPSMCL MINING LIMITED, which has been allotted Corporate Identification Number (CIN) U07293MP2026GOI084604."
+     },
+     {
+      "doc": "P2",
+      "quote": "MOIL discovered 9.51 MT manganese ore (≥10% Mn) in Pani area."
+     }
+    ],
+    "watch": "The Gujarat lease is still unresolved, Chhattisgarh drilling is suspended, and no mining has started in Madhya Pradesh."
+   },
+   {
+    "name": "Ferroalloy plant restart",
+    "kind": "capacity",
+    "what": "MOIL refurbished and restarted its existing ferro manganese plant and mentions a plan for another ferroalloy plant. Capacity is only 12,000 tonnes a year, and management itself calls it not impactful.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Restarted before November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management said in March 2026 that the 12,000 tonne per year business is very small and not impactful.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We already have a ferroalloy plant, which refurbishment was carried out, and we have already started -- restarted it again."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have a capacity of 12,000 tons per year."
+     }
+    ],
+    "watch": "The new plant has no stated size or timing."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "MOU to supply 9 lakh tonnes of low-grade (about 20% Mn) ore over 4 to 5 years to a beneficiation plant being set up near MOIL's mines",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "So I'm glad to share with the group that this year we committed 9 lakh tons resource and we entered into an MOU for supplying low grade, which is 20% basically."
+   },
+   {
+    "date": null,
+    "what": "Export parcel of 60,000 tonnes of MOIL's own low-grade ore",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "We have recently booked in fact one parcel of 60,000 tons of low grade of our own ore for exports."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-04",
+    "kind": "joint_venture",
+    "with": "Madhya Pradesh State Mining Corporation Limited (MPSMCL)",
+    "what": "Incorporation of the JV company MOIL MPSMCL Mining Limited",
+    "opens": "Manganese mining in new blocks in Madhya Pradesh (Bhudkum, Chhindwara and Selva, Balaghat)",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "has intimated about incorporation of a Joint Venture Company, viz MOIL MPSMCL MINING LIMITED, which has been allotted Corporate Identification Number (CIN) U07293MP2026GOI084604."
+   },
+   {
+    "date": "2026-01-29",
+    "kind": "joint_venture",
+    "with": "Ministry of Steel approval for the MPSMCL joint venture",
+    "what": "Ministry approval of the JV agreement and formation of the JV company",
+    "opens": "The step that allowed the Madhya Pradesh JV to be formed",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "intimating the approval of the Ministry for JV agreement and formation of Joint Venture Company between MOIL Ltd. and Madhya Pradesh State Mining Corporation Limited (MPSMCL)"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Unnamed buyer setting up a beneficiation plant near MOIL's mines",
+    "what": "Supply of 9 lakh tonnes of low-grade ore over 4 to 5 years",
+    "opens": "A steady outlet for accumulated low-grade inventory",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "one plant is being set up in the vicinity of mines where we will be supplying on a continuous basis for next 4 to 5 years, a fairly economical volume of low grade."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "GMDC (Gujarat) and Government of Chhattisgarh",
+    "what": "MOUs for manganese exploration and mining outside MOIL's existing states",
+    "opens": "A 9.51 million tonne discovery in Gujarat and exploration in Chhattisgarh (drilling suspended)",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We have a joint venture with Government of Madhya Pradesh. We have an MOU with GMDC and Government of Chhattisgarh."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "International manganese ore prices are firm. Management says fuel and logistics costs abroad keep import prices up, and MOIL prices off the import index at about a 4 to 5% landed-cost premium in central India. Prices rose 15 to 17.5% in April 2026.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So international prices are not likely to come down. They have been stable for a long time and strengthening rather."
+   },
+   {
+    "condition": "Price cuts followed the April hike: May to August 2026 reductions, a 5% rise in October, then a roughly 5% cut for most Maharashtra grades in December 2026.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F067",
+    "quote": "the prices of most of the Ferro grades, SMGR grades and Fines of MOIL mines in state of Maharashtra have been decreased by about 5% from prevailing prices since 01.11.2026"
+   },
+   {
+    "condition": "India imports about 6.9 of its 10.8 million tonne manganese ore requirement, and demand is projected at 15 million tonnes by 2030. Management says demand is not a constraint for MOIL.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Our domestic production is around 3.9 million tons in 2025-26 and our requirement is 10.8 million tons and we are importing around 6.9 million tons from different countries."
+   },
+   {
+    "condition": "Restrictions on MOIL investing outside India were lifted around June 2026.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We had certain restrictions with regard to moving out of India. Now, those restrictions have been done away with."
+   },
+   {
+    "condition": "A PSU wage revision for officers falls due from January 2027, and for workers in 2027. Manpower is about 48% of production cost.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "The wage revision for the officers would start from the 1st of January 2027, right?"
+   }
+  ],
+  "summary": "MOIL is a mature manganese ore miner. What is new is mostly about getting more and better ore out of the ground, plus early steps into new markets. The nearest and largest item is the Gumgaon and Balaghat high-speed shafts, now targeted for January and roughly March to May 2027; management ties a path from about 25 to 35 lakh tonnes by 2030 to them, against 19.07 lakh tonnes in FY26. Balaghat alone could add about 4.5 lakh tonnes of high-grade ore over five to six years. That could lift sales by 10 to 25%, with management saying cost per tonne will not rise. Genuinely new businesses are small or unbuilt: a 9 lakh tonne low-grade ore supply MOU (roughly ₹45 to 56 crore a year at stated prices, about 3 to 4% of sales), exports as the state trading enterprise, a hoped-for battery-grade EMD product with no partner yet, and overseas mineral assets in Africa that are still at pre-feasibility. Compared with the March 2026 call, the shaft timelines slipped again, the FY26 target of 23.5 lakh tonnes ended at 19.07, and the low-grade MOU moved from intent to signed. Unproven are the shaft ramp-up pace, whether mechanisation actually cuts costs, and whether any overseas or battery venture produces revenue within three years.",
+  "nothing_new_because": null
+ }
+}

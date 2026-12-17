@@ -1,0 +1,720 @@
+{
+ "symbol": "RUSTOMJEE",
+ "stamp": "4276fbbd3e7f33775420e364a2f0783b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:39:52",
+ "usage": {
+  "input": 274866,
+  "output": 16796,
+  "seconds": 168
+ },
+ "cost_usd": 1.511244,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2829.0,
+   "sales_prev_ttm_cr": 1821.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 497.0,
+   "sales_growth_latest_quarter": -0.004008016032064132,
+   "opm_pct": 12.0,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 873
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853271",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106731480",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106627567",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526077",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448636",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106843886",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106723625",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Keystone Realtors Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439141",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated 0 , , titled \"Press Release for the Q2FY2026 Financial Result\".",
+    "doc_id": "106439194",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106492315",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106500767",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Appointment — Appointment of Mr Pritam Chivukula as Chief Executive Officer of the company w.e.f. January 19, 2026.",
+    "doc_id": "106501057",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Keystone Realtors Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106519757",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated 0 , , titled \"Press Release for Results\".",
+    "doc_id": "106519761",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Press Release — Press Release",
+    "doc_id": "106536246",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106536247",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Appointment — Appointment of Mr Mukesh Singh as Chief of Sales of the company w.e.f. February 18, 2026.",
+    "doc_id": "106539211",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Press Release — a press release dated March 06, 2026, titled \"Rustomjee signs Development Agreement and Construction & Development Agreement for GTB Nagar redevelopment in partnership with MHADA having GDV of INR 4,521 Crores\".",
+    "doc_id": "106551310",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106579889",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Cessation — Cessation of Mr Rakesh Seti as Other of the company w.e.f. April 13, 2026.",
+    "doc_id": "106589389",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Appointment — Appointment of Mr Salil Chinchore as Other of the company w.e.f. April 16, 2026.",
+    "doc_id": "106591911",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Keystone Realtors Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106618413",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"Press Release for Financial Results\".",
+    "doc_id": "106618443",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106693768",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Keystone Realtors Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106723569",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Press Release\".",
+    "doc_id": "106723608",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 26, 2026.",
+    "doc_id": "106757751",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106776601",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106810788",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Keystone Realtors Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106843857",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release on unaudited Financial Results for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106843890",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Retirement — Retirement",
+    "doc_id": "106876894",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Keystone Realtors (brand Rustomjee) builds and sells homes in the Mumbai Metropolitan Region, and its strongest niche is redeveloping old housing societies. It sells homes across five price bands. In H1 FY27 residential pre-sales were ₹1,970 crore, split Luxury 33%, Super Premium 22%, Premium 17%, Emerging Premium 23% and Mass Market 5%. Commercial pre-sales added another ₹71 crore. FY26 pre-sales were ₹4,022 crore and FY26 revenue from operations was ₹2,635 crore. The company is moving revenue recognition from project-completion to percentage-of-completion, so reported sales lag pre-sales and are lumpy: the latest quarter's revenue was ₹497 crore against pre-sales of ₹1,423 crore.",
+  "new": [
+   {
+    "name": "Commercial office/retail portfolio held for lease (25HQ Prabhadevi, Thane commercial, 33Fifteen)",
+    "kind": "business_line",
+    "what": "The company is building a commercial segment that it calls the 'stability multiplier', with part of the space leased and held for annuity income. In Q2 FY27 it started construction of 25HQ at Prabhadevi, about 200,000 sq ft of Grade A offices that it intends to hold as a lease asset. 33Fifteen in Bandra (a 50% JV) is already selling, and about 1.1 msf at Thane is due to start construction. This takes the company from almost pure residential sales towards recurring rental income.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "33Fifteen launched Q2 FY26; 25HQ construction commenced Q2 FY27",
+    "numbers": {
+     "revenue_cr": 71,
+     "revenue_period": "H1 FY27 commercial pre-sales (not recognised revenue)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Lease income: 'our aspiration is to rise to about INR100 crores... to start off with by 2030'; CFO: about INR 1,000 crores on average as yearly contribution from commercial",
+     "market": null
+    },
+    "numbers_note": "₹71 crore is commercial pre-sales of INR 0.71 bn in H1 FY27. 25HQ GDV is INR 18.15 bn (₹1,815 crore) in P1. The Q3 FY26 call had guided about ₹1,150 crore for the Prabhadevi project, and the Q1 FY27 deck called it '28 HQ'. Ongoing commercial GDV is ₹3,069 crore and the forthcoming Thane commercial GDV is ₹4,455 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Rental income alone is targeted at ₹100 crore by 2030, about 3.5% of trailing sales of ₹2,829 crore. The CFO's estimate of roughly ₹1,000 crore a year of commercial pre-sales would be about a third of trailing sales, but only part of that becomes recognised revenue within three years, so 10–25% is the middle reading.",
+    "earnings_effect": "Higher margin than the residential book. Embedded EBITDA for commercial is 29% on sold and 38% on unsold inventory, against 24% and 33% for the whole ongoing portfolio. Assets held for lease tie up capital and may need debt; management says commercial is 'a hugely debt-funded product'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we are looking at doing this as a lease asset that we will hold."
+     },
+     {
+      "doc": "T3",
+      "quote": "our aspiration is to rise to about INR100 crores. I know it's a small number, but INR100 crores to start off with by 2030."
+     },
+     {
+      "doc": "T1",
+      "quote": "And then Thane, which we've been talking about for quite some time has now come of age, and we should be doing about 1.1 million square feet, construction for which should begin in the financial year."
+     }
+    ],
+    "watch": "Leasing 25HQ to a single tenant and starting Thane on time are both unproven, and holding the assets could push up debt."
+   },
+   {
+    "name": "Cluster redevelopment (GTB Nagar with MHADA, Lokhandwala, Dindoshi, Om Nagar, Malad West)",
+    "kind": "business_line",
+    "what": "The company has moved from single-society redevelopment to large multi-society 'cluster' projects under Regulation 33(9), which gives extra floor-space incentives. It has signed five clusters with a combined estimated GDV of about INR 166 bn. These include GTB Nagar with MHADA, where development agreements were signed in March 2026. None has launched yet; GTB Nagar phase 1 (about ₹2,500 crore GDV) is planned for Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Clusters added through FY26; GTB Nagar DA signed 2026-03-06",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 16600,
+     "capex_cr": null,
+     "target": "GTB Nagar first phase 'expected to give the GDV of INR 2,500 crores', launch in Q4 FY27; Dindoshi and Om Nagar in H1 FY28",
+     "market": "Mumbai redevelopment opportunity about INR130,000 crores by 2030 (Knight Frank, as cited)"
+    },
+    "numbers_note": "₹16,600 crore is the estimated GDV of INR 166 bn across all five clusters. GDV is not revenue and will be recognised over several years. The Q1 FY27 call expected Dindoshi to launch in FY27; the Q2 FY27 call moved Dindoshi and Om Nagar to H1 FY28.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The GTB Nagar phase 1 launch of ₹2,500 crore GDV is close to trailing annual sales of ₹2,829 crore. Revenue is recognised on percentage of completion over a 3–5 year build, and the other clusters slip to FY28, so within three years clusters plausibly make up 10–25% of revenue. The total ₹16,600 crore GDV would be larger over a longer horizon.",
+    "earnings_effect": "Management says additions to clusters give 'a higher return' and that cluster development 'improves the margin profile'. Projects are underwritten at about 35% gross margin with upfront equity capped near 10% of GDV.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The Estimated GDV of all the Cluster Redevelopment is ~INR 166 Bn"
+     },
+     {
+      "doc": "T1",
+      "quote": "And the first phase that we are launching is expected to give the GDV of INR 2,500 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we are looking at Dindoshi in H1 of '28."
+     }
+    ],
+    "watch": "Cluster approvals with MHADA and resident vacation have already pushed two launches into FY28, so timing risk is real."
+   },
+   {
+    "name": "Plotted development vertical (Belle Vue Kasara, new ~62-acre Igatpuri project)",
+    "kind": "business_line",
+    "what": "The company sells land plots in gated second-home communities outside Mumbai. Belle Vue in Kasara is its first such project; phase 1 is completed and phase 2 is selling. In Q1 FY27 it added a roughly 62-acre plotted project at Igatpuri with GDV of INR 3.87 bn. Management describes plotted development as a 'velocity multiplier' with faster cash cycles.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Belle Vue Kasara phase 2 launched Q2 FY25; Igatpuri added Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 387,
+     "capex_cr": null,
+     "target": "'INR 500 crores to INR 750 crores year-on-year in terms of presales with a margin of exceeding INR 150 crores to INR 200 crores year-on-year'",
+     "market": "INR 25,000 crore pan India; INR 5,000 crore MMR"
+    },
+    "numbers_note": "₹387 crore is the Igatpuri GDV of INR 3.87 bn. Belle Vue phase 2 sold value to date is INR 1.1 bn (₹110 crore). No separate revenue figure is given.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The stated target of ₹500–750 crore of yearly pre-sales equals 18–27% of trailing sales of ₹2,829 crore. Today the vertical is far smaller: all mass-market pre-sales, including Dombivli, were ₹95 crore in H1 FY27.",
+    "earnings_effect": "The stated margin of ₹150–200 crore on ₹500–750 crore of pre-sales is roughly 27–30%. Management also cites 'faster cash flow cycles, improved profitability and our return ratios'.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "I'm looking at this as INR 500 crores to INR 750 crores year-on-year in terms of presales with a margin of exceeding INR 150 crores to INR 200 crores year-on-year."
+     },
+     {
+      "doc": "T2",
+      "quote": "our entry into the Igatpuri micro market through our plotted development vertical is approximately 62 acres"
+     }
+    ],
+    "watch": "The target is far above current plotted sales, and management says future plots will launch only when about 70% developed, which delays sales."
+   },
+   {
+    "name": "Luxury and super-premium projects now driving pre-sales (Bandstand CAMA, Panorama, Cliff Tower, Crescent, Ocean Vista, Balmoral)",
+    "kind": "product",
+    "what": "A group of luxury and super-premium projects launched between Q4 FY24 and Q4 FY26 now makes up most of the company's sales. Luxury and super-premium together produced 55% of H1 FY27 pre-sales, and they lifted Q2 FY27 to a record ₹1,423 crore of pre-sales. These projects carry much higher embedded margins than the company's older mid-market book.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Panorama Q4 FY24; Ocean Vista Q1 FY25; Cliff Tower, Crescent, Balmoral Q1 FY26; Bandstand CAMA Q4 FY26",
+    "numbers": {
+     "revenue_cr": 1081,
+     "revenue_period": "H1 FY27 luxury + super-premium pre-sales (not recognised revenue)",
+     "share_of_sales_pct": 55,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹1,081 crore is luxury ₹657 crore plus super premium ₹424 crore of pre-sales; 55% is their share of H1 FY27 pre-sales. Unrecognised luxury revenue is ₹1,440 crore sold plus ₹3,240 crore unsold. Bandstand CAMA is 33% economic interest.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Unrecognised luxury revenue alone totals about ₹4,680 crore (INR 14.4 bn sold plus 32.4 bn unsold). Spread over three years that is well over a quarter of trailing sales of ₹2,829 crore, and these categories already supply over half of pre-sales.",
+    "earnings_effect": "Strongly margin-accretive. Embedded EBITDA for luxury is 45% on sold and 46% on unsold inventory, and super premium is 23% and 28%, against 24% and 33% for the total ongoing portfolio.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "55% of the Pre-Sales in H1FY27 contributed by the Luxury and Super Premium Category"
+     },
+     {
+      "doc": "T1",
+      "quote": "Presales performance is driven by strong momentum from Luxury and Super Premium category and establishes and strengthens our brand recall as a premium developer."
+     }
+    ],
+    "watch": "Several of these projects are joint ventures or Mt K Kapital-funded, and luxury demand was flagged as a concern after the West Asia crisis."
+   },
+   {
+    "name": "Virar land monetised through joint development agreements (JDAs)",
+    "kind": "business_line",
+    "what": "Instead of building the rest of its Virar township itself, the company has handed buildable area to other developers under JDAs. It receives a revenue share (25–30%) and a security deposit, and most of its cost is already incurred. This starts in Q3 FY26, and the CFO names it as the main reason the mass-market embedded margin rises from 16% to 31%.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q3 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About INR 181 crores of unsold-side revenue to come from Virar JDAs (Q1 FY27 call)",
+     "market": null
+    },
+    "numbers_note": "1.6 msf saleable is launched under JDA and 2.6 msf is still to be launched. Virar JDA sold value to date is INR 1.3 bn per P1.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹181 crore of future revenue, recognised over several years, is a few tens of crores a year against trailing sales of ₹2,829 crore.",
+    "earnings_effect": "Very high margin: the CFO cites about 61% EBITDA on the unsold part. It lifts mass-market embedded EBITDA from 16% to 31%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So there is a bigger proportion of the revenue and the EBITDA, which has to come on the unsold part of the Virar and there I get the EBITDA margin of 61%."
+     },
+     {
+      "doc": "T2",
+      "quote": "So in my INR 570 crores of the revenue, which is meant to be in unsold, about INR 181 crores is to come from the Virar JDAs, which are about 32% and where I have about 60% margins."
+     }
+    ],
+    "watch": "Revenue depends on the partner developers selling their Virar towers."
+   },
+   {
+    "name": "In-house precast construction plant with Robin Village Development (Tiong Seng, Singapore)",
+    "kind": "technology",
+    "what": "The company has signed a contract with Robin Village Development, a subsidiary of Tiong Seng of Singapore, to set up an in-house precast plant. RVD will manufacture the elements and act as installation contractor. Management expects faster, cleaner construction with less labour, which matters because it plans much higher construction volumes.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "First described May 2026; contract signed by Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No plant cost or capacity is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost and execution tool for captive use, not a product sold to others, so it adds no sales of its own.",
+    "earnings_effect": "Management claims it will 'reduce the material wastage by almost 30%' and lower workman requirement by 40%, which could protect construction margins. No figure is given for the plant's cost.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Very, very happy to announce that we have implemented the innovative construction technology of precast by signing a contract with Robin Village Development, which is a subsidiary of Tiong Seng from Singapore to set up our in-house plant."
+     },
+     {
+      "doc": "T3",
+      "quote": "reduce the material wastage by almost 30%, lower the workman requirement by 40% by increasing the machine requirement"
+     }
+    ],
+    "watch": "The plant is not yet shown operating, and its cost and the savings achieved are unproven."
+   },
+   {
+    "name": "Mt K Kapital second fund with Marubeni (fund management)",
+    "kind": "partnership",
+    "what": "Mt K Kapital is the group's SEBI-registered Category II AIF manager, whose first fund invests in several Rustomjee luxury projects. It has announced a second fund of USD 450 million as a JV with Japan's Marubeni Corporation. This widens third-party capital available to fund projects.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Announced in the Q2 FY27 period",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Second fund of USD 450 million",
+     "market": null
+    },
+    "numbers_note": "USD 450 million is about ₹3,825 crore at ₹85 per US$; no rate is given in the documents. This is fund size, not company revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No management fee, revenue or the company's own commitment is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I'm pleased to mention that the fund management vertical undertaken by Mt K Kapital continues its expansion with the announcement of a second fund of USD 450 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "This is our venture with the Japanese partner, Marubeni Corporation."
+     }
+    ],
+    "watch": "Fundraising, the company's economics and conflicts with fund-financed projects are not disclosed."
+   },
+   {
+    "name": "Out-of-MMR and outer-MMR geographies (Nagpur; Palghar planned)",
+    "kind": "geography",
+    "what": "The company has a forthcoming emerging-premium project at Pardi, Nagpur, of 0.36 msf saleable. It describes an 'out-of-town model' as one of its routes to ₹10,000 crore of pre-sales by FY30, and has said a Palghar tie-up may come soon.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Nagpur land in forthcoming pipeline as of FY27 decks",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Townships in 3–4 locations doing INR 600–700 crores pre-sales each, about INR 2,000 crores in total (aspiration, Q4 FY26 call)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only one small Nagpur project with no stated GDV is in the pipeline, so the documents give nothing firm to size it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And then finally, we would be looking at an out-of-town model where we are already, as mentioned earlier, in Nagpur, and we will grow deeper out there."
+     }
+    ],
+    "watch": "The company has no stated track record outside the MMR."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-06",
+    "what": "Development Agreement and Construction & Development Agreement for GTB Nagar cluster redevelopment, Sion",
+    "customer": "MHADA and GTB Nagar societies",
+    "value_cr": 4521,
+    "new_segment": false,
+    "doc": "F011",
+    "quote": "Rustomjee signs Development Agreement and Construction & Development Agreement for GTB Nagar redevelopment in partnership with MHADA having GDV of INR 4,521 Crores"
+   },
+   {
+    "date": "2026-02-04",
+    "what": "Addition to Lokhandwala Cluster, taking cluster GDV to about ₹3,900 crore (value of the addition itself not stated)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "With this, the total estimated GDV of our Lokhandwala Cluster would be approximately INR 3,900 crores."
+   },
+   {
+    "date": "2026-02-16",
+    "what": "Selected as developer for Om Nagar federation redevelopment of 8 societies, Andheri (East)",
+    "customer": "Om Nagar Co-operative Housing Society Federation Limited",
+    "value_cr": 1775,
+    "new_segment": false,
+    "doc": "F008",
+    "quote": "Rustomjee Group Announces New Large Society Re-Development Project in"
+   },
+   {
+    "date": "2026-08-04",
+    "what": "Igatpuri plotted development (₹387 crore) and Dindoshi cluster addition (₹160 crore)",
+    "customer": null,
+    "value_cr": 547,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "One is our plotted development at Igatpuri and the other is part of a larger cluster in Dindoshi with a combined GDV of about INR 547 crores."
+   }
+  ],
+  "order_book": {
+   "value_cr": 5700,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "OCF of ~INR 1.2 Bn in Q2FY27 | INR 57 Bn of sold receivables locked-in"
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-04",
+    "kind": "technology_tie_up",
+    "with": "Robin Village Development (subsidiary of Tiong Seng, Singapore)",
+    "what": "Contract to set up an in-house precast plant, with RVD as manufacturer and installation contractor",
+    "opens": "Factory-made precast construction, which the company has not used before",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "RVD, Robin Village Development, RVD, shall be manufacturing as well as be the installation contractor for this initiative."
+   },
+   {
+    "date": "2026-11-04",
+    "kind": "joint_venture",
+    "with": "Marubeni Corporation",
+    "what": "Second Mt K Kapital fund of USD 450 million",
+    "opens": "Larger third-party fund capital for its projects",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "This is our venture with the Japanese partner, Marubeni Corporation."
+   },
+   {
+    "date": "2026-03-06",
+    "kind": "partnership",
+    "with": "MHADA",
+    "what": "Redevelopment of GTB Nagar, Sion, through subsidiary Keymidtown Developers",
+    "opens": "Large public-authority cluster redevelopment",
+    "value_cr": 4521,
+    "doc": "F011",
+    "quote": "Rustomjee signs Development Agreement and Construction & Development Agreement for GTB Nagar redevelopment in partnership with MHADA having GDV of INR 4,521 Crores"
+   },
+   {
+    "date": "2026-09-09",
+    "kind": "joint_venture",
+    "with": "Not named (50% partner)",
+    "what": "Jointly incorporated One Landmark House LLP with a 50% profit share and an initial investment of Rs 50,000",
+    "opens": "Not stated",
+    "value_cr": null,
+    "doc": "F021",
+    "quote": "has jointly incorporated a new Limited Liability Partnership viz. One Landmark House LLP,"
+   },
+   {
+    "date": "2026-11-04",
+    "kind": "partnership",
+    "with": "Ajmera",
+    "what": "Partner in the 33Fifteen commercial/retail project on Linking Road, Bandra (50% economic interest)",
+    "opens": "Commercial and retail development",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "we are already doing commercial and retail of Linking Road in Bandra 33Fifteen with Ajmera as our partner."
+   },
+   {
+    "date": "2026-08-04",
+    "kind": "partnership",
+    "with": "Multiple developers (Virar JDAs)",
+    "what": "Buildable area at Virar given out under joint development agreements for a revenue share and deposit",
+    "opens": "High-margin monetisation of the legacy township land",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "What we get is a revenue share and a security deposit."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Maharashtra's cluster regulation (33(9)) gives extra incentives for larger redevelopments",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "And Government of Maharashtra is, of course, giving additional benefits for larger cluster development."
+   },
+   {
+    "condition": "Large Mumbai redevelopment opportunity as old societies rebuild",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "The redevelopment opportunity in Mumbai alone is about INR130,000 crores by 2030."
+   },
+   {
+    "condition": "Input cost inflation and material shortages linked to the West Asia crisis",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "If you ask me what the cost increase today are, they are roughly in the region of about 8% to 13%, but not overall, 8% to 13% in certain items, et cetera, which leads to an overall cost increase of about 5%."
+   },
+   {
+    "condition": "In a soft market, buyers move to established brands",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "And one of the reasons could be that basically, whenever there's a downturn, customers start moving towards the more established brands."
+   },
+   {
+    "condition": "Softer demand in the ₹1–3 crore homes segment",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "Yes, we do see that there's a lot more push right now that needs to be done, especially in the segments where you have the INR1 crores to INR3 crores homes."
+   }
+  ],
+  "summary": "Keystone is still a Mumbai residential developer, but its mix and scale are changing. The biggest change already in the numbers is the shift to luxury and super-premium projects launched since FY24. These supplied 55% of H1 FY27 pre-sales and carry embedded EBITDA of 45%+ for luxury, against 24–33% for the whole book; they are the main reason EBITDA margin rose to 17.8% in H1 FY27 from 8.2%. Still to come are five cluster redevelopments worth about ₹16,600 crore of GDV, including GTB Nagar with MHADA, but none has launched, and Dindoshi and Om Nagar have slipped to H1 FY28. Two adjacent verticals are being built. Commercial is led by 25HQ (₹1,815 crore GDV, held for lease), with a target of about ₹100 crore of rent by 2030. Plotted development (Igatpuri, Kasara) targets ₹500–750 crore of yearly pre-sales against a small base today. Smaller items are the high-margin Virar JDAs, an in-house precast plant with Tiong Seng's RVD, a USD 450 million second fund with Marubeni, and a toehold in Nagpur. Unproven are the cluster launch dates, commercial leasing, how fast the plotted business scales, and how quickly the shift to percentage-of-completion accounting turns pre-sales into reported revenue.",
+  "nothing_new_because": null
+ }
+}

@@ -190,11 +190,11 @@ From the documents:
 - *call of 2 Nov 2026* — “So therefore, the rate for the second half is expected to remain at this maximum level”
 - *call of 2 Nov 2026* — “But the K-shape may become even more accentuated is the way I would say, I would put it.”
 
-**Across the industry** (2/3 Wheelers): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (2/3 Wheelers): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

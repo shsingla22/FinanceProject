@@ -1,0 +1,1314 @@
+{
+ "symbol": "INTELLECT",
+ "stamp": "8f232ffaa967ab393cd3717c2aad2026",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:15:04",
+ "usage": {
+  "input": 133417,
+  "output": 20089,
+  "seconds": 154
+ },
+ "cost_usd": 0.9354480000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3270.0,
+   "sales_prev_ttm_cr": 2796.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 847.0,
+   "sales_growth_latest_quarter": 0.11741424802110823,
+   "opm_pct": 20.0,
+   "industry": "Computers - Software & Consulting",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 623
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850512",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106730515",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106622629",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106523562",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-26",
+    "title": "Investor presentation",
+    "doc_id": "106871643",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106836260",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Press Release — a press release dated November 18, 2025, titled \"Media Release - Intellect Design Arena wins the prestigious AI for Financial Services Award at the UK s National AI Awards 2025.\".",
+    "doc_id": "106448601",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Press Release — a press release dated November 27, 2025, titled \"Intellect launches PF Credit in the Philippines, a suite of digital experts powered by Purple Fabric (PF) to help Philippine banks enhance lending capabilities\".",
+    "doc_id": "106455915",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106455973",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Press Release — a press release dated December 03, 2025, titled \"Media Release - Intellect Elevates Manish Maakan to Executive President & Group Chief RevenueOfficer.\".",
+    "doc_id": "106460125",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Press Release — a press release dated December 15, 2025, titled \"Deal Wins - Intellect's eMACH.ai Digital Engagement Platform (DEP) to fast-track transformation of banking experience for 35 Canadian Credit Unions\".",
+    "doc_id": "106468428",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106468945",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106469400",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"Deal Win - Media Release - Intellect Secures Purple Fabric-Powered Governance, Risk & Compliance (GRC) AI Mandate in Canada with Carte Wealth.\".",
+    "doc_id": "106501896",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Intellect Accelerates Global Enterprise AI Adoption, Onboards 14 Value Discovery Partners for Purple Fabric Ecosystem\".",
+    "doc_id": "106504877",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"Intellect Brings World s Only AI-First Payments Platform to US Market as Payment Revolution Accelerates\".",
+    "doc_id": "106507966",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Intellect Design Arena Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513154",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Intellect s Last Twelve Months Revenue Crosses INR 3000 Crs in Q3 FY26\".",
+    "doc_id": "106513192",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Appointment — Appointment of Mr. D Shivakumar (DIN: 00364444) as an Additional Director designated as Independent Director of the Company for a term of 5 years.",
+    "doc_id": "106513237",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Appointment — Re-appointment of Mr. Anil Kumar Verma (DIN: 01957168) as a Whole-time Director of the Company for a term of 5 years.",
+    "doc_id": "106513242",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106513244",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"Destiny Deal Win: Media Release - Intellect s eMACH.ai Platform to power Sampath Bank s Landmark Corporate & SME Banking Transformation in Sri Lanka.\".",
+    "doc_id": "106517402",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — 'Submission of Machine-Readable copy of Unaudited Financial Results (Standalone &Consolidated) for the quarter ended December 31, 2025.'.",
+    "doc_id": "106518043",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Intellect Achieves ISO 42001, Solidifying a Deterministic Trust Architecture forHigh-Impact Enterprise AI\".",
+    "doc_id": "106521600",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Copy of media release\".",
+    "doc_id": "106527421",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Intellect s Purple Fabric, India s Judgment-Centric Open Business Impact AI Platform, now available as Enterprise AI on Tap \".",
+    "doc_id": "106533528",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Press Release — a press release dated February 17, 2026, titled \"Intellect and Adrenalin Jointly Launch Purple Fabric-powered HR TeamSpace to Drive Measurable Business Impact from HR AI\".",
+    "doc_id": "106537784",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Press Release — a press release dated February 18, 2026, titled \"Intellect Unveils the Next Wave of Banking with the Launch of eMACH.ai AI-First Banking at India AI Impact Summit 2026\".",
+    "doc_id": "106539191",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Press Release — a press release dated February 19, 2026, titled \"Press Release - Arab National Bank Leverages Intellect's eMACH.ai Wholesale Banking Platform to Accelerate Digital Innovation in Saudi Arabia, Supporting Vision 2030 Transformation.\"",
+    "doc_id": "106540111",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Press Release — a press release dated February 20, 2026, titled \"Press Release - Intellect Launches Purple Fabric-powered Academic TeamSpace and Signs MoUswith Leading Universities.\"",
+    "doc_id": "106540978",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "Press Release — a press release dated February 21, 2026, titled \" \"Intellect Launches Purple Fabric-powered Tech Services TeamSpace, Bringing 150+ AI Agents to the Services Lifecycle\"\".",
+    "doc_id": "106541757",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Press Release — a press release dated February 23, 2026, titled \"Press Release - Intellect and IDCUBE Launch Purple Fabric-powered Enterprise Security TeamSpace to Bring Agentic AI into Physical Security and Enterprise Operations\".",
+    "doc_id": "106542393",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Press Release — a press release dated February 24, 2026, titled \"Purple Fabric Gains Strong Momentum in India with Strategic Deal Mandate from a Leading Financial Services Group\".",
+    "doc_id": "106543559",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Press Release — a press release dated March 04, 2026, titled \"Intellect Recognized as a Leader in 2026 Gartner® Magic Quadrant for Banking Payment Hub Platforms.\".",
+    "doc_id": "106549477",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Press Release — a press release dated March 09, 2026.",
+    "doc_id": "106552793",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — Intimation of joint venture between Intellect Design Arena Limited and Fintel PLC (UK).",
+    "doc_id": "106558216",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106558232",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Press Release — a press release dated March 16, 2026, titled \"Intellect and Fintel Create AI-First Joint Venture to Re-Architect the UK Financial Advice Industry\".",
+    "doc_id": "106558370",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Press Release — Press Release",
+    "doc_id": "106561271",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Press Release — a press release dated March 25, 2026, titled \"Intellect Wins Best Banking Technology Vendor of the Year 2026 at Africa Fintech Forum in South Africa\".",
+    "doc_id": "106566784",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Press Release — a press release dated March 30, 2026, titled \"India s Leading E-commerce Giant Selects Purple Fabric AccountsPayable to Revolutionise Financial Operations at Scale\".",
+    "doc_id": "106573728",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"Press Release - Global Logistics Leader Taps Purple Fabric Accounts Payable to Enhance Operational Efficiency using AI-First Solution.\".",
+    "doc_id": "106576899",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Press Release — a press release dated April 15, 2026, titled \"Press Release - Intellect announces purpose-built end-to-end Islamic Banking functionality with eMACH.ai Islamic Banking: Harmonising Shariah Integrity and Ethical Banking in a Digital-First Era\".",
+    "doc_id": "106590002",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Press Release — a press release dated April 16, 2026, titled \"OnCost, Kuwait Transforms retail operation by adopting eMACH.ai Retail 6DX platform across its Strategic Branches\".",
+    "doc_id": "106591512",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Press Release — a press release dated April 21, 2026, titled \"Press Release - Deal Win: Khalsa Credit Union, BC, Canada selects Intellect to power its next-generation digital banking platform\".",
+    "doc_id": "106595375",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Press Release — a press release dated April 22, 2026, titled \"Press Release - Intellect eMACH.ai Payments Receives Nacha Consulting s Highest Rating Across All Four Major US Payment Rails\".",
+    "doc_id": "106596850",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Press Release — a press release dated April 24, 2026, titled \"Press Release - Deal Win: Myanmar s Ayeyarwady Farmers Development Bank Public Company Limited selects Intellect s eMACH.ai Core Banking to drive end-to-end transformation at the Bank.\".",
+    "doc_id": "106599393",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Intellect Design Arena Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106614439",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Change in Directors and Management.",
+    "doc_id": "106614466",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a press release dated May 08, 2026, titled \"Press Release on Financial Results for the quarter and Financial Year ended March 31,2026.\".",
+    "doc_id": "106614472",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106614484",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Press Release — a press release dated May 11, 2026.",
+    "doc_id": "106616766",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026",
+    "doc_id": "106618521",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"37 Canadian Financial Institutions, part of NDBWG, select Intellect toDrive Digital Banking Transformation\".",
+    "doc_id": "106618543",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Deal Win: AU Small Finance Bank adopts Intellect s Purple Fabric to accelerate its AI-First Banking journey\".",
+    "doc_id": "106628885",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Intellect Recognized as a Notable Vendor in AI Platforms Landscape, Q1 2026, for Purple Fabric\".",
+    "doc_id": "106633062",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Press Release — a press release dated Jun 02, 2026, titled \"Press Release - Intellect Design Arena Launches AI Digital Banking Platform for UK & Europe-based Digital & Challenger Banks\".",
+    "doc_id": "106652333",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106657129",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Press Release — a press release dated Jun 08, 2026, titled \"Press Release - Intellect announces strategic carve-out of Purple Fabric into an independent Line of Business; Appoints Deepak Dastrala as CEO\".",
+    "doc_id": "106657189",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Press Release — a press release dated Jun 18, 2026, titled \"Press Release - Intellect Design Recognized as a Notable Vendor in Digital Wealth Management Landscape, Q2 2026 Report\".",
+    "doc_id": "106666524",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Press Release — a press release dated Jun 29, 2026, titled \"Press Release - Intellect Design s eMACH.ai Retail 6DX Platform Recognized in the Report The 2026 NRF APAC Innovators: Retail-Focused Tech Companies To Watch\".",
+    "doc_id": "106679057",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Press Release — a press release dated July 01, 2026, titled \"Press Release - Intellect eMACH.ai Dominates IBSi Global Sales League Table 2026 with #1 Rankings Across 8 Key Banking Technology Categories.\".",
+    "doc_id": "106683225",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — ' Business Responsibility and Sustainability Reporting (BRSR)' FY 2025-26.",
+    "doc_id": "106687733",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Press Release — a press release dated July 08, 2026, titled \"Intellect Recognized as a Notable Vendor in The Point-Of-Service Solutions Landscape, Q2 2026 Report , for eMACH.ai Retail 6DX\".",
+    "doc_id": "106690156",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Press Release — a press release dated July 13, 2026, titled \"Press Release - Intellect's eMACH.ai Custody reinforces its growing market leadership position by winning three strategic deals at Non-Banking Financial Services (NBFC) institutions\".",
+    "doc_id": "106695336",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Press Release — a press release dated July 20, 2026, titled \"Press Release - Intellect Design Arena launches Credit Union Solution Suite, purpose-built for credit unions and mutuals globally\".",
+    "doc_id": "106703431",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"Press Release Deal Win - Leading UAE Bank Partners with Intellect to Revolutionise Corporate Banking Landscape with Composable eMACH.ai Architecture\".",
+    "doc_id": "106707629",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Intellect Design Arena Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106718851",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Press Release on Financial Results for the quarter ended June 30, 2026\".",
+    "doc_id": "106718872",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"- Swaziland Building Society goes live with Intellect s eMACH.ai Treasury, powering their strategic transition to commercial banking\".",
+    "doc_id": "106723543",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — updates on JV - Incorporation of JV Entity",
+    "doc_id": "106729185",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — 'Sustainability Report for FY 2025-26'.",
+    "doc_id": "106742475",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Press Release — a press release dated September 08, 2026, titled \"Intellect Unveils MSOCK to Power AI-First Banking by Making Enterprise Knowledge Computable.\".",
+    "doc_id": "106774031",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Press Release — a press release dated September 22, 2026, titled \"Intellect's Purple Fabric wins \"Best AI Development Platform\" at ET Enterprise AI Awards 2026; Arun Jain recognised as \"Indian CEO Driving AI Innovation .\".",
+    "doc_id": "106787225",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Press Release — a press release dated September 23, 2026, titled \"Deal Win: Cargills Bank Expands Strategic Partnership with Intellect, Upgrades to Composable eMACH.ai Core Banking Architecture to Power the Next Decade of Banking\".",
+    "doc_id": "106789042",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Jameel Finance - Egypt, Accelerates its Digital Transformation with Intellect s eMACH.ai Lending Platform\".",
+    "doc_id": "106824457",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Intimation of cyber security incident'.",
+    "doc_id": "106832294",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Intellect Design Arena Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836152",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 30, 2026 - Appointment of Director.",
+    "doc_id": "106836163",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Appointment — Appointment of Mr.Suresh Eshwara Prabhala as an Additional Director designated as an Independent Director of the Company w.e.f. October 30, 2026.",
+    "doc_id": "106836181",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Press Release on Financial Results for the quarter and half year ended September 30,2026.\".",
+    "doc_id": "106836185",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Press Release — a press release dated November 11, 2026, titled \"IntellectAI Launches Xponent Portfolio Navigator, Letting Insurers Steer Their Entire Book Instead of Just Reporting on It\".",
+    "doc_id": "106854764",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release — a press release dated November 16, 2026, titled \"Intellect Wins Three World s Best Titles at the Euromoney Transaction Banking Awards 2026\".",
+    "doc_id": "106861847",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Press Release — a press release dated November 18, 2026, titled \"Intellect Design Arena Unveils SaaS-Based eMACH.ai Cloud for Banks in Asia with Flexible 'Pay-As-You-Grow' Model\".",
+    "doc_id": "106864915",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Press Release — a press release dated November 20, 2026, titled \"Intellect Wins Two Awards at the Datos Insights Wealth Management Impact Awards 2026\".",
+    "doc_id": "106867199",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Press Release — a press release dated November 23, 2026, titled \"Intellect s eMACH.ai Retail 6DX Recognized as a Representative Vendor in the 2026 Gartner® Market Overview for Unified Commerce POS Platforms for Apparel, Specialty and Luxury Retail\".",
+    "doc_id": "106868754",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106869127",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Press Release — a press release dated December 01, 2026, titled \"Intellect's PF Trade Wins Silver Medal at Datos Insights Commercial Banking Impact Awards 2026.\".",
+    "doc_id": "106875146",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Updates — 'Updates on filing the Financial Results - Q3 FY 2026-27 in Machine Readable Form / Legible copy'.",
+    "doc_id": "106880200",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — Cybersecurity Update Unauthorized Access to Internal IT Assets",
+    "doc_id": "106881314",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Intellect Design Arena sells banking, wealth, insurance and treasury software to more than 500 banks, insurers, asset managers and fintechs in 62 countries. It sells this software as licences, implementation work, annual maintenance (AMC), and platform (SaaS/subscription) fees. Its three established engines are Wholesale Banking (about ₹1,400 crore of LTM revenue at Q3 FY26), Consumer Banking (close to ₹1,000 crore) and IntellectAI for wealth and insurance (about ₹500 crore). Set against LTM total income of ₹3,025 crore at that time, these are roughly 46%, 33% and 17%. In FY26, implementation was ₹1,376 crore, SaaS and subscription ₹580 crore, AMC ₹570 crore and licences ₹517 crore. LTM total income to September 2026 was ₹3,388 crore, up 17%.",
+  "new": [
+   {
+    "name": "MSOCK (Multi-Dimensional Multilayer System of Connected Knowledge)",
+    "kind": "technology",
+    "what": "MSOCK is an AI-native engineering system. It maps a bank's code, data, documents and expert knowledge into one connected model, so AI agents can see the effect of a change before it is made. The company launched it in September 2026 and has used it on 141 internal projects. It says it will take MSOCK to market as a separate product line, sold as a subscription. Management presents it as the main reason delivery costs can stay flat while revenue grows.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Piloted internally from 15 May 2026 (T2); launched publicly on 8-9 September 2026 (F067, T1)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Arun Jain: 'Now, I am saying that I have visibility of ₹5,000 crore as revenue for the company' (company-level, linked to MSOCK; no date given)",
+     "market": "Every bank, insurer or capital markets firm with a complex legacy estate; the Technology Day cites US$495bn US financial services tech spend in 2026"
+    },
+    "numbers_note": "No external MSOCK revenue or orders are disclosed. The claimed 40% faster delivery and 60% lower cost are company figures from its own and client projects. The company also mentions 30 active CIO conversations.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no MSOCK revenue, order or pipeline value. Its only quantified effect is on internal cost: quarterly cost is held at about ₹680-700 crore while revenue grows.",
+    "earnings_effect": "Management says MSOCK currently raises margin by cutting delivery effort. It expects cost to stay at ₹680-700 crore a quarter, so that of an extra ₹50 crore of quarterly revenue about ₹40 crore reaches margins. On that basis it describes EBITDA margin rising to about 27% at ₹950 crore quarterly revenue.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "MSOCK is now validated across 141 internal projects, with 39 patents filed."
+     },
+     {
+      "doc": "T1",
+      "quote": "Today, we have 30 active conversations on how MSOCK can be applied on top of Anthropic to drive the right business outcomes and deliver accurate results."
+     },
+     {
+      "doc": "T1",
+      "quote": "As of now, what we are doing with MSOCK is improving the margin by delivering faster."
+     }
+    ],
+    "watch": "No outside customer has yet been named as paying for MSOCK, and its pricing and go-to-market (subsidiary, royalty or partnership) are still being evaluated."
+   },
+   {
+    "name": "Mainframe-to-cloud modernisation",
+    "kind": "business_line",
+    "what": "Intellect is using MSOCK and eMACH.ai to compete for projects that move banks off mainframes onto cloud architectures. Before MSOCK it says it was 'only in contention' for these projects. It is now in active talks with seven banks. It is also in advanced discussion with a global mainframe infrastructure leader to move banks jointly onto eMACH.ai.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Mentioned from Q3 FY26 (T4); intensified after the MSOCK launch in September 2026 (T1)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Deal sizes described as 'upwards of double-digit millions, almost half the upper side of double-digit millions' (US$ implied, per deal)"
+    },
+    "numbers_note": "The per-deal size is stated only loosely, in dollars, so it is not converted to rupees.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Seven bank conversations and a vague per-deal size are given, but no wins or values. A single deal of several tens of millions of dollars would be material against ₹3,270 crore of sales, but no win is disclosed.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "After launching MSOCK, we are now in active conversations with seven banks on mainframe migration."
+     },
+     {
+      "doc": "T1",
+      "quote": "The mainframe-to-cloud migration deals will be upwards of double-digit millions, almost half the upper side of double-digit millions."
+     },
+     {
+      "doc": "T4",
+      "quote": "On momentum we are in advance discussion with a global mainframe infrastructure leader to jointly transition monolithic banks to eMACH.ai based architectures from the mainframe architecture."
+     }
+    ],
+    "watch": "These are conversations, not contracts, and the company competes against hyperscalers and other modernisation vendors."
+   },
+   {
+    "name": "Purple Fabric enterprise AI platform",
+    "kind": "product",
+    "what": "Purple Fabric is Intellect's enterprise AI platform of governed 'digital experts'. It is sold on its own and is also embedded in eMACH.ai products. In June 2026 it was carved out as an independent line of business with its own CEO. Wins include AU Small Finance Bank and a five-entity Indian financial group. Two banks are live on it as a platform and it is in at least 15 RFPs.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Built as a growth engine from 2024 (T4); carved out as a separate line of business on 8 June 2026 (F053)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About ₹200 crore for FY26 ('we are on track for what we are forecasting for the 200 Crs. number')",
+     "market": null
+    },
+    "numbers_note": "The ₹200 crore figure is a forecast that counts Purple Fabric embedded across other businesses. An analyst noted that only about ₹19 crore sat outside the three main segments. Cumulative spend is stated at ₹700-800 crore over 8 years, partly capitalised. No actual Purple Fabric revenue has been reported.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "If the stated ₹200 crore FY26 target were met, it would be about 6% of ₹3,270 crore of trailing sales. Management says results come in 2027-28, so the band could rise, but no later target is stated.",
+    "earnings_effect": "Investment phase. About ₹100 crore a year has gone into AI, including ₹72 crore in Q4 FY26. Management says AI spending is why profit before tax is in the ₹350 crore range rather than ₹450 crore. Pricing is subscription and consumption-based.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Mihir, we are on track for what we are forecasting for the 200 Crs. number."
+     },
+     {
+      "doc": "T1",
+      "quote": "Two banks have gone live on Purple Fabric as a platform, which is a significant milestone."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, Purple Fabric will deliver results in 2027-28."
+     }
+    ],
+    "watch": "Purple Fabric revenue is not reported separately and sits mostly inside other businesses, so the ₹200 crore claim cannot be checked."
+   },
+   {
+    "name": "Platform / SaaS subscription revenue",
+    "kind": "business_line",
+    "what": "Platform (SaaS and subscription) revenue has grown from almost nothing in FY16 into one of the company's four revenue streams. It reached ₹591 crore on an LTM basis, up 51%. It shifts the company from one-off licences toward recurring income, and new deals increasingly pair an upfront licence with multi-year subscription fees. In Q2 FY27 it dipped quarter on quarter after a large Central 1 credit union migrated to another vendor.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Grew from ₹0 in FY16 to ₹580 crore in FY26 (P1), with a dip in FY24 when the GeM project ended",
+    "numbers": {
+     "revenue_cr": 591,
+     "revenue_period": "LTM to Q2 FY27 (September 2026)",
+     "share_of_sales_pct": 17.4,
+     "growth_pct": 51,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The intent is to grow the platform revenue",
+     "market": null
+    },
+    "numbers_note": "The 17.4% share is ₹591 crore divided by LTM total income of ₹3,388 crore. Q2 FY27 platform revenue was ₹133 crore, against about ₹140 crore in Q1. Part of it depends on transaction volumes.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At ₹591 crore it is already about 17% of ₹3,388 crore of LTM total income. Recurring revenue (AMC plus SaaS) rose from 18% to 38% of revenue between FY16 and FY26.",
+    "earnings_effect": "Management calls license-linked revenue (licence, platform, AMC) higher margin. No platform-specific margin is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Platform revenue increased to ₹591 crores from ₹392 crores, representing 51% of growth, while AMC revenue increased by 12% to ₹603 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "completed its migration to an alternate Platform there by creating reduction in our SaaS revenue this quarter"
+     }
+    ],
+    "watch": "Revenue is lumpy because of transaction-based billing, and the expected Central 1 churn of about 20% of customers could hold back growth over the next few quarters."
+   },
+   {
+    "name": "Canadian credit union franchise (Central 1 Forge acquisition)",
+    "kind": "acquisition",
+    "what": "Intellect acquired the Forge digital banking business from Central 1 in Canada without paying for it, and took on its credit union customers. It has since signed 35, and then another 37, Canadian institutions for its Digital Engagement Platform. In July 2026 it launched a Credit Union Solution Suite. Management expected about 20% of the inherited customers to leave, and one large customer left in Q2 FY27.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Acquired about a year before Q1 FY27 ('the investment we made about a year ago in Canada', T2)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 0,
+     "target": "80% customer retention",
+     "market": "35 credit unions with over $13 billion assets (F005); 37 institutions with $11.7 billion CAD assets (F048)"
+    },
+    "numbers_note": "The expected Q3 FY27 revenue loss from churn is US$0.3-0.4 million, about ₹2.6-3.4 crore at an assumed ₹85 per US$. The acquisition price was nil ('we did not pay any money to Central 1').",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is disclosed for the Canadian credit union business, so its size against ₹3,270 crore of sales cannot be judged.",
+    "earnings_effect": "The company says the business makes a single-digit profit margin, against its original expectation that it would be margin neutral. That is below the group's EBITDA margin of about 22%.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So, what we did was we acquired Forge business from CentralOne which is the digital business from them."
+     },
+     {
+      "doc": "T4",
+      "quote": "We are already making profit on CentralOne, the single digit profit that we are making."
+     },
+     {
+      "doc": "T1",
+      "quote": "We knew that 80% of the customers would be retained because that is what we forecasted: 80% customer retention."
+     }
+    ],
+    "watch": "Management could not say when further customers will leave, so platform revenue may keep falling in some quarters."
+   },
+   {
+    "name": "UK wealth JV with Fintel (Project Purple Ventures)",
+    "kind": "partnership",
+    "what": "Intellect formed a 50:50 joint venture with UK-listed Fintel PLC to sell its agentic AI and wealth platform to UK financial advice firms through Fintel's client base. The JV company was incorporated on 4 August 2026. In Q2 FY27 Intellect sold a wealth management licence to the JV, which added to reported revenue.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Approved by the Board on 16 March 2026; incorporated in August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "It aims to be the UK market leader in this sector of Financial Services",
+     "market": "Fintel has more than 100 customers in the UK"
+    },
+    "numbers_note": "The value of the licence sold to the JV is not disclosed. An analyst said year-on-year growth excluding it was about 8% for the quarter.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No JV revenue, licence value or target is given.",
+    "earnings_effect": "The licence sale to the JV lifted Q2 FY27 revenue and profit. The JV's own economics are not stated.",
+    "evidence": [
+     {
+      "doc": "F032",
+      "quote": "Intellect Design Arena Ltd. announced a strategic partnership with Fintel PLC, a listed and leading provider of fintech and support services to the UK retail financial services sector, via the formation of a 50:50 joint venture in the United Kingdom."
+     },
+     {
+      "doc": "T1",
+      "quote": "The JV is on the licence we sold to the JV."
+     },
+     {
+      "doc": "T1",
+      "quote": "So this strategy with Fintel is a joint go-to-market in the UK, where they have more than 100-plus customers."
+     }
+    ],
+    "watch": "Revenue booked from selling a licence to a half-owned JV flatters growth until the JV earns money from outside customers."
+   },
+   {
+    "name": "Latin America entry via a large Mexican bank",
+    "kind": "geography",
+    "what": "One of Mexico's largest banks bought eMACH.ai CBX cash management in Q1 FY27. It then extended to Trade Finance and Supply Chain Finance in Q2 FY27, which the company counts as a destiny deal. Latin America was one of two markets where management said it had no presence, and it plans acquisitions there.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Q1 FY27 (quarter to June 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Delivery of the trade programme in 12 to 14 months instead of 18 to 24 months",
+     "market": null
+    },
+    "numbers_note": "Deal values are not disclosed. Destiny deals in the pipeline are ₹20 crore or more.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only one customer is named, with no value, and the Latin America acquisition plans are still being evaluated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Latin America just announced a deal in Mexico."
+     },
+     {
+      "doc": "T1",
+      "quote": "That has now resulted in the bank extending its engagement to eMACH.ai Trade finance and Supply Chain Finance, front to back -one of our strategic deals."
+     }
+    ],
+    "watch": "This is one customer in a new region, and further growth depends on acquisitions that have not been made."
+   },
+   {
+    "name": "Non-banking customers (iAPX accounts payable, Retail 6DX, Enterprise AI on Tap)",
+    "kind": "customer_class",
+    "what": "Intellect is selling Purple Fabric-based accounts payable automation (iAPX), retail store software (Retail 6DX) and low-priced 'Enterprise AI on Tap' team spaces to companies outside banking. Buyers include an Indian e-commerce giant, a Middle East logistics firm, a contract research firm, an Indian precision manufacturer and Kuwait retailer OnCost.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Enterprise AI on Tap from February 2026; accounts payable wins from March 2026 onwards",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Enterprise AI on Tap is priced at ₹99,500 per month for up to 50 users, about ₹0.12 crore a year per subscription.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue for non-banking customers is disclosed. At the stated price, each team-space subscription is tiny against ₹3,270 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F020",
+      "quote": "now available as an Enterprise AI on Tap at ₹99,500 per month, enabling up to 50 users to deploy and scale Business Impact AI without the traditional infrastructure burden."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, we are using Purple Fabric for non-banking clients."
+     }
+    ],
+    "watch": "These are many small wins in markets where Intellect has no established brand, and no revenue is reported."
+   },
+   {
+    "name": "eMACH.ai Islamic Banking",
+    "kind": "product",
+    "what": "In April 2026 the company launched an AAOIFI-compliant Islamic banking suite on its eMACH.ai architecture. It won its first Shariah-compliant bank client, in the Maldives, in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Launched on 15 April 2026; first client in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is one client and no stated value.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And we launched a new product category, Islamic banking, winning our first Sharia-compliant bank client in the Maldives."
+     }
+    ],
+    "watch": "Whether more Islamic banks follow beyond a single small-market client."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-30",
+    "what": "Extension from cash management (CBX) to front-to-back eMACH.ai Trade Finance and Supply Chain Finance; counted as a destiny deal",
+    "customer": "One of Mexico's largest banks",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "That has now resulted in the bank extending its engagement to eMACH.ai Trade finance and Supply Chain Finance, front to back -one of our strategic deals."
+   },
+   {
+    "date": "2026-05-12",
+    "what": "Digital banking platform for 37 Canadian institutions in the NDBWG group",
+    "customer": "National Digital Banking Working Group participants",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F048",
+    "quote": "Intellect Design Arena Ltd announced that 37 Canadian financial institutions, which are participants of the National Digital Banking Working Group (NDBWG), have selected Intellect to deliver a world-class digital banking experience to over 262,000 credit union and financial institution members across 5 provinces."
+   },
+   {
+    "date": "2025-12-15",
+    "what": "eMACH.ai Digital Engagement Platform for 35 Canadian credit unions",
+    "customer": "Bulkley Valley, Kindred, Rosenort credit unions and League Data",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "announced today partnerships with 35 Canadian credit unions across 8 provinces."
+   },
+   {
+    "date": "2026-09-23",
+    "what": "Composable core banking upgrade spanning lending, trade finance and treasury",
+    "customer": "Cargills Bank, Sri Lanka",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F069",
+    "quote": "The programme spans Core Banking, Lending, Trade Finance and Treasury, creating a unified technology foundation that supports greater agility, operational resilience and long-term business growth."
+   },
+   {
+    "date": "2026-02-03",
+    "what": "Destiny deal for corporate and SME transaction banking (cash management, trade and supply chain finance)",
+    "customer": "Sampath Bank PLC, Sri Lanka",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F016",
+    "quote": "Destiny Deal Win: Media Release - Intellect’s eMACH.ai Platform to power Sampath Bank’s Landmark Corporate & SME Banking Transformation in Sri Lanka"
+   },
+   {
+    "date": "2026-07-23",
+    "what": "Front-to-back transaction banking modernisation",
+    "customer": "A Sharjah-based financial institution, UAE",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F061",
+    "quote": "a leading Sharjah-based financial institution in UAE driving regional economic growth, has officially signed a strategic partnership with Intellect to completely modernise its corporate banking value proposition."
+   },
+   {
+    "date": "2026-10-30",
+    "what": "eMACH.ai Payments for UK operations",
+    "customer": "A leading Nordic bank",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "One of the Nordic region's leading banks, with a nationwide branch network and international presence, is leveraging eMACH.ai Payments to modernise its payment operations in the UK"
+   },
+   {
+    "date": "2026-02-24",
+    "what": "Purple Fabric enterprise AI mandate covering five group entities",
+    "customer": "A leading Indian financial services group",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F027",
+    "quote": "The mandate will initially cover five entities within the group, establishing a strong foundation for a longterm enterprise-wide AI adoption."
+   },
+   {
+    "date": "2026-05-19",
+    "what": "Purple Fabric enterprise AI platform",
+    "customer": "AU Small Finance Bank",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F049",
+    "quote": "today announced its collaboration with AU Small Finance Bank, India’s largest Small Finance Bank"
+   },
+   {
+    "date": "2026-10-30",
+    "what": "AI-led submission processing and underwriting",
+    "customer": "A large US P&C carrier headquartered in Lansing, Michigan",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "A large American P&C carrier headquartered in Lansing, Michigan, is leveraging Magic Submission and Xponent to automate submission processing, improve data extraction and strengthen underwriting accuracy."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-16",
+    "kind": "joint_venture",
+    "with": "Fintel PLC (UK)",
+    "what": "50:50 UK joint venture, incorporated as Project Purple Ventures Limited on 4 August 2026",
+    "opens": "Sales of its wealth and agentic AI platform to UK financial advice firms through Fintel's customer base",
+    "value_cr": null,
+    "doc": "F030",
+    "quote": "has approved the proposal to enter into a joint venture arrangement with Fintel PLC (UK), to establish a joint venture, based on the review and recommendation of the Audit Committee."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Central 1 (Canada)",
+    "what": "Acquisition of the Forge digital banking business, with no money paid",
+    "opens": "A base of Canadian credit union customers for digital banking and lending",
+    "value_cr": 0,
+    "doc": "T4",
+    "quote": "So, what we did was we acquired Forge business from CentralOne which is the digital business from them."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "A global mainframe infrastructure leader (unnamed)",
+    "what": "Joint effort to move mainframe banks onto eMACH.ai",
+    "opens": "Mainframe-to-cloud modernisation deals",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "On momentum we are in advance discussion with a global mainframe infrastructure leader to jointly transition monolithic banks to eMACH.ai based architectures from the mainframe architecture."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "One of the largest global system integrators (unnamed)",
+    "what": "Takes the AI proposition (Purple Fabric) to market",
+    "opens": "System-integrator distribution for Purple Fabric",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "So, we have now finally executing it with one of the largest global system integrators."
+   },
+   {
+    "date": "2026-01-22",
+    "kind": "partnership",
+    "with": "14 Value Discovery Partners",
+    "what": "Mid-size technology firms that find and co-design Purple Fabric use cases",
+    "opens": "Purple Fabric adoption in India, Africa, Europe, the UK, APAC and Canada",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "Intellect Design Arena Ltd today announced the onboarding of 14 Value Discovery Partners across India, Africa, Europe, the UK, APAC, and Canada, to accelerate AI-First value discovery and enterprise adoption of Purple Fabric, its enterprise-grade Business Impact AI platform."
+   },
+   {
+    "date": "2026-02-17",
+    "kind": "partnership",
+    "with": "Adrenalin eSystems",
+    "what": "HR TeamSpace built on Purple Fabric",
+    "opens": "AI products for HR teams outside banking",
+    "value_cr": null,
+    "doc": "F021",
+    "quote": "and Adrenalin eSystems, a trusted leader in Human Capital Management (HCM), today jointly announced the launch of HR TeamSpace, a secure,"
+   },
+   {
+    "date": "2026-02-23",
+    "kind": "partnership",
+    "with": "IDCUBE",
+    "what": "Enterprise Security TeamSpace built on Purple Fabric",
+    "opens": "AI for physical security and enterprise operations",
+    "value_cr": null,
+    "doc": "F026",
+    "quote": "announced the launch of a collaborative AI environment, Enterprise Security TeamSpace, in partnership with IDCUBE, a global leader in intelligent access control systems for enterprises and critical infrastructure."
+   },
+   {
+    "date": "2026-02-20",
+    "kind": "mou",
+    "with": "Six universities and institutes",
+    "what": "Academic TeamSpace on Purple Fabric",
+    "opens": "The education market",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "As part of the initiative, Intellect signed a Memorandum of Understanding (MoU) with 6 leading institutes"
+   },
+   {
+    "date": "2025-12-16",
+    "kind": "mou",
+    "with": "ITIXA Limited (System Holdings group)",
+    "what": "A proposed GIFT City JV for AI bookkeeping for UK SMEs was dropped",
+    "opens": "Nothing; the MOU was allowed to lapse",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "We wish to inform you that both parties have mutually agreed not to proceed with the proposed Joint Venture and to allow the MOU to expire without renewal."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Banks in the US and Europe are moving from mainframes to the cloud",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "There is a big shift happening right now. There are market tailwinds in the US and Europe, where these projects are taking place."
+   },
+   {
+    "condition": "Some banks are building software in-house with AI coding tools instead of buying products",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "And this trend is happening. There are some of the adventurous banks that are doing this."
+   },
+   {
+    "condition": "Bank decision-making cycles remain slow",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As and when it happens, we are not able to see when it will actually happen because the decision-making cycle time is still slow."
+   },
+   {
+    "condition": "After the war in the Middle East, banks there are spending to strengthen their infrastructure",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The war has also forced banks to really think through the infrastructure and actually are putting more investments to solidify and upgrade their infrastructure."
+   },
+   {
+    "condition": "Enterprise AI returns lag spending, which leaves room for governed knowledge layers",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "AI is getting cheaper. Making it work inside a regulated institution is hard, and that is where the value is."
+   }
+  ],
+  "summary": "The newest thing at Intellect is MSOCK, launched in September 2026. It is an AI engineering system that maps a bank's systems before they are changed. It has been used on 141 internal projects and is in 30 CIO conversations, including seven on mainframe migration, but no external revenue or order has been disclosed. Its only quantified effect so far is internal: management says it lets quarterly costs stay at ₹680-700 crore while revenue grows, which it puts at about 27% EBITDA margin at ₹950 crore quarterly revenue against about 22-23% today. Purple Fabric, carved out as its own line of business in June 2026, was forecast at about ₹200 crore for FY26 (around 6% of sales), but its revenue is not reported separately and management expects results only in 2027-28. Platform/SaaS revenue is already significant at ₹591 crore LTM (about 17% of income, up 51%), though Central 1 credit union churn is now cutting into it. Smaller new fronts are a first Mexican bank customer (Latin America), a UK wealth JV with Fintel whose licence sale lifted Q2 revenue, non-banking AI products, and Islamic banking. The company states no order book, only a ₹13,125 crore pipeline, up 9%. Management has raised its talk from a ₹4,000 crore revenue target for FY28 to 'visibility of ₹5,000 crore', but LTM profit after tax fell 6% while it spends about ₹100 crore a year on AI, so the margin payoff is still unproven.",
+  "nothing_new_because": null
+ }
+}

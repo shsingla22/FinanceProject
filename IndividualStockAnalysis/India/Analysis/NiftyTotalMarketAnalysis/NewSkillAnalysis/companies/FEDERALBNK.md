@@ -140,17 +140,17 @@ From the documents:
 - *call of 5 May 2026* — “The principal macro risk to flag is obviously the West Asia conflict, which escalated late in the quarter, 28 February onwards and introduced volatility into global energy markets.”
 - *presentation of 8 Sep 2026* — “Running at approximately 19% YoY across the Indian banking system, well ahead of nominal GDP growth”
 
-**Across the industry** (Private Sector Bank): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Private Sector Bank): of the 18 other companies read, 78% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 29 Apr 2026 | CFO: effective | Manikandan M takes over from Venkatraman Venkateswaran (internal); Chief Financial Officer and Key Managerial Personnel of the Bank. moved to another role in the company or group | 25 |
+| 29 Apr 2026 | CFO: effective | Manikandan M takes over from Venkatraman Venkateswaran (internal); Chief Financial Officer (CFO). moved to another role in the company or group | 25 |
 
-From the filings: “Appointment of Mr Manikandan M as the Chief Financial Officer of the Bank with effect from May 01 , 2026.”
+From the filings: “it is hereby informed that the Board of Directors of the Bank at its meeting held today, April 29, 2026 has approved the appointment of Mr. Manikandan M (FCA No: 234412) who is currently working as Deputy Vice President-II & Head – Financial reporting, as Chief Financial Officer and Key Managerial Personnel of the Bank with effect from Friday, May 01, 2026.”
 
 ## A newer company
 

@@ -1,0 +1,1089 @@
+{
+ "symbol": "PWL",
+ "stamp": "c59bea452acef7c8c2479078130aa3e1",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:51:17",
+ "usage": {
+  "input": 130925,
+  "output": 18181,
+  "seconds": 147
+ },
+ "cost_usd": 0.8873200000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4297.0,
+   "sales_prev_ttm_cr": 3318.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1242.0,
+   "sales_growth_latest_quarter": 0.1817316841103711,
+   "opm_pct": 22.0,
+   "industry": "E-Learning",
+   "broad_industry": "Other Consumer Services",
+   "market_value_rank": 234
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853245",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106750902",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653717",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106532525",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-12-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106468632",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-17",
+    "title": "Investor presentation",
+    "doc_id": "106864043",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — 'Disclosure under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106449415",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Updates — 'Intimation under Regulation 6(1) of the SEBI Listing Regulations'.",
+    "doc_id": "106449457",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Updates — 'Intimation under Regulation 7(1) of SEBI Listing Regulations'.",
+    "doc_id": "106449459",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Updates — 'Intimation under Regulation 8(2) of the SEBI Insider Trading Regulations'.",
+    "doc_id": "106450193",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106463480",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106463486",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Outcome of Board Meeting — outcome of Board meeting held on December 08, 2025.",
+    "doc_id": "106463503",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Press Release — a press release dated December 08, 2025, titled \"Press Release for unaudited standalone and consolidated financial results for the quarter and half year ended September 30, 2025\".",
+    "doc_id": "106463527",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Outcome of Board Meeting — Physicswallah Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106463654",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — 'Shareholder's Letter'.",
+    "doc_id": "106463758",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106471571",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Amendment(s) — Amendment(s)",
+    "doc_id": "106471582",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Agreements — Agreements i.e. sale deed executed by wholly owned subsidiary for acquisition of land.",
+    "doc_id": "106475784",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-18",
+    "title": "Agreements — Agreements",
+    "doc_id": "106500279",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Physicswallah Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106522382",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106522425",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106522430",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — ''Intimation under Regulation 8(2) of the SEBI Insider Trading Regulations'.'.",
+    "doc_id": "106522451",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press Release on Unaudited Financial Results for the quarter and nine months ended December 31, 2025.\".",
+    "doc_id": "106522473",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106522506",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — Shareholders Letter on Financial Performance for quarter and nine months ended December 31, 2025.",
+    "doc_id": "106522542",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Sale or disposal — Sale or disposal of 10% Equity Shares of Wholly Owned Subsidiary.",
+    "doc_id": "106551919",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — the receipt of assessment order under Income Tax Act, 1961",
+    "doc_id": "106560584",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — 'Update on incorporation of Wholly Owned Subsidiary of the Company'.",
+    "doc_id": "106560675",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Acquisition — Update on Acquisition of Nextseed Foundation",
+    "doc_id": "106561463",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Press Release — Press Release on Physicswallah''s Vishwas Diwas Event.",
+    "doc_id": "106564476",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Press Release — a press release titled \"\"PhysicsWallah s Vishwas Diwas Concludes with 36% YoY Growth; Brings in over &#8377;200 Crores in Collections \".",
+    "doc_id": "106575959",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — the update on receipt of order under Income Tax Act, 1961",
+    "doc_id": "106589570",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "News Verification — The Exchange has sought clarification from Physicswallah Limited with respect to recent news item captioned PhysicsWallah set to acquire stake in test-prep platform Rojgar With Ankit. The response from the Company is awaited.",
+    "doc_id": "106589996",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "News Verification — The Exchange has sought clarification from Physicswallah Limited with respect to recent news item captioned PhysicsWallah set to acquire stake in test-prep platform Rojgar With Ankit. The response from the Company is attached.",
+    "doc_id": "106590157",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'Press Release- PhysicsWallah and Vi announce strategic partnership to revolutionise digital learning for students in Rajasthan and UP'.",
+    "doc_id": "106614420",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Acquisition — Acquisition/Investment in the Wholly Owned Subsidiary of the Company.",
+    "doc_id": "106643124",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Physicswallah Limited has submitted to the Exchange the financial results for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106643769",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Shareholders Letter on financial results for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106643798",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release on Audited financial statements of the company for the quarter and financial year ending 31st March 2026.",
+    "doc_id": "106643823",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Updates — Press Release - 'PhysicsWallah Revises Lending Strategy; Partners with Leading Regulated NBFCs for Student Financing'.",
+    "doc_id": "106654517",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Acquisition — Acquisition/Investment in Guiding Light Education Technologies Private Limited",
+    "doc_id": "106700633",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Resignation — Resignation of Senior management personnel of the company w.e.f. July 31, 2026.",
+    "doc_id": "106720138",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106720180",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Physicswallah Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106744824",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — a press release dated August 14, 2026, titled \"Press Release on the Financial Results for the quarter ended June 30, 2026.\".",
+    "doc_id": "106744867",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Shareholders Letter on the financial results for the quarter ended June 30, 2026",
+    "doc_id": "106744897",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Appointment — Appointment of Mr Anoop Kumar Mittal as Non- Executive Independent Director of the company.",
+    "doc_id": "106745359",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106745435",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Resignation — Resignation of Non- Executive Nominee Director of the company w.e.f. August 19, 2026.",
+    "doc_id": "106750997",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106751367",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — letter to Shareholders providing Web-Link",
+    "doc_id": "106765024",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-04",
+    "title": "Closure of operations — Partial/Piecemeal Closure of Loan Portfolio of the Wholly Owned Subsidiary",
+    "doc_id": "106806484",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — approval of unaudited standalone and consolidated financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106844774",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — press release on unaudited standalone and consolidated financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106844795",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Shareholders Letter on the financial results for the quarter and half year ended September 30, 2026",
+    "doc_id": "106844853",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Board s comments on fine levied by National Stock Exchange of India Limited",
+    "doc_id": "106844892",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106845217",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Press Release — a press release titlted \"Physicswallah FY30 Ambition\".",
+    "doc_id": "106864986",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — \"Press Release- \"Punjab Government Notifies Physicswallah Digital University in Patiala\".",
+    "doc_id": "106868882",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Acquisition — acquisition of Blackboard E-Learning Private Limited and TeamLease Edtech Limited.",
+    "doc_id": "106875998",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'FAQs on the proposed acquisition of Blackboard E-Learning Private Limited and TeamLease Edtech Limited'.",
+    "doc_id": "106876039",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Appointment — Appointment of Mr. Puneet Kala, Chief Technology Officer as Senior Management Personnel of the company w.e.f. December 08, 2026.",
+    "doc_id": "106881876",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Physicswallah is an Indian education company that sells test-preparation and school-learning courses, mainly to students preparing for JEE, NEET, UPSC, CA, government and board exams. Its online business sells live and recorded 'batches' through its app; a base JEE/NEET batch costs about ₹4,000 a year, and students are drawn in mainly by free YouTube content. Its offline business runs about 370 classroom centres (Vidyapeeth, Pathshala and others) plus the subsidiaries Xylem (Kerala) and Utkarsh (Rajasthan, government exams). In Q2 FY27 revenue was ₹1,242 crore: online ₹694 crore (about 56%), offline ₹541 crore (about 44%) and others ₹8 crore. Online was 50.1% of FY26 revenue of ₹3,900 crore.",
+  "new": [
+   {
+    "name": "Online K-12 and early learning (state boards, boards/CUET, pre-foundation, Curious Junior)",
+    "kind": "business_line",
+    "what": "The company has moved from competitive-exam prep into online school tuition for Classes 3–12. This covers state-board batches (now in 14 states, up from 7), CBSE/ICSE boards and CUET, pre-foundation for Classes 6–8, and Curious Junior, a small-cohort after-school product. In Q1 FY27 this group earned ₹105 crore, up 88% year on year. The company says state boards are already EBITDA positive. Earlier, management spoke of physical K-12 schools becoming larger than test prep (T4, February 2026); it has since dropped that and made K-12 '100% asset-light' and online (T3, May 2026).",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Curious Junior seeded about 18–24 months before February 2026; state boards launched June 2025",
+    "numbers": {
+     "revenue_cr": 105,
+     "revenue_period": "Q1 FY27 (quarter to June 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": 88,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 30% a year, to nearly a quarter of core online",
+     "market": "~126 M students in Class 3–8; Boards TAM 57.4 M; state boards about 6 crore students"
+    },
+    "numbers_note": "The ₹105 crore covers one quarter, Q1, which is seasonally weak. It is about 10% of Q1 FY27 revenue of ₹1,054 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Q1 revenue of ₹105 crore was about 10% of that quarter's ₹1,054 crore. Management targets nearly a quarter of core online, and online is over half of revenue, which implies roughly 12% or more of total sales.",
+    "earnings_effect": "Mixed but mostly accretive. The company says foundation, CBSE/ICSE boards and commerce earn double-digit EBITDA margins and state boards are profitable. Curious Junior is still in the 'investing' bucket, with a target of break-even this year.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Revenue-wise, it has grown by 88% year-onyear from INR56 crores to INR105 crores."
+     },
+     {
+      "doc": "P1",
+      "quote": "State boards in 14 states (from 7): 3.9 lakh enrolments in year one, already EBITDA positive."
+     },
+     {
+      "doc": "P1",
+      "quote": "About 30% a year, to nearly a quarter of core online"
+     }
+    ],
+    "watch": "Most of these categories are young. The boundaries of the 'K-12' figure (Curious Junior, foundation, boards) are not consistently defined across documents, and steady-state margins are still years away by management's own account."
+   },
+   {
+    "name": "Premium online tiers (Infinity, Infinity Pro, Power Batch)",
+    "kind": "product",
+    "what": "These are higher-priced upgrade tiers on top of the base online batch, adding mentorship, test series and support. They have become a large and growing share of online collections and are the main driver of online price growth. Management says the base batch price will stay unchanged.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Not dated in the documents; share rising over FY26–FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 32,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 35% figure is a share of online collections, not of revenue. The growth figure is for collections in Q2 FY27.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Premium tiers are 35% of online collections (up from 31%), and online is more than half of company revenue. That puts them at roughly a fifth of total sales already, with Infinity still open in 28% of categories and Pro in 40%.",
+    "earnings_effect": "Higher margin. Management calls it product-led pure profit growth.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Infinity Pro collections up by 32%, with their share of collections rising to 35% from 31%."
+     },
+     {
+      "doc": "T3",
+      "quote": "higher attachment rate for Infinity and Infinity Pro, which is a productled pure profit growth"
+     }
+    ],
+    "watch": "Upselling a price-sensitive student base has limits, and conversion rates for the tiers are shown only as small ranges."
+   },
+   {
+    "name": "South India and vernacular expansion, helped by AI live translation",
+    "kind": "geography",
+    "what": "The company is pushing into the five southern states with an online-first playbook: Vidyapeeth centres there grew from 1 in AY23 to 32 in AY26, plus Xylem in Kerala, and vernacular batches now run in 10 languages. Live batches will be machine-translated into 12 Indic languages, which lets the same star teachers serve southern and regional students without extra academic cost.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "First South Vidyapeeth in AY23; vernacular batches in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 9,
+     "growth_pct": 77,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 40% a year, with the South leading",
+     "market": "Five states, 15 million students"
+    },
+    "numbers_note": "The 9% is the South's share of H1 FY27 revenue. The 77% is vernacular enrolment growth. The documents do not say whether Xylem is inside the 9%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The South already gives 9% of H1 FY27 revenue. Management calls it the next leg of growth and targets about 40% a year for vernacular and state boards, so it should cross 10% of sales.",
+    "earnings_effect": "Not stated for the region. Management says translation adds reach without incremental academic cost.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Approximately 10% of the revenue, actually 9% of H1 revenue is coming from South."
+     },
+     {
+      "doc": "T1",
+      "quote": "A big breakthrough in AI is all of our important live batches will be available in 12 different Indic languages as we plan the next academic year batches."
+     }
+    ],
+    "watch": "Xylem is about 80% NEET-dependent and was hit this year, and AI-translated live classes are still unproven at scale."
+   },
+   {
+    "name": "Tuto, a 1:1 Socratic AI tutor",
+    "kind": "product",
+    "what": "Tuto is a personalised AI tutor built on PW content, its own small language models and specialist agents. It is live at tuto.pw.live in a pilot and is due for a paid launch at the Vishwas Diwas enrolment event, first for Classes 6–12 and JEE/NEET. Management guides that it will be priced at double the online ACPU (average collection per user).",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Beta by Q1 FY27; pilot launched Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "A Tuto for every PW student (in 2–3 years)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Price discovery has not happened and monetisation this year is described as experimental. The pilot has about 1,500 students, so no revenue base exists to size it.",
+    "earnings_effect": "Investment phase. AI tutor spending is holding back online margin expansion this year. Delivery cost is under ₹20 per hour of tutoring and expected to fall.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "A broader guidance could be that it will be priced at double the ACPU of our online batches."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have brought it down the cost less than INR20 an hour of tutoring"
+     },
+     {
+      "doc": "P1",
+      "quote": "~1,500 pilot students · rated 4.8/5"
+     }
+    ],
+    "watch": "Willingness of PW's price-sensitive students to pay double, and competition from global AI labs, are untested."
+   },
+   {
+    "name": "PW Digital University",
+    "kind": "business_line",
+    "what": "PW Digital University is a fully online university notified by the Punjab government with effect from 29 October 2026. It will offer degrees such as BCom, BA, BCA, BBA, MBA and MCA, blended with PW's test prep (for example BCom with CA, BA with UPSC). The aim is to keep students with PW after Class 12. First admissions are in July 2027, and the business plan is still to come.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Notified 29 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "First admissions July 2027",
+     "market": "6 Mn+ paid learners a year; 100 Mn+ learners reached"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, enrolment target or business plan has been disclosed; management will share the plan in 3–6 months.",
+    "earnings_effect": "Described as self-financed and asset-light with near-zero capital. No margin guidance.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "PWDU has now been officially notified in the Punjab Government Gazette with effect from October 29."
+     },
+     {
+      "doc": "P1",
+      "quote": "Self-financed and asset-light. Business plan to be shared in the coming months, ahead of the July 2027 intake."
+     }
+    ],
+    "watch": "Online degrees face established competitors such as IGNOU and regulatory approval for each programme, and demand at PW price points is unproven."
+   },
+   {
+    "name": "Acquisition of College Vidya and TeamLease Edtech (online higher education)",
+    "kind": "acquisition",
+    "what": "On 1 December 2026 the board approved buying up to 70% of College Vidya (Blackboard E-Learning) in five tranches, starting with 30% for about ₹60 crore. It also approved buying up to 100% of TeamLease Edtech. These are the 100% online assets management had said it was close to buying. They extend PW into online degrees and higher education alongside its new digital university.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Approved 1 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 60.02,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹60.02 crore is the fixed consideration for the first 30% of College Vidya (INR 60,01,61,115). Later tranches are priced off EBITDA, and the TeamLease Edtech value is not in the excerpt.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The targets' revenues are not given in the documents. Management said M&A contributes less than 5% to the guided 30% revenue growth, and that unidentified M&A spending would be under US$20 million.",
+    "earnings_effect": "Management says these deals will be very margin accretive.",
+    "evidence": [
+     {
+      "doc": "F056",
+      "quote": "Acquisition of up to 70% of the fully diluted equity share capital of Blackboard E-Learning Private Limited (“College Vidya”) in five tranches"
+     },
+     {
+      "doc": "T1",
+      "quote": "All these deals will be very margin accretive for us."
+     }
+    ],
+    "watch": "Integration of acquired brands and whether online degrees fit PW's test-prep audience are untested."
+   },
+   {
+    "name": "PW Skills / Earners (short skilling courses)",
+    "kind": "business_line",
+    "what": "Earners is a new category of low-priced, practitioner-led digital skills courses taught over a smartphone, such as AI video editing, graphic design and YouTube. It sits alongside PW Skills. Skills enrolments rose 10.3 times to 1.69 lakh, and Earners has 120K+ enrolments in FY27 so far.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Earners launched around early 2026",
+    "numbers": {
+     "revenue_cr": 8.5,
+     "revenue_period": "first month after launch (as reported May 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "91 M upskilling TAM"
+    },
+    "numbers_note": "'More than a million dollars' converted at ₹85 per US$ (no rate given in the document).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only one month's revenue (about ₹8.5 crore) and enrolment counts are stated, with no annual revenue or target.",
+    "earnings_effect": "Skills is in the loss-making 'investing' bucket of online categories.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Skills enrollment up 10.3x to 1.69 lakh."
+     },
+     {
+      "doc": "T3",
+      "quote": "we have launched Earners category which is a small ticket size skilling courses and have done more than a million dollars in just one month"
+     }
+    ],
+    "watch": "Small ticket sizes and unproven job outcomes may limit revenue and retention."
+   },
+   {
+    "name": "Sarrthi IAS (UPSC), stake step-ups",
+    "kind": "acquisition",
+    "what": "PW bought 40% of Sarrthi IAS, a UPSC coaching brand, in September 2025 and is stepping up to 85% in six tranches to FY2031. It added 11% for ₹71 crore in Q2 FY27. Management says this makes it the largest civil-services educator in India.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Agreements dated 2 September 2025",
+    "numbers": {
+     "revenue_cr": 77,
+     "revenue_period": "latest stated (from ₹28 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 71,
+     "capex_cr": null,
+     "target": "up to 85% of the fully diluted equity share capital of Sarrthi IAS, in six tranches during the financial years 2026 to 2031",
+     "market": null
+    },
+    "numbers_note": "The period for the ₹28 crore and ₹77 crore figures is not stated in the presentation.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹77 crore is about 1.8% of trailing sales of ₹4,297 crore, and revenue rose from ₹28 crore. If that growth continues it would exceed 2%.",
+    "earnings_effect": "High margin: Sarrthi reported Q3 FY26 revenue of ₹22 crore and EBITDA of ₹15 crore. The stake purchase caused a one-time non-cash charge in Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We also acquired 11% in Sarrthi IAS, translating to INR71 crores, with that transaction getting consummated in this quarter."
+     },
+     {
+      "doc": "T4",
+      "quote": "This quarter Sarrthi reported revenues of INR22 crores and EBITDA of INR15 crores"
+     }
+    ],
+    "watch": "Future tranches are priced off EBITDA, so success raises the cost of buying the rest."
+   },
+   {
+    "name": "NEET PG and other new exam categories (CLAT, IIT JAM)",
+    "kind": "product",
+    "what": "PW has added newer online exam categories, most notably NEET PG for doctors. Management calls NEET PG a big bet after seeing competitors do large business there. CLAT, NEET PG and IIT JAM together crossed ₹10 crore annual collections each and gave ₹32 crore in 9M FY26.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY26",
+    "numbers": {
+     "revenue_cr": 32,
+     "revenue_period": "9M FY26 (CLAT, NEET PG and IIT JAM combined)",
+     "share_of_sales_pct": null,
+     "growth_pct": 35,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Growth figure is NEET PG enrolment growth in Q2 FY27.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Three categories combined gave ₹32 crore in nine months, under 1% of sales, and no target is given.",
+    "earnings_effect": "Loss-making 'investing' categories for now.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "NEET PG enrollments at 9,500, up by 35%."
+     },
+     {
+      "doc": "T4",
+      "quote": "These three categories put together this year for the first nine months have contributed INR32 crores"
+     }
+    ],
+    "watch": "Each category must reach scale before it turns profitable."
+   },
+   {
+    "name": "AI consumer apps: PW Books (paid) and PW Talk",
+    "kind": "product",
+    "what": "PW Books is an AI study companion that began paid books in July 2026. PW Talk is an AI spoken-English app. Both run on PW's existing brand and distribution at near-zero marginal cost.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "PW Talk about 18 months before February 2026; paid PW Books July 2026",
+    "numbers": {
+     "revenue_cr": 18,
+     "revenue_period": "PW Talk annual recurring revenue (ARR), November 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "PW Books earned ₹3.9 crore since July 2026, in addition to PW Talk's ₹18 crore+ ARR.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹22 crore of combined run-rate and revenue is roughly 0.5% of trailing sales of ₹4,297 crore.",
+    "earnings_effect": "Not stated beyond near-zero marginal cost on digital.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "49K students have paid, generating ₹3.9 Cr in revenue"
+     },
+     {
+      "doc": "P1",
+      "quote": "70k+ active paid subscribers, 4.5+ content rating, 18 Cr+ ARR"
+     }
+    ],
+    "watch": "These are small apps in markets with large global competitors such as Duolingo."
+   },
+   {
+    "name": "Government (B2G) programmes",
+    "kind": "customer_class",
+    "what": "PW now sells K-12 programmes to state governments in more than 12 states. It states a business-to-government (B2G) order book of about ₹80 crore. This is a customer class distinct from its paying students.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 80,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "An ₹80 crore order book is about 1.9% of trailing sales of ₹4,297 crore, and it will be earned over an unstated period.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "B2G order book of about ₹80 Cr"
+     }
+    ],
+    "watch": "Government contracts depend on budgets and timely payments, and the documents give no execution period or margins."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-17",
+    "what": "K-12 programmes for state governments in 12+ states (aggregate B2G order book)",
+    "customer": "State governments (12+ states)",
+    "value_cr": 80,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "B2G order book of about ₹80 Cr"
+   }
+  ],
+  "order_book": {
+   "value_cr": 80,
+   "as_of": "2026-11-17 (Investor Day presentation; government business only)",
+   "doc": "P1",
+   "quote": "B2G order book of about ₹80 Cr"
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-01",
+    "kind": "acquisition",
+    "with": "Blackboard E-Learning Private Limited (College Vidya)",
+    "what": "Acquisition of up to 70% in five tranches, the first 30% for a fixed ₹60.02 crore",
+    "opens": "Online degrees and higher education",
+    "value_cr": 60.02,
+    "doc": "F056",
+    "quote": "Acquisition of up to 70% of the fully diluted equity share capital of Blackboard E-Learning Private Limited (“College Vidya”) in five tranches"
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "acquisition",
+    "with": "TeamLease Edtech Limited",
+    "what": "Acquisition of up to 100% of the fully diluted equity",
+    "opens": "Online higher-education and skilling programmes",
+    "value_cr": null,
+    "doc": "F056",
+    "quote": "Acquisition of Blackboard E-Learning Private Limited and TeamLease Edtech Limited"
+   },
+   {
+    "date": "2026-07-16",
+    "kind": "acquisition",
+    "with": "Guiding Light Education Technologies (Sarrthi IAS)",
+    "what": "Further stake purchase taking PW toward majority control; 11% for ₹71 crore",
+    "opens": "Leadership in UPSC/civil-services coaching",
+    "value_cr": 71,
+    "doc": "T1",
+    "quote": "We also acquired 11% in Sarrthi IAS, translating to INR71 crores, with that transaction getting consummated in this quarter."
+   },
+   {
+    "date": "2026-11-04",
+    "kind": "acquisition",
+    "with": "Utkarsh Classes & Edutech",
+    "what": "Amendment to the agreement for the remaining tranches; PW holds 75.50%",
+    "opens": "Fuller ownership of the Rajasthan government-exam business",
+    "value_cr": null,
+    "doc": "F053",
+    "quote": "The Company has completed the first three tranches of the acquisition and currently holds 75.50% of the equity share capital of Utkarsh Classes."
+   },
+   {
+    "date": "2025-12-18",
+    "kind": "acquisition",
+    "with": "Xylem Learning",
+    "what": "Third amendment and further stake purchase from 64.98%",
+    "opens": "Deeper ownership of the Kerala test-prep business, PW's southern base",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "Pursuant thereto, the Company has acquired equity shares representing 64.98% of the fully diluted equity share capital of Xylem."
+   },
+   {
+    "date": "2026-10-03",
+    "kind": "partnership",
+    "with": "Auxilo Finserve Private Limited",
+    "what": "Sale of the FinZ Finance loan book; student loans to be offered through regulated third-party NBFCs (non-bank lenders)",
+    "opens": "Student financing without PW carrying credit risk; this is an exit from lending",
+    "value_cr": 96,
+    "doc": "T1",
+    "quote": "FinZ sold its entire loan book for a consolidated consideration of INR96 crores."
+   },
+   {
+    "date": "2026-05-08",
+    "kind": "partnership",
+    "with": "Vi",
+    "what": "Strategic partnership for digital learning",
+    "opens": "Telecom-linked reach to students in Rajasthan and Uttar Pradesh",
+    "value_cr": null,
+    "doc": "F031",
+    "quote": "PhysicsWallah and Vi announce strategic partnership to revolutionise digital learning for students in Rajasthan and UP"
+   },
+   {
+    "date": "2026-08-14",
+    "kind": "acquisition",
+    "with": "NSDC International Limited",
+    "what": "Purchase of NSDCI's 10% in Bharat Innovations Global, making it wholly owned",
+    "opens": "Full ownership of the subsidiary; purpose not stated",
+    "value_cr": null,
+    "doc": "F044",
+    "quote": "the acquisition of 1000 equity shares representing 10% of the fully diluted equity share capital of Bharat Innovations Global Private Limited (“BIGPL”), thereby resulting in an increase in the Company’s shareholding in BIGPL from 90% to 100%."
+   },
+   {
+    "date": "2026-02-05",
+    "kind": "acquisition",
+    "with": "Kay Lifestyle and Wellness Private Limited",
+    "what": "Second tranche of CCPS (compulsorily convertible preference shares) subscription, raising the stake from 28.57%",
+    "opens": "Not stated",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "the Company has already completed the first tranche of subscription and currently holds 1 equity share and 399 Series Seed CCPS of Kay Lifestyle representing 28.57% of the fully diluted share capital of Kay Lifestyle."
+   },
+   {
+    "date": "2026-02-05",
+    "kind": "acquisition",
+    "with": "Nextseed Foundation",
+    "what": "Purchase of 100% of a Section 8 (not-for-profit) company for ₹1 lakh",
+    "opens": "Not stated",
+    "value_cr": 0.01,
+    "doc": "F016",
+    "quote": "approved the acquisition of 100% of the issued and paid-up equity share capital of Nextseed Foundation, a Section 8 Company, for a purchase consideration of INR 1,00,000"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The NEET 2026 result was delayed by about a month after a re-examination, pushing enrolments out and lowering full-cycle NEET demand, especially offline and at Xylem.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Offline NEET enrollments for the academic year are 8% lower, and we expect this gap to be reflected in full year NEET numbers."
+   },
+   {
+    "condition": "Few government job vacancy notifications have hurt government-exam enrolments, notably at Utkarsh.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "There is one miss, that is the government exams enrollment, down by 24% because of the vacancies and the forms not coming out."
+   },
+   {
+    "condition": "NEET is expected to move to a computer-based format in FY2028, which management expects to favour online preparation.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "supported by the anticipated transition to a computer-based examination format in FY 2028"
+   },
+   {
+    "condition": "Generative AI is cutting PW's costs (code, content, grading, counselling) and enabling new products such as Tuto and live translation.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "AI now writes 90% of our code, with significant improvement in velocity and timelines."
+   },
+   {
+    "condition": "Students are choosing to study close to home rather than in coaching hubs such as Kota, which shrinks hub centres but supports hyperlocal centres.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Kota’s student inflow reduced on macro factors, while students nationally chose to stay and study close to their homes."
+   }
+  ],
+  "summary": "Physicswallah's core JEE/NEET test prep is mature, and most of what is new extends the same online engine into adjacent audiences. Online K-12 and early learning (state boards, boards, pre-foundation, Curious Junior) is the largest new line: ₹105 crore in Q1 FY27, up 88%, with a stated aim of nearly a quarter of core online, roughly 10–25% of company sales. Premium online tiers already make up 35% of online collections and are high-margin. The South and vernacular push already gives 9% of revenue. Genuinely new-to-company bets are at an early stage: Tuto (a pilot priced at double ACPU, no revenue yet), PW Digital University (first intake July 2027, no plan disclosed), the College Vidya/TeamLease Edtech acquisitions in online degrees, Earners skilling and a ₹80 crore government order book. Each is small or unsized today, and management says M&A adds under 5% to the guided 30% growth. Earnings-wise, premium tiers and Sarrthi are margin-accretive while Tuto, skills, NEET PG and Curious Junior are still in an investment phase. The NEET delay and weak government-exam notifications are near-term headwinds. Unproven: willingness to pay for AI tutoring, demand for online degrees, and whether new categories reach the margins of JEE/NEET.",
+  "nothing_new_because": null
+ }
+}

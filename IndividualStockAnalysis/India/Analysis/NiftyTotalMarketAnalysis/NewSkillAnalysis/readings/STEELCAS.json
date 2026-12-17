@@ -1,0 +1,418 @@
+{
+ "symbol": "STEELCAS",
+ "stamp": "27dffff2831e1cc4e524c6e1fd89ae47",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:21:36",
+ "usage": {
+  "input": 75729,
+  "output": 9875,
+  "seconds": 80
+ },
+ "cost_usd": 0.500416,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 472.0,
+   "sales_prev_ttm_cr": 436.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 138.0,
+   "sales_growth_latest_quarter": 0.2897196261682242,
+   "opm_pct": 24.0,
+   "industry": "Castings & Forgings",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 934
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106866438",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106729004",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106657898",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106522311",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106859013",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106716032",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Steelcast Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513314",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Steelcast Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106649511",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Steelcast Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715510",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106715572",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — 'Receipt of IRIS Certification'.",
+    "doc_id": "106811336",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held of 13.11.2026",
+    "doc_id": "106858958",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106859398",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Steelcast makes steel and alloy-steel castings by the sand and shell process at Bhavnagar, Gujarat. Its installed capacity is 29,000 tonnes a year, and about 75% of castings are shipped fully machined. It sells to equipment makers (OEMs) in India and abroad, as a Tier 1 supplier on cost-plus price formulas. In H1 FY27 earthmoving gave 51% of revenue, mining 21%, construction 18%, locomotive 4%, railways 2% and others (defence, steel, cement, GET, transport) 4%. Exports were 57% of H1 FY27 revenue and domestic sales 43%, with exports going to 16 countries.",
+  "new": [
+   {
+    "name": "Greenfield foundry: 11,750 TPA of new capacity",
+    "kind": "capacity",
+    "what": "In July 2026 the Board approved an 8,500 TPA greenfield foundry costing about ₹120 crore. On 13 November 2026 it added 3,250 TPA for another ₹31 crore, taking capacity from 29,000 to 40,750 tonnes (+40%) for ₹151 crore in total, funded from internal accruals. The land is already held, CNC machines worth about ₹35 crore were ordered in September, about ₹19 crore was spent in H1 FY27 and about ₹60 crore is planned by March 2027. Commissioning is targeted around 1 April 2028.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval 29 July 2026; enlarged 13 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 151,
+     "target": "Commissioning targeted around 1 April 2028; peak revenue potential of the new facility 'about INR300 crores' (stated in July 2026 for the 8,500 TPA plant)",
+     "market": null
+    },
+    "numbers_note": "The ₹300 crore peak-revenue figure was given in July 2026, before the extra 3,250 TPA was added. No revenue figure has been stated for the enlarged plant.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Stated peak revenue of about ₹300 crore against trailing sales of ₹472 crore. The plant only starts in FY29 and is said to ramp up gradually, so about three years out its share is likely to sit below its peak.",
+    "earnings_effect": "Investment phase now. Hiring and training staff ahead of the plant held down Q2 FY27 margins. Management guides to about 25% EBITDA margin as sustainable, and in January 2026 warned that higher volumes bring some lower-margin components.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Upon completion, our total manufacturing capacity would increase by 11,750 tons from the existing 29,000 tons to 40,750 tons with a total investment of INR151 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "And to answer your -- this peak question of the revenue potential from the new facility, it will be about INR300 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Management is currently targeting commissioning of the new foundry around 1 April 2028, while making efforts to complete the project earlier, if feasible."
+     }
+    ],
+    "watch": "Existing capacity is only about 57–66% used, so the new plant depends on demand lifting utilisation to the targeted 90% by FY29 and on commissioning on time."
+   },
+   {
+    "name": "Electric arc furnace for heavier, more refined castings (up to 3.5 tonnes)",
+    "kind": "technology",
+    "what": "The extra 3,250 TPA added in November 2026 will use an electric arc furnace of about 6–6.5 tonnes in place of the company's current induction melting. This raises the maximum piece weight it can make from 2.5 to 3.5 tonnes and allows more refined steel. Management says it now turns away 400–500 tonnes a year of business in the 2.5–3.5 tonne range.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Approved by the Board on 13 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 31,
+     "target": "Extend product weight capabilities to castings weighing up to approximately 3.5 tons from the current 2.5 tons",
+     "market": "400–500 tons a year of business currently regretted in the 2.5–3.5 ton range"
+    },
+    "numbers_note": "The ₹31 crore covers the whole 3,250 TPA addition, not only the furnace.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The stated 400–500 tonnes a year of lost heavy-casting business is about 3% of FY26 sales volume of 15,738 tonnes. The refined-steel products are not sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Every year, we keep regretting 400, 500 tons of business, which is more than 2.5 tons and less than 3.5 tons."
+     },
+     {
+      "doc": "T1",
+      "quote": "The melting now being done in Steelcast is by induction melting."
+     },
+     {
+      "doc": "T1",
+      "quote": "So in an arc furnace, you can further refine the steel."
+     }
+    ],
+    "watch": "Arc-furnace melting is new to the company, and heavier pieces sell in lower volumes, so ramp-up and qualification may be slow."
+   },
+   {
+    "name": "Ground Engaging Tools (GET)",
+    "kind": "product",
+    "what": "Steelcast is developing wear parts (ground engaging tools) for its existing earthmoving and mining OEM customers. Initial orders began in Q2 FY26. GET is now about 1.5% of sales, and management targets about 6% by FY29.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Execution of initial orders commenced in Q2 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 1.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "by FY29, from the current 1.5%, we will go up to about 6% of our total sales",
+     "market": null
+    },
+    "numbers_note": "Earlier calls aimed for 3.8% (June 2026) or 3.5% (July 2026) of sales in FY27. The November call puts the current level at only about 1.5%, so the FY27 ramp is lagging.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management's stated target is about 6% of total sales by FY29, up from about 1.5% now and 1.1% in FY26.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "GETs currently is only about 1.5% of sales."
+     },
+     {
+      "doc": "T1",
+      "quote": "But our longer-term plan, say, by FY29, from the current 1.5%, we will go up to about 6% of our total sales."
+     },
+     {
+      "doc": "T3",
+      "quote": "So in FY26, the ground engaging tools contribution in total sales was 1.1% in the next financial year FY27, we plan to go up to 3.8%"
+     }
+    ],
+    "watch": "GET is running well behind the FY27 targets given earlier in the year."
+   },
+   {
+    "name": "European railroad market via IRIS certification",
+    "kind": "geography",
+    "what": "In October 2026 Steelcast received IRIS certification, which it says lets it enter the European rail-road industry. It has dropped US railroad for now and does not supply Indian Railways because of poor pricing. Railways is about 3% of sales and is expected to reach 5% by FY29.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "IRIS certification intimated 6 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Railways currently is around 3%, and we expect this to reach 5% by FY29",
+     "market": null
+    },
+    "numbers_note": "The 3% share and 5% target are for all railways, not Europe alone. The presentation shows railways at 2% of H1 FY27 revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management targets railways at 5% of sales by FY29. No separate figure is given for Europe.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F005",
+      "quote": "With this certification, the Company will be able to enter European Rail-Road Industry market."
+     },
+     {
+      "doc": "T1",
+      "quote": "Railways currently is around 3%, and we expect this to reach 5% by FY29."
+     },
+     {
+      "doc": "T1",
+      "quote": "However, we are not providing a specific timeline from when the higher European contribution will become visible, as customer approvals and qualification cycles can vary."
+     }
+    ],
+    "watch": "No timeline is given, and the company's earlier railroad development ran into problems it had not fully resolved."
+   },
+   {
+    "name": "Overseas defence components",
+    "kind": "customer_class",
+    "what": "Steelcast developed combat-vehicle parts for an Israeli company, and the prototypes were approved. Serial orders were repeatedly expected but had not arrived by November 2026. Management now says defence is no longer a focus area.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Prototype approvals described in January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 1,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we could have sales for this segment in the region of INR15 crores to INR18 crores",
+     "market": null
+    },
+    "numbers_note": "The 1% share is management's July 2026 estimate for FY27. The ₹15–18 crore was a June 2026 'if everything goes well' figure.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management expects defence at about 1–2% of sales and has no plan for more. Its FY29 mix puts defence at about 1%.",
+    "earnings_effect": "Same cost-pass-through pricing model as existing customers, per management (June 2026).",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And if everything goes well, we could have sales for this segment in the region of INR15 crores to INR18 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "For exports of defense, yes, we have made prototypes, and we are informed that this will happen over 3 to 6 months' time. But defense is no more our focus area."
+     }
+    ],
+    "watch": "Serial orders have slipped quarter after quarter, and management has deprioritised the segment."
+   },
+   {
+    "name": "New-parts development pipeline and new end-sectors",
+    "kind": "product",
+    "what": "Steelcast runs a 111-part, three-year development programme with existing and new OEM customers. In FY27 so far, 55 parts are in development and 32 have been developed, of which 15 are commercialised. Management expects new parts to supply about 20% of the business over two to three years. It also expects mining, construction and earthmoving to fall from about 90% of sales to 60–65% over three to five years as it adds other industries.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Ongoing; 56 parts developed in FY25, 46 in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "over the next 2, 3 years, 20% of the business will come from new parts",
+     "market": null
+    },
+    "numbers_note": "The detailed FY29 sector mix management gave still totals about 83% for mining, earthmoving and construction, which does not match the 60–65% figure.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's ballpark is that about 20% of revenue will come from new parts over the next two to three years.",
+    "earnings_effect": "About ₹1 crore of extra development spending in Q2 FY27 weighed on margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At the time of presentation during the period April to September '26, 55 new parts are under development in various stages of sampling, tooling and customer qualification, and 32 new parts have been developed and 15 out of them have been commercialized during FY27 and moved towards revenue generation."
+     },
+     {
+      "doc": "T2",
+      "quote": "But over the next 2, 3 years, 20% of the business will come from new parts and 80% should come from the existing parts because of increase in demand."
+     },
+     {
+      "doc": "T1",
+      "quote": "So on a longer-term basis, over a 3- to 5-year horizon, mining, construction and earthmoving will be about 60%, 65%, which is now 90%."
+     }
+    ],
+    "watch": "Most of these parts are for existing customers in the same sectors, and the diversification targets are inconsistent with each other."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": 145,
+   "as_of": "2026-11-13 (Q2 FY27 call and presentation)",
+   "doc": "T1",
+   "quote": "Our executable order book stood at approximately INR145 crores, equivalent to around 3 months of sales."
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Elevated commodity prices are driving investment in mining, earthmoving, construction and railroad equipment.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So the higher commodity prices are leading to an increase in demand in these 4 industries."
+   },
+   {
+    "condition": "Global OEMs are diversifying sourcing away from China (China Plus One).",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Second, there are also some tailwinds of China Plus One strategy, which is also helping us."
+   },
+   {
+    "condition": "Natural gas and power costs have jumped, with recovery from customers lagging by a quarter.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The natural gas has gone through the roof, almost increased 100% compared to February prices."
+   },
+   {
+    "condition": "Input-cost swings combined with the one-quarter lag in the price-variation formula are squeezing near-term margins.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We expect margins to remain under some pressure in Q3 due to the timing of our price passthrough mechanism."
+   },
+   {
+    "condition": "US tariffs imposed since April 2025 are so far being absorbed by customers.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Our customers have been absorbing this increase in tariffs. So far, till as we speak, we have absolutely no issues."
+   }
+  ],
+  "summary": "Steelcast is a debt-free steel-castings maker whose sales are about 90% from earthmoving, mining and construction OEMs. The biggest new thing is a ₹151 crore greenfield foundry that adds 40% to capacity (to 40,750 TPA), targeted for about April 2028. Management put the peak revenue of the original 8,500 TPA plant at about ₹300 crore, which is large against trailing sales of ₹472 crore. Part of that plant uses an electric arc furnace, new to the company, which lifts piece weight to 3.5 tonnes and opens roughly 400–500 tonnes a year of business it now turns away. Smaller adjacencies are Ground Engaging Tools (about 1.5% of sales, targeted at 6% by FY29), European railroad after IRIS certification (railways targeted at 5% by FY29) and overseas defence (about 1%, deprioritised). Today these add little, and the GET and defence ramps have lagged earlier promises. The expansion is in an investment phase: pre-hiring and development costs plus raw-material pass-through lags cut the Q2 FY27 EBITDA margin to 24.5%, and management guides to about 25% as sustainable. What remains unproven is whether demand will fill both the existing plant (now about 60% used) and the new one.",
+  "nothing_new_because": null
+ }
+}

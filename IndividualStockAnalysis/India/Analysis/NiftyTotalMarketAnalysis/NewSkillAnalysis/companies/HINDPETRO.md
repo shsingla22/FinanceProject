@@ -122,17 +122,18 @@ From the documents:
 - *filing of 22 Oct 2026* — “Q2 FY27: US$ 32.15 per barrel (US$ 8.80 per barrel in Q2 FY26)”
 - *filing of 22 Jul 2026* — “The performance reflects the impact of the ongoing West Asia crisis and also HPCL’s resilient performance on refining and marketing even in these challenging times.”
 
-**Across the industry** (Refineries & Marketing): of the 3 other companies read, 67% have a condition working for them that is at least moderate.
+**Across the industry** (Refineries & Marketing): of the 5 other companies read, 80% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
 | 1 Jun 2026 | CFO: effective | K Vinod takes over from Rajneesh Narang (internal); Director – Finance and CFO. retirement | 25 |
-| 1 Jun 2026 | CFO: effective | K S Shetty takes over from Rajneesh Narang (internal); additional charge of the post of Director – Finance. retirement | 25 |
-| 7 Jul 2026 | CFO: effective | Srividya Venkataraman takes over from K Vinod (government appointee); Key Managerial Personnel and Chief Financial Officer (CFO); Director – Finance & CFO. | 25 |
+| 1 Jun 2026 | CFO: effective | K S Shetty takes over from Rajneesh Narang (internal); Director – Finance (additional charge). retirement | 25 |
+| 24 Jun 2026 | CFO: effective | Srividya Venkataraman takes over from K S Shetty (government appointee); Director – Finance. interim holder replaced | 25 |
+| 7 Jul 2026 | CFO: effective | Srividya Venkataraman takes over from K Vinod (internal); Chief Financial Officer (CFO). | 25 |
 
 From the filings: “Consequent to superannuation of Shri Rajneesh Narang, Director – Finance and CFO, from the services of the Corporation, Shri K Vinod, Executive Director - Corporate Finance & Additional Charge of Treasury of the Company has been appointed as CFO with effect from June 01, 2026.”
 

@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## JPPOWER — Jaiprakash Power Ventures Ltd.
 
@@ -6,63 +6,61 @@
 
 ### 1. What is changing
 
-**Ownership — New controlling owner.** Promoter Jaiprakash Associates (JAL) went through insolvency, and Adani Enterprises' resolution plan for it was approved by the NCLT. Under that plan JAL sold its entire 24% in the company to Adani Power. Adani nominees joined the board and the Jaypee executive directors resigned.
+**Ownership — New controlling owner.** Jaiprakash Associates, the promoter, was going through insolvency. As part of carrying out the Adani Enterprises resolution plan for it, Jaiprakash Associates sold its entire 24% stake in the company to Adani Power. Adani nominees joined the board and the Jaypee executive directors resigned.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
 | Outgoing | Jaiprakash Associates Limited | corporate parent | 24% | 0% |
 | Incoming | Adani Power Limited | strategic buyer | — | 24% |
 
-**Final shareholding:** Outgoing promoter — Jaypee Group (Jaiprakash Associates Limited): **0%** (was 24%); New promoter — Adani Group (Adani Power Limited): **24%**. *Basis: JAL's Reg 29 disclosure of 25 May 2026; promoter holding 24.0% at 30 June 2026.*
+**Final shareholding:** Outgoing promoter — Jaypee Group (Jaiprakash Associates Limited): **0%** (was 24%); New promoter — Adani Group (Adani Power Limited): **24%**. *Basis: after Jaiprakash Associates' sale disclosed on 25 May 2026; promoter holding 24% at 30 September 2026.*
 
-**How the stake was acquired:** Insolvency resolution + Share purchase (buyout) — Adani Power bought JAL's whole 24% stake under a share sale and purchase agreement dated 20 May 2026 for ₹2,993.59 crore. The agreement was executed under the NCLT-approved resolution plan for JAL. The price per share and any open offer are not stated.
+**How the stake was acquired:** Insolvency resolution + Share purchase (buyout) — The tribunal approved Adani Enterprises' resolution plan for Jaiprakash Associates on 17 March 2026. Under that plan, Jaiprakash Associates signed an agreement on 20 May 2026 to sell its 24% stake to Adani Power for ₹2,993.59 crore.
 
-- mode: share purchase agreement · deal value ₹2,993.59 crore · control changes
-- Why the seller is selling, in their words: “Sale made to implement the NCLT-approved resolution plan of Adani Enterprises in JAL's corporate insolvency resolution process.”
-- Management changing with it: On 22 May 2026 three Adani-linked additional directors were appointed, Savan Patel as Whole-time Director. MD & CEO Suren Jain, two whole-time directors and two independent directors resigned.
+- mode: insolvency resolution · deal value ₹2,993.59 crore · control changes
+- Why the seller is selling, in their words: “Sale required under the resolution plan approved in Jaiprakash Associates' own insolvency process.”
+- Management changing with it: On 22 May 2026, three Adani executives joined the board: Savan Patel (as whole-time director), Jayadeb Nanda and Naresh Telgu. The vice chairman, the MD & CEO (Suren Jain), one whole-time director and two independent directors resigned.
 
 **How it was structured, and the timeline:**
 
-**What is happening:** Promoter Jaiprakash Associates (JAL) went through insolvency, and Adani Enterprises' resolution plan for it was approved by the NCLT. Under that plan JAL sold its entire 24% in the company to Adani Power. Adani nominees joined the board and the Jaypee executive directors resigned.
+**What is happening:** Jaiprakash Associates, the promoter, was going through insolvency. As part of carrying out the Adani Enterprises resolution plan for it, Jaiprakash Associates sold its entire 24% stake in the company to Adani Power. Adani nominees joined the board and the Jaypee executive directors resigned.
 
 - **Leaving as promoter:** Jaypee Group (Jaiprakash Associates Limited), 24% → 0%
 - **Staying as promoter:** nobody
 - **Arriving as promoter:** Adani Group (Adani Power Limited), 24%
-- **Control:** Jaiprakash Associates (Jaypee Group), 24% promoter → Adani Power (Adani Group), sole promoter with 24%
+- **Control:** Jaiprakash Associates (Jaypee Group) → Adani Power (Adani Group), holding 24%
 
 > ⚠ Not fully verified: a name or the quote of this reading was not found in the text of the filings read — it rests on the exchange's registers. Read the filings before relying on it.
 
-**Final shareholding:** Outgoing promoter — Jaypee Group (Jaiprakash Associates Limited): **0%** (was 24%); New promoter — Adani Group (Adani Power Limited): **24%**. *Basis: JAL's Reg 29 disclosure of 25 May 2026; promoter holding 24.0% at 30 June 2026.*
+**Final shareholding:** Outgoing promoter — Jaypee Group (Jaiprakash Associates Limited): **0%** (was 24%); New promoter — Adani Group (Adani Power Limited): **24%**. *Basis: after Jaiprakash Associates' sale disclosed on 25 May 2026; promoter holding 24% at 30 September 2026.*
 
-**How the stake was acquired:** Insolvency resolution + Share purchase (buyout) — Adani Power bought JAL's whole 24% stake under a share sale and purchase agreement dated 20 May 2026 for ₹2,993.59 crore. The agreement was executed under the NCLT-approved resolution plan for JAL. The price per share and any open offer are not stated.
+**How the stake was acquired:** Insolvency resolution + Share purchase (buyout) — The tribunal approved Adani Enterprises' resolution plan for Jaiprakash Associates on 17 March 2026. Under that plan, Jaiprakash Associates signed an agreement on 20 May 2026 to sell its 24% stake to Adani Power for ₹2,993.59 crore.
 
-**Share price since the announcement:** ₹13.98 (2026-03-17) → ₹13.21 on 2026-12-01: −5.5% in 9 months (under a year: not annualised); Nifty 500 +11.9% over the same days. Price only, dividends not included.
-
-**How it was structured:** Adani Enterprises' resolution plan for JAL was approved by the NCLT in JAL's insolvency. Under that plan, JAL signed a share sale and purchase agreement to transfer its entire 24% to Adani Power for ₹2,993.59 crore. Adani nominees then joined the board and the Jaypee executive directors resigned. No open offer or share issue is stated.
+**How it was structured:** The deal had one leg, run inside Jaiprakash Associates' insolvency. NCLT approved Adani Enterprises' resolution plan for Jaiprakash Associates. Under that plan, Jaiprakash Associates signed a share purchase agreement to sell its entire 24% stake in JPPOWER to Adani Power for ₹2,993.59 crore. This moved the whole promoter holding to Adani Power. The filings do not mention an open offer or a share issue.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| insolvency resolution | JAL | Adani Power | — | 24% | — | ₹2,993.59 crore | completed |
-| share purchase agreement | JAL | Adani Power | — | 24% | — | ₹2,993.59 crore | completed |
+| share purchase agreement | Jaiprakash Associates (in insolvency) | Adani Power | — | 24% | — | ₹2,993.59 crore | completed |
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹17.43 | −0.6% | — | — | — | **24.0%** | *NSE shareholding register* |
-| 2026-03-17 | NCLT Allahabad approved Adani Enterprises' resolution plan for JAL, under which JAL's 24% goes to Adani Power. | — | — | ₹13.98 | +3.6% | −19.8% | — | — | — | Reg 30A disclosure, 23 May 2026 |
-| 2026-05-08 | NCLT Allahabad issued a rectification order to its 17 March 2026 order approving the resolution plan. | — | — | ₹19.08 | −1.6% | +36.5% | — | — | — | Reg 30A disclosure, 23 May 2026 |
-| 2026-05-20 | JAL and Adani Power signed a share sale and purchase agreement for JAL's 24% for ₹2,993.59 crore. | — | — | ₹18.31 | −2.8% | −4.0% | — | 24% | — | Reg 30A disclosure, 23 May 2026 |
-| 2026-05-21 | The resolution plan of JAL was implemented. | — | — | ₹18.56 | +1.4% | +1.4% | — | — | — | Change in Management, 22 May 2026 |
-| 2026-05-22 | The board appointed three Adani nominees as additional directors; three Jaypee executive directors and two independent directors resigned. | — | — | ₹18.76 | +1.1% | +1.1% | — | — | — | Change in Management, 22 May 2026 |
-| 2026-05-23 | The company disclosed the JAL–Adani Power agreement, stating JAL's 24% voting right shall stand transferred to Adani Power. | — | — | ₹18.88 (next session, 2026-05-25) | +0.6% | +0.6% | — | — | — | Reg 30A disclosure, 23 May 2026 |
-| 2026-05-25 | *Jaiprakash Associates LTd (not a promoter) sold via others, trades of 21-MAY-2026 to 21-MAY-2026* *— holds 0% after* | 24% of the capital | — | ₹18.88 | +0.6% | +0.6% | — | — | — | *Reg 29 disclosure* |
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | — | — | — | **24.0%** | *NSE shareholding register* |
+| 2026-03-17 | NCLT Allahabad approved Adani Enterprises' resolution plan for Jaiprakash Associates, which provides for selling its 24% stake to Adani Power. **Control: Jaiprakash Associates.** | — | — | — | — | — | — | 24% | 24% | Reg 30A disclosure, 23 May 2026 |
+| 2026-05-08 | NCLT issued a rectification order to the approved resolution plan. | — | — | — | — | — | — | 24% | — | Reg 30A disclosure, 23 May 2026 |
+| 2026-05-20 | Jaiprakash Associates and Adani Power signed a share sale and purchase agreement for the 24% stake at ₹2,993.59 crore. | — | — | — | — | — | — | 24% | — | Reg 30A disclosure, 23 May 2026 |
+| 2026-05-21 | Jaiprakash Associates' resolution plan was implemented. The filings do not give the exact date the shares were transferred. | — | — | — | — | — | — | — | — | Change in Management, 22 May 2026 |
+| 2026-05-22 | The board appointed three Adani executives as additional directors. Three Jaypee executive directors and two independent directors resigned. | — | — | — | — | — | — | — | — | Change in Management, 22 May 2026 |
+| 2026-05-23 | JPPOWER disclosed the agreement and said Jaiprakash Associates' 24% voting rights stand transferred to Adani Power. **Control: Adani Power.** | — | — | — | — | — | 24% | 0% | — | Reg 30A disclosure, 23 May 2026 |
+| 2026-05-25 | *Jaiprakash Associates LTd (not a promoter) sold via others, trades of 21-MAY-2026 to 21-MAY-2026* *— holds 0% after* | 24% of the capital | — | — | — | — | — | — | — | *Reg 29 disclosure* |
+| 2026-06-30 | The first quarter-end shareholding after the transfer showed the promoter and promoter group at 24.0%. | — | — | — | — | — | — | — | 24% | NSE shareholding register |
 
-**Share price over the change:** ₹17.53 on 2025-09-29, the last close before the first step → ₹13.21 on 2026-12-01: **−24.6%** (Nifty 500 +6.6% over the same days).
+*Share price: the exchange's price files on hand do not cover these dates.*
 
-**Before:** JAL (Jaypee Group) held 24% as promoter. Adani Power's holding and the public's holding are not stated.
+**Before:** Jaiprakash Associates (Jaypee Group), the sole promoter, held 24%. Public shareholding: not stated.
 
-**After:** Adani Power (Adani Group) holds the 24% formerly held by JAL, as sole promoter; JAL holds 0%. Promoter and group stood at 24.0% on 30 September 2026. Public holding is not stated.
+**After:** Adani Power holds 24% as the new promoter. Jaiprakash Associates holds 0%. Public shareholding: not stated.
 
-**Still to come:** Shareholder approval of the three Adani nominees' appointments; date not stated. The share transfer date, any open offer, and reclassification of JAL as promoter are not stated.
+**Still to come:** Shareholders still have to approve the three Adani-nominated additional directors (date not stated). Formal promoter reclassification: not stated. Open offer: not stated.
 
 - In the documents: “24% voting right earlier held by JAL shall stand transferred to APL.”
 
@@ -104,8 +102,6 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/JPPOWER.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹13.50 on 2026-03-16 (the close before) → ₹13.06 on 2026-11-26: **-3.3%**; Nifty 500 +12.0% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 **Jaiprakash Associates Limited** (corporate parent) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 24% → 0%.
@@ -130,19 +126,18 @@ The company's results while they held the seat (the year before they took it, to
 
 The incoming owner, read in full from the ownership documents:
 
-- **Control after:** Adani Power (Adani Group), sole promoter with 24%
-- **Who they are:** Adani Power is the Adani Group's power company and runs a portfolio of operational thermal power plants. It was unrelated to Jaiprakash Power Ventures and to the seller before this deal. The documents give no further detail on its standing.
-- **Who controls them:** It is part of the Adani Group; group company Adani Enterprises submitted the resolution plan. The stake held in Adani Power is not stated.
+- **Control after:** Adani Power (Adani Group), holding 24%
+- **Who they are:** Adani Power is part of the Adani Group and runs a portfolio of operating thermal power plants. It buys domestic and imported coal and sells and schedules power. The filings call it unrelated to Jaiprakash Associates before this deal.
+- **Who controls them:** Adani Power belongs to the Adani Group. The resolution plan came from group company Adani Enterprises. Adani Power's own parent and its shareholding are not stated.
 - **Kind of owner:** strategic buyer in the same industry
-- **What else they own:** Adani Power's operational thermal power plants; Adani Group 25 GW pumped storage projects; Adani Group 5 GW hydro projects
-- **Their record:** Not stated beyond the nominee profiles: Adani Power operates several thermal power plants, and its Chief Commercial Officer has been with the Adani Group since 1998. Earlier acquisitions and their outcomes are not described.
-- **Why they are buying:** No commercial rationale is given. The purchase implements Adani Enterprises' NCLT-approved resolution plan for the insolvent promoter Jaiprakash Associates, under which that company's 24% holding was to be transferred to Adani Power.
-- **Board and management changing with it:** Savan Patel, Adani Power's Chief Commercial Officer, joined as Whole-time Director for three years; Jayadeb Nanda and Naresh Telgu joined as Additional Directors. MD & CEO Suren Jain, two whole-time directors and two independent directors resigned on 22 May 2026.
-- **Stake and price:** Adani Power takes 24% of the company for about ₹2,993.59 crore under a share sale and purchase agreement dated 20 May 2026. The price per share and any premium to market are not stated.
-- **Approvals:** NCLT Allahabad approved the resolution plan on 17 March 2026, with a rectification order on 8 May 2026. Shareholders must still approve the three new directors. Other approvals are not stated.
-- **Concerns the documents disclose:** None stated about Adani Power or the deal. The company says it is not a party to the agreement, the deal is not a related-party transaction, and no restriction or liability falls on it.
-- **What the documents do not say:** Adani Power's revenue, profit, debt and ownership; the price per share; how the purchase is funded; whether an open offer follows; plans for merger, delisting or renaming; and who becomes CEO.
-- **In the documents:** “The buyer in the agreement is Adani Power Limited (APL), which is not related to the Company.” *(not matched word for word)*
+- **Their record:** Adani Power operates several thermal power plants, which the filings do not name. Its nominee Savan Patel has been with the Adani Group since 1998. The group runs a pipeline of 25 GW of pumped storage and 5 GW of hydro projects. Earlier acquisitions are not stated.
+- **Why they are buying:** The purchase carries out the resolution plan from Adani Enterprises for the insolvent promoter Jaiprakash Associates. NCLT approved the plan, which moves the promoter's 24% stake to Adani Power. The filings give no business reason.
+- **Board and management changing with it:** Adani Power's Chief Commercial Officer Savan Patel joins as whole-time director. Former Adani Power COO Jayadeb Nanda and hydro head Naresh Telgu join as directors. MD & CEO Suren Jain, two other executive directors and two independent directors resigned.
+- **Stake and price:** Adani Power buys Jaiprakash Associates' entire 24% stake, and its 24% voting rights, for about ₹2,993.59 crore. The filings do not give a price per share or a premium to market.
+- **Approvals:** NCLT Allahabad approved the resolution plan on 17 March 2026 and issued a rectification order on 8 May 2026. The plan took effect on 21 May 2026. Shareholders still have to approve the new directors.
+- **Concerns the documents disclose:** None about Adani Power itself. The seller, Jaiprakash Associates, was in insolvency. Two independent directors, one of them Audit Committee chairman, resigned the day after the plan took effect.
+- **What the documents do not say:** Adani Power's financials and debt, how it pays for the stake, whether an open offer will be made, its plans for the company (merger, delisting, dividends), and any litigation against it.
+- **In the documents:** “The purchaser (APL) is not related to the Promoter Company (JAL) in any manner at the time of the transaction.”
 
 The incoming owner is itself in the universe (ADANIPOWER) — its last three years:
 
@@ -165,11 +160,11 @@ The incoming owner is itself in the universe (ADANIPOWER) — its last three yea
 | Working-capital days | 16.0 | 18.0 | -0.0 |
 
 
-*Leaving:* Jaypee Group (Jaiprakash Associates Limited), 24% → 0% — corporate parent. Why: Sale made to implement the NCLT-approved resolution plan of Adani Enterprises in JAL's corporate insolvency resolution process.
+*Leaving:* Jaypee Group (Jaiprakash Associates Limited), 24% → 0% — corporate parent. Why: Sale required under the resolution plan approved in Jaiprakash Associates' own insolvency process.
 *The company:* Mar 2026: sales ₹5,563 cr (+1.8%), operating margin 24.6%, PAT ₹451 cr (-44.6%), ROCE 7.0%.
 *Documents:* [2026-05-23 General Updates](https://nsearchives.nseindia.com/corporate/JPPOWER_23052026131944_JPVL_Intimation_under_Reg_30A_23052026_Signed.pdf) · [2026-05-22 Change in Management](https://nsearchives.nseindia.com/corporate/JPPOWER_22052026192009_JPVL_Change_in_Management_22052026.pdf) · [full detail](companies/JPPOWER.md)
 
-What the documents say about them: “Buyer under the share sale and purchase agreement, not related to the company or to JAL at the time. Adani Enterprises was the successful resolution applicant for JAL. The new directors' profiles mention its operational thermal power plants.”
+What the documents say about them: “The buyer under the share sale agreement. It had no link to the company or to Jaiprakash Associates before the deal. Its Chief Commercial Officer and a former COO joined the board.”
 
 The buyer is itself in the universe (ADANIPOWER); its own last three years:
 

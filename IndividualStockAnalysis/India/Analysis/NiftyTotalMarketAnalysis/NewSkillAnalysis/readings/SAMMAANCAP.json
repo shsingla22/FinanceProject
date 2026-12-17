@@ -1,0 +1,2944 @@
+{
+ "symbol": "SAMMAANCAP",
+ "stamp": "d981239f65adaccb199452dffaddedfa",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:31:35",
+ "usage": {
+  "input": 187659,
+  "output": 12317,
+  "seconds": 102
+ },
+ "cost_usd": 0.996976,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7018.0,
+   "sales_prev_ttm_cr": 8775.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1850.0,
+   "sales_growth_latest_quarter": -0.1781430475344291,
+   "opm_pct": 24.0,
+   "industry": "Housing Finance Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 422
+  },
+  "left_out": [
+   "48 older filings of the year (the newest 320 are listed)",
+   "the letters of 236 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106864012",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106750025",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106638109",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528513",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-14",
+    "title": "Investor presentation",
+    "doc_id": "106860338",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-15",
+    "title": "Investor presentation",
+    "doc_id": "106746218",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Outcome of Board Meeting — Board meeting held on December 31, 2025.",
+    "doc_id": "106484431",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the following Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange.'.",
+    "doc_id": "106488061",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the NCDs issued by our Company, on private placement basis'.",
+    "doc_id": "106491921",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange'.",
+    "doc_id": "106492036",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable NCDs issued by our Company, on private placement basis and listed on the Stock Exchange.Refer attached PDF for more details.'.",
+    "doc_id": "106496505",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the following NCDs issued by our Company, on private placement basis and listed on the Stock Exchange. For details, refer attachment.'.",
+    "doc_id": "106497507",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — 'We wish to submit that Sammaan Capital Limited (formerly known as Indiabulls Housing Finance Limited) is in compliance with the requirements of Regulation 6(1) and Regulation 7(1) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, for the quarter ended December 31, 2025'.For details refer attached PDF",
+    "doc_id": "106498376",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'Pursuant to the applicable provisions of the Listing Regulations, we wish to inform that in terms of the Board authorization dated September 3, 2025, read with resolution passed by the Securities Issuance and Investment Committee on January 12, 2026, Sammaan Capital Limited (formerly known as Indiabulls Housing Finance Limited) (the Company ) has today i.e. on January 16, 2026, allotted 11,500 se",
+    "doc_id": "106498872",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange. For more details refer attached PDF file.",
+    "doc_id": "106499529",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Updates — 'Please find attached the copy of the Addendum cum Corrigendum to the Draft Letter of Offer (DLoF) and Detailed Public Statement (DPS) dated January 14, 2026 ( Corrigendum ) received by the Company from Citigroup Global Markets India Private Limited in relation to the open offer to the public shareholders of the Company.'.",
+    "doc_id": "106500194",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the following Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange. For details, refer attachment.'",
+    "doc_id": "106504542",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Updates — 'Pursuant to Regulation of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the following Secured Redeemable Non-convertible Debentures and Unsecured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on th",
+    "doc_id": "106504562",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the following Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchange. For details, refer attachment.",
+    "doc_id": "106506184",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the following Secured Redeemable Non-Convertible Debentures and Unsecured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed o",
+    "doc_id": "106506196",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the following Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange. For details, refer attachment.'",
+    "doc_id": "106506206",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the following Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchange. For details, refer attachment.",
+    "doc_id": "106506216",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the following Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange.'.",
+    "doc_id": "106506844",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the following Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchange.'.",
+    "doc_id": "106506847",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the following Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchange.'.",
+    "doc_id": "106506855",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — 'we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchange. For more details, refer attached PDF file.'.",
+    "doc_id": "106508622",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — 'we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchange. For more details, please refer attached PDF file.'.",
+    "doc_id": "106508634",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — 'we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchange. For more details, please refer attached PDF file.'.",
+    "doc_id": "106508643",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Updates — 'We hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchange. For more details, refer attached PDF file.'.",
+    "doc_id": "106514798",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Updates — 'we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchange. For more details, refer attached PDF file.'.",
+    "doc_id": "106514840",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106516434",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis:'.",
+    "doc_id": "106518386",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Board meeting held on February 04, 2026.",
+    "doc_id": "106519866",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Please find enclosed an Earnings Update of Sammaan Capital Limited (formerly known as Indiabulls Housing Finance Limited), for the quarter and nine months ended December 31, 2025, for your information and record. '.",
+    "doc_id": "106519875",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Sammaan Capital Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106519893",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Pursuant to Regulations 30 & 51 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, ( Listing Regulations ), we wish to inform you that the Board of Directors of the Sammaan Capital Limited (formerly known as Indiabulls Housing Finance Limited ) ( Company ), at its meeting held today i.e. February 4, 2026, which commenced ",
+    "doc_id": "106519935",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange'.",
+    "doc_id": "106522162",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of principal and interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis and listed on the Stock Exchanges'.",
+    "doc_id": "106523998",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106524178",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the following NCDs issued by our Company, on private placement basis and listed on the Stock Exchanges. For details, refer attachment.'.",
+    "doc_id": "106524365",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange'.",
+    "doc_id": "106539390",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — 'we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges. Refer attached PDF for more details.'.",
+    "doc_id": "106541355",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — 'we hereby certify that our Company has made timely payment of interest amount in respect of the NCDs issued by our Company, on private placement basis and listed on the Stock Exchanges. Refer attached PDF for more details.'.",
+    "doc_id": "106541383",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — 'we hereby certify that our Company has made timely payment of interest amount in respect of the NCDs issued by our Company, on private placement basis and listed on the Stock Exchanges. Refer attached PDF for more details.'.",
+    "doc_id": "106541398",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Updates — 'Pursuant to Regulation of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures and Unsecured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Ex",
+    "doc_id": "106542659",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ), we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106543753",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures and Unsecured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stoc",
+    "doc_id": "106544720",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106544726",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106544735",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Updates — 'Pursuant to the applicable provisions of the Listing Regulations, we wish to inform that in terms of the Board authorization dated September 3, 2025, read with resolution passed by the Securities Issuance and Investment Committee on February 23, 2026, Sammaan Capital Limited (formerly known as Indiabulls Housing Finance Limited) (the Company ) has today i.e. on February 26, 2026, allotted 7,000 s",
+    "doc_id": "106545460",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange'.",
+    "doc_id": "106546318",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106546333",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106546340",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106546352",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106546357",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106546362",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106546913",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106546923",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106548559",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Updates — 'Pursuant to the applicable provisions of the Listing Regulations, we wish to inform that in terms of the Board authorization dated September 3, 2025, read with resolution passed by the Securities Issuance and Investment Committee on February 27, 2026, Sammaan Capital Limited (formerly known as Indiabulls Housing Finance Limited) (the Company ) has today i.e. on March 5, 2026, allotted (i) 12,500 ",
+    "doc_id": "106550275",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange'.",
+    "doc_id": "106550647",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Updates — 'we hereby certify that our Company has made timely payment of interest amount in respect of the following NCDs issued by our Company, on private placement basis and listed on the Stock Exchanges. Refer attached PDF for more details.'.",
+    "doc_id": "106551822",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Updates — 'we hereby certify that our Company has made timely payment of interest amount in respect of the NCDs issued by our Company, on private placement basis and listed on the Stock Exchanges. Refer attached PDF for more details'.",
+    "doc_id": "106551823",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Updates — 'We hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges. Refer attached PDF for more details.'.",
+    "doc_id": "106551831",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of principal and interest amount in respect of the NCDs issued by our Company, on private placement basis and listed on the Stock Exchanges'.",
+    "doc_id": "106556087",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106557592",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange'.",
+    "doc_id": "106561373",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Updates — 'We hereby certify that our Company has made timely payment of scheduled principal and interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges. Refer attached PDF for more details.'.",
+    "doc_id": "106563122",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures and Unsecured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock",
+    "doc_id": "106564334",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'This is further to our intimations dated October 2, 2025, October 29, 2025, November 7, 2025 and December 10, 2025, with respect to the proposed acquisition of controlling stake in Sammaan Capital Limited (formerly known as Indiabulls Housing Finance Limited) ( Company ) by Avenir Investment RSC Ltd ( Investor ), which is owned and controlled by International Holding Company PJSC ( Proposed Trans",
+    "doc_id": "106566260",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106566965",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures and Unsecured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stoc",
+    "doc_id": "106569222",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106569248",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of principal and interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106569279",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Unsecured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis and listed on the Stock Exchanges'.",
+    "doc_id": "106570125",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange'.",
+    "doc_id": "106571414",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106571470",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106571497",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — 'We wish to inform that all regulatory approvals have now been received with respect to the proposed acquisition of controlling stake in Sammaan Capital Limited (formerly known as Indiabulls Housing Finance Limited) ( Company ) by Avenir Investment RSC Ltd ( Investor ), which is owned and controlled by International Holding Company PJSC ( Proposed Transaction ). The Company and the Investor are no",
+    "doc_id": "106572573",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106572950",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106572956",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106572960",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Updates — 'Pursuant to the applicable provisions of the Listing Regulations, we wish to inform that in terms of the Board authorization dated September 3, 2025, read with resolution passed by the Securities Issuance and Investment Committee on March 24, 2026, Sammaan Capital Limited (formerly known as Indiabulls Housing Finance Limited) (the Company ) has today i.e. on March 30, 2026, allotted 75,000 secure",
+    "doc_id": "106573798",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Updates — 'Grant of 23,50,058 employees stock options ( ESOPs ) to the eligible employees of the Company under Indiabulls Housing Finance Limited Employees Stock Option Scheme 2013 and Sammaan Capital Limited - Employee Stock Benefit Scheme 2024'.",
+    "doc_id": "106574800",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Press Release — a press release dated March 31, 2026, titled \"Sammaan Capital, India s Largest Multinational NBFC, Becomesan IHC Group Company and Embarks on a New Phase of Growth\".",
+    "doc_id": "106575409",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106576183",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106576217",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106576245",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'This is to inform you that a meeting of the Securities and Investment Committee of the Company is scheduled to be held on April 7, 2026, inter alia, to consider and approve buyback of the USD denominated bonds, subject to applicable laws, regulatory approvals, and terms of the respective issue documents'.",
+    "doc_id": "106576627",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Re-purchase of Non Convertible Debentures (NCDs) maturing up to 31st July, 2026 at par'.",
+    "doc_id": "106576634",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange'.",
+    "doc_id": "106578756",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — 'Pursuant to Regulations 30 and 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest in respect of the NCDs issued by our Company, on private placement basis and listed on stock exchange'.",
+    "doc_id": "106578759",
+    "opened": false
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — 'Please find attached the copy of the Letter of Offer received by the Company from Citigroup Global Markets India Private Limited in relation to the open offer to the public shareholders of the Company.'.",
+    "doc_id": "106581971",
+    "opened": false
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — 'Further to our intimation dated April 1, 2026, pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, we wish to inform you that the Securities Issuance and Investment Committee (the Committee ) of Sammaan Capital Limited (the Company ), the Committee in its meeting held on April 7, 2026, has approve",
+    "doc_id": "106582697",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — Citigroup Global Markets India Private Limited has Submitted to the Exchange a copy of Letter of Offer.",
+    "doc_id": "106583096",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis and listed on the Stock Exchanges'.",
+    "doc_id": "106585094",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106585121",
+    "opened": false
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of principal and interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis and listed on stock exchanges'.",
+    "doc_id": "106585392",
+    "opened": false
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — Citigroup Global Markets India Private Limited has submitted to the exchange a copy of Letter of Offer to the Public Shareholders of the company",
+    "doc_id": "106585426",
+    "opened": false
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'Please find attached the copy of the Letter of Offer together with the addendum to the Letter of Offer received by the Company from Citigroup Global Markets India Private Limited in relation to the open offer to the public shareholders of the Company.'.",
+    "doc_id": "106585626",
+    "opened": false
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — 'With respect to the captioned matter, and in accordance with Regulation 26(7) of the Takeover Regulations, the Committee of Independent Directors of the Company, has provided its written recommendation in relation to the Open Offer, in the prescribed format. The said recommendation has been published on April 10, 2026, in the same newspapers where the Detailed Public Statement of the Open Offer w",
+    "doc_id": "106586535",
+    "opened": false
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Updates — Citigroup Global Markets India Private Ltd has submitted to the Exchange a copy of Pre-offer advertisement in accordance with Regulation 18(7) and other applicable Provisions of the SEBI (SAST) Regulations, 2011, and Subsequent amendments thereto, and corrigendum to the Detailed public statement for the attention of the public shareholders of the company.",
+    "doc_id": "106591525",
+    "opened": false
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Updates — 'Please find attached the copy of the Pre-Offer Advertisement and Corrigendum to the Detailed Public Statement received by the Company from Citigroup Global Markets India Private Limited in relation to the open offer to the public shareholders of the Company.'For details refer attached PDF.",
+    "doc_id": "106592528",
+    "opened": false
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the following Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange. For details, refer attachment.'",
+    "doc_id": "106593510",
+    "opened": false
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Updates — 'Further to our intimations dated April 1, 2026 and April 7, 2026, please find enclosed herewith the press release regarding successful closure of its previously announced tender offer to purchase for cash, upon the terms and subject to the conditions set forth in the Tender Offer Memorandum, in an aggregate principal amount up to U.S.$45,000,000 of the outstanding U.S.$450,000,000 7.5% Senior Sec",
+    "doc_id": "106595914",
+    "opened": false
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Updates — 'We hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges. Refer attached PDF file for more details.'.",
+    "doc_id": "106595917",
+    "opened": false
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Updates — 'We hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures and Unsecured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges. For more details, refer attached PDF file.'.",
+    "doc_id": "106595929",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Updates — 'Receipt of Observation Letters with 'no adverse observations' from BSE Limited and no objection from National Stock Exchange of India Limited in relation to the scheme of arrangement between Sammaan Capital Limited ( Company / SCL / Resulting Company ) and Sammaan Finserve Limited ( SFL / Demerged Company ) and their respective shareholders and creditors ( Scheme or Scheme of Arrangement ). '.",
+    "doc_id": "106597162",
+    "opened": false
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Public Announcement-Open Offer — Citigroup Global Markets India Private Limited has Submitted to the Exchange a copy of Open offer for acquisition of up to 34,17,54,286 (Thirty Four Crore Seventeen Lakh Fifty Four Thousand Two Hundred And Eighty Six) Equity Shares of face value of INR 2 (Indian Rupees Two) each, representing 26.05% (Twenty Six Point Zero Five Per Cent) of the Expanded Voting Share Capital of Sammaan Capital Limit",
+    "doc_id": "106597167",
+    "opened": false
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Public Announcement-Open Offer — Citigroup Global Markets India Private Limited has Submitted to the Exchange a copy of Open offer for acquisition of up to 34,17,54,286 (Thirty Four Crore Seventeen Lakh Fifty FourThousand Two Hundred And Eighty Six) Equity Shares of face value of INR 2 (Indian Rupees Two)each, representing 26.05% (Twenty Six Point Zero Five Per Cent) of the Expanded Voting ShareCapital of Sammaan Capital Limited ",
+    "doc_id": "106597173",
+    "opened": false
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ), we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company through Public Issue and listed on the Stock Exchanges.'.",
+    "doc_id": "106597893",
+    "opened": false
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — Citigroup Global Markets India Private Limited has Submitted to the Exchange a copy of disclosure in relation to number of Equity Shares tendered in connection with the captioned Open Offer on April 23, 2026.",
+    "doc_id": "106599098",
+    "opened": false
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures and Unsecured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stoc",
+    "doc_id": "106599243",
+    "opened": false
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106599249",
+    "opened": false
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106599258",
+    "opened": false
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange'.",
+    "doc_id": "106600333",
+    "opened": false
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106600348",
+    "opened": false
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106600357",
+    "opened": false
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Updates — Citigroup Global Markets India Private Limited has informed the exchanged that Open offer for acquisition of up to 34,17,54,286 (Thirty Four Crore Seventeen Lakh Fifty FourThousand Two Hundred And Eighty Six) Equity Shares of face value of INR 2 (Indian Rupees Two)each, representing 26.05% (Twenty Six Point Zero Five Per Cent) of the Expanded Voting ShareCapital of Sammaan Capital Limited ( Target",
+    "doc_id": "106601060",
+    "opened": false
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106602824",
+    "opened": false
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106602852",
+    "opened": false
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106602857",
+    "opened": false
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Updates — 'Sammaan Capital Limited (SCL), an IHC group company, was upgraded to CRISIL AA+/Stable on 10 April 2026, marking the beginning of an upward rating trajectory across the rating universe, for the Company. The upward trajectory will materially reduce SCL s cost of funds and enable access to significantly larger and longer-tenor funding pools.The Asset Liability Management Committee (ALCO) of SCL, as",
+    "doc_id": "106602869",
+    "opened": false
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — Citigroup Global Markets India Private Limited has Submitted to the Exchange a copy of disclosure in relation to number of Equity Shares tendered in connection with the captioned Open Offer on April 28, 2026.",
+    "doc_id": "106603765",
+    "opened": false
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of principal and interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis'.",
+    "doc_id": "106604032",
+    "opened": false
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — Citigroup Global Markets India Private Limited has Submitted to the Exchange a copy of disclosure in relation to number of Equity Shares tendered in connection with the captioned Open Offer on April 29, 2026.",
+    "doc_id": "106605115",
+    "opened": false
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106605840",
+    "opened": false
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106605855",
+    "opened": false
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis'.",
+    "doc_id": "106606186",
+    "opened": false
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106606210",
+    "opened": false
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Updates — Citigroup Global Markets India Private Limited has Submitted to the Exchange a copy of disclosure in relation to number of Equity Shares tendered in connection with the captioned Open Offer on April 30, 2026.",
+    "doc_id": "106607836",
+    "opened": false
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'We hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange. Please refer attached PDF file.'.",
+    "doc_id": "106610068",
+    "opened": false
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'Further to our intimations dated April 1, 2026, April 7, 2026 and April 21, 2026, please find enclosed herewith the press release regarding tender as at the Expiration Time with respect to, and the completion of, its previously announced tender offer made by us, upon the terms and subject to the conditions set forth in the Tender Offer Memorandum, in an aggregate principal amount of U.S.$45,000,0",
+    "doc_id": "106610483",
+    "opened": false
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of principal and interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis and listed on the Stock Exchanges'.",
+    "doc_id": "106613268",
+    "opened": false
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — 'In continuation to our earlier intimation dated December 31, 2025 informing about the decision taken by the Board of Directors of the Company approving the proposed Scheme of Arrangement between the Demerged Company, i.e. SFL and the Resulting Company, i.e. SCL and their respective shareholders and creditors under Sections 230 to 232 read with Section 52, Section 66 and other applicable provision",
+    "doc_id": "106613633",
+    "opened": false
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis and listed on the Stock Exchanges. For details, refer attachment.'.",
+    "doc_id": "106615691",
+    "opened": false
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges. For details, refer attachment.'.",
+    "doc_id": "106615693",
+    "opened": false
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Appointment of Mr. Alwyn Dinesh Crasta as an Additional Non-Executive Non-Independent Director of the Company w.e.f. May 15, 2026.For details refer attachment.",
+    "doc_id": "106623878",
+    "opened": false
+   },
+   {
+    "id": "F133",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Classification of Avenir Investment RSC Ltd , which is owned and controlled by International Holding Company PJSC, as promoter and appointment of Mr. Alwyn Dinesh Crasta as an Additional Non-Executive Non-Independent Director.For details refer attachment.",
+    "doc_id": "106623880",
+    "opened": false
+   },
+   {
+    "id": "F134",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Classification of Avenir Investment RSC Ltd, which is owned and controlled by International Holding Company PJSC, as promoter and Appointment of Mr. Alwyn Dinesh Crasta as an Additional Non-Executive Non-Independent Director. For details refer attachment.",
+    "doc_id": "106623908",
+    "opened": false
+   },
+   {
+    "id": "F135",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange'.",
+    "doc_id": "106628164",
+    "opened": false
+   },
+   {
+    "id": "F136",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — Investor Presentation.",
+    "doc_id": "106631751",
+    "opened": false
+   },
+   {
+    "id": "F137",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Pursuant to Regulations 30 & 51 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, ( Listing Regulations ), we wish to inform you that the Board of Directors of Sammaan Capital Limited (formerly known as Indiabulls Housing Finance Limited) ( the Company ), at its meeting held today i.e. May 20, 2026, which commenced at 2:0",
+    "doc_id": "106631813",
+    "opened": false
+   },
+   {
+    "id": "F138",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — Pursuant to Regulations 30 & 51 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, ( Listing Regulations ), we wish to inform you that the Board of Directors of Sammaan Capital Limited (formerly known as Indiabulls Housing Finance Limited) ( the Company ), at its meeting held today i.e. May 20, 2026, which commenced at 2:0",
+    "doc_id": "106631921",
+    "opened": false
+   },
+   {
+    "id": "F139",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — Revised Earnings Update for the quarter and financial year ended March 31, 2026",
+    "doc_id": "106632409",
+    "opened": false
+   },
+   {
+    "id": "F140",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"Sammaan Capital Limited Marks Transformative Year as It Becomes a part of IHC Group\".",
+    "doc_id": "106632486",
+    "opened": true
+   },
+   {
+    "id": "F141",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Public Announcement-Open Offer — Citigroup Global Markets India Private Limited (Manager to the Offer) has submitted to the Exchange a copy of Post Offer Advertisement in accordance with Regulation 18(12) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, and subsequent amendments thereto, for the attention of the Public Shareholders of Sammaan Capital Limited (Targe",
+    "doc_id": "106635451",
+    "opened": false
+   },
+   {
+    "id": "F142",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106636745",
+    "opened": false
+   },
+   {
+    "id": "F143",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures and Unsecured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock",
+    "doc_id": "106636777",
+    "opened": false
+   },
+   {
+    "id": "F144",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106636833",
+    "opened": false
+   },
+   {
+    "id": "F145",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106641734",
+    "opened": false
+   },
+   {
+    "id": "F146",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106641771",
+    "opened": false
+   },
+   {
+    "id": "F147",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange'.",
+    "doc_id": "106641802",
+    "opened": false
+   },
+   {
+    "id": "F148",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures and Unsecured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stoc",
+    "doc_id": "106641837",
+    "opened": false
+   },
+   {
+    "id": "F149",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106643594",
+    "opened": false
+   },
+   {
+    "id": "F150",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106643625",
+    "opened": false
+   },
+   {
+    "id": "F151",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106643648",
+    "opened": false
+   },
+   {
+    "id": "F152",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106643670",
+    "opened": false
+   },
+   {
+    "id": "F153",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106643725",
+    "opened": false
+   },
+   {
+    "id": "F154",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of principal and interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis and listed on the Stock Exchanges'.",
+    "doc_id": "106643871",
+    "opened": false
+   },
+   {
+    "id": "F155",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, this is to inform that the Company will participate in the below mentioned conference:'.Date of Meeting:June 02, 2026Investor/Event: BofA Securities 2026 India Conference Type of meeting: One-on-One & Group meetings (with several investors)Place: Mumbai",
+    "doc_id": "106644075",
+    "opened": false
+   },
+   {
+    "id": "F156",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106647889",
+    "opened": false
+   },
+   {
+    "id": "F157",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of principal and interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106648009",
+    "opened": false
+   },
+   {
+    "id": "F158",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106651434",
+    "opened": false
+   },
+   {
+    "id": "F159",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — 'Pursuant to Regulations 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest and principal in respect of the following NCDs issued by our Company, on private placement basis'.",
+    "doc_id": "106656116",
+    "opened": false
+   },
+   {
+    "id": "F160",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — 'Pursuant to Regulations 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest in respect of the following Unsecured Redeemable Non-Convertible Subordinated Debt in the nature of Debentures (NCDs) issued by our Company, on private placement basis'.",
+    "doc_id": "106656142",
+    "opened": false
+   },
+   {
+    "id": "F161",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange'.",
+    "doc_id": "106656331",
+    "opened": false
+   },
+   {
+    "id": "F162",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis and listed on the Stock Exchanges'.",
+    "doc_id": "106658465",
+    "opened": false
+   },
+   {
+    "id": "F163",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the NCDs issued by our Company, on private placement basis and listed on the Stock Exchanges'.",
+    "doc_id": "106658484",
+    "opened": false
+   },
+   {
+    "id": "F164",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106658496",
+    "opened": false
+   },
+   {
+    "id": "F165",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "Updates — 'This is further to our earlier intimations dated December 31, 2025, April 22, 2026 and May 7, 2026 with respect to the proposed Scheme of Arrangement, subject to the receipt of the requisite regulatory/ statutory approvals.We wish to inform you that the NCLT, vide its order dated June 12, 2026 (hereinafter referred to as the Order ) which was uploaded on June 12, 2026 on the NCLT website, has all",
+    "doc_id": "106662760",
+    "opened": false
+   },
+   {
+    "id": "F166",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis and listed on the Stock Exchanges'.",
+    "doc_id": "106667926",
+    "opened": false
+   },
+   {
+    "id": "F167",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange'.",
+    "doc_id": "106667936",
+    "opened": false
+   },
+   {
+    "id": "F168",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106669846",
+    "opened": false
+   },
+   {
+    "id": "F169",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures and Unsecured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock",
+    "doc_id": "106671350",
+    "opened": false
+   },
+   {
+    "id": "F170",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106675536",
+    "opened": false
+   },
+   {
+    "id": "F171",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106675573",
+    "opened": false
+   },
+   {
+    "id": "F172",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106675624",
+    "opened": false
+   },
+   {
+    "id": "F173",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the following Secured Redeemable Non-Convertible Debentures and Unsecured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed o",
+    "doc_id": "106675706",
+    "opened": false
+   },
+   {
+    "id": "F174",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange'.",
+    "doc_id": "106677150",
+    "opened": false
+   },
+   {
+    "id": "F175",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106677190",
+    "opened": false
+   },
+   {
+    "id": "F176",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106677227",
+    "opened": false
+   },
+   {
+    "id": "F177",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106677258",
+    "opened": false
+   },
+   {
+    "id": "F178",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106677300",
+    "opened": false
+   },
+   {
+    "id": "F179",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106677335",
+    "opened": false
+   },
+   {
+    "id": "F180",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of principal and interest amount in respect of the Unsecured Non- Convertible Subordinated Perpetual Debt in the nature of Debentures and Unsecured Redeemable Non-Convertible Subordinated Debt in the nat",
+    "doc_id": "106678604",
+    "opened": false
+   },
+   {
+    "id": "F181",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'Pursuant to Regulations 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest and principal in respect of the Secured Redeemable Non-Convertible Debentures and Unsecured Redeemable Non- Convertible Subordinated Debt in the nature of Debentures issued by our Company, o",
+    "doc_id": "106681346",
+    "opened": false
+   },
+   {
+    "id": "F182",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106681397",
+    "opened": false
+   },
+   {
+    "id": "F183",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106681439",
+    "opened": false
+   },
+   {
+    "id": "F184",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106684799",
+    "opened": false
+   },
+   {
+    "id": "F185",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Pursuant to the applicable provisions of the Listing Regulations, we wish to inform that in terms of the Board authorization dated May 20, 2026, read with resolution passed by the Securities Issuance and Investment Committee on June 30, 2026, Sammaan Capital Limited (the Company ) has today i.e. on July 3, 2026, allotted: (i) 8,000 secured, rated, listed, redeemable, non-convertible debenture und",
+    "doc_id": "106685499",
+    "opened": false
+   },
+   {
+    "id": "F186",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange'.",
+    "doc_id": "106686245",
+    "opened": false
+   },
+   {
+    "id": "F187",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis and listed on the Stock Exchanges'.",
+    "doc_id": "106692260",
+    "opened": false
+   },
+   {
+    "id": "F188",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106692297",
+    "opened": false
+   },
+   {
+    "id": "F189",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Updates — 'This is further to our earlier intimation dated June 13, 2026, in relation to the proposed Scheme of Arrangement, wherein we had informed that the NCLT, vide its order dated June 12, 2026 ( Order ), had allowed the first motion application filed in connection with the Scheme. We had also informed that the Company would be filing an application before the NCLT seeking certain clarifications/modifi",
+    "doc_id": "106695985",
+    "opened": false
+   },
+   {
+    "id": "F190",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'Pursuant to Regulation 29(1) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( LODR Regulations ), this is to inform you that a meeting of the Securities Issuance and Investment Committee of the Company is scheduled to be held on or after July 20, 2026, inter alia, to consider, and if thought fit, approve the proposal for buyback of the USD denominated ",
+    "doc_id": "106698103",
+    "opened": false
+   },
+   {
+    "id": "F191",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis and listed on the Stock Exchanges'.",
+    "doc_id": "106699094",
+    "opened": false
+   },
+   {
+    "id": "F192",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange'.",
+    "doc_id": "106701947",
+    "opened": false
+   },
+   {
+    "id": "F193",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — 'Further to our intimation dated July 15, 2026, pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, we wish to inform you that the Securities Issuance and Investment Committee (the Committee ) of Sammaan Capital Limited (the Company ), in its meeting held on July 20, 2026, has approved the (i) offe",
+    "doc_id": "106703441",
+    "opened": false
+   },
+   {
+    "id": "F194",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of principal and interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis'.",
+    "doc_id": "106705462",
+    "opened": false
+   },
+   {
+    "id": "F195",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis and listed on stock exchanges'.",
+    "doc_id": "106708203",
+    "opened": false
+   },
+   {
+    "id": "F196",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106708219",
+    "opened": false
+   },
+   {
+    "id": "F197",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures and Unsecured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock",
+    "doc_id": "106708253",
+    "opened": false
+   },
+   {
+    "id": "F198",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106710181",
+    "opened": false
+   },
+   {
+    "id": "F199",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106710215",
+    "opened": false
+   },
+   {
+    "id": "F200",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106710248",
+    "opened": false
+   },
+   {
+    "id": "F201",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures and Unsecured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stoc",
+    "doc_id": "106710280",
+    "opened": false
+   },
+   {
+    "id": "F202",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106710349",
+    "opened": false
+   },
+   {
+    "id": "F203",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106710381",
+    "opened": false
+   },
+   {
+    "id": "F204",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of Scheduled Principal and Interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange'.",
+    "doc_id": "106710416",
+    "opened": false
+   },
+   {
+    "id": "F205",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106712363",
+    "opened": false
+   },
+   {
+    "id": "F206",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106712408",
+    "opened": false
+   },
+   {
+    "id": "F207",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106712440",
+    "opened": false
+   },
+   {
+    "id": "F208",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106717768",
+    "opened": false
+   },
+   {
+    "id": "F209",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106717806",
+    "opened": false
+   },
+   {
+    "id": "F210",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106721129",
+    "opened": false
+   },
+   {
+    "id": "F211",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis'.",
+    "doc_id": "106722478",
+    "opened": false
+   },
+   {
+    "id": "F212",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — 'Further to our intimations dated July 15, 2026 and July 20, 2026, please find enclosed herewith thepress release regarding the successful closure of its previously announced tender offer to purchase for cash, upon the terms and subject to the conditions set forth in the Tender Offer Memorandum (hereinafter defined), in an aggregate principal amount up to U.S.$ 18,000,000 of the amount outstanding",
+    "doc_id": "106722695",
+    "opened": false
+   },
+   {
+    "id": "F213",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106729419",
+    "opened": false
+   },
+   {
+    "id": "F214",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis and listed on the Stock Exchanges'.",
+    "doc_id": "106729453",
+    "opened": false
+   },
+   {
+    "id": "F215",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis and listed on the Stock Exchanges'.",
+    "doc_id": "106731942",
+    "opened": false
+   },
+   {
+    "id": "F216",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106732004",
+    "opened": false
+   },
+   {
+    "id": "F217",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis'.",
+    "doc_id": "106737612",
+    "opened": false
+   },
+   {
+    "id": "F218",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Sammaan Capital Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.For details refer attached pdf.",
+    "doc_id": "106741993",
+    "opened": false
+   },
+   {
+    "id": "F219",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Press Release\".",
+    "doc_id": "106742184",
+    "opened": true
+   },
+   {
+    "id": "F220",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Appointment of H.E. Dalia Hazem Gamil Khorshid as Non- Executive Non-Independent Director of the company w.e.f. August 13, 2026.",
+    "doc_id": "106742244",
+    "opened": false
+   },
+   {
+    "id": "F221",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — 'We hereby certify that our Company has made timely payment of interest in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis and listed on the stock exchanges.'.",
+    "doc_id": "106742770",
+    "opened": false
+   },
+   {
+    "id": "F222",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — 'Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended Final Results of Cash Tender Offer'. For details refer attached PDF.",
+    "doc_id": "106747551",
+    "opened": false
+   },
+   {
+    "id": "F223",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Press Release — a press release dated August 18, 2026, titled \"Please find enclosed an important Press Release of the Company, relating to the ongoing Public Interest Litigation\".",
+    "doc_id": "106748607",
+    "opened": true
+   },
+   {
+    "id": "F224",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange. For details, refer attachment.'.",
+    "doc_id": "106748648",
+    "opened": false
+   },
+   {
+    "id": "F225",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106752832",
+    "opened": false
+   },
+   {
+    "id": "F226",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures and Unsecured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock",
+    "doc_id": "106752856",
+    "opened": false
+   },
+   {
+    "id": "F227",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106754642",
+    "opened": false
+   },
+   {
+    "id": "F228",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures and Unsecured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stoc",
+    "doc_id": "106756308",
+    "opened": false
+   },
+   {
+    "id": "F229",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106756327",
+    "opened": false
+   },
+   {
+    "id": "F230",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106756340",
+    "opened": false
+   },
+   {
+    "id": "F231",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of Interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange'.",
+    "doc_id": "106757780",
+    "opened": false
+   },
+   {
+    "id": "F232",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106757809",
+    "opened": false
+   },
+   {
+    "id": "F233",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106757832",
+    "opened": false
+   },
+   {
+    "id": "F234",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106759480",
+    "opened": false
+   },
+   {
+    "id": "F235",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106759515",
+    "opened": false
+   },
+   {
+    "id": "F236",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges.'.",
+    "doc_id": "106759538",
+    "opened": false
+   },
+   {
+    "id": "F237",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of principal and interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis and listed on both stock exchanges.'.",
+    "doc_id": "106759550",
+    "opened": false
+   },
+   {
+    "id": "F238",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106761666",
+    "opened": false
+   },
+   {
+    "id": "F239",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106761672",
+    "opened": false
+   },
+   {
+    "id": "F240",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106766628",
+    "opened": false
+   },
+   {
+    "id": "F241",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106771275",
+    "opened": false
+   },
+   {
+    "id": "F242",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Outcome of Board Meeting — Pursuant to Regulations 30 & 51 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended (\"Listing Regulations\"), we wish to inform you that the Board of Directors of Sammaan Capital Limited (\"the Company\"), at its meeting held today i.e. September 7, 2026, which commenced at 02:30 P.M. (IST) and concluded at 03:40 P.M. (IST), ha",
+    "doc_id": "106772813",
+    "opened": false
+   },
+   {
+    "id": "F243",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest in respect of the Secured and Unsecured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis'.",
+    "doc_id": "106775104",
+    "opened": false
+   },
+   {
+    "id": "F244",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Notice convening 21st Annual General Meeting of Shareholders of the Company, along with Annual Report for the financial year 2025-26'.",
+    "doc_id": "106775401",
+    "opened": false
+   },
+   {
+    "id": "F245",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106776834",
+    "opened": false
+   },
+   {
+    "id": "F246",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis and listed on the Stock Exchanges'.",
+    "doc_id": "106776846",
+    "opened": false
+   },
+   {
+    "id": "F247",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the following NCDs issued by our Company, on private placement basis and listed on the Stock Exchanges'.",
+    "doc_id": "106776855",
+    "opened": false
+   },
+   {
+    "id": "F248",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Updates — 'Allotment of 77,500 Secured, Rated, Listed, Taxable, Redeemable, Fully Paid-Up Non-Convertible Debentures on Private Placement basis Intimation under SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106778692",
+    "opened": false
+   },
+   {
+    "id": "F249",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — 'Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed intimation of the investor meet. For details refer attached PDF.",
+    "doc_id": "106780834",
+    "opened": false
+   },
+   {
+    "id": "F250",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Updates — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed intimation of the investor meet. For details refer attached PDF.",
+    "doc_id": "106782218",
+    "opened": false
+   },
+   {
+    "id": "F251",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange'.",
+    "doc_id": "106784823",
+    "opened": false
+   },
+   {
+    "id": "F252",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106788169",
+    "opened": false
+   },
+   {
+    "id": "F253",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of principal and interest amount in respect of the Secured Redeemable Non-Convertible Debentures and Unsecured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and liste",
+    "doc_id": "106791326",
+    "opened": false
+   },
+   {
+    "id": "F254",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Pursuant to the applicable provisions of the Listing Regulations, we wish to inform that in terms of the Board authorization dated May 20, 2026, read with resolution passed by the Securities Issuance and Investment Committee on September 22, 2026, Sammaan Capital Limited (the Company ) has today i.e. on September 25, 2026, allotted: (i) 25,000 secured, rated, listed, taxable, redeemable, fully pa",
+    "doc_id": "106793190",
+    "opened": true
+   },
+   {
+    "id": "F255",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of principal and interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106794271",
+    "opened": true
+   },
+   {
+    "id": "F256",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106794316",
+    "opened": true
+   },
+   {
+    "id": "F257",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of scheduled principal and interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106794460",
+    "opened": false
+   },
+   {
+    "id": "F258",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — It is hereby informed that the Hon ble National Company Law Tribunal, New Delhi Bench vide its Order dated September 21, 2026, has admitted the Second Motion Petition in connection with the proposed Scheme of Arrangement between the Company and Sammaan Finserve Limited and has fixed the next date of hearing as November 16, 2026. The Company has received the Order on September 25, 2026. For details",
+    "doc_id": "106794702",
+    "opened": false
+   },
+   {
+    "id": "F259",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of principal and interest amount in respect of the Secured Redeemable Non-Convertible Debentures and Unsecured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and list",
+    "doc_id": "106795512",
+    "opened": true
+   },
+   {
+    "id": "F260",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of Interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange'.",
+    "doc_id": "106795587",
+    "opened": true
+   },
+   {
+    "id": "F261",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106795618",
+    "opened": true
+   },
+   {
+    "id": "F262",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106795635",
+    "opened": true
+   },
+   {
+    "id": "F263",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106795652",
+    "opened": true
+   },
+   {
+    "id": "F264",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106795668",
+    "opened": true
+   },
+   {
+    "id": "F265",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106795705",
+    "opened": true
+   },
+   {
+    "id": "F266",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106803306",
+    "opened": true
+   },
+   {
+    "id": "F267",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106803380",
+    "opened": true
+   },
+   {
+    "id": "F268",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Appointment — Appointment of Mr. P. S. Negi (DIN: 11918934) as LIC Nominee Director on the Board of the Company with effect from September 30, 2026.",
+    "doc_id": "106803920",
+    "opened": false
+   },
+   {
+    "id": "F269",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ), we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges. For details, ref",
+    "doc_id": "106805386",
+    "opened": true
+   },
+   {
+    "id": "F270",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Updates — 'We wish to provide the following information on a consolidated basis with respect to the quarter ended 30 September 2026: Disbursements during Q2FY27 (quarter ended September 30, 2026) stood at approximately &#8377;6,000 crore, as compared to &#8377;3,875 crore in Q1FY27 Business scaled up strongly this quarter. The loan book saw healthy disbursements and collections a reflection of the overall q",
+    "doc_id": "106806517",
+    "opened": true
+   },
+   {
+    "id": "F271",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106807339",
+    "opened": true
+   },
+   {
+    "id": "F272",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis and listed on the Stock Exchanges'.",
+    "doc_id": "106811589",
+    "opened": true
+   },
+   {
+    "id": "F273",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106811610",
+    "opened": true
+   },
+   {
+    "id": "F274",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis and listed on the Stock Exchanges'.",
+    "doc_id": "106819081",
+    "opened": true
+   },
+   {
+    "id": "F275",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange'.",
+    "doc_id": "106820570",
+    "opened": true
+   },
+   {
+    "id": "F276",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis and listed on both stock exchanges'.",
+    "doc_id": "106822303",
+    "opened": true
+   },
+   {
+    "id": "F277",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106825347",
+    "opened": true
+   },
+   {
+    "id": "F278",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Unsecured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106825366",
+    "opened": true
+   },
+   {
+    "id": "F279",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106826925",
+    "opened": true
+   },
+   {
+    "id": "F280",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106826936",
+    "opened": true
+   },
+   {
+    "id": "F281",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106826945",
+    "opened": true
+   },
+   {
+    "id": "F282",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of Interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange'.",
+    "doc_id": "106830782",
+    "opened": true
+   },
+   {
+    "id": "F283",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106830832",
+    "opened": true
+   },
+   {
+    "id": "F284",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106830863",
+    "opened": true
+   },
+   {
+    "id": "F285",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106832605",
+    "opened": true
+   },
+   {
+    "id": "F286",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106832642",
+    "opened": true
+   },
+   {
+    "id": "F287",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106832695",
+    "opened": true
+   },
+   {
+    "id": "F288",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106837442",
+    "opened": true
+   },
+   {
+    "id": "F289",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106837457",
+    "opened": true
+   },
+   {
+    "id": "F290",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106840355",
+    "opened": true
+   },
+   {
+    "id": "F291",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis'.",
+    "doc_id": "106842576",
+    "opened": true
+   },
+   {
+    "id": "F292",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106848122",
+    "opened": true
+   },
+   {
+    "id": "F293",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Updates — Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis and listed on the Stock Exchanges.",
+    "doc_id": "106852600",
+    "opened": true
+   },
+   {
+    "id": "F294",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of scheduled principal and interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106852678",
+    "opened": true
+   },
+   {
+    "id": "F295",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Pursuant to Regulations 30 & 51 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended (\"Listing Regulations\"), we wish to inform you that the Board of Directors of Sammaan Capital Limited (\"the Company\"), at its meeting held today i.e. November 14, 2026, which commenced at 10:30 A.M. (IST) and concluded at 11:18 A.M. (IST), ha",
+    "doc_id": "106860320",
+    "opened": false
+   },
+   {
+    "id": "F296",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Press Release — Please find enclosed a Press Release of the Company, for your information and record.",
+    "doc_id": "106860391",
+    "opened": true
+   },
+   {
+    "id": "F297",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Updates — 'We hereby certify that our Company has made timely payment of interest in respect of the Unsecured Redeemable Non-Convertible Subordinated Debt issued by our Company, on private placement basis and listed on stock exchanges'.",
+    "doc_id": "106860719",
+    "opened": true
+   },
+   {
+    "id": "F298",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — We wish to inform you that our Registrar and Share Transfer Agent (RTA), KFin Technologies Limited, has informed the Company regarding the change in the address of its Corporate Office'. The Corporate Office of KFin Technologies Limited will be shifting from its existing premises to a new location with effect from December 1, 2026. For details refer attached PDF",
+    "doc_id": "106865178",
+    "opened": true
+   },
+   {
+    "id": "F299",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange.",
+    "doc_id": "106865277",
+    "opened": true
+   },
+   {
+    "id": "F300",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Updates — Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis.",
+    "doc_id": "106867675",
+    "opened": true
+   },
+   {
+    "id": "F301",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Updates — Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges.",
+    "doc_id": "106867697",
+    "opened": true
+   },
+   {
+    "id": "F302",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Unsecured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106869191",
+    "opened": true
+   },
+   {
+    "id": "F303",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106869226",
+    "opened": true
+   },
+   {
+    "id": "F304",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Appointment — We wish to inform the Cessation of Directorship of Mr. Dinabandhu Mohapatra (DIN: 07488705) upon Completion of his Second and Final Term as an Independent Director and Consequent Cessation as Interim Chairman of the Company; and Appointment of Mr. A. Siddharth (DIN: 00016278) as Interim Non-Executive Chairman of the Company.",
+    "doc_id": "106869325",
+    "opened": false
+   },
+   {
+    "id": "F305",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106871876",
+    "opened": true
+   },
+   {
+    "id": "F306",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106871899",
+    "opened": true
+   },
+   {
+    "id": "F307",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of Interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchange'.",
+    "doc_id": "106871918",
+    "opened": true
+   },
+   {
+    "id": "F308",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106871936",
+    "opened": true
+   },
+   {
+    "id": "F309",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Updates — 'Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges'.",
+    "doc_id": "106871951",
+    "opened": true
+   },
+   {
+    "id": "F310",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges.",
+    "doc_id": "106873137",
+    "opened": true
+   },
+   {
+    "id": "F311",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges.",
+    "doc_id": "106873152",
+    "opened": true
+   },
+   {
+    "id": "F312",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges.",
+    "doc_id": "106873158",
+    "opened": true
+   },
+   {
+    "id": "F313",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges.",
+    "doc_id": "106873166",
+    "opened": true
+   },
+   {
+    "id": "F314",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures, issued by our Company, through Public Issue, and listed on the Stock Exchanges.",
+    "doc_id": "106873175",
+    "opened": true
+   },
+   {
+    "id": "F315",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges.",
+    "doc_id": "106877025",
+    "opened": true
+   },
+   {
+    "id": "F316",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Updates — Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges.",
+    "doc_id": "106879175",
+    "opened": true
+   },
+   {
+    "id": "F317",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the following NCDs issued by our Company, on private placement basis and listed on the Stock Exchanges.",
+    "doc_id": "106881809",
+    "opened": true
+   },
+   {
+    "id": "F318",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, on private placement basis and listed on the Stock Exchanges.",
+    "doc_id": "106881814",
+    "opened": true
+   },
+   {
+    "id": "F319",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — Pursuant to Regulation 57 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby certify that our Company has made timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges.",
+    "doc_id": "106881824",
+    "opened": true
+   },
+   {
+    "id": "F320",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Appointment — Appointment of Mr. Anil Kumar Sharma and Mr. Matam Venkata Rao as Non- Executive Independent Director of the company w.e.f. December 11, 2026.",
+    "doc_id": "106885385",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sammaan Capital, formerly Indiabulls Housing Finance, is a non-bank lender. Its main product is mortgages: home loans and loans against property sold to individuals and small businesses through 245 branches in 20 states. It also lends to commercial real estate projects, and much of its prime mortgage lending is sold down to banks. At 30 September 2026, assets under management were ₹59,188 crore. By share of assets (the documents give no split of sales): residential housing about 53% (₹31,445 crore), secured business and home-equity loans about 25% (₹14,741 crore), commercial real estate, project, plot and lease-rental loans about 19% (₹11,188 crore), other loans including unsecured and personal loans about 2.6% (₹1,543 crore), and loans against securities about 0.5% (₹270 crore). Revenue has been shrinking as a legacy book runs down: ₹7,018 crore in the last four quarters against ₹8,775 crore a year earlier.",
+  "new": [
+   {
+    "name": "Promoter change to IHC (Abu Dhabi) and the lower funding cost it brings",
+    "kind": "partnership",
+    "what": "International Holding Company of Abu Dhabi, through its entity Avenir, became promoter on 31 March 2026. It committed ₹8,850 crore of equity and warrants, and its stake rose to 33.32% after the first warrant conversion. All three domestic rating agencies raised the company to AA+, and management says borrowing costs are falling as a result. This matters because management calls the business 'liability management': cheaper funding is the main lever for both growth and margins.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Shares allotted 31 March 2026; first warrant tranche converted 30 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 8850,
+     "capex_cr": null,
+     "target": "Stock cost of funds of 9.3% by end-FY27 (9.8% at Q2FY27), and a AAA rating; the warrant balance of ₹2,291 crore to be converted by September 2027",
+     "market": null
+    },
+    "numbers_note": "₹8,850 crore is IHC's total committed investment. Of this, ₹5,652 crore was received at closing and ₹906 crore on 30 October 2026. The Q2FY27 presentation footnotes that the 9.3% cost-of-funds target 'may be revised upwards' after RBI raised the repo rate.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a funding benefit, not a revenue line. Management said in August 2026 that rating upgrades were already saving about ₹450 crore a year on roughly ₹50,000 crore of borrowings. That equals about 6% of trailing sales of ₹7,018 crore, but it lands in profit rather than sales.",
+    "earnings_effect": "Positive for margins. Management says each fall in borrowing cost widens spreads, and it guides gross margin from 2.9% of assets toward about 3.5%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Avenir, the IHC entity, converted the first tranche of warrants by investing INR906 crores ahead of its time, taking its promoter shareholding from 28.34% to 33.32%."
+     },
+     {
+      "doc": "T2",
+      "quote": "which is already saving the company 90 basis points on a borrowing program, which is roughly INR50,000 crores. So, we are already saving on an annualized basis about INR450 crores."
+     }
+    ],
+    "watch": "Interest rates are now rising, so the cost-of-funds target may be missed, and the AAA rating has not been achieved."
+   },
+   {
+    "name": "Personal loans (unsecured retail)",
+    "kind": "product",
+    "what": "The company has built a personal loan book by buying seasoned loan pools from other lenders. Tickets average about ₹2 lakh, tenure is about two years and yield about 16.5%. It is now moving to originating its own loans through 20 identified branches plus assisted and digital journeys, using a new Salesforce and business-rule-engine platform. It is the main route into higher-yielding unsecured lending for a company that has been almost entirely mortgage-backed.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Started in Q1FY27 (April–June 2026) through portfolio buyouts",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Unsecured lending to rise from about 10% of disbursals this year to 20% next year ('by next year it will become 80% secured, 20% unsecured')",
+     "market": "Housing, personal and gold loans together: ₹17 trillion (FY26) rising to ₹24 trillion (FY28E). The company aspires to about 2% of this."
+    },
+    "numbers_note": "No separate personal-loan figure is given. 'Other loans', which include unsecured business, working capital and personal loans, were ₹1,543 crore of assets with ₹367 crore disbursed in Q2FY27. Unsecured lending in Q1FY27 was about ₹100 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "If 20% of the guided FY28 disbursals of ₹40,000–50,000 crore are unsecured, that is ₹8,000–10,000 crore a year at roughly 14–17% yields. This would be shared between personal and business instalment loans. Interest on a book of a few thousand crore would be several percent of sales against the ₹7,018 crore base. This is arithmetic on stated targets, not a company figure.",
+    "earnings_effect": "Higher yield (16.5%) than mortgages (8.5–13%). Management says such branches break even in four to six months, but hiring and technology spending come first.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Personal loans are moving from a pool purchase-led strategy towards our own origination through the existing branch network."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our target products have an average ticket size of approximately INR2 lakh, a tenure of around two years, and yield of approximately 16%-17% on a portfolio purchase book."
+     },
+     {
+      "doc": "T2",
+      "quote": "We’ve started doing unsecured lending, both internally as well as portfolio buyouts, small numbers, but approximately INR100 crores."
+     }
+    ],
+    "watch": "Unsecured credit quality is untested for this lender; its own origination and credit engine go live only in Q3–Q4FY27."
+   },
+   {
+    "name": "Business instalment loans to MSMEs (unsecured)",
+    "kind": "product",
+    "what": "These are unsecured loans for small businesses: tickets of about ₹18–20 lakh, about three years' tenure, and yields of 14–18%. The product policy is approved. The process and technology build is under way, with a soft launch in about 20 branches planned for Q4FY27. The plan is to seed the book with bought pools before originating its own loans.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Product policy approved by Q2FY27; soft launch planned Q4FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Soft launch in 20 branches, commercial launch Q4FY27 (timelines described as tentative)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volume target is given for this product on its own. It shares the overall goal of 20% unsecured disbursals with personal loans.",
+    "earnings_effect": "Higher-yield band (14–18%) than mortgages. Investment phase now.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In business instalment loans, we are preparing to serve MSME customers with an indicative ticket size of approximately INR18 lakhs-INR20 lakhs and a yield band of around 14%-18%."
+     },
+     {
+      "doc": "T1",
+      "quote": "The product policies have been approved, and the operational and technology build-out is progressing."
+     }
+    ],
+    "watch": "There is no revenue yet, and unsecured MSME lending is a credit-risk segment the company has not run at scale recently."
+   },
+   {
+    "name": "Gold loans",
+    "kind": "business_line",
+    "what": "Gold loans are a new secured product: tickets of about ₹2 lakh, loan-to-value up to 85%, and yields of 11–13% or more. They need their own branch vault controls and a separate loan system, built with the vendor Jayam. The product policy is approved and a specialist product head has been hired. A soft launch in about 16 branches is planned for Q3FY27, 30 branches in Q4FY27, and wider expansion in FY28. In August, management said gold loans would come only in FY28; the November call brought this forward to a Q3FY27 soft launch.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Policy approved in Q2FY27; soft launch planned Q3FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Soft launch in about 16 branches in Q3FY27, 30 more branches in Q4FY27, wider expansion during FY28",
+     "market": "Gold is 14–15% of NBFC retail credit, inside a core addressable market of ₹17 trillion growing to ₹24 trillion (FY26–FY28E)"
+    },
+    "numbers_note": "Management put the set-up cost of a gold-loan branch at about ₹20 lakh (May 2026 call).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No loan-book or revenue target is stated for gold loans. The May call's figure of about ₹20 lakh per branch, and the August presentation's plan for a large separate gold branch network from FY28, give scale ambitions but no sales figure.",
+    "earnings_effect": "Investment phase. The COO said a gold branch takes 12–18 months to break even; the CEO earlier said about three years to become fully productive and profitable. Yields of 11–13% are lower than unsecured lending.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The product policies have been approved, and we are working towards a soft launch in approximately 16 branches during this quarter, quarter 3."
+     },
+     {
+      "doc": "T1",
+      "quote": "The subsequent rollout is planned across 30 more branches in quarter 4, with a wider expansion during financial year '28."
+     },
+     {
+      "doc": "T3",
+      "quote": "A branch of gold loan takes about INR20 lakh of to set up. It takes about 3 years before it becomes fully productive and profitable."
+     }
+    ],
+    "watch": "This is a new operating model (vaults, valuation, fraud control) with no track record at the company, and the launch timelines are described as tentative."
+   },
+   {
+    "name": "Loans against securities (LAS) for wealthy individuals",
+    "kind": "product",
+    "what": "These are loans to high-net-worth individuals secured on listed and unlisted shares and other securities, started in 2026. The book was ₹262 crore in Q1FY27 and ₹270 crore in Q2FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "H1FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said such products would in due course become 'multi INR1,000 crores products on a standalone basis'",
+     "market": null
+    },
+    "numbers_note": "Assets of ₹270 crore at 30 September 2026; yield band 12–16% per the Q1FY27 presentation.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "A ₹270 crore book at 12–16% yields earns roughly ₹35–40 crore a year, about 0.5% of ₹7,018 crore of sales. Growth in Q2 was flat.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And the loans against securities product which targets high net worth individuals continues to roll, works between listed and unlisted securities is again small at INR262 crores"
+     },
+     {
+      "doc": "T1",
+      "quote": "Loan against securities represents approximately INR270 crores."
+     }
+    ],
+    "watch": "The book barely grew between June and September 2026."
+   },
+   {
+    "name": "Co-originating commercial real estate loans with private credit funds",
+    "kind": "partnership",
+    "what": "The company now writes commercial real estate and project loans alongside credit funds, sharing risk equally in proportion to each side's stake. It keeps about 10–20% of each loan and earns a management fee on the fund's share. The first deal was ₹840 crore with a large Asia-based credit fund, of which the company took 20%. It replaces holding such loans fully on its own balance sheet.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Q1FY27 (first deal)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 840,
+     "capex_cr": null,
+     "target": "Wholesale/credit-fund assets of about 20% of total assets, with the company's stake 10–15% of these disbursals",
+     "market": null
+    },
+    "numbers_note": "₹840 crore is the whole deal; the company's share was 20%. Total fee and commission income was only ₹33 crore in Q2FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No fee target is stated. Fee income for the whole company was ₹92 crore in H1FY27, about 2.6% of revenue.",
+    "earnings_effect": "Capital-light: management fees on the fund's portion with a small balance-sheet stake.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We did one deal with a large Asia-based credit fund in which we took 20% and they took 80% of this INR840 crores and we will continue to make a management fee on their portion also."
+     },
+     {
+      "doc": "T3",
+      "quote": "The CRE project loans, would be done strictly on a co-originate model with credit funds in a pari-passu structure without any credit guarantee where our stake would be roughly 10% to 15% of the overall disbursements that we do."
+     }
+    ],
+    "watch": "Only one disclosed deal so far, and fee income fell in Q2FY27."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-31",
+    "kind": "acquisition",
+    "with": "International Holding Company PJSC (IHC), Abu Dhabi, through Avenir Investment RSC Ltd",
+    "what": "Preferential allotment of shares and warrants that makes IHC the promoter",
+    "opens": "Equity capital, rating upgrades to AA+, cheaper funding and access to IHC's banking relationships and technology vendors",
+    "value_cr": 8850,
+    "doc": "F079",
+    "quote": "Sammaan Capital will anchor IHC’s India financial services ambitions under its new global financial services platform, Judan Financial"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "A large Asia-based alternate credit fund (not named)",
+    "what": "Co-origination of commercial real estate loans; the company took 20% of an ₹840 crore deal",
+    "opens": "Fee income from wholesale lending without holding the full loan",
+    "value_cr": 840,
+    "doc": "T2",
+    "quote": "We did one deal with a large Asia-based credit fund in which we took 20% and they took 80% of this INR840 crores and we will continue to make a management fee on their portion also."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "A UAE bank within the wider IHC family",
+    "what": "Funding support of over US$150 million",
+    "opens": "Foreign bank funding at competitive rates",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "extended support of over USD150 million at fairly competitive rates, continues to work with us, has become one of our prime bankers."
+   },
+   {
+    "date": "2026-09-25",
+    "kind": "acquisition",
+    "with": "Sammaan Finserve Limited (subsidiary)",
+    "what": "Scheme of arrangement bringing the subsidiary's affordable lending business into the listed company",
+    "opens": "Consolidation of group lending, including affordable mortgages, in one entity",
+    "value_cr": null,
+    "doc": "F258",
+    "quote": "has admitted the Second Motion Petition in connection with the proposed Scheme of Arrangement between the Company and Sammaan Finserve Limited and has fixed the next date of hearing as November 16, 2026."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Interest rates are rising, with RBI raising the repo rate by 25 basis points in October 2026",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We are in a rising interest rate environment, and as you may have noticed, over the last few days, finally banks have also started passing on the increased rates."
+   },
+   {
+    "condition": "Liquidity in the market is tight",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The liquidity environment is tight."
+   },
+   {
+    "condition": "NBFC retail credit is forecast to grow strongly",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The NBFC retail credit market is expected to increase from INR26 trillion in FY26 to INR37 trillion by FY28."
+   },
+   {
+    "condition": "Wider co-lending rules now allow lending partnerships with all kinds of lenders",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "New co-lending regulations have become effective from 1st January."
+   }
+  ],
+  "summary": "The biggest change at Sammaan Capital is its new owner. IHC of Abu Dhabi became promoter in March 2026 with ₹8,850 crore committed, ratings rose to AA+, and management says lower borrowing costs already save about ₹450 crore a year. That flows to profit rather than sales. On the product side, the company is moving beyond mortgages. Personal loans have been launched through bought pools and are moving to own origination. Loans against securities are small at ₹270 crore. Commercial real estate is now co-originated with credit funds (one ₹840 crore deal), and business instalment loans and gold loans are due for soft launches in Q3–Q4FY27. All the new lines together are still small: other unsecured loans and loans against securities are under 3% of the ₹59,188 crore asset book, against sales of ₹7,018 crore that are still falling as the legacy book runs down. If management reaches its goal of 20% unsecured disbursals next year on ₹40,000–50,000 crore of lending, the higher-yielding products could reach mid-to-high single digits of sales. No revenue figure is given for any new line, and gold loan sizing is unclear. What remains unproven is credit quality in unsecured lending and gold operations, which the company has not run at scale. Also unproven is whether funding costs keep falling now that rates are rising: the company's own presentation warns its 9.3% cost-of-funds target may be revised up.",
+  "nothing_new_because": null
+ }
+}

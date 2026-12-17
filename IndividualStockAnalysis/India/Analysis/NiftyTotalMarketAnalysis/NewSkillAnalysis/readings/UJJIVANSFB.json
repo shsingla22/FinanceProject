@@ -1,0 +1,817 @@
+{
+ "symbol": "UJJIVANSFB",
+ "stamp": "3c339736b5cdb61f9b100958f7f78dc2",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:54:48",
+ "usage": {
+  "input": 147687,
+  "output": 13079,
+  "seconds": 103
+ },
+ "cost_usd": 0.8523280000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7808.0,
+   "sales_prev_ttm_cr": 6465.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2153.0,
+   "sales_growth_latest_quarter": 0.2800237812128419,
+   "opm_pct": 9.0,
+   "industry": "Other Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 526
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106825009",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-09-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106767482",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106713175",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106622405",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-01-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106508174",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-16",
+    "title": "Investor presentation",
+    "doc_id": "106820014",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-23",
+    "title": "Investor presentation",
+    "doc_id": "106707876",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "General Updates — Key Business Numbers for Q3 FY 2025-26",
+    "doc_id": "106486842",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Resignation — Resignation of Mr Ashim Sarkar as Business Head - MSME of the Bank w.e.f. January 14, 2026.",
+    "doc_id": "106497362",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106504536",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Ujjivan Small Finance Bank Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106504705",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Financial Results Q3 FY26\".",
+    "doc_id": "106504728",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Appointment — Appointment of Mr. Mohd Shakil Khan as Head of Collections of the Bank w.e.f. February 02, 2026",
+    "doc_id": "106515618",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Appointment — Appointment of Mr Pankaj Gupta as Other of the company w.e.f. February 17, 2026.",
+    "doc_id": "106537794",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — Key Business Numbers for the quarter ended March 31, 2026",
+    "doc_id": "106578259",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — ESG Rating received by the Bank from NSE Sustainability Ratings and Analytics Limited",
+    "doc_id": "106579269",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — Update on Universal Banking Application",
+    "doc_id": "106588658",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — ESG rating received from ESG Risk Assessments and Insights Limited",
+    "doc_id": "106597958",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Ujjivan Small Finance Bank Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106614434",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a press release dated May 08, 2026, titled \"Press release on financial performance of the Bank for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106614468",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 08, 2026.",
+    "doc_id": "106614483",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 08, 2026.",
+    "doc_id": "106614493",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Key Business Update for Q1 FY 2026-27",
+    "doc_id": "106684727",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "News Verification — The Exchange has sought clarification from Ujjivan Small Finance Bank Limited with respect to recent news item captioned Ujjivan SFB enters wealth business, aims Rs 200 crore mutual fund AUM in first year. The response from the Company is awaited.",
+    "doc_id": "106692127",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "News Verification — The Exchange has sought clarification from Ujjivan Small Finance Bank Limited with respect to recent news item captioned Ujjivan SFB enters wealth business, aims Rs 200 crore mutual fund AUM in first year. The response from the Company is attached.",
+    "doc_id": "106693322",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — ESG Rating received from SES ESG Research Pvt. Ltd.",
+    "doc_id": "106696318",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — response to Institutional Investor Advisory Services India Voting Recommendation Letter dated July 9, 2026.",
+    "doc_id": "106697169",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Ujjivan Small Finance Bank Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106707846",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"Press Release on Financial Performance for the quarter ended June 30, 2026\".",
+    "doc_id": "106707880",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — ESG Rating received from ESG Risk Assessments and Insights Limited",
+    "doc_id": "106713728",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — ESG Rating received from ICRA ESG Ratings",
+    "doc_id": "106745272",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Appointment — Appointment of Mr. Vikas Agrawal as Business Head - MSME of the company w.e.f. September 01, 2026.",
+    "doc_id": "106763692",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106763774",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — RBI Approval for appointment of Interim CEO",
+    "doc_id": "106764946",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — ESG Rating received from NSE Sustainability Ratings and Analytics Limited",
+    "doc_id": "106766375",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Press Release — a press release dated September 18, 2026, titled \"Ujjivan Small Finance Bank launches Nothing Small About Us campaign with R. Madhavan as Brand Ambassador\".",
+    "doc_id": "106784024",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "General Updates — Key Business Update Q2 FY27",
+    "doc_id": "106806279",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — direct assignment transaction",
+    "doc_id": "106819416",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting relating to issue of preferential issue held on October 16, 2026.",
+    "doc_id": "106819892",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Ujjivan Small Finance Bank Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106820004",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Press Release — a press release dated October 16, 2026, titled \"Press Release on the financial performance of the Bank for the quarter and half-year ended September 30, 2026\".",
+    "doc_id": "106820016",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — execution of subscription agreement and policy agreement with International Finance corporation.",
+    "doc_id": "106820094",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — ESOP Grant",
+    "doc_id": "106820442",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Retirement — vlountary retirement of Head of Internal Audit of the Bank",
+    "doc_id": "106836799",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — 'Change in Corporate Office of RTA'.",
+    "doc_id": "106863723",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "General Updates — Board approval for making application to the RBI seeking an extension of the tenure of Interim CEO",
+    "doc_id": "106867472",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106869066",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — RBI Approval for extension of term of Interim CEO",
+    "doc_id": "106873183",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — Direct assignment transaction second tranche",
+    "doc_id": "106874575",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ujjivan Small Finance Bank lends to low-income households and small businesses and takes deposits through 880 branches in 26 states and UTs. At September 2026 its gross loan book was ₹45,699 crore. By share of that book: group loans 34%, individual loans 14% (together micro banking, ₹22,037 crore or about 48%), affordable housing 22%, MSME 8%, lending to financial institutions (FIG) 8%, micro mortgages 4%, gold loans 3%, vehicle loans 2% and agri loans 2%. Secured loans are now 52.1% of the book. Deposits are ₹50,643 crore. In Q2 FY27 interest on loans was ₹1,915 crore of ₹2,450 crore total income; other income of ₹300 crore came mainly from processing fees, insurance commissions and other charges.",
+  "new": [
+   {
+    "name": "Micro mortgages (small-ticket loans against self-owned homes)",
+    "kind": "business_line",
+    "what": "These are loans of about ₹5–15 lakh secured on self-occupied homes, sold in semi-urban markets through 333 branches with no outside selling agents. The book has reached ₹2,031 crore, up 86% in a year. It is the highest-yielding secured product the bank has, at 19.4%, against 12.2% for affordable housing. It is a key part of the shift towards secured lending that the RBI asked for when it returned the bank's universal-bank application.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Started around three years before July 2026 (T3), so about FY24.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 85.7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Disbursements of about ₹100 crore a month, which 'exit March will probably reach in the range of INR140 crores, INR150 crores' (T3).",
+     "market": null
+    },
+    "numbers_note": "Growth is loan-book growth for the year to September 2026. The product is 4% of the gross loan book; the documents give no revenue figure for it.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A ₹2,031 crore book at a 19.4% yield implies about ₹390 crore of yearly interest, roughly 5% of the ₹7,808 crore four-quarter sales. The book is growing 86% a year and monthly disbursements are guided to rise from ₹100 crore to ₹140–150 crore, which points to 5–10% within three years.",
+    "earnings_effect": "Higher yield than the bank's other secured products, at 19.4% against 12.2% for affordable housing. Bad loans are still low but rising as the book ages: GNPA is 0.7% and PAR is 1.8%, which management expects to settle at around 2.5%, 'just below 3%'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Micro mortgages growth remains strong. Loan book crossed INR2,000 crores, reaching INR2,031 crores, up 85.7% year-on-year."
+     },
+     {
+      "doc": "T3",
+      "quote": "There is a business line of micro mortgages, which we started around three years back. It is now about INR1,800 crores. Here, the yields are much healthier."
+     },
+     {
+      "doc": "T1",
+      "quote": "Currently, we are at about 1.8%. We can expect this to stabilize in the range of maybe 2.5%, just below 3%."
+     }
+    ],
+    "watch": "The book has not yet been through a full cycle, so overdue loans are rising as it ages, and peers have reported stress in the lower ticket sizes."
+   },
+   {
+    "name": "Gold loans",
+    "kind": "business_line",
+    "what": "Gold loans are offered across a fast-growing branch network: 466 branches in 25 states and UTs at September 2026, with 117 branches added in H1 FY27 and a similar number planned for H2. The book is ₹1,275 crore, up 210% in a year, at a 14.9% yield with 0.3% NPA. About 40% of borrowers are new to the bank. Management cites industry-wide tailwinds and aims to offer gold loans from almost all branches.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Operationalised among the newer secured lines from 2023-24 (P1); the book was ₹557 crore in December 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 209.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Exit-March disbursements of 'about INR230 crores to INR240 crores, INR250 crores month' and gold loans offered from almost all branches (T3).",
+     "market": null
+    },
+    "numbers_note": "Growth is loan-book growth for the year to September 2026. The product is 3% of the gross loan book; no revenue figure is given.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹1,275 crore at a 14.9% yield is about ₹190 crore of yearly interest, about 2.4% of ₹7,808 crore sales. Monthly disbursements rising from ₹169 crore to a guided ₹230–250 crore, with branch coverage still expanding, could push this towards the upper end of 2–5%.",
+    "earnings_effect": "Yield of 14.9%, below micro banking but above housing and MSME. Credit losses are very low (0.3% NPA, 68% loan-to-value). Branch activation adds cost first.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Gold loan continues to witness larger industry-wide tailwinds and grew to INR1,275 crores, up 209.8% year-on-year."
+     },
+     {
+      "doc": "T1",
+      "quote": "In H1, we have added 117 branches and plan to expand to a similar number of branches in H2."
+     },
+     {
+      "doc": "T3",
+      "quote": "The exit number for disbursement should be somewhere in the range of about INR250 odd crores a month."
+     }
+    ],
+    "watch": "Gold-price swings and competition in a market dominated by the South; the bank is a late entrant still building scale."
+   },
+   {
+    "name": "MSME working capital and supply chain finance for formal businesses",
+    "kind": "product",
+    "what": "Next to its older loan-against-property business, the bank has built short-term working capital lines (overdraft, cash credit, bank guarantees) and anchor-led dealer and vendor financing for formal MSMEs. Working capital and supply chain finance made up about 28% of the ₹3,871 crore MSME book at Q1. Management is deliberately raising ticket sizes, with working capital loans now ₹1.1–1.2 crore. It sees the product as a way into deposits and fee-based business with these customers.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Described as a new line of business; the working capital book was about ₹600–700 crore by May 2026 (T4).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 51.3,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 51.3% growth is for the whole MSME book, not the new lines alone. The Q2 FY27 presentation chart shows about ₹822 crore of working capital and ₹342 crore of supply chain finance, but this split is read from a chart.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹1,160 crore of working capital and supply chain loans at a blended MSME yield of 10.5% is roughly ₹120 crore of yearly interest, about 1.5% of sales. At the MSME book's 51% growth rate this could reach 2–5%.",
+    "earnings_effect": "Lower yield, about 10.5% against the 11–11.5% earned earlier. Management says lower operating cost and risk offset this, and frames it as a 'leveraged product' with lower return on assets but high return on equity.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The working capital and supply chain finance jointly contribute around 28% in the MSME book."
+     },
+     {
+      "doc": "T3",
+      "quote": "The yield, therefore, cannot be maintained at about 11%, 11.5%, which we used to do earlier. It would be somewhere in the range of 10.5%."
+     },
+     {
+      "doc": "P1",
+      "quote": "Supply Chain Finance (SCF): New Line Of Business for Formal MSMEs"
+     }
+    ],
+    "watch": "Larger tickets and thin yields leave little room for credit losses in a segment the bank is new to."
+   },
+   {
+    "name": "Vehicle finance (two-wheelers, with pre-owned cars piloted)",
+    "kind": "business_line",
+    "what": "The bank lends for commuter and mid-premium two-wheelers through tie-ups with more than 1,100 dealers, with 93% of borrowers new to the bank. The book is ₹1,081 crore, up 65% in a year, at a 20.2% yield. Pre-owned car loans have been piloted in Karnataka and are to be scaled next year. Commercial vehicles are being considered only after FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Among the newer secured lines operationalised from 2023-24 (P1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 64.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Pre-owned cars to be tested 'in maybe two or three geographies and plan to scale up next year' (T3).",
+     "market": null
+    },
+    "numbers_note": "Growth is loan-book growth. The product is 2% of the gross loan book.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹1,081 crore at a 20.2% yield is about ₹220 crore of yearly interest, about 2.8% of sales. Growth slowed to 4% quarter-on-quarter in Q2, so the line is likely to stay within 2–5%.",
+    "earnings_effect": "High yield of about 20%, with NPA at 2.0%, higher than other secured products.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "2-wheeler loans grew to INR1,081 crores, up 64.8% year-on-year."
+     },
+     {
+      "doc": "T3",
+      "quote": "Pre-owned cars has been piloted in Karnataka. It will be creating a growth engine within our vehicle loan business."
+     }
+    ],
+    "watch": "NPA is already 2% and Q2 disbursements fell 15% quarter-on-quarter."
+   },
+   {
+    "name": "Agri banking",
+    "kind": "business_line",
+    "what": "These are secured crop overdrafts and farm term loans to farmers and agri businesses through 311 branches, with 95% of borrowers new to the bank. The book is ₹914 crore, up 79% in a year, at a 12.3% yield.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Among the newer secured lines operationalised from 2023-24 (P1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 79.2,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Growth is loan-book growth. The product is 2% of the gross loan book.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹914 crore at 12.3% is about ₹110 crore of yearly interest, about 1.4% of sales. At about 79% growth it could reach 2–5% within three years.",
+    "earnings_effect": "Lower yield of 12.3%; NPA is 1.3%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Agri banking grew to INR914 crores, up 79.2% year-on-year."
+     },
+     {
+      "doc": "T5",
+      "quote": "Agri loans now constitute 3.4% of the overall secured portfolio."
+     }
+    ],
+    "watch": "A deficient monsoon and drought relief schemes in some states could hurt collections."
+   },
+   {
+    "name": "Mid-corporate lending",
+    "kind": "customer_class",
+    "what": "Lending to mid-sized companies, a customer class the bank did not serve before. It was planned for Q4 FY26 and disbursements began in Q1 FY27. No size is given.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Disbursements began in Q1 FY27 (April–June 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no book, target or yield for this line.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Lending to mid-corporates has commenced with disbursements in Q1."
+     },
+     {
+      "doc": "T5",
+      "quote": "We will introduce our mid-corporate offerings in Q4 FY '26 which will expand the product suite."
+     }
+    ],
+    "watch": "There is no disclosed scale or credit track record for corporate lending at a bank built on microfinance."
+   },
+   {
+    "name": "Unsecured 'Fast Track' digital loan",
+    "kind": "product",
+    "what": "A fully digital unsecured loan that uses account-aggregator and credit-bureau data. Management said in July 2026 that it had completed a successful pilot and was ready to scale.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Pilot completed by July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No size, target or yield is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Unsecured Fast Track loan has completed successful pilot and is ready for a scale-up. This is a pure digital product with the utilization of account aggregators and bureau details."
+     }
+    ],
+    "watch": "Not mentioned again in the October call, so whether it is actually scaling is unproven."
+   },
+   {
+    "name": "Foreign-exchange (AD1) banking and FCNR deposits",
+    "kind": "technology",
+    "what": "The bank began authorised-dealer foreign-exchange business, offering FCNR and EEFC deposits and account payments. It plans to add trade services: foreign bills, letters of credit and guarantees. FCNR deposits of about ₹60 crore were raised in Q1 FY27. This mainly helps funding and fees rather than loans.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "AD1 business commenced in November (T5; the transcript's date reads 'November 26').",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹60 crore is FCNR deposits raised in Q1 FY27, not revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It is mainly a deposit and fee product. ₹60 crore of deposits in a quarter is tiny against ₹50,643 crore total deposits.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "AD1 business has commenced in November 26. At present, we offer FCNR, EEFC and account payments for our customers."
+     },
+     {
+      "doc": "T3",
+      "quote": "till now, we have done INR60-odd crores in Q1 and are very hopeful to do this number, what we have guided earlier."
+     }
+    ],
+    "watch": "The trade build-out had not been delivered as of the documents."
+   },
+   {
+    "name": "Mutual fund distribution and co-branded credit card for depositors",
+    "kind": "product",
+    "what": "In Q1 FY27 the bank began distributing mutual funds through its mobile and internet banking. It also has a co-branded credit card in testing. Both are fee products for deposit customers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q1 FY27 (April–June 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "A news item the exchange asked about was captioned 'aims Rs 200 crore mutual fund AUM in first year' (F017); the company's response is not reproduced.",
+     "market": null
+    },
+    "numbers_note": "The ₹200 crore figure is assets under management, taken from a news headline, not company revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Distribution commission on a ₹200 crore AUM target would be very small against ₹7,808 crore sales.",
+    "earnings_effect": "not stated; fee income with no balance-sheet risk.",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "Started Mutual Fund distribution and Co-Branded Credit Card offering for deposit customers"
+     },
+     {
+      "doc": "T3",
+      "quote": "Additionally, the co-branded credit card currently in the testing phase is expected to further strengthen customer engagement and product penetration."
+     }
+    ],
+    "watch": "The card was still in testing and no AUM or fee figures are disclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-16",
+    "kind": "partnership",
+    "with": "International Finance Corporation (IFC)",
+    "what": "IFC signed a subscription agreement for the bank's preferential share issue, and the bank signed a policy agreement to follow IFC's customary investee requirements.",
+    "opens": "Equity capital from a development-finance institution to support loan growth.",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "The Bank has executed a subscription agreement with International Finance Corporation (“IFC”), one of the proposed allottee of the preferential issue"
+   },
+   {
+    "date": "2026-10-16",
+    "kind": "partnership",
+    "with": "IFC, Bajaj Life Insurance, HDFC Life Insurance and Aditya Birla Sun Life Insurance",
+    "what": "The Board approved a preferential equity issue of ₹409 crore to these investors, subject to shareholder approval. It is part of an approved raise of up to ₹2,000 crore valid until July 2027.",
+    "opens": "About 1.2 percentage points more capital adequacy from 20.69%, to fund growth.",
+    "value_cr": 409,
+    "doc": "T1",
+    "quote": "we propose to raise equity capital of INR409 crores from QIBs by issuing shares on a preferential basis to marquee investors, International Finance Corporation, Bajaj Life Insurance, HDFC Life Insurance, and Aditya Birla Sun Life Insurance, subject to shareholder approval."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The RBI raised the repo rate by 25 bps and moved to calibrated tightening. Management expects this to raise funding costs and cut the net interest margin by about 10 bps to about 8.35% in H2.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the committee increased the repo rate by 25 bps and shifted to calibrated tightening."
+   },
+   {
+    "condition": "An IRDAI consultation paper on insurance distribution could reduce the bank's insurance commission income. About half of that income, ₹90 crore in H1, comes from credit-life cover and flows largely to profit.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "IRDAI's notification is a consultation paper, and we await the final guidelines on the matter."
+   },
+   {
+    "condition": "The RBI returned the bank's universal-bank application and asked for a more diversified loan book. This drives the planned shift to at least 56% secured loans by March 2027, then about 5 percentage points a year, into lower-yield products.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F010",
+    "quote": "RBI have returned the above-mentioned application and advised the Bank to consider applying again after demonstrating a diversified loan portfolio."
+   },
+   {
+    "condition": "A deficient monsoon, El Nino and drought declarations in Karnataka and Maharashtra put rural demand and collections at risk. The bank's exposure eligible for relief is small: ₹15.1 crore and ₹18 crore.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "A deficient Southwest monsoon and strong El Nino conditions pose risk to rural demand, while urban demand remained stable."
+   },
+   {
+    "condition": "Industry-wide demand for gold loans is supporting the bank's newest secured line.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Gold loan continues to witness larger industry-wide tailwinds and grew to INR1,275 crores, up 209.8% year-on-year."
+   }
+  ],
+  "summary": "What is new at Ujjivan is a deliberate move from a microfinance lender towards a diversified bank, pushed by the RBI's return of its universal-bank application. The new secured lines it started from 2023-24 are micro mortgages (₹2,031 crore, +86%), gold loans (₹1,275 crore, +210%), vehicle loans (₹1,081 crore, +65%), agri loans (₹914 crore, +79%) and MSME working capital and supply chain finance (about 28% of the ₹3,871 crore MSME book). Together these are about 13–14% of a ₹45,699 crore loan book, against micro banking at about 48%. Applying the stated yields, they produce roughly ₹1,000 crore a year of interest, about 13% of the ₹7,808 crore four-quarter sales, and at current growth they could approach a fifth within three years. Micro mortgages and gold loans are the largest contributors. Mid-corporate lending, a digital Fast Track loan, foreign-exchange banking and mutual fund and credit card distribution are at early or pilot stages with no figures given. On earnings, micro mortgages and vehicle loans yield about 19–20%, while MSME (about 10.5%) and agri (about 12.3%) yield less, so the mix shift weighs on margins. Even so, management raised its FY27 return-on-assets guidance from 1.6% (May) to 1.8–2.0% (July) and in October said it may overshoot that range, helped by lower credit cost and opex. What remains unproven is how the young secured books behave as they age (micro mortgage overdue loans are already rising), the margin effect of rate hikes and a possible insurance-commission cut, and the open question of a permanent CEO.",
+  "nothing_new_because": null
+ }
+}

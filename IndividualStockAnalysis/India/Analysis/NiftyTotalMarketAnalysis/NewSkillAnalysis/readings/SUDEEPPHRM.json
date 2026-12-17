@@ -1,0 +1,646 @@
+{
+ "symbol": "SUDEEPPHRM",
+ "stamp": "16ff41b861a7a10008b24ad9b89d428e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:51:05",
+ "usage": {
+  "input": 128492,
+  "output": 16843,
+  "seconds": 133
+ },
+ "cost_usd": 0.8508279999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 709.0,
+   "sales_prev_ttm_cr": 562.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 197.0,
+   "sales_growth_latest_quarter": 0.20858895705521463,
+   "opm_pct": 37.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 505
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106841762",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736737",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106645032",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106531266",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-12-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106477421",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106833127",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106725235",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Agreements — Agreements",
+    "doc_id": "106464375",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Outcome of Board Meeting — Board meeting held on December 19, 2025.",
+    "doc_id": "106472386",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Outcome of Board Meeting — Sudeep Pharma Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106472413",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106498780",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106505006",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Resignation — Resignation of Mr Mr. John Garcia as Other of the company w.e.f. February 06, 2026.",
+    "doc_id": "106520934",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Board meeting held on February 06, 2026.",
+    "doc_id": "106524080",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Sudeep Pharma Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106524115",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Sudeep Pharma Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106633746",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 21, 2026.",
+    "doc_id": "106633883",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Appointment — Appointment of Mr. Milin Mehta as Other of the company w.e.f. Jun 26, 2026.",
+    "doc_id": "106677253",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 26, 2026.",
+    "doc_id": "106677301",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — ''. Letter To Shareholders In Relation To Integrated Annual Report Of The Company For The Financial Year 2025-26",
+    "doc_id": "106693440",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Sudeep Pharma Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106724586",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'General Update'.",
+    "doc_id": "106728852",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106807141",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Press Release - FDA approval for the new pharma greenfield manufacturing facility at 179 Nandesari, Gujarat, \".",
+    "doc_id": "106828205",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106832516",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106865934",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106879678",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sudeep Pharma makes mineral-based ingredients from Gujarat and, since May 2025, from Ireland. These are calcium, iron, magnesium and zinc phosphates, carbonates and similar salts, used as excipients and actives in pharmaceutical tablets, dietary supplements, infant and clinical nutrition, and fortified foods. It also sells technology-based specialty ingredients such as encapsulated, spray-dried, granulated, liposomal and premix products to pharma, food and nutrition companies in about 100 countries, with exports about 65% of revenue. Pharma, Food & Nutrition (PFN) was 72% of revenue in Q2 FY27 and Specialty Ingredients 28%. For FY26 the split was 56% and 44%. FY26 revenue was ₹642.3 crore at a 34.6% EBITDA margin, and Q2 FY27 revenue was ₹196.7 crore at a 37.2% EBITDA margin.",
+  "new": [
+   {
+    "name": "Battery-grade iron phosphate (Sudeep Advanced Materials, Dahej)",
+    "kind": "business_line",
+    "what": "This is a wholly owned subsidiary that makes battery-grade iron phosphate, the precursor for lithium-iron-phosphate (LFP) battery cathodes. The company pitches it as an ex-China, FEOC-compliant source made with its own lower-effluent 'green' process. Existing pharma iron phosphate capacity has been upgraded to 5,000 MT of battery-grade material, and first purchase orders of about 700 MT have been received. A 25,000 MT Phase 1 plant at Dahej is due for completion in March 2027, with commercial operations from April 2027. The plan is to reach about 105,000 MT, and a further 100,000 MT is under evaluation.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Business announced around listing in late 2025. Groundbreaking at Dahej on 23 January 2026, and first commercial purchase orders by May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 300,
+     "target": "Phase 1 of 25,000 MT with commercial operations from April 2027. About 105,000 MT by FY29-30, with 200 KTPA targeted between calendar 2030 and 2031. Binding offtake agreements targeted to be signed by Q4 FY27. Revenue potential of ₹1,600-1,800 crore at 100,000 tons.",
+     "market": "Global LFP market of USD 14.4 bn in 2024, expected to reach USD 115.2 bn by 2030 (about 40% CAGR)."
+    },
+    "numbers_note": "The ₹300 crore capex is for Phase 1 including land; management puts total capex for 100,000 tons at about ₹600 crore. Revenue potential assumes an average price of about $2/kg, at the company's own rupee figure. Converted at 85 per US$, the LFP market figures are about ₹1,22,400 crore (2024) and ₹9,79,200 crore (2030e). FY27 battery volume was put at roughly 2,500 MT in the May 2026 call, but no rupee figure was given.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management states ₹1,600-1,800 crore of revenue potential at 100,000 tons. Pro rata, the 25,000 MT Phase 1 alone works out to roughly ₹400-450 crore, which is over half of the trailing sales of ₹709 crore. Capacity is planned at 65,000 MT in FY28 and 105,000 MT by FY29-30, so even partial utilisation three years out would exceed 25% of current sales.",
+    "earnings_effect": "Management says margins will be lower than PFN ('the answer on face value would be not'). It targets a similar ~3x asset turn and a ROCE similar to the FY26-and-earlier core business. Today the business is in an investment phase: some SAM expenses are already charged to the P&L and depreciation begins when the plant runs. Funding is from internal accruals plus debt, and net debt has risen to ₹72.5 crore.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Phase 1 will have an annual capacity of 25,000 tons of battery-grade iron phosphate, a key precursor in the LFP battery value chain."
+     },
+     {
+      "doc": "T3",
+      "quote": "But we think it would be fair to assume an average price of around $2. We say between INR1,600 crores to INR1,800 crores is the potential for this at 100,000 tons utilization."
+     },
+     {
+      "doc": "T3",
+      "quote": "Encouragingly, we have also started receiving initial commercial purchase orders, including approximately 700 metric tons over the last month alone, supporting customer efforts to diversify sourcing away from China."
+     }
+    ],
+    "watch": "No binding offtake contract has been signed yet, and the timing has slipped from 'later this year' (August 2026) to Q4 FY27; margins are undisclosed and the business depends on US FEOC/45X rules and customer site approvals after commissioning."
+   },
+   {
+    "name": "Magnesium bisglycinate (AbsorBis range, MaxZobis brand)",
+    "kind": "product",
+    "what": "These are chelated mineral ingredients, mainly magnesium bisglycinate, sold to supplement and nutrition customers for better absorption. They are made today on limited fungible capacity at the existing plant. Q1 FY27 sales already exceeded all of FY26. The company has about 30-35 approvals globally, including 8-9 in the US and 2 of the largest US contract manufacturers. Dedicated glycinate capacity at the new Nandesari greenfield should allow sizable volumes from Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched recently under the AbsorBis brand; the first large US approvals were received in FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "At least ₹100 crore, if not higher, as a product within 2 to 3 years, and a top-3 revenue contributor within PFN. A 10%-20% contribution to PFN from Q4 FY27 / Q1 FY28 onwards.",
+     "market": "Global opportunity close to $1 billion, of which roughly $400-450 million is in the US."
+    },
+    "numbers_note": "At 85 per US$, the $1 billion market is about ₹8,500 crore. Management currently calls its contribution to PFN 'insignificant'. Stated realisation versus the PFN average was 4x in May 2026, 'more than 3x' and '2 to 3x' in October 2026.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The stated target of at least ₹100 crore within 2-3 years equals about 14% of trailing sales of ₹709 crore. A 10-20% share of PFN, which is 72% of sales, implies roughly 7-14% of total sales.",
+    "earnings_effect": "Management calls it a higher-value, higher-margin category, with realisations several times the PFN average, and says it will be a higher margin contribution from FY28.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "If I were to give you a 3-year view, 2 to 3 years, we do see this having at least INR100 crores, if not higher than INR100 crores opportunity as a product alone to contribute revenue to Sudeep."
+     },
+     {
+      "doc": "T1",
+      "quote": "As we mentioned on the previous call, Q1 sales had already exceeded sales for the whole of FY26 and the momentum continued in Q2."
+     },
+     {
+      "doc": "T1",
+      "quote": "For example, in the U.S., I mentioned in my last call that globally, the opportunity for the magnesium bisglycinate ingredient is close to $1 billion."
+     }
+    ],
+    "watch": "Scale-up depends on approvals of the new greenfield site converting into orders, and the stated realisation premium has drifted down from 4x to 2-3x."
+   },
+   {
+    "name": "Nandesari greenfield plant (51,200 MT, FDA approved)",
+    "kind": "capacity",
+    "what": "This is a new PFN plant at Nandesari, Gujarat, with 51,200 MT a year of capacity. It adds capacity for phosphates, where the old plant is at optimum utilisation, and introduces glycinates, gluconates and citrates. The plant was capitalised in Q2 FY27, and FDA approval came in October 2026. Customer qualifications are underway, with commercial supplies expected from H2 FY27, mainly from Q4.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Commissioned around March 2026; FDA approval received on 26 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 168,
+     "target": "15%-20% utilisation in FY28, then reaching 75% optimum utilisation over 3-4 years, at close to 3x asset turnover. The business excluding battery can scale to ₹1,000-1,200 crore without further capex.",
+     "market": null
+    },
+    "numbers_note": "Capex was shown as about ₹150 crore in August 2026 and earlier, and about ₹168 crore in October 2026. The FY28 utilisation guidance has fallen from 30-40% (February 2026) to 'a third' (August 2026) to 15-20% (October 2026).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "A 3x asset turn on about ₹168 crore of capex implies roughly ₹500 crore at maturity, but maturity is 3-4 years away. At the guided 15-20% FY28 utilisation, revenue is much smaller. Three years out, a partial ramp would plausibly be 10-25% of the ₹709 crore trailing sales.",
+    "earnings_effect": "Near term, the plant's operating costs and higher depreciation now hit the P&L while utilisation is low. Over time, management expects higher realisation than the existing site because of the product mix.",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "Received FDA approval for the new pharma greenfield manufacturing facility at 179 Nandesari, Gujarat, authorising the commencement of manufacturing operations at the site."
+     },
+     {
+      "doc": "T1",
+      "quote": "With annual capacity of 51,000 tons, it provides substantial headroom across our existing PFN portfolio and newer product categories, including glycinates, gluconates, citrates and phosphates."
+     },
+     {
+      "doc": "T1",
+      "quote": "And then over a 3-year period, a 3 to 4 year period is when we would see the significant ramp-up where we would be at the 75% optimum utilization level. At that level, we would -- typically, you can expect close to 3x asset turnover."
+     }
+    ],
+    "watch": "Ramp-up guidance has been cut repeatedly, and customer qualifications take 6-12 months."
+   },
+   {
+    "name": "NSS acquisition (Ireland, infant and medical nutrition premixes)",
+    "kind": "acquisition",
+    "what": "In May 2025 the company bought 85% of Nutrition Supplies and Services, an Irish maker of vitamin and mineral premixes for infant and medical nutrition. This gave it a European manufacturing site and customer approvals without a multi-year approval wait. NSS has had a weak year because its largest infant-formula customer cut Irish production amid the energy crisis. A new business head has secured 5 customer approvals and has a pipeline of about 12 projects.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Acquired in May 2025; consolidated from 22 May 2025.",
+    "numbers": {
+     "revenue_cr": 17,
+     "revenue_period": "Q3 FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Flattish FY27. In FY28, growth at a similar pace to the core business and close to a 30% EBITDA margin.",
+     "market": null
+    },
+    "numbers_note": "NSS revenue was about ₹20 crore in Q2 FY26 and about ₹17 crore in Q3 FY26. No later figures are given. The purchase price is not stated in these documents.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "At roughly ₹17-20 crore a quarter, NSS runs at about ₹70-80 crore a year, close to 10% of ₹709 crore of trailing sales. Growth is guided flat for FY27 and only core-like for FY28.",
+    "earnings_effect": "NSS is currently a drag: it pulled Specialty margins to 26-28%. The target is close to a 30% EBITDA margin in FY28 through sourcing from India.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "In May 2025, through Sudeep Pharma BV, our wholly owned subsidiary, we acquired an 85% stake in Nutrition Supplies and Services, an Ireland-based company with over 40 years of experience in infant and medical nutrition premixes."
+     },
+     {
+      "doc": "T4",
+      "quote": "NSS for this quarter contributes to about INR17-odd crores of revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "NSS has secured five customer approvals and has approximately 12 customer projects at different stages of evaluation and development."
+     }
+    ],
+    "watch": "Recovery depends on the European energy situation and converting new approvals, and the FY28 margin target is unproven."
+   },
+   {
+    "name": "Gluconates and citrates for clinical / GLP-1-diet nutrition",
+    "kind": "product",
+    "what": "These are new water-soluble mineral salts (citrates, gluconates and sulfates) the company is developing with long-standing large customers. They are aimed at adult and clinical nutrition, including people on GLP-1 weight-loss drugs who skip meals. They will be made at the new Nandesari greenfield. There are no binding volume contracts yet.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Discussed from the August 2026 call onward.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Citrate and gluconate combined 'could be similar' to the ₹100 crore magnesium bisglycinate opportunity, with timing unclear.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says these could be similar in size to the ₹100 crore bisglycinate opportunity, but gives no timing because customers are still developing their products.",
+    "earnings_effect": "Management describes these as new-age molecules with limited competition and a strong margin profile, which should help margin expansion as they scale.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Why have we decided to develop these categories is we see clinical nutrition or basically adult nutrition as a very large area, everyone that is on a GLP-1 related diet."
+     },
+     {
+      "doc": "T1",
+      "quote": "Collectively, citrate, gluconate combined could be similar, but those would be hard to tell exactly when the scale-up happens because customers are also under the development process."
+     }
+    ],
+    "watch": "There are no binding contracts, and revenue depends on customers' own product launches."
+   },
+   {
+    "name": "Liposomal ingredients (Lipoboost)",
+    "kind": "technology",
+    "what": "This is an in-house liposomal delivery platform that improves nutrient absorption. Liposomal iron and vitamin C have completed clinical studies. The company is extending the platform to vitamins, DHA and glutathione, and most projects are under approval or stability testing with customers in India, North America, Europe and the Middle East.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Clinical studies completed by February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Revenue contribution from H2 FY27, and more significantly in FY28.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity or target figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "If you were to take a simple regular iron, the liposomal iron manufactured by Sudeep using our Lipoboost technology has an 80% higher absorption in the human body."
+     },
+     {
+      "doc": "T4",
+      "quote": "I would say we will start to see a revenue contribution from this maybe in H2 FY '27 and more significantly in FY28, as we have just completed our clinical studies on these two products."
+     }
+    ],
+    "watch": "It was not mentioned in the latest call, so its progress is unverified."
+   },
+   {
+    "name": "Value-added pharma excipients (HPMC, PVP binders)",
+    "kind": "product",
+    "what": "These are new binder excipients the company can now pursue because its non-compete ended when it bought out JRS Pharma's stake. They are under development and commercial evaluation with specific customers.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "After the 2024 buyback from JRS Pharma; discussed from December 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Not expected to be commercialised in FY27; treated as 'Phase 2'.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given, and commercialisation is deferred beyond FY27.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Binders like HPMC, PVP, for example, are areas that we are very actively looking at, which again with very limited manufacturing in India and can give Sudeep a strong competitive advantage in this category."
+     },
+     {
+      "doc": "T2",
+      "quote": "We do we do not expect those to be commercialized in the current financial year."
+     }
+    ],
+    "watch": "This is still at the development stage with no timeline."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-05-22",
+    "what": "First commercial purchase orders for battery-grade iron phosphate, about 700 MT in one month, across domestic and global customers",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "Encouragingly, we have also started receiving initial commercial purchase orders, including approximately 700 metric tons over the last month alone, supporting customer efforts to diversify sourcing away from China."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Approvals from large customers in infant nutrition, dietary supplements and human nutrition for Specialty Ingredients, with revenue from Q3 FY27",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "During Q2, we received approvals from large customers across infant nutrition, dietary supplements and human nutrition with commercial revenues expected to begin in Q3."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Magnesium bisglycinate approvals with two of the largest US contract manufacturers",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "So we have approvals with 2 of those very large -- or 2 of the largest customers in the U.S."
+   },
+   {
+    "date": "2026-05-22",
+    "what": "Premix approval with the largest infant nutrition company",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "And then we have, secondly, we have the premix category for which we got approved with, say the largest infant nutrition company."
+   },
+   {
+    "date": "2026-05-22",
+    "what": "Encapsulation approvals with two more of the global top-five bakeries",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "In the last financial year, we have gotten approval with, I think, two of the other top five globally as well."
+   },
+   {
+    "date": "2026-02-09",
+    "what": "New business with a global leader in tortilla manufacturing for encapsulated ingredients",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "In the quarter, we have initiated business with a global leader in tortilla manufacturing, which opens up large volume potential."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-05-22",
+    "kind": "acquisition",
+    "with": "Nutrition Supplies and Services (Ireland) Limited",
+    "what": "85% stake in an Irish infant and medical nutrition premix maker",
+    "opens": "A European manufacturing base, existing infant-nutrition customer approvals and proprietary premix formulations",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "In May 2025, through Sudeep Pharma BV, our wholly owned subsidiary, we acquired an 85% stake in Nutrition Supplies and Services, an Ireland-based company with over 40 years of experience in infant and medical nutrition premixes."
+   },
+   {
+    "date": "2026-08-05",
+    "kind": "mou",
+    "with": "Two leading South Korean cathode active material manufacturers and their cell-making partners",
+    "what": "Two additional strategic MoUs for battery-grade iron phosphate supply, bringing total MoUs to 8",
+    "opens": "A route to binding offtake agreements for the Dahej battery-materials capacity",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "During the quarter, we also signed two additional strategic MOUs with leading South Korean cathode active material manufacturers and their respective cell manufacturing partners, further strengthening our commercial pipeline."
+   },
+   {
+    "date": "2026-01-22",
+    "kind": "acquisition",
+    "with": "DCM Shriram Fine Chemicals Limited",
+    "what": "Purchase by Sudeep Advanced Materials of leasehold land rights in the GIDC Dahej estate",
+    "opens": "The site for the battery-materials plant, which management says can support up to 200 KTPA",
+    "value_cr": 34,
+    "doc": "F005",
+    "quote": "Sudeep Advanced Materials Private Limited has purchased the rights in leasehold land in Dahej, Gujarat in Gujarat Industrial Development Corporation"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "US 45X credit and FEOC/PFE rules push battery makers toward ex-China supply chains, from which Indian suppliers benefit",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Now for them to be eligible for that, they have to use a PFE compliant, which is a probable foreign entity compliant supply chain where India benefits from that."
+   },
+   {
+    "condition": "Sharp phosphoric acid price increase driven by sulfur. The company passed it on and pre-bought inventory, but warns margins may not rise further until new contracts",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Continued logistics disruptions, elevated freight costs, and a sharp increase in sulfur prices resulted in phosphoric acid price increasing by approximately 50% during the quarter."
+   },
+   {
+    "condition": "Pause of the Government of India's Fortified Rice program, which was about 20-25% of Specialty Ingredients revenue (₹40-50 crore last year)",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "First, the Government of India's Fortified Rice program, which is a significant contributor to this segment has temporarily been paused."
+   },
+   {
+    "condition": "Elevated sea freight and logistics costs",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Our selling and distribution expenditure was approximately INR8 crores above the normal quarterly average, largely because of freight."
+   },
+   {
+    "condition": "Growth of weight management and clinical nutrition, including GLP-1 diets, raising demand for minerals in adult nutrition",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "But weight management is becoming a very big category or has already become a very big category in some markets, including the US, and we are seeing that trend kind of continue to other markets."
+   }
+  ],
+  "summary": "The biggest new thing is battery-grade iron phosphate for LFP batteries. Today it amounts to only about 700 MT of first orders and a 5,000 MT upgraded line. A 25,000 MT Dahej plant (about ₹300 crore capex) is due to start commercial operations in April 2027, with about 105,000 MT planned by FY29-30. Management sizes the potential at ₹1,600-1,800 crore of revenue at 100,000 tons, which is more than twice today's trailing sales of ₹709 crore. However, margins will be below the core business and no binding offtake contract is signed yet; the target has slipped to Q4 FY27. In the core business, the FDA-approved 51,200 MT Nandesari greenfield (about ₹168 crore) adds phosphate capacity and new higher-value salts. Magnesium bisglycinate is targeted at ₹100 crore or more within 2-3 years, about 14% of current sales, and gluconates and citrates could be similar. The greenfield will ramp slowly: FY28 utilisation guidance has fallen to 15-20%, and its costs already weigh on the P&L. The Irish NSS acquisition (about ₹17-20 crore a quarter) is flat this year and dilutes Specialty margins, and Specialty also lost the paused Fortified Rice business. A Poicha specialty-plant closure order was revoked within weeks. If the battery contracts and greenfield approvals land, the company could be far larger than today, but the near-term effect is investment-phase costs, and execution and contract terms remain unproven.",
+  "nothing_new_because": null
+ }
+}

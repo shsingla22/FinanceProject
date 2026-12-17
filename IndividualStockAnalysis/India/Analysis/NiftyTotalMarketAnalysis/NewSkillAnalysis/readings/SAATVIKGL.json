@@ -1,0 +1,1118 @@
+{
+ "symbol": "SAATVIKGL",
+ "stamp": "2511df21a4a85a976529ec816973cdce",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:59:13",
+ "usage": {
+  "input": 122551,
+  "output": 20115,
+  "seconds": 156
+ },
+ "cost_usd": 0.892504,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4279.0,
+   "sales_prev_ttm_cr": 3121.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 903.0,
+   "sales_growth_latest_quarter": 0.17578125,
+   "opm_pct": 4.9,
+   "industry": "Other Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 800
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855432",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748636",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106639513",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526712",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106441075",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847341",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-14",
+    "title": "Investor presentation",
+    "doc_id": "106744335",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106447476",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Appointment — Appointment of Ms. Ritu Lal as Non- Executive Independent Director of the company w.e.f. December 11, 2025.",
+    "doc_id": "106466058",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — Intimation for updation of Corporate Identification Number of the Company",
+    "doc_id": "106468198",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106473836",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106474152",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Resignation — Resignation of Mr. Bhagya Hasija as Company Secretary & Compliance Officer of the company w.e.f. February 06, 2026.",
+    "doc_id": "106474189",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Press Release — a press release dated December 23, 2025, titled \"Saatvik Green Energy Limited Commissions 2 GW In-House EPE Film Manufacturing Facility.\".",
+    "doc_id": "106474721",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106476998",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106491915",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "News Verification — The Exchange has sought clarification from Saatvik Green Energy Limited with respect to recent news item captioned Saatvik Green Energy bags Rs 29-cr solar EPC order. The response from the Company is awaited.",
+    "doc_id": "106493039",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "News Verification — The Exchange has sought clarification from Saatvik Green Energy Limited with respect to recent news item captioned Saatvik Green Energy bags Rs 29-cr solar EPC order. The response from the Company is attached.",
+    "doc_id": "106493399",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106493466",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106504769",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Saatvik Green Energy Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106520017",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"Press Release on Unaudited Financial Results (Standalone and Consolidated) for the quarter and nine months ended on December 31, 2025\".",
+    "doc_id": "106520140",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Sustainability Report of the Company for FY 24-25'.",
+    "doc_id": "106520242",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Reporting of violations under SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106520365",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106520464",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106524082",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106532321",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106538424",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106544741",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Incorporation — Incorporation of Wholly Owned Subsidiary",
+    "doc_id": "106553145",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "General Updates — the Intimation of Bronze Medal Rating by EcoVadis - ESG rating",
+    "doc_id": "106563014",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Agreements — Agreements",
+    "doc_id": "106568161",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106571402",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106571802",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106572454",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106574917",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Cessation — Cessation of as Chief Financial Officer of the company w.e.f. April 07, 2026.",
+    "doc_id": "106584176",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Cessation — Cessation of CHRO of the company w.e.f. April 08, 2026.",
+    "doc_id": "106584202",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Cessation — reasons of resignation of Mr. Abani Jha as Chief Financial Officer of the company w.e.f. April 07, 2026.",
+    "doc_id": "106585133",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106585430",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106595360",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Appointment — Appointment of Jyoti Verma as Company Secretary & Compliance Officer of the company w.e.f. April 23, 2026.",
+    "doc_id": "106598293",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Appointment — Appointment of Rishabh Mehtta as Chief Financial Officer of the company w.e.f. April 23, 2026.",
+    "doc_id": "106598314",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Cessation — Cessation of Vaibhav Bhardwaj as Chief Operating Officer of the company w.e.f. April 23, 2026.",
+    "doc_id": "106598320",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106598352",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — Intimation under Regulation 30(5) of SEBI (LODR) Regulation 2015.",
+    "doc_id": "106598365",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — Reporting Of Violation Of SEBI(Prohibition Of Insider Trading) Regulations , 2015.",
+    "doc_id": "106598471",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Saatvik Green Energy Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106632386",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"Press Release on the Standalone and Consolidated Audited Financial Results for the Quarter and Financial Year ended March 31, 2026\".",
+    "doc_id": "106632466",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106641305",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106707007",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106737222",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106741143",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106742764",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Saatvik Green Energy Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106744271",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — a press release dated August 14, 2026, titled \"Press Release on the Standalone and Consolidated Unaudited Financial Results of the Company for the Quarter ended June 30, 2026\".",
+    "doc_id": "106744605",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — 'Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Press Release.'.",
+    "doc_id": "106746477",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106751299",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — 'Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Press Release'.",
+    "doc_id": "106764164",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106767710",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106767972",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Intimation of name change of Subsidiary Company pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106774782",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106780820",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Updates — 'Announcement under Regulation 30 of SEBI (LODR) 2015 - Press Release'.",
+    "doc_id": "106781513",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Updates — 'Intimation regarding Conversion of Subsidiary Company from Private Limited to Public Limited pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106798406",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106813672",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106825465",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106840610",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Saatvik Green Energy Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847005",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Press Release on the Standalone and Consolidated Unaudited Financial Results of the Company for the Quarter & Half Year ended September 30, 2026\".",
+    "doc_id": "106847274",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106879192",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106887778",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Saatvik Green Energy makes solar PV modules, mainly N-type TOPCon, at Ambala in Haryana, and since 2 November 2026 also at Gopalpur in Odisha. Modules were about 96% of first-half FY27 revenue. By customer, management puts utility-scale projects at about 52-55% of revenue, commercial and industrial (C&I) at about 28%, retail at about 12%, exports at about 3% and other businesses at about 4%. Domestic customers gave 96.7% of Q2 FY27 revenue. The small other businesses are EPC, solar pumps, transformers, inverters, encapsulants and batteries, which together earned ₹40.8 crore in Q2 FY27 and ₹63.4 crore in H1 FY27. Sales fell sharply in Q1 FY27 and recovered in Q2 (₹903 crore). EBITDA margin dropped to 7.7% in Q2 FY27 from 16.45% a year earlier, and debt-to-equity rose to 1.37x during the Odisha build-out.",
+  "new": [
+   {
+    "name": "Solar cell manufacturing (Odisha Phase I 2.4 GW, Phase II 3.6 GW)",
+    "kind": "capacity",
+    "what": "The company is moving from buying cells to making its own TOPCon cells at Gopalpur, Odisha. The 2.4 GW Phase I line has moved from installation to trial run. Production ramp-up is targeted for December 2026 and the ALMM List-II inspection for November 2026. A 3.6 GW Phase II, taking cell capacity to 6 GW, is targeted for FY28; ground-breaking and civil works have begun. Own cells let the company sell domestic-content (DCR) modules. Management quotes current TOPCon DCR module prices of about ₹20-21 per watt, against about ₹12.5-13 for non-DCR modules. The subsidiary has also accepted a ₹638.26 crore order to supply G12R cells to another module maker.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Planned since before the September 2025 IPO. Trial runs began by November 2026. The timeline has slipped: the February 2026 call targeted commercial production around October 2026, and the August 2026 call planned the ALMM inspection for September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 638.26,
+     "capex_cr": 1300,
+     "target": "We are looking at above 90% capacity utilization in cell, and that is what we are targeting. Phase II of 3.6 GW targeted for FY28; about 60% of the order book is DCR.",
+     "market": "Domestic cell capacity is still only around 37 gigawatt against well over 200 gigawatt of module capacity."
+    },
+    "numbers_note": "Capex of ₹1,300 crore is the cell-only cost of the 2.4 GW Phase I, as stated in November 2025; the February 2026 call said ₹1,350 crore. Phase I cell plus module together costs about ₹1,850 crore. Phase II (3.6 GW cells) is put at about ₹1,600-1,700 crore. The ₹638.26 crore third-party cell order is due for execution by March 2027.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The cells are mainly for in-house use, so they lift DCR module realisations rather than adding separate revenue. As illustrative arithmetic on stated figures: 2.4 GW at the targeted 90% utilisation and about ₹20 per watt DCR pricing is about ₹4,300 crore of DCR module value, roughly equal to the ₹4,279 crore trailing sales. The 6 GW total would be larger still.",
+    "earnings_effect": "Margins should be higher than the existing business. In November 2025 management expected 3-4% extra EBITDA on volume sold with own cells. In August 2026 it cited 18-20% margins on DCR cells. In November 2026 it said margins would be in line with integrated peers, with benefits partly from Q3, mainly from Q4 FY27, and in full in FY28. It accepted an analyst's ₹6-7 per watt EBITDA for DCR. The plant is in its investment phase now, financed partly with debt.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the cell manufacturing side, the 2.4 gigawatt line has moved from installation to trial run, which has commenced, and we are targeting production ramp-up by December 2026."
+     },
+     {
+      "doc": "T2",
+      "quote": "So on the margins on the DCR cells, we are taking about 18% to 20% margins on the cells."
+     },
+     {
+      "doc": "F026",
+      "quote": "has received and accepted an order aggregating to INR 638.26 Crores from one renowned Solar Modules Manufacturer for the supply of Solar Cell G12 R Type."
+     }
+    ],
+    "watch": "ALMM List-II enlistment and yield ramp-up (management expects 97-98% yield only in Q4 FY27) are unproven, dates have already slipped twice, and DCR premiums could narrow as other cell makers add capacity."
+   },
+   {
+    "name": "Gopalpur (Odisha) 4 GW module plant",
+    "kind": "capacity",
+    "what": "This greenfield module plant nearly doubles module capacity, from 4.8 GW at Ambala to 8.8 GW. Commercial production began on 2 November 2026 on about 1.3 GW. The full 4 GW is expected by December 2026. Revenue from the plant awaits ALMM enlistment, which management expected within two to three weeks of the November call.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "2 November 2026 (commercial production). Earlier guidance targeted commissioning by end-FY26 and revenue from Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1850,
+     "target": "Full 4 GW capacity expected by December 2026; Next year, we would love to be back in the 80s capacity utilization in modules.",
+     "market": "Annual solar demand is expected to go from about 50 gigawatt in FY27 to 85 gigawatt by FY 2030."
+    },
+    "numbers_note": "The ₹1,850 crore capex covers Phase I as a whole (4 GW modules plus 2.4 GW cells), not the module line alone.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The plant adds 4 GW to 4.8 GW, so it will be about 45% of module capacity. Modules are about 96% of sales. Management guides FY28 revenue of about ₹6,000 crore, against ₹4,279 crore of trailing sales.",
+    "earnings_effect": "Not stated separately. Management targets a return to 80%+ module utilisation in FY28 and about 12% EBITDA margin on ₹6,000 crore revenue in FY28. In the meantime, debt-to-equity has risen to 1.37x.",
+    "evidence": [
+     {
+      "doc": "F061",
+      "quote": "commercial production has commenced under Phase I of the project, with a production capacity of approximately 1.3 GW of solar PV modules."
+     },
+     {
+      "doc": "T1",
+      "quote": "This will take our operational module capacity from 4.8 gigawatt at Ambala to 8.8 gigawatt, both combined Ambala and Odisha."
+     }
+    ],
+    "watch": "Existing module capacity ran at only 58.5% in Q2 FY27 in what management calls a crowded market, so filling 8.8 GW is unproven."
+   },
+   {
+    "name": "Ingot and wafer manufacturing (Phase III, 6 GW)",
+    "kind": "capacity",
+    "what": "The company plans a 6 GW ingot and wafer plant in Odisha, targeted for FY29 to meet the ALMM List-III rule that applies from June 2028. Only planning has started. Until then, wafers come under long-term contracts with Chinese tier-one suppliers.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "First named on the May 2026 call; planning initiated by August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2500,
+     "target": "Phase three is targeted for completion in FY 2029",
+     "market": null
+    },
+    "numbers_note": "₹2,500 crore is the stated capex for the ingot project, to be spent in two phases; about ₹1,800-2,000 crore of capex was indicated for FY28.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plant is intended for in-house use in cells, and the documents give no revenue figure for it.",
+    "earnings_effect": "Management says it gives greater control over inputs and helps manage commodity and currency swings. No margin figure is given. Large capex will be added on top of already rising debt.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In parallel, we have initiated planning for phase three, which envisages 6 gigawatt of ingot and wafer manufacturing capacity."
+     },
+     {
+      "doc": "T3",
+      "quote": "So the capex requirement for that will be about 2,500 crores, but it will be in two phases."
+     }
+    ],
+    "watch": "Nothing is built yet, technology access may be hit by Chinese export controls, and the plant would add debt on top of 1.37x debt-to-equity."
+   },
+   {
+    "name": "In-house encapsulant (EPE film) manufacturing",
+    "kind": "capacity",
+    "what": "A 2 GW EPE encapsulant film plant was commissioned at Ambala in December 2025, and the roadmap expands it to 5 GW by FY28. It supplies the company's own modules. Management also sells film to other module makers who will pay a premium for supply.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In encapsulants, we have 2 gigawatt live and are adding 3 gigawatt by FY 2028, taking us to 5 gigawatt.",
+     "market": "Encapsulant cost is around 7% to 10% of the module cost (per management)."
+    },
+    "numbers_note": "Encapsulant revenue is not given separately; it sits inside other businesses of ₹40.8 crore in Q2 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plant is mostly captive, and third-party sales are not quantified.",
+    "earnings_effect": "Management says in-house film saves 5-10% against buying it in.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In encapsulants, we have 2 gigawatt live and are adding 3 gigawatt by FY 2028, taking us to 5 gigawatt."
+     },
+     {
+      "doc": "T3",
+      "quote": "The savings which we get from our internal manufacturing are between 5% to 10%, depending on, you know, what prices we are able to secure the raw material, but it gives us an added advantage."
+     }
+    ],
+    "watch": "The savings depend on oil-linked raw material prices, which management says have risen sharply."
+   },
+   {
+    "name": "Transformers (Melcon, now Saatvik Transvolt Solutions)",
+    "kind": "acquisition",
+    "what": "The company entered transformer manufacturing by buying 80% of Melcon Transformers and Electricals. The share purchase agreement was signed on 23 April 2026, and the company was renamed Saatvik Transvolt Solutions Limited in September 2026. Management describes this as entry into power transmission and energy infrastructure. It plans to expand manufacturing, and it says it is still in a learning phase.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "INR1,000 crores, INR1,500 crores business in next three, four years; targeted about 8% to 10% of the market share",
+     "market": "about INR30,000 crores for transformer, slated to become about INR55,000 crores by 2031"
+    },
+    "numbers_note": "Melcon's turnover and the acquisition price are not shown in the excerpted filing.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The stated ₹1,000-1,500 crore target would be 17-25% of the guided ₹6,000 crore. However, management's overall target for all non-module businesses is only about 15% of revenue in two years, which caps transformers below that.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We entered the transformer manufacturing segment by acquiring an 80% stake in Melcon Transformers and Electricals Private Limited, marking Saatvik's strategic entry into the broader power transmission and energy infrastructure segment."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, the market size currently is about INR30,000 crores for transformer, which is also slated to become about INR55,000 crores by 2031."
+     }
+    ],
+    "watch": "No revenue for the unit has been disclosed, and management calls itself in a learning phase, so the ₹1,000-1,500 crore target is far from current scale."
+   },
+   {
+    "name": "Inverters (UDAY on-grid and UDAY Plus hybrid)",
+    "kind": "product",
+    "what": "UDAY on-grid inverters were launched in October 2025, followed by the UDAY Plus hybrid range in 2026, alongside an inverter assembly set-up. The aim is to capture more of each solar project's cost beyond the panel. Management says inverters are about 10% of project cost.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "October 2025 (on-grid); hybrid in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Non-module businesses targeted at about 15% of revenue in two years (all adjacencies combined)",
+     "market": "Inverters contribute to about 10% of project cost (per management)"
+    },
+    "numbers_note": "Inverter revenue is part of other businesses of ₹40.8 crore in Q2 FY27 and is not given separately.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No inverter-specific revenue or target is stated; only a 15% target for all non-module businesses combined.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Another key highlight is the successful launch of our Uday Series of on-grid solar inverters marking Saatvik's entry into the distributed solar and B2C segments."
+     },
+     {
+      "doc": "P1",
+      "quote": "Entered the hybrid inverter segment, strengthening our renewable energy product portfolio."
+     }
+    ],
+    "watch": "The company has no stated track record or scale in power electronics."
+   },
+   {
+    "name": "B2C solar kits (SuryaConnect) and e-commerce",
+    "kind": "customer_class",
+    "what": "The company has launched SuryaConnect turnkey on-grid solar kits for homes and small businesses, aimed at the PM Surya Ghar rooftop scheme. It has built a network of about 85-90 distributors and resellers and started selling on Amazon.in. This moves it from B2B module sales toward branded consumer sales.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "PM Surya Ghar targets one crore households; more than 50 lakh have rooftop solar"
+    },
+    "numbers_note": "Retail is about 12% of revenue, but that figure mostly reflects existing module retail sales, not the kits.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is stated for the kits or for e-commerce.",
+    "earnings_effect": "Not stated; management cites marketing spend to build brand awareness.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Currently, for the B2C, we have already developed a distribution dealer network, reseller network of close to about 85-90 distributors across India."
+     },
+     {
+      "doc": "P1",
+      "quote": "Commenced e-commerce operations, expanding our digital sales presence and customer reach."
+     }
+    ],
+    "watch": "Management itself notes heavy competition, and the consumer brand is unproven."
+   },
+   {
+    "name": "Lithium batteries and battery energy storage (Saatvik Power Storage Solutions)",
+    "kind": "business_line",
+    "what": "The company set up a wholly owned subsidiary for battery energy storage systems (BESS) in March 2026. It has launched a 5.12 kWh lithium battery product. Utility-scale BESS is still labelled as planned. Earlier, it described a 30 MW BESS project in Bihar that was awaiting land.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "March 2026 (subsidiary); battery product in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or capex figure for storage.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Expanded into lithium battery solutions to strengthen our presence in the energy storage segment."
+     },
+     {
+      "doc": "T3",
+      "quote": "In parallel, we launched Saatvik Power Storage Solutions Limited, focused on battery energy storage systems."
+     }
+    ],
+    "watch": "Management has said battery cells are not yet made in India and that the technology is still not settled, so this is early."
+   },
+   {
+    "name": "Solar water pumps (PM-KUSUM)",
+    "kind": "business_line",
+    "what": "Solar pumps were incubated in FY25. They earned about ₹50 crore in FY26 (about 1% of revenue), up from ₹9.41 crore in H1 FY26. MSEDCL has since awarded 5,000 pumps worth about ₹100 crore, following earlier orders of ₹30.24 crore.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "FY25 (incubated)",
+    "numbers": {
+     "revenue_cr": 50,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 1,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 100,
+     "capex_cr": null,
+     "target": null,
+     "market": "PM-KUSUM target: 30.8 GW solar capacity"
+    },
+    "numbers_note": "The order values exclude GST.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The single ₹100 crore MSEDCL order equals about 2.3% of trailing sales of ₹4,279 crore. FY26 pump revenue was about ₹50 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F059",
+      "quote": "The total order value of 5,000 Solar Photovoltaic Water Pumps is for an approximate amount of Rs. 100 Crores (exclusive of GST)."
+     },
+     {
+      "doc": "T3",
+      "quote": "also, that was 1% of our top line, which was about 50 crore of our revenue came from solar pumps."
+     }
+    ],
+    "watch": "The business depends on state utility orders under a scheme whose current phase has a March 2027 deadline."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-15",
+    "what": "Supply of solar PV modules, to be executed by December 2027",
+    "customer": "Solar Energy Corporation of India (SECI)",
+    "value_cr": 1041.63,
+    "new_segment": false,
+    "doc": "F056",
+    "quote": "has been awarded and has accepted an order from Solar Energy Corporation of India Limited (SECI) for the supply of Solar PV Modules, with an aggregate order value of INR 1,041.63 crores."
+   },
+   {
+    "date": "2026-03-27",
+    "what": "Supply of G12R solar cells, to be executed by March 2027",
+    "customer": "A solar module manufacturer (unnamed)",
+    "value_cr": 638.26,
+    "new_segment": true,
+    "doc": "F026",
+    "quote": "has received and accepted an order aggregating to INR 638.26 Crores from one renowned Solar Modules Manufacturer for the supply of Solar Cell G12 R Type."
+   },
+   {
+    "date": "2025-12-22",
+    "what": "Supply of solar PV modules, to be executed by December 2026",
+    "customer": "An independent power producer / EPC player (unnamed)",
+    "value_cr": 486,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "has received and accepted an order aggregating to INR 486 Crores from one renowned Independent Power producers/EPC Players for supply of solar PV modules."
+   },
+   {
+    "date": "2026-08-13",
+    "what": "Supply of solar PV modules, to be executed by March 2027",
+    "customer": "Vikran Engineering Limited",
+    "value_cr": 476,
+    "new_segment": false,
+    "doc": "F046",
+    "quote": "has received and accepted an order aggregating to INR 476 Crores from Vikran Engineering Limited for the supply of Solar PV Modules."
+   },
+   {
+    "date": "2026-08-11",
+    "what": "Supply of solar PV modules, to be executed by March 2027",
+    "customer": "An independent power producer / EPC player (unnamed)",
+    "value_cr": 400.16,
+    "new_segment": false,
+    "doc": "F045",
+    "quote": "order aggregating to INR 400.16 Crores from one renowned Independent Power producer/EPC Player for the supply of Solar PV Modules."
+   },
+   {
+    "date": "2026-09-03",
+    "what": "Supply of solar PV modules, to be executed by March 2027",
+    "customer": "Two independent power producers / EPC players (unnamed)",
+    "value_cr": 297.5,
+    "new_segment": false,
+    "doc": "F053",
+    "quote": "order aggregating to INR 297.5 Crores from two renowned Independent Power producers/EPC Players for the supply of Solar PV Modules."
+   },
+   {
+    "date": "2026-08-20",
+    "what": "Supply of solar PV modules, to be executed by March 2027",
+    "customer": "An independent power producer / EPC player (unnamed)",
+    "value_cr": 190,
+    "new_segment": false,
+    "doc": "F051",
+    "quote": "order aggregating to INR 190 Crores from one renowned Independent Power producer/EPC Player for the supply of Solar PV Modules."
+   },
+   {
+    "date": "2025-11-17",
+    "what": "Supply of solar PV modules, executed November-December 2025",
+    "customer": "An independent power producer / EPC player (unnamed)",
+    "value_cr": 177.5,
+    "new_segment": false,
+    "doc": "F001",
+    "quote": "order aggregating to INR 177.50 Crores from one renowned Independent Power producers/EPC Players for supply of solar PV modules."
+   },
+   {
+    "date": "2026-05-26",
+    "what": "Supply of TOPCon solar PV modules, to be executed by October 2026",
+    "customer": "An independent power producer / EPC player (unnamed)",
+    "value_cr": 171.45,
+    "new_segment": false,
+    "doc": "F043",
+    "quote": "INR 171.45 Crores from one renowned Independent Power producer/EPC Player for supply of solar"
+   },
+   {
+    "date": "2026-10-10",
+    "what": "5,000 off-grid solar water pumping systems under PM-KUSUM B",
+    "customer": "Maharashtra State Electricity Distribution Co. Ltd. (MSEDCL)",
+    "value_cr": 100,
+    "new_segment": true,
+    "doc": "F059",
+    "quote": "The total order value of 5,000 Solar Photovoltaic Water Pumps is for an approximate amount of Rs. 100 Crores (exclusive of GST)."
+   }
+  ],
+  "order_book": {
+   "value_cr": 8200,
+   "as_of": "6.35 GW, stated on the 14 August 2026 call. The order book rose to 6.68 GW (about 110% of installed module capacity) at 30 September 2026, but no rupee value was given for that figure.",
+   "doc": "T2",
+   "quote": "That's about INR7,800 crores. INR8,200 crores. Sorry, INR8,200 crores."
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-23",
+    "kind": "acquisition",
+    "with": "Melcon Transformers and Electricals Private Limited (now Saatvik Transvolt Solutions Limited)",
+    "what": "Purchase of 8,000 of 10,000 equity shares (80%)",
+    "opens": "Transformer manufacturing, power transmission and distribution equipment",
+    "value_cr": null,
+    "doc": "F038",
+    "quote": "for acquisition of 8,000 equity shares of Melcon Transformers and Electricals Private Limited"
+   },
+   {
+    "date": "2026-02-12",
+    "kind": "acquisition",
+    "with": "Intelligent Hydel Solutions Private Limited",
+    "what": "49% stake acquired by the EPC subsidiary Saatvik Cleantech EPC",
+    "opens": "Not stated in the documents",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "acquisition of 49% equity shares of Intelligent Hydel Solutions Private Limited."
+   },
+   {
+    "date": "2026-08-17",
+    "kind": "mou",
+    "with": "Government of Odisha",
+    "what": "MoU for the 3.6 GW Phase II cell facility",
+    "opens": "Expansion of cell capacity to 6 GW",
+    "value_cr": null,
+    "doc": "F050",
+    "quote": "Saatvik Solar Signs MoU with Odisha Government for 3.6 GW Phase II Cell Facility"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Tier-one wafer suppliers in China (unnamed)",
+    "what": "Long-term wafer supply contracts for the Odisha cell line",
+    "opens": "Wafer supply for in-house cell production until the company's own wafer plant is built",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "On the wafer side, we are already working on long-term contracts with the tier one suppliers in China."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Not named",
+    "what": "Equipment and technology tie-up for the Phase II cell line",
+    "opens": "The 3.6 GW Phase II cell capacity",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "The good news is that our first phase is ready, and the other thing is that our tie-up for our second phase is also there."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "ALMM List-II requires domestically made cells from June 2026, with a limited exemption until 31 December 2026; ALMM List-III for ingots and wafers follows from June 2028.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "ALMM List-II for solar cells came into force on 1st June 2026, with a limited exemption for net metering and open access projects commissioned by 31st December 2026."
+   },
+   {
+    "condition": "Domestic cell capacity is far smaller than module capacity, so cell-based DCR modules command higher prices (about ₹20-21 per watt against ₹12.5-13 for non-DCR).",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Domestic cell capacity is still only around 37 gigawatt against well over 200 gigawatt of module capacity."
+   },
+   {
+    "condition": "Indian solar demand is expected to keep growing.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Annual solar demand is expected to go from about 50 gigawatt in FY27 to 85 gigawatt by FY 2030."
+   },
+   {
+    "condition": "Input costs rose after the war began in February 2026: silver, aluminium, copper, oil-based encapsulants, freight and the rupee all moved against the company. Fixed-price orders could not pass these costs on, which compressed margins.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Oil has gone up from $60 to $100, which is also encapsulant, and oil-based; freight costs have gone up, and commodities, you know, the dollar is going up every day."
+   },
+   {
+    "condition": "Module-only manufacturing has become a crowded market, which weighs on margins and utilisation.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "one factor is that it has become a crowded market."
+   }
+  ],
+  "summary": "The main new thing is backward integration into solar cells. The 2.4 GW Odisha line is in trial runs, with production ramp-up targeted for December 2026, and 3.6 GW more is planned for FY28; 6 GW of ingots and wafers is also planned for FY29 but only at the planning stage. Integration arrives as ALMM List-II makes domestic cells mandatory and DCR modules sell at roughly ₹20-21 per watt against ₹12.5-13 for non-DCR. Illustratively, 2.4 GW of DCR output at stated prices would be about as large as today's ₹4,279 crore trailing sales. In parallel, the new 4 GW Gopalpur module plant began production on 2 November 2026 (1.3 GW so far), lifting module capacity to 8.8 GW. Management guides FY28 revenue of about ₹6,000 crore at about 12% EBITDA margin. On the August call this guidance was given for FY27; on the November call the same figures were attributed to FY27 and then corrected in the transcript to FY28. Smaller adjacencies have also been added: transformers via the Melcon acquisition (target ₹1,000-1,500 crore in three to four years), inverters, B2C solar kits and e-commerce, lithium batteries and storage, encapsulants and solar pumps (₹100 crore MSEDCL order). Together these earned only ₹40.8 crore in Q2 FY27, about 4% of sales, against a target of about 15% of revenue in two years. Much is unproven: cell timelines have slipped twice, Q2 FY27 EBITDA margin was 7.7% against 16.45% a year earlier, module utilisation was 58.5%, and debt-to-equity has risen to 1.37x with more capex ahead.",
+  "nothing_new_because": null
+ }
+}

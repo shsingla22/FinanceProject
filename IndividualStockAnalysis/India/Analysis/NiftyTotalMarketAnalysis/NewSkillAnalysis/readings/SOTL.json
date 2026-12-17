@@ -1,0 +1,378 @@
+{
+ "symbol": "SOTL",
+ "stamp": "f477391dd903f5f6743297e042ce0dc5",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:44:52",
+ "usage": {
+  "input": 97449,
+  "output": 6934,
+  "seconds": 55
+ },
+ "cost_usd": 0.528476,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5487.0,
+   "sales_prev_ttm_cr": 4016.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1709.0,
+   "sales_growth_latest_quarter": 0.5882899628252789,
+   "opm_pct": 17.0,
+   "industry": "Lubricants",
+   "broad_industry": "Petroleum Products",
+   "market_value_rank": 847
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2025-03-31",
+    "title": "Annual report for the year to 2025-03-31 (its opening part)",
+    "doc_id": "AR2025",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106488834",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Agreements — Agreement with Adfactors PR Private Limited for availing public relations services",
+    "doc_id": "106528414",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Savita Oil Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534345",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'Earnings Release of Q3 & 9M FY 2025-26 Financial Results'.",
+    "doc_id": "106534446",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — 'Investor Presentation of Q3 & 9M FY 2025-26'.",
+    "doc_id": "106544500",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Updates — 'Commissioning of Phase 2 of Synthetic Ester Manufacturing Plant at Mahad'.",
+    "doc_id": "106547453",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Savita Oil Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106613255",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106613352",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'Earnings Release Of Q4 & FY 2025-26 Financial Results'.",
+    "doc_id": "106614201",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Investor Presentation of Q4 & FY 2025-26'.",
+    "doc_id": "106647384",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 01, 2026.",
+    "doc_id": "106650923",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Savita Oil Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106726796",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Earnings Release of Q1 FY 2026-27 Financial Results'.",
+    "doc_id": "106728123",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'BRSR for the FY 2025-26'.",
+    "doc_id": "106730496",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — ''Investor Presentation of Q1 FY 2026-27.",
+    "doc_id": "106763775",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Savita Oil Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841928",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Earnings Release of Q2 FY 2026-27 Financial Results'.",
+    "doc_id": "106846364",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Investor Presentation of Q2 FY 2026-27'.",
+    "doc_id": "106856805",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — 'Deferment of Analyst/Institutional Investor Meeting'.",
+    "doc_id": "106883489",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Savita Oil Technologies makes petroleum specialty products: transformer oils, white and mineral oils, and formulated specialties such as waxes and cable-filling compounds. It also makes automotive and industrial lubricants under the SAVSOL brand. Its customers are power utilities and transformer makers, personal-care, pharma and plastics firms, vehicle makers, and a retail network. In FY2024-25, petroleum specialty oils were 71% of revenue, lubricating oils 28% and others 1%; by geography, sales were 82% domestic and 18% exports to over 75 countries. Sales over the last four quarters to September 2026 were ₹5,487 crore, against ₹4,016 crore in the four quarters before. The latest quarter's operating margin was 17%, against roughly 5–7% in FY25 and FY26.",
+  "new": [
+   {
+    "name": "SAVSOL Ester5 ester-based automotive lubricants",
+    "kind": "product",
+    "what": "SAVSOL Ester5 is a top-tier range of car and motorcycle engine oils built on ester molecules that the company makes itself. It describes itself as the first Indian lubricant company to make the ester molecule. Management says the range's sales grew at five times the industry rate in FY26. It is the main tool for moving the lubricant business towards premium products, and the company is also running trials with vehicle makers for advanced synthetic lubricants.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "April 2024, per the Chairman's message",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "positioning 'SAVSOL Ester5' as a technology leader in the automotive lubricant markets",
+     "market": null
+    },
+    "numbers_note": "No revenue is given for Ester5. Growth is stated only as 5x the industry growth rate. The product-portfolio page dates the launch to FY2023-24, while the Chairman's message says April 2024.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target for Ester5. It sits inside the lubricant division, which was 28% of FY25 revenue and grew at a high single-digit rate in FY26. Its possible share of total sales therefore cannot be sized.",
+    "earnings_effect": "Presented as a premiumisation strategy, which implies a richer mix. No margin is stated. The company says it is raising distribution and marketing spend, including a brand ambassador, to build the range.",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "The Savsol Ester5 automotive lubricant range continues to accelerate with sales growth 5X of the Industry growth in FY26, reinforcing the strategy to premiumise the portfolio through advanced technology."
+     },
+     {
+      "doc": "R1",
+      "quote": "Trials are ongoing with a number of OEMs for advanced synthetic lubricants for use in 2 wheeler and 4 wheeler applications."
+     }
+    ],
+    "watch": "Growth is stated only relative to the industry and never in rupees, so it is unproven whether Ester5 is large enough to move company sales."
+   },
+   {
+    "name": "Synthetic ester plant at Mahad (Phase 1 and Phase 2)",
+    "kind": "capacity",
+    "what": "The company built India's first in-house synthetic ester plant in the lubricant sector at Mahad. Phase 1 was commissioned on 16 October 2023, with about 3,000 tonnes a year of initial operating capacity and 5,000 tonnes of total capacity. Phase 2 was commissioned in February 2026 as a multipurpose plant. It can make esters for transformer fluids and for high-performance automotive and industrial lubricants. The plant supplies the ester products described in the other items.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Phase 1: 16 October 2023; Phase 2: announced as commissioned on 28 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Phase 1 capacity is stated as ~3,000 MTPA initial and 5,000 MT total. Phase 2 capacity and the capex for either phase are not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Phase 1's 5,000 tonnes compares with company volume above 5,00,000 KL in FY26, about 1% by volume. Phase 2 capacity and ester prices are not given, so the share of sales cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F006",
+      "quote": "The Company is pleased to announce the successful commissioning of Phase 2 of its Synthetic Ester manufacturing plant at its facility in Mahad."
+     },
+     {
+      "doc": "F006",
+      "quote": "This multipurpose plant designed to manufacture Synthetic Esters for Transformer Fluid applications, will also have the capability to manufacture Synthetic Esters for high performance Automotive and Industrial Lubricants."
+     }
+    ],
+    "watch": "No figures show how fully the plant is used or what it earns."
+   },
+   {
+    "name": "Ester-based transformer fluids (TRANSOL Synth) and export approvals, including the US",
+    "kind": "product",
+    "what": "TRANSOL Synth is a synthetic ester insulating fluid for transformers, launched in 2024 alongside the natural-ester bioTRANSOL. It extends the company's largest business, transformer oils. Domestic customers have taken it up, and it has won global approvals that the company says open exports. Management also planned to pursue ester opportunities in the US once a long approval process ended.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "paving the way for exports of these fluids in the coming years",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or export figure for ester transformer fluids is given, so its share of sales cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Additionally, the newly launched ester-based transformer fluid by your Company has been well received by domestic customers and has also received some very important global approvals paving the way for exports of these fluids in the coming years."
+     },
+     {
+      "doc": "R1",
+      "quote": "Further, your Company also plans to leverage on the Ester business opportunities in the US territories which has seen the long-drawn approval process coming to an end by middle of next year."
+     }
+    ],
+    "watch": "The later filings do not report on US approval or on ester export sales."
+   },
+   {
+    "name": "EV battery immersion coolants, energy storage and data-centre cooling fluids",
+    "kind": "business_line",
+    "what": "The company's R&D has developed ester-based fluids for immersion cooling of batteries and EV coolants. It reports new customers in EV and energy storage. Work on data-centre coolant fluids was still under development. These are end-markets the company was not previously in.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "FY2024-25, per the annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target for these fluids. FY25 R&D spend was only ₹3.61 crore (0.10% of turnover).",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "As a result, your Company was able to attract new customers in the field of EV and energy storage by offering innovative ester-based, efficient and environmentally friendly fluids for immersion cooling of batteries."
+     },
+     {
+      "doc": "R1",
+      "quote": "Work is also ongoing for the development of highly advanced and sophisticated fluids for Data Centre coolant applications."
+     }
+    ],
+    "watch": "These are early customer wins with no stated scale, and the data-centre fluids are still in development."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "A sharp rise in crude oil and refined-product prices and tighter supply lifted prices across the company's product range. Revenue rose 57% year-on-year in Q2 FY27 and the EBITDA margin rose to 17.3% from 6.0%.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "F013",
+    "quote": "The quarter witnessed a sharp rise in crude oil and refined product prices, coupled with tightening supply conditions, resulting in significant price increase in our input feedstocks"
+   },
+   {
+    "condition": "Volatile prices and tight supply continued into Q2 FY27, raising both feedstock costs and selling prices.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "F017",
+    "quote": "Volatility in crude oil and refined product prices, coupled with tighter supply, led to an increase in input feedstock costs and prices across the Company’s product portfolio during the quarter."
+   },
+   {
+    "condition": "The Middle East crisis threatened base-oil feedstock availability and caused port disruptions that sharply hit April 2026 volumes.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F013",
+    "quote": "The Middle East crisis created uncertainty around feedstock availability and caused logistical challenges at ports, sharply impacting April volumes; however, volumes began normalizing after April."
+   },
+   {
+    "condition": "Growth in India's power sector is expected to keep demand for transformer fluids, the company's largest product line, robust.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "With continued growth in the power sector expected in the coming years as well, demand for Transformer fluids is expected to remain robust."
+   }
+  ],
+  "summary": "The newest and by far the largest change at Savita is an industry shock rather than a product. After the Middle East crisis, crude and refined-product prices rose sharply and supply tightened. Revenue rose 57% year-on-year in Q2 FY27 and the EBITDA margin jumped to 17.3% from 6.0%; H1 FY27 EBITDA was ₹693 crore against ₹291 crore for all of FY26. The documents describe this as volatile and do not say how long it lasts. The genuinely new businesses are built on the company's own synthetic ester plant at Mahad, whose Phase 2 was commissioned in February 2026. They are the SAVSOL Ester5 premium lubricants (growing at 5x the industry rate), TRANSOL Synth ester transformer fluids with export approvals, and early customers for EV and battery immersion coolants and energy-storage fluids. None of these is given a revenue figure, and Phase 1 capacity of 5,000 tonnes is about 1% of company volume, so their share of sales cannot be sized from the documents. A Scheme of Arrangement was filed on 7 May 2026 without details. Two analyst plant visits were deferred 'due to exigencies'. There were no large orders or partnerships in the period.",
+  "nothing_new_because": null
+ }
+}

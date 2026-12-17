@@ -1,0 +1,785 @@
+{
+ "symbol": "360ONE",
+ "stamp": "d43ced3153c2eb84cfe4af385aeee524",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:47:57",
+ "usage": {
+  "input": 117621,
+  "output": 16205,
+  "seconds": 127
+ },
+ "cost_usd": 0.794584,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4663.0,
+   "sales_prev_ttm_cr": 3610.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1144.0,
+   "sales_growth_latest_quarter": 0.041894353369763104,
+   "opm_pct": 59.0,
+   "industry": "Stockbroking & Allied",
+   "broad_industry": "Capital Markets",
+   "market_value_rank": 221
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106823881",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106705327",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106601697",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106502460",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-15",
+    "title": "Investor presentation",
+    "doc_id": "106818733",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-16",
+    "title": "Investor presentation",
+    "doc_id": "106700165",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Acquisition — 360 ONE WAM LIMITED has informed the Exchange that the board of directors of 360 ONE Asset Management Limited- AMC, a wholly owned subsidiary of the Company, at its meeting held today, has approved incorporation of its wholly owned subsidiary -New Subsidiary for carrying out fund management business in Gujarat International Finance Tec-City (GIFT City). Upon incorporation, the New Subsidiary will ",
+    "doc_id": "106451091",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "General Updates — 360 ONE WAM LIMITED has informed the Exchange that SES ESG Research Pvt. Ltd., a company registered with SEBI as a 'Category II' ESG Ratings Provider, has assigned an ESG Score (Adjusted) of 78.2 out of 100 for the financial year ended March 31, 2025.",
+    "doc_id": "106452477",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Acquisition — incorporation of a wholly owned subsidiary of 360 ONE Asset Management Limited, a wholly owned subsidiary of the Company for carrying out fund management business in Gujarat International Finance Tec-City GIFT City. We wish to inform you that the aforesaid step-down wholly owned subsidiary of the Company is now incorporated in the name of 360 ONE Global Asset Management (IFSC) Limited with a corpo",
+    "doc_id": "106476539",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Outcome of Board Meeting — 360 ONE WAM LIMITED has submitted to the Exchange, Outcome of the Meeting of the Board of Directors of 360 ONE WAM LIMITED held on Thursday, 15th January, 2026.",
+    "doc_id": "106498176",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "News Verification — The Exchange has sought clarification from 360 ONE WAM LIMITED with respect to recent news item captioned 360 ONE Asset raises &#8377; 1,000 crore for Multi-Stage Defence & Space Strategy. The response from the Company is awaited.",
+    "doc_id": "106503381",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "News Verification — The Exchange has sought clarification from 360 ONE WAM LIMITED with respect to recent news item captioned 360 ONE Asset raises &#8377; 1,000 crore for Multi-Stage Defence & Space Strategy. The response from the Company is attached.",
+    "doc_id": "106503799",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — 360ONE: 360 ONE WAM LIMITED has informed the Exchange that NSE Sustainability Ratings and Analytics Limited has assigned a rating to the Company for the financial year ended March 31, 2025.",
+    "doc_id": "106539340",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — 360 ONE WAM LIMITED has informed the Exchange that today ESG Risk Assessments and Insights Limited, a company registered with SEBI as a Category I ESG rating provider, has assigned a rating of 71 to the Company.",
+    "doc_id": "106577482",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Disclosure of material issue — 360 ONE WAM LIMITED has informed regarding Disclosure of material events with respect to subsidiaries of the Company under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106593608",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — change of name of Batlivala & Karani Securities India Private Limited to 360 ONE Capital Market Private Limited in SEBI and Exchange records",
+    "doc_id": "106594494",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — 360 ONE WAM LIMITED has informed the Exchange that 360 ONE Global Asset Management (IFSC) Limited, a wholly owned subsidiary of 360 ONE Asset Management Limited and a step-down wholly owned subsidiary of the Company, has received in-principle approval from IFSCA to act as Fund Management Entity (Retail).",
+    "doc_id": "106594676",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Acquisition — 360 ONE WAM LIMITED has informed the Exchange that 360 ONE Alternates Asset Management Limited (\"Acquirer\"), a wholly owned subsidiary of the Company at its meeting held today has approved acquisition of entire fully paid up equity share capital of Quark Solar Private Limited",
+    "doc_id": "106594735",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure as per SEBI Master Circular dated January 30, 2026",
+    "doc_id": "106595561",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Outcome of Board Meeting — 360 ONE WAM LIMITED has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106595651",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Change in Management — change in Senior Management of the Company",
+    "doc_id": "106595690",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Press Release — a press release dated April 21, 2026, titled \"Press release for change in senior management\".",
+    "doc_id": "106595706",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — re-appointment of Internal Auditors",
+    "doc_id": "106595711",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — Communication to equity shareholders of the Company for tax deduction on first interim dividend for Financial Year 2026-27",
+    "doc_id": "106597324",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Acquisition — This is further to our intimation dated April 20, 2026, we wish to inform you that 360 ONE Alternates Asset Management Limited has completed the acquisition of Quark Solar s entire paid up equity share capital on fully diluted basis. Accordingly, Quark Solar has become a wholly owned subsidiary of the Acquirer and a step down wholly owned subsidiary of the Company w.e.f. April 30, 2026.",
+    "doc_id": "106605949",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — 360 ONE WAM LIMITED has informed the Exchange that 360 ONE Asset Management Limited (AMC), a wholly owned subsidiary of the Company, has received No Objection letter from SEBI on May 21, 2026, to undertake activities permitted under Regulation 21(b) of the SEBI (Mutual Funds) Regulations, 2026 through 360 ONE Global Asset Management (IFSC) Limited (GAM), a wholly owned subsidiary of AMC, in Gujara",
+    "doc_id": "106635454",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — 360 ONE WAM LIMITED has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106700117",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Amendment(s) — announcement under Reg 30 under SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106713848",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Commencement of commercial production/operations — 360 ONE WAM LIMITED has informed the Exchange that 360 ONE Global Asset Management (IFSC) Limited, a wholly owned subsidiary of 360 ONE Asset Management Limited and a step-down wholly owned subsidiary of the Company has received the Certificate of Registration from International Financial Services Centres Authority, to act as Registered Fund Management Entity (Retail).",
+    "doc_id": "106722688",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — 360 ONE WAM LIMITED has informed regarding Disclosure of material events with respect to subsidiaries of the Company under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106760777",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106776913",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — the ESG Rating",
+    "doc_id": "106784512",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 22, 2026.",
+    "doc_id": "106787761",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Appointment — Appointment of Mr Aashish Agarwal as Chief Executive Officer of the company w.e.f. February 15, 2027.",
+    "doc_id": "106787773",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Press Release — a press release dated September 22, 2026.",
+    "doc_id": "106787787",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106790715",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — ESG rating",
+    "doc_id": "106808228",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — 360 ONE WAM LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106818707",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — email communication dated October 16, 2026, sent to the equity shareholders of the Company with respect to the withholding of tax on the second interim dividend for the financial year 2026-27.",
+    "doc_id": "106820581",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Press Release dated October 22, 2026\".",
+    "doc_id": "106824491",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Commencement of commercial production/operations — 360 ONE WAM LIMITED has informed the Exchange that 360 ONE Distribution Services Limited (IFSC Branch), a branch of 360 ONE Distribution Services Limited, a wholly owned subsidiary of the Company, has received Certificate of Registration from International Financial Services Centres Authority ( IFSCA )",
+    "doc_id": "106837819",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106875293",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Other Restructuring — update on Disclosure of material event with respect to subsidiaries of the Company under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106881546",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "360 ONE WAM is a wealth and alternative-asset manager for wealthy Indian families. Its Wealth Management segment advises and manages money for about 9,000 ultra-high-net-worth (UHNI) and high-net-worth (HNI) families and corporates. That segment includes advisory mandates (360 ONE Plus), product distribution, lending against securities and broking, and from FY26 also institutional equities through 360 ONE Capital (formerly B&K Securities) and the ET Money app for mass-affluent investors. Its Asset Management segment runs alternative funds (private equity, private credit, real assets) and public-market strategies, managing ₹1,00,754 crore of recurring-fee assets. In Q1 FY27, Wealth made ₹614 crore of the ₹822 crore revenue from operations (about 75%) and Asset Management ₹208 crore (about 25%). In Q2 FY27, recurring (ARR) revenue was 79% of operating revenue and transaction/brokerage income about 21%. The ₹4,663 crore trailing 'sales' figure in the brief is higher than the sum of the reported quarterly revenue from operations (₹806 + 835 + 822 + 896 = ₹3,359 crore), so share-of-sales bands below are set against ₹4,663 crore and understate shares relative to reported operating revenue.",
+  "new": [
+   {
+    "name": "360 ONE Capital – institutional equities broking (B&K Securities acquisition)",
+    "kind": "acquisition",
+    "what": "The company acquired Batlivala & Karani Securities, an institutional equities broker and research house, and renamed it 360 ONE Capital. This gives it institutional broking, mid- and small-cap research coverage and access to corporate treasuries, which it did not have before. Management is using B&K research to lift equity brokerage from its own UHNI clients, and says this has already roughly doubled.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Acquisition intimated May 27, 2025; integration completed and rebranded by April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Listed equity brokerage seen 'increasing potentially at a healthy clip of 15 - 20% every year for the next 2 - 3 years'; UHNI/HNI equity brokerage 'should be doing around about ₹15 - 20 crores a month'",
+     "market": "550+ mid and small-cap companies under coverage, 300+ institutional clients, access to 600+ corporate treasuries"
+    },
+    "numbers_note": "Ranges as stated, not point figures. B&K top line was ₹220–250 crore a year before acquisition, with PBT of about ₹105–110 crore. Combined listed equity brokerage rose from ₹250–260 crore at the merger to about ₹310–320 crore a year. UHNI equity brokerage moved from ₹4–5 crore a month to ₹8–9 crore a month.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "B&K's stated ₹220–250 crore top line is about 5% of ₹4,663 crore of sales. Combined listed equity brokerage of ₹310–320 crore is about 7%. Stated growth of 15–20% a year keeps it in the 5–10% band.",
+    "earnings_effect": "B&K was profitable at acquisition (PBT about ₹100–110 crore on ₹220–250 crore top line). Extra UHNI brokerage from existing clients is described as captive business. There were acquisition-related ESOP costs of about ₹12–13 crore in Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The integration of B&K is now complete, and the Institutional Equities business has been rebranded as 360 ONE Capital."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think both the platforms put together at the point of coming together, we're doing around about Rs 250 - 260 crores of listed equity brokerage. I think today that number is already close to give or take 310 - 320."
+     },
+     {
+      "doc": "T1",
+      "quote": "We’ve seen the ₹4 - 5 crore number move to the ₹8 - 9 crore number. I see that growing steadily."
+     }
+    ],
+    "watch": "Brokerage depends on market volumes, and mutual-fund commission cuts from April 2026 trim the institutional business by a stated 2–3%."
+   },
+   {
+    "name": "Investment banking / equity capital markets (ECM) build-out",
+    "kind": "business_line",
+    "what": "On top of the B&K platform, the company is hiring an investment banking team to win IPO and other equity capital market mandates. It says it has been or will be appointed on 8–10 issues. It expects the full team in place by March 2027 and meaningful banking revenue from Q1 FY28.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Team hiring began in FY26; early mandates in H1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Q1 FY27 (less than ₹8 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "if transaction brokerage revenue reaches ₹750–1,000 crore over 2–3 years, 15–20% to come from ECM",
+     "market": null
+    },
+    "numbers_note": "ECM revenue was stated only as 'less than Rs8 odd crores' for Q1 FY27.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "15–20% of a ₹750–1,000 crore transaction revenue pool is about ₹112–200 crore. That is roughly 2–4% of ₹4,663 crore of sales.",
+    "earnings_effect": "This is an investment phase. Management says capital markets hires take the longest to break even, and a big build could lift the cost-to-income ratio by up to 100–200 basis points.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We’ve been appointed / will be appointed in around about 8 - 10 issues across the spectrum."
+     },
+     {
+      "doc": "T2",
+      "quote": "But over a period of 2 - 3 years, if the transaction brokerage revenue number was to be somewhere between the Rs 750 - 1,000 crores, I would expect 15 odd percent, 15% to 20% to come out of the ECM side."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think revenue from that business for the last quarter would be less than Rs8 odd crores."
+     }
+    ],
+    "watch": "ECM fees are lumpy and depend on the IPO cycle, and the senior banking team is still being assembled."
+   },
+   {
+    "name": "HNI wealth segment (Reserve)",
+    "kind": "customer_class",
+    "what": "This is a phygital (digital plus relationship-manager) wealth service for clients with ₹10–50 crore. It extends the firm below its core UHNI base and acts as a feeder into UHNI. AUM grew from ₹400–500 crore at the start of FY26 to over ₹8,000 crore by September 2026. Part of that growth came from moving about ₹2,000 crore of smaller UHNI relationships into HNI.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Build-out through FY26 (described in T3 as one of three new businesses of the last 24–36 months)",
+    "numbers": {
+     "revenue_cr": 7,
+     "revenue_period": "Q1 FY27 (HNI segment revenue from operations; OPBT −₹13 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "break even on direct costs 'soon'; earlier 'by end of this year'",
+     "market": "200,000+ household opportunity"
+    },
+    "numbers_note": "AUM of about ₹8,800 crore includes about ₹2,000 crore transferred from UHNI. Revenue recognition on moved mutual fund assets starts with a 12-month lag.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹8,000+ crore at the stated ~90 basis points retention implies about ₹72 crore a year. That is about 1.5% of ₹4,663 crore of sales. Q1 FY27 revenue was ₹7 crore.",
+    "earnings_effect": "Currently loss-making (OPBT −₹17 crore in Q4 FY26, −₹13 crore in Q1 FY27). Retention is higher than UHNI distribution (85–90 bps against 71–73 bps), and breakeven is expected to help the cost-to-income ratio.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It now manages over ₹8,000 crores at healthy retentions for over 1,500 clients and about 60 relationship managers."
+     },
+     {
+      "doc": "T1",
+      "quote": "With productivity improving and a growing feeder pipeline into UHNI, we expect the business to break even on direct costs soon."
+     },
+     {
+      "doc": "T2",
+      "quote": "managing in excess of Rs 5,000 crores of AUM for 800+ clients at ARR retention yield of around 90 basis points."
+     }
+    ],
+    "watch": "Breakeven has been promised repeatedly, and part of the AUM jump is an internal transfer rather than new money."
+   },
+   {
+    "name": "ET Money – mass-affluent digital wealth platform",
+    "kind": "product",
+    "what": "ET Money is a consumer investing app, consolidated in FY26, that has been restructured into a 'full lifecycle digital wealth platform'. It offers a choice between distribution and subscription advisory, plus AI-assisted advice for affluent investors. It opens the mass-affluent customer class to the firm.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Consolidated and restructured during FY26",
+    "numbers": {
+     "revenue_cr": 10,
+     "revenue_period": "Q1 FY27 (Mass Affluent segment revenue from operations; OPBT −₹7 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "close to break even by end of Q4 FY27",
+     "market": "5.5 lakh plus active users"
+    },
+    "numbers_note": "ET Money ARR AUM, including advisory and regular-code mutual funds, was stated at about ₹3,300–3,400 crore. The distribution segment added over ₹700 crore of ARR AUM in nine months.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Q1 FY27 revenue of ₹10 crore annualises to about ₹40 crore, under 1% of ₹4,663 crore of sales. No revenue target is given.",
+    "earnings_effect": "Loss-making. The run-rate loss is about ₹3–4 crore a quarter excluding exit costs, and breakeven is expected by Q4 FY27, which management says supports a 100–150 bps cost-to-income improvement together with HNI.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "With the business reset behind us, ET money is now built for profitable growth."
+     },
+     {
+      "doc": "T1",
+      "quote": "Its base of 5.5 lakh plus active users is being taken towards a full lifecycle digital wealth platform."
+     },
+     {
+      "doc": "T2",
+      "quote": "we are now down to around about a 3 - 3.5 - 4 crores quarterly loss per quarter."
+     }
+    ],
+    "watch": "The monetisation model is still being proven, and breakeven timelines have already slipped once."
+   },
+   {
+    "name": "UBS global collaboration",
+    "kind": "partnership",
+    "what": "UBS became a shareholder through warrants that were converted into shares in October 2026. A global collaboration framework covers bidirectional client referrals, cross-platform fund access and offshore distribution of 360 ONE funds. About $300–325 million of flows moved between the firms in the three months to Q2 FY27.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Collaboration framework signed November 2025; flows began around May–June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "exchange $600–700 million of flows over the current financial year; 40–50 bps retention",
+     "market": null
+    },
+    "numbers_note": "The documents give no rupee conversion. At ₹85 per US$, $600–650 million is about ₹5,100–5,525 crore. The warrant conversion brought in ₹1,583.85 crore of capital (balance 75% of the exercise price).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹5,100–5,525 crore of flows at the stated 40–50 bps retention is roughly ₹20–28 crore a year. That is under 1% of ₹4,663 crore of sales.",
+    "earnings_effect": "Described as accretive with no disproportionate cost. The new capital initially dilutes return on equity; tangible RoE was 16.9% in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, in total, I think round about $300 - 325 million has kind of happened over the last three months."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think all things being equal, we would expect it to grow to the 600 - 700 odd million number over the course of this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think it’s safe to assume 40 - 50 basis points of retention would broadly come through."
+     }
+    ],
+    "watch": "Revenue-sharing terms are early, the flows are small against ₹3.5 lakh crore of ARR AUM, and some flows go out from 360 ONE to UBS."
+   },
+   {
+    "name": "GIFT City (IFSC) fund management and broking",
+    "kind": "geography",
+    "what": "The company set up 360 ONE Global Asset Management (IFSC) Limited. It got a SEBI no-objection and an IFSCA registration as a retail fund management entity in August 2026. An IFSC branch of its distribution arm was registered in October 2026 as broker-dealer, clearing member, depository participant, research entity and distributor. Together these give it an offshore platform for global investors in India and for resident Indians investing abroad.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Subsidiary incorporated December 23, 2025; registrations August 3 and October 31, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue or capital figures are stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, AUM target or capital commitment for the GIFT City operations.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F023",
+      "quote": "has received the Certificate of Registration from International Financial Services Centres Authority, to act as Registered Fund Management Entity (Retail)."
+     },
+     {
+      "doc": "F035",
+      "quote": "360 ONE Distribution Services Limited (IFSC Branch), a branch of 360 ONE Distribution Services Limited, a wholly owned subsidiary of the Company, has received Certificate of Registration from International Financial Services Centres Authority ( IFSCA )"
+     },
+     {
+      "doc": "T1",
+      "quote": "Resident Indians want to invest globally, global institutions are refocusing on India, and Gift City is opening new opportunities in asset management and broking."
+     }
+    ],
+    "watch": "Operations are only just licensed, and no business volumes have been disclosed."
+   },
+   {
+    "name": "Specialised Investment Funds (SIF)",
+    "kind": "product",
+    "what": "SIFs are a new SEBI fund category, and the company has launched its own (Dyna-SIF), which has crossed ₹1,000 crore. Management says SIFs, together with fund performance, give it confidence to build mutual fund sales teams, and that some PMS-style strategies will move into SIF and pooled structures.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY27 (SIF category newly introduced)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "build out the SIF platform",
+     "market": null
+    },
+    "numbers_note": "Only AUM is given: Dyna-SIF above ₹1,000 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹1,000 crore of AUM, even at the ~79 bps listed mutual fund retention shown in P2, is under ₹10 crore a year, well under 1% of ₹4,663 crore of sales. No target is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In public markets, fund performance was strengthened, and our SIF strategy has gained traction with Dyna-SIF AUM crossing ₹1,000 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think for us now, obviously the introduction of SIFs, together with our sustained performance over the last 4 - 5 years gives us much more confidence to maybe potentially build out sales teams on the mutual fund side."
+     }
+    ],
+    "watch": "Management says it will stay measured on mutual funds, and listed-side fees are under pressure."
+   },
+   {
+    "name": "COMPASS in-house AI platform",
+    "kind": "technology",
+    "what": "COMPASS is a proprietary, governed AI layer now live across wealth, asset management and enterprise functions. It gives relationship managers research, prospecting, a full client view and next-best-action alerts. It is meant to raise RM productivity rather than earn revenue directly.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Live by Q2 FY27 (AI pilots mentioned in Q3 FY26)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "judged on efficiency, commercial impact, quality and control",
+     "market": null
+    },
+    "numbers_note": "Internal tool; no figures are stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an internal productivity tool with no stated revenue.",
+    "earnings_effect": "Aimed at efficiency. Management targets a cost-to-income ratio moving towards 46–47% over 12–18 months, but does not attribute any amount to COMPASS.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "COMPASS, our proprietary and governed AI layer, is live across wealth, asset management, and enterprise functions."
+     }
+    ],
+    "watch": "No measured productivity gain has been disclosed yet."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-15",
+    "what": "Appointments on equity capital market issues for the new investment banking arm",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We’ve been appointed / will be appointed in around about 8 - 10 issues across the spectrum."
+   },
+   {
+    "date": "2026-10-15",
+    "what": "First European institutional mandate for the asset management business, plus a top-up from an existing global mandate",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We won our first European institutional mandate and received a top-up from an existing global mandate."
+   },
+   {
+    "date": "2026-01-15",
+    "what": "First private equity mandate from a global institution",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "In this regard, we are happy to state that we have our first mandate from a global institution in the private equity vertical in Q3."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-22",
+    "kind": "partnership",
+    "with": "UBS AG",
+    "what": "Conversion of 2,05,02,939 warrants into equity shares at ₹1,030 each, alongside a global wealth collaboration framework",
+    "opens": "Bidirectional client referrals, cross-platform product access and offshore distribution for 360 ONE funds",
+    "value_cr": 1583.85,
+    "doc": "F034",
+    "quote": "receipt of Rs. 1583,85,20,377.50/- i.e. the balance 75% of the warrant exercise price from the allottee"
+   },
+   {
+    "date": "2026-04-20",
+    "kind": "acquisition",
+    "with": "Batlivala & Karani Securities India Private Limited (now 360 ONE Capital Market Private Limited)",
+    "what": "Rename of the acquired institutional broker after regulatory approvals",
+    "opens": "Institutional equities broking, research and an investment banking platform",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "change of name of Batlivala & Karani Securities India Private Limited to 360 ONE Capital Market Private Limited in SEBI and Exchange records"
+   },
+   {
+    "date": "2026-04-30",
+    "kind": "acquisition",
+    "with": "Quark Solar Private Limited",
+    "what": "Acquisition of 100% of Quark Solar by 360 ONE Alternates Asset Management for ₹9.385 crore in cash, completed April 30, 2026",
+    "opens": "Purpose not stated in the documents; the alternates business lists renewables among its strategies",
+    "value_cr": 9.385,
+    "doc": "F012",
+    "quote": "360 ONE Alternates Asset Management Limited (\"Acquirer\"), a wholly owned subsidiary of the Company at its meeting held today has approved acquisition of entire fully paid up equity share capital of Quark Solar Private Limited"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Record IPO and monetisation activity, including the NSE listing, releasing liquidity to promoters and families",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "close to 70 companies raised ₹90,500 crores through IPOs during the quarter, including the landmark listing of NSE."
+   },
+   {
+    "condition": "SEBI changes (co-investment rules, accredited investors, SIFs) expanding what alternates and wealth managers can offer",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Recent changes including the co-investment guidelines, accredited investors, introduction of SIFs, allows us to play directly to our strengths as well as a compliance-first organization."
+   },
+   {
+    "condition": "Weak listed markets and FPI selling, which caused a negative ₹44 crore other income in Q2 FY27 and softer transaction income",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Benchmark indices stayed under pressure through the quarter, weighed down by persistent FPI selling, global rate concerns, and geopolitical uncertainty."
+   },
+   {
+    "condition": "Fee pressure on listed-equity asset management",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "The only place where we see a little bit of retention pressure, which will kind of keep playing out is on the pure listed side of the asset management business."
+   },
+   {
+    "condition": "New, often PE-backed, competitors entering wealth management and competing for talent; management sees no margin reset",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So rightfully, it's a sector which is attractive for new competition to kind of get in."
+   }
+  ],
+  "summary": "360 ONE is still mainly a UHNI wealth and alternates manager, but it has added several new pieces in the last two years. The largest is 360 ONE Capital, the acquired B&K institutional broker. B&K had a ₹220–250 crore top line, and combined listed equity brokerage is now about ₹310–320 crore a year, roughly 5–7% of the ₹4,663 crore sales base. An investment banking/ECM arm is being built on top of it. Management hopes ECM can be 15–20% of a ₹750–1,000 crore transaction pool, about ₹112–200 crore or 2–4% of sales, but Q1 FY27 ECM revenue was under ₹8 crore. The HNI segment (over ₹8,000 crore AUM, ₹7 crore quarterly revenue) and ET Money (₹10 crore quarterly revenue) are each under 2% of sales and still loss-making. Their expected breakeven is the main stated earnings lever, a 100–150 bps cost-to-income improvement. The UBS collaboration ($300–325 million of flows so far, 40–50 bps retention), GIFT City licences and the new SIF product are strategically useful but small in revenue terms. Still unproven: the ECM revenue ramp, HNI and ET Money breakeven after earlier delays, and whether UBS and GIFT City flows become material.",
+  "nothing_new_because": null
+ }
+}

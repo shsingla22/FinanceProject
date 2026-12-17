@@ -198,15 +198,15 @@ From the documents:
 - *call of 25 May 2026* — “Our proactive approach positions our partners to comply seamlessly as this important regulation takes effect, starting in Jan 2027 for new commercial vehicle models and extend into all commercial vehicles by October 2027.”
 - *call of 11 Nov 2026* — “In light of the draft notification released for Phase 3 BS-VII implementation 2029 for passenger cars and 2031 for commercial vehicles, alongside draft 215 test procedures, Bosch has initiated early platform and powertrain architecture consultations with OEMs across all segments.”
 
-**Across the industry** (Auto Components & Equipments): of the 8 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Auto Components & Equipments): of the 61 other companies read, 98% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 17 Feb 2026 | CFO: effective | Tillmann Olsen takes over from Karin Gilges (group company); Chief Financial Officer (Key Managerial Personnel). moved to another role in the company or group | 25 |
+| 17 Feb 2026 | CFO: effective | Tillmann Olsen takes over from Karin Gilges (group company); Chief Financial Officer. moved to another role in the company or group | 25 |
 
 From the filings: “Based on the recommendations of the Nomination and Remuneration Committee, approved the appointment of Mr. Tillmann Olsen as the Chief Financial Officer of the Company with effect from June 01, 2026.”
 

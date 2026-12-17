@@ -195,15 +195,13 @@ From the documents:
 - *call of 28 Oct 2026* — “Largely, some of the districts or states might be facing challenges due to drought or high oil prices, but the data has not shown any kind of stress till now.”
 - *call of 29 Apr 2026* — “And the ECL guideline as it would come and we need to follow from 1st April 2027, obviously some of it will have an impact on Stage 1, Stage 2, but then your accelerated provisioning at Stage 3 might get released.”
 
+**Across the industry** (Other Bank): of the 5 other companies read, 60% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
-| Announced | What | The change | Counts |
-|---|---|---|---:|
-| 27 Apr 2026 | CFO: effective | Gaurav Jain takes over from Vimal Jain (internal); Chief Financial Officer (“CFO”). death | 25 |
-
-From the filings: “Appointment of Mr. Gaurav Jain as Chief Financial Officer (“CFO”) of the Bank with effect from April 27, 2026.”
+No change of owner, chief executive or chief financial officer in that window.
 
 ## A newer company
 
@@ -224,12 +222,12 @@ The rating comes after the findings and is built from them by fixed tables; the 
 | Part | Score | How |
 |---|---:|---|
 | 1a. New business and products | 65 | 1 × 50 + 0.3 × 35 + 0.15 × 32 (each: the size it can reach × its stage × how new it is) |
-| 1b. A new management | 25 | a new chief financial officer |
-| 1c. New industry conditions | 0 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **45** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | 40 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **49** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **48** | 15% of the rating |
 | **3. New high off a proper base** | **9** | 30% of the rating |
-| **Rating** | **35 — D** |  |
+| **Rating** | **37 — D** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

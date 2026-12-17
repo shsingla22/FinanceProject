@@ -1,0 +1,475 @@
+{
+ "symbol": "VADILALIND",
+ "stamp": "63dd8f4426e850d356dc0b2959f36b54",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:56:37",
+ "usage": {
+  "input": 38751,
+  "output": 10019,
+  "seconds": 79
+ },
+ "cost_usd": 0.35538400000000003,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1798.0,
+   "sales_prev_ttm_cr": 1327.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 463.0,
+   "sales_growth_latest_quarter": 0.35777126099706735,
+   "opm_pct": 18.0,
+   "industry": "Dairy Products",
+   "broad_industry": "Food Products",
+   "market_value_rank": 804
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-12-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106881704",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-02",
+    "title": "Investor presentation",
+    "doc_id": "106876665",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Vadilal Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439226",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Vadilal Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526814",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Resignation — Resignation of Mr. Shivakumar Dega as Independent Director of the company w.e.f. February 17, 2026.",
+    "doc_id": "106538706",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "Resignation — Resignation of Mr. Shivakumar Dega as Independent Director of the company w.e.f. February 17, 2026.",
+    "doc_id": "106541937",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — Appointment of Mr. Nagarajan Sivaramakrishnan as an Interim Chairman of the Board of Directors of the Company.",
+    "doc_id": "106618938",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Vadilal Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106643777",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106643851",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Vadilal Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026 .",
+    "doc_id": "106739291",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106778843",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106802038",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 30.09.2026",
+    "doc_id": "106802150",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Vadilal Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836425",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Vadilal Industries makes ice cream and processed foods at three plants in India: Pundhra (Gujarat) and Bareilly (Uttar Pradesh) for ice cream, and Dharampur (Gujarat) for processed foods. In India it sells everything ex-factory to Vadilal Enterprises Ltd (VEL), a separately listed promoter-group company that handles distribution under a supply agreement. Abroad it sells through wholly owned US and Australian subsidiaries and direct exports to 23 countries. In H1 FY27 ice cream was 78% of sales and frozen and processed foods 22%; India was 69% of sales and outside India 31% (37% over the last 12 months). Sales for the four quarters to September 2026 were ₹1,798 crore.",
+  "new": [
+   {
+    "name": "Pundhra expansion, high-speed lines and automated cold store (ASRS)",
+    "kind": "capacity",
+    "what": "A Board-approved investment of about ₹320 crore at the main Gujarat ice cream plant. It adds capacity, modernises the plant, installs new high-speed lines and builds an automated storage and retrieval system, which management says is the first in the Indian ice cream industry. It is the largest part of a ₹350 crore programme. Management calls it step one towards doubling capacity in three to four years.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Under execution as of November 2026; H1 FY27 capex was ₹91 crore across the programme",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 320,
+     "target": "Ready by October 2027; in the medium term, which is the next three years to four years, we are looking at doubling our capacity",
+     "market": "Indian ice cream market about ₹24,000 crore in 2025, forecast about ₹64,000 crore by 2034 (third-party estimates)"
+    },
+    "numbers_note": "₹170 crore of term loans are sanctioned for the ₹350 crore plan. No output or revenue figure is given for the new capacity.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This adds capacity to the existing ice cream business rather than creating a separate revenue stream. Peak utilisation is 70–75% today and the goal is to double capacity in 3–4 years, but no revenue attached to the new capacity is stated.",
+    "earnings_effect": "Management says it should improve efficiency, flexibility and automation. Depreciation will rise once it is commissioned. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At our Pundhra facility in Gujarat, we are undertaking an investment of approximately INR320 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "An important component of this is the ASRS, which is an Automated Storage and Retrieval System, which we believe is the first of its kind in the ice cream industry in India."
+     },
+     {
+      "doc": "T1",
+      "quote": "actually in the medium term, which is the next three years to four years, we are looking at doubling our capacity."
+     }
+    ],
+    "watch": "The new capacity is ready only in October 2027, and whether demand fills it depends on weather-driven seasonal peaks and on distribution by a separate company, VEL."
+   },
+   {
+    "name": "Bareilly extrusion line for premium formats",
+    "kind": "capacity",
+    "what": "A ₹30 crore extrusion line at the Bareilly plant in Uttar Pradesh. It lets the company make premium formats and serves North and East India. The building is under construction and the line is due to start by March 2027.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Under execution as of November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 30,
+     "target": "Live by March 2027",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, volume or revenue figure is stated for the line. It is ₹30 crore of the ₹350 crore programme, against ₹1,798 crore of trailing sales.",
+    "earnings_effect": "Management links it to premiumisation and mix improvement, which it says supports margins. Not quantified.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The line that we are installing there is an extrusion line that is expected to be operational by March 2027."
+     },
+     {
+      "doc": "P1",
+      "quote": "New line for premium formats"
+     }
+    ],
+    "watch": "The line is not yet running, and its contribution to premium sales is unquantified."
+   },
+   {
+    "name": "Possible greenfield plant at Bareilly",
+    "kind": "capacity",
+    "what": "The company is evaluating a new greenfield ice cream plant at Bareilly as the next phase of capacity. Land is being acquired and plans are being finalised. No investment decision has been taken.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Land acquisition under way as of December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No cost, capacity or timeline is given, and the investment is still subject to the company's capital-allocation process.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Separately, we are also evaluating the next phase of capacity development at Bareilly, including a potential greenfield manufacturing facility, for which land acquisition and planning activities are currently underway as we speak."
+     }
+    ],
+    "watch": "This is still only an evaluation, with no approved spend or timeline."
+   },
+   {
+    "name": "Premium innovation pipeline (14 launches in 2026 across four premium ranges)",
+    "kind": "product",
+    "what": "In 2026 the company launched 14 products, against 9–10 in earlier years. They span four premium ranges: impulse sticks, gourmet tubs, a fruit range and a natural kulfi range. Management says new products roughly doubled their contribution to turnover this year and helped lift gross margin.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "2026 summer season",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The company does not disclose what share of sales new products make up.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says only that innovation's contribution to turnover 'possibly doubled'. No base figure is given, so the share cannot be sized.",
+    "earnings_effect": "Positioned as premiumisation and mix improvement. H1 FY27 gross margin rose 60 basis points to 47.5%, attributed partly to premium offerings.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During 2026, we introduced 14 new products compared to 9 or 10 earlier. These launches spanned 4 premium product ranges."
+     },
+     {
+      "doc": "T1",
+      "quote": "specifically this year, we possibly doubled the contribution of our innovation to the total turnover versus the previous years."
+     }
+    ],
+    "watch": "These are mostly variants within existing ice cream formats, and their scale is undisclosed."
+   },
+   {
+    "name": "Co-branded ice creams with Parle",
+    "kind": "partnership",
+    "what": "The company has partnered with biscuit and confectionery maker Parle to launch Hide & Seek and Melody-branded ice creams in certain markets. It is a brand collaboration aimed at younger consumers and premiumisation.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "2026 launches",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or volume is given for the co-branded products, which are sold only in certain markets.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "where we have partnered with Parle, and we have launched products like Hide and Seek and Melody Ice Creams in certain markets."
+     }
+    ],
+    "watch": "The terms, royalty economics and sales of the collaboration are undisclosed."
+   },
+   {
+    "name": "North America food service (restaurant) channel",
+    "kind": "customer_class",
+    "what": "The US subsidiary has begun selling to restaurants, a channel it says it has only just started to serve. It sees more than 8,000 potential restaurant customers in North America. The US business already sells to more than 2,000 retail stores.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Recently begun, as of December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "8,000+ potential restaurant customers in North America"
+    },
+    "numbers_note": "For context only: the US subsidiary had H1 FY27 sales of ₹302 crore (US$32 million). No food-service figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only a prospect count of 8,000+ restaurants is given. There is no revenue, order or target figure.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Second, we are going to dive deeper into the food service business, where we see more than 8,000 potential restaurant customers in North America, a channel we have just begun to serve."
+     }
+    ],
+    "watch": "No revenue has been shown yet, and US growth slowed to 8% in dollars in H1 FY27."
+   },
+   {
+    "name": "Own US manufacturing plant",
+    "kind": "capacity",
+    "what": "The US subsidiary makes ice cream tubs, kulfi sticks and dollies at its own plant and also supplies Australia from it. Management says the plant became valuable this year because it reduces exposure to US import tariffs. The majority of volume will still come from India.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Start date not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "A one-off ₹21 crore refund of US import duties appeared in other income in Q1 FY27. It is not plant revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says only 'a small percentage' of North American volume will be made in the US, without a figure.",
+    "earnings_effect": "Hedges tariff costs. Unit economics are monitored but not disclosed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We also make products in our US plant, including ice cream tubs, Kulfi sticks, and dollies."
+     },
+     {
+      "doc": "T1",
+      "quote": "Owning a US plant has become really valuable this year because it reduces our exposure to import tariffs."
+     },
+     {
+      "doc": "T1",
+      "quote": "we believe that majority of our volume would still be sourced from India, and a small percentage will continue to be run from the US operations."
+     }
+    ],
+    "watch": "Its value depends on US tariff policy, and its output is deliberately kept small."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-30",
+    "what": "A revised 12-month supply agreement with Vadilal Enterprises (VEL), the company's domestic distributor, covering November 2026 to October 2027. It was agreed after VEL's public shareholders first rejected renewal of the 10-year agreement that expired on 30 September 2026. Shareholders of both companies approved it at the October 2026 EGM. On the call an analyst cited a related-party approval limit of ₹1,373 crore; management did not confirm that figure.",
+    "customer": "Vadilal Enterprises Ltd (promoter-group related party)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F010",
+    "quote": "the parties have agreed to enter into a supply agreement on certain revised terms for a period of 12 (twelve) months from November 1, 2026 to October 31, 2027"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Parle",
+    "what": "Co-branded Hide & Seek and Melody ice creams",
+    "opens": "Brand collaborations that reach new consumer segments and support premiumisation",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "where we have partnered with Parle, and we have launched products like Hide and Seek and Melody Ice Creams in certain markets."
+   },
+   {
+    "date": "2025-03-29",
+    "kind": "acquisition",
+    "with": "Vadilal International Pvt Ltd (promoter-group owner of the Vadilal trademark)",
+    "what": "Proposed merger of the trademark-owning company into Vadilal Industries, pending SEBI approval for about 18–20 months",
+    "opens": "Ownership of the Vadilal brand, which the company now uses as a non-exclusive licensee",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "The Board approved merging it into VIL in March 2025; regulatory approvals awaited."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Unnamed partner plant in Canada",
+    "what": "Contract manufacturing for the Canadian market",
+    "opens": "Access to Canada, which restricts dairy imports",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "In Canada, which restricts dairy imports, we work with a partner plant."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Dairy input inflation of 10–15% is expected, and the company is preparing calibrated price increases",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "we can anticipate you know, 10% to 15% inflation in dairy prices moving forward."
+   },
+   {
+    "condition": "US import tariffs on the company's products shaped last year's North American results. The own US plant cuts exposure, and a ₹21 crore one-off duty refund was booked.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "if you think about the North America market and our business results last year, a big percentage of that was due to the tariffs imposed on our products."
+   },
+   {
+    "condition": "Indian consumption is shifting from loose, unbranded ice cream to brands, which favours scale players. Unbranded ice cream is about 38% of the market.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "As India moves from loose ice cream to trusted brands, scale players with brand, plants and cold chain gain the most"
+   },
+   {
+    "condition": "Fast growth of quick-commerce channels, which need specific formats",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the formats that are specific to fast-growing channels like quick commerce, etcetera, we are in a good position to support that as we supported in the previous summer season as well."
+   },
+   {
+    "condition": "Wartime shortages of packaging and raw materials, which management says it weathered better than peers thanks to its vendor relationships",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Like even this year, during the war time, when a lot of companies were facing shortages in either packaging material or in raw material, we at Vadilal were very well-placed in that competitive context"
+   }
+  ],
+  "summary": "Little at Vadilal Industries is new to the company; the newness is mostly investment and extension within its existing ice cream and frozen-food business. The biggest item is a ₹350 crore capacity programme: ₹320 crore at Pundhra including India's first automated ice cream cold store, due in October 2027, and ₹30 crore for a Bareilly extrusion line for premium formats, due in March 2027. A possible greenfield plant at Bareilly is also being evaluated, and management aims to double capacity in three to four years. On the product side, 14 premium launches in 2026 and co-branded ice creams with Parle roughly doubled new products' contribution to turnover, though no figure is given. In North America the company has just begun selling to restaurants, citing 8,000+ prospects, and its own US plant hedges import tariffs. None of these has a stated revenue figure against trailing sales of ₹1,798 crore, so their potential share cannot be sized from the documents. Management links them to premium mix and operating leverage; H1 FY27 EBITDA margin was 23.1% excluding a one-off ₹21 crore US tariff refund. What remains unproven: dairy inflation of 10–15% ahead, US growth slowing to 8% in dollars, domestic distribution that rests on a one-year agreement with promoter-group VEL, and a brand merger still awaiting SEBI after about 18–20 months.",
+  "nothing_new_because": null
+ }
+}

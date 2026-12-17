@@ -1,0 +1,1241 @@
+{
+ "symbol": "KTKBANK",
+ "stamp": "a20b3c78602a4eda7907a307bb5cd6a0",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:54:02",
+ "usage": {
+  "input": 169544,
+  "output": 9553,
+  "seconds": 75
+ },
+ "cost_usd": 0.869236,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 9364.0,
+   "sales_prev_ttm_cr": 8941.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2504.0,
+   "sales_growth_latest_quarter": 0.14915098669114268,
+   "opm_pct": 12.0,
+   "industry": "Private Sector Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 523
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106845649",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106728034",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106644083",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539057",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106446729",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106833072",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106716045",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — allotment of equity shares pursuant to exercise of vested stock options under the KBL Employees Stock Option Scheme 2018 (ESOS 2018)",
+    "doc_id": "106439369",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Appointment — Appointment of Mr Raghavendra Srinivas Bhat as Managing Director & CEO of the company w.e.f. November 16, 2025.",
+    "doc_id": "106446647",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Press Release — a press release dated November 15, 2025, titled \"Karnataka Bank appoints Veteran Banker Mr. Raghavendra Srinivas Bhat as its new Managing Director & CEO\".",
+    "doc_id": "106446789",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — allotment of equity shares pursuant to exercise of vested stock options under the KBL Employees Stock Option Scheme 2018 (ESOS 2018)",
+    "doc_id": "106461120",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106468694",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "General Updates — allotment of equity shares pursuant to exercise of vested stock options under the KBL Employees Stock Option Scheme 2018 (ESOS 2018)",
+    "doc_id": "106486874",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — Disclosure pursuant to Regulations 6(1) and 7(1) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106488558",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Press Release — a press release dated January 13, 2026, titled \"Karnataka Bank enables Khajane 2 Government Receipt Payments Through Internet Banking\".",
+    "doc_id": "106496456",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Press Release — a press release dated January 14, 2026, titled \"Karnataka Bank wins multiple awards at IBA Banking Technology Awards\".",
+    "doc_id": "106497279",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "General Updates — allotment of equity shares pursuant to exercise of vested stock options under the KBL Employees Stock Option Scheme 2023 (ESOS 2023)",
+    "doc_id": "106500074",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-25",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106507507",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — Re-appointment of Non-Executive Independent Directors of the Bank",
+    "doc_id": "106508713",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106524553",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — allotment of equity shares pursuant to exercise of vested stock options under the KBL Employees Stock Option Scheme 2018 (ESOS 2018)",
+    "doc_id": "106526892",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — The Karnataka Bank Limited has submitted to the Exchange, Unaudited Standalone & Consolidated financial results for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106528728",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Board meeting held on February 10, 2026 regarding Unaudited Standalone & Consolidated financial results for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106528734",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026 on Unaudited financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106528805",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106529900",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Press Release — a press release dated February 16, 2026, titled \"Karnataka Bank's Founders' Day Lecture on 18-02-2026 by Shri Debasish Panda, IAS (Retd.)\".",
+    "doc_id": "106536563",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Change in Management — change in Senior Management of the Bank",
+    "doc_id": "106537110",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Retirement — the Change in Senior Management of the Bank",
+    "doc_id": "106546893",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — the allotment of equity shares pursuant to exercise of vested stock options under the KBL Employees Stock Option Scheme 2018 (ESOS 2018)",
+    "doc_id": "106550409",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Updates — 'Fixation of Record Date for payment of annual interest on Tier II Bonds (ISIN:: INE614B08054)'.",
+    "doc_id": "106552075",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Resignation — Resignation of Mr D S Ravindran as Non- Executive Independent Director of the Bank w.e.f. March 06, 2026.",
+    "doc_id": "106552216",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Payment of Annual Interest on Tier II Bonds (ISIN: INE614B08054)'.",
+    "doc_id": "106576250",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — ' Update on amendments to the Code of Practices & Procedures for Fair Disclosure of Unpublished Price Sensitive Information and Code of Conduct for Prohibition of Insider Trading and Handling of Unpublished Price Sensitive Information'.",
+    "doc_id": "106576342",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Disclosure Pursuant to Regulation 30(5) of the SEBI (LODR) Regulations, 2015",
+    "doc_id": "106576378",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — Provisional Key Business Parameters as on 31.03.2026",
+    "doc_id": "106577328",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Disclosure in terms of Regulation 6(1) and 7(1) of the SEBI LODR Regulations, 2015'.",
+    "doc_id": "106583545",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Disclosure As Per SEBI Circular Dated 13Th April, 2022 On Large Corporate Framework Related To Bonds Of The Bank.( Listed On NSE Debt Segment)'.",
+    "doc_id": "106583552",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Disclosure under Chapter XIV of SEBI Circular dated October 15, 2025-Centralized Database For Corporate Bonds/Debentures.'.",
+    "doc_id": "106583567",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Statement of Debt Securities Issued under Private Placement basis In accordance with SEBI (Issue and Listing of Non-Convertible Securities) Regulations, 2021- for the Half Year Ended March 31, 2026. (Listed On NSE Debt Segment)'.",
+    "doc_id": "106583586",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Press Release — a press release dated April 21, 2026, titled \"Karnataka Bank partners with Pine Labs Limited for Point of Sale (PoS) Services\".",
+    "doc_id": "106595755",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — allotment of equity shares pursuant to exercise of vested stock options under the KBL Employees Stock Option Scheme 2018 (ESOS 2018)",
+    "doc_id": "106622931",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Resignation — Resignation of Mr. Venkateswarlu Mallineni as Head of Liabilities Sales, Third-Party Products and Government Business of the Bank w.e.f. May 16, 2026.",
+    "doc_id": "106626487",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106626496",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — The Karnataka Bank Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106630184",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — the Dividend updates",
+    "doc_id": "106630218",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Appointment — Appointment of Executive Director of the Bank",
+    "doc_id": "106630245",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release on Press release on Annual audited Financial results and Dividend",
+    "doc_id": "106630274",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Updates — 'Annual Secretarial Compliance Report for the Financial Year ended March 31, 2026'.",
+    "doc_id": "106638862",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Resignation — Resignation of Mr. Niranjankumar R as Chief Human Resources Officer of the Bank w.e.f. May 25, 2026.",
+    "doc_id": "106639734",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106639745",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Press Release — a press release dated Jun 01, 2026, titled \"Karnataka Bank Conducts Annual Conference of Concurrent Auditors and Internal Auditors\".",
+    "doc_id": "106651217",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Press Release — a press release dated Jun 02, 2026, titled \"Karnataka Bank Partners with Tobacco Board, Government of India, to Launch Specialized Financial Solutions for Registered Tobacco Growers in Karnataka\".",
+    "doc_id": "106652369",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Press Release — a press release dated Jun 03, 2026, titled \"Karnataka Bank Enables Seamless EPF Payments in EPFO Portal with Internet Banking Integration\".",
+    "doc_id": "106653835",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — the Newspaper Advertisement - Notice sent to the Shareholders",
+    "doc_id": "106654860",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Press Release — a press release dated Jun 05, 2026, titled \"Karnataka Bank Observes World Environment Day at Head Office Premises in Mangaluru\".",
+    "doc_id": "106656174",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Press Release — a press release dated Jun 06, 2026, titled \"Karnataka Bank Conducts Third Party Products Conference 2026-27\".",
+    "doc_id": "106656943",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — allotment of equity shares pursuant to exercise of vested stock options under the KBL Employees Stock Option Scheme 2018 (ESOS 2018)",
+    "doc_id": "106660937",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Provisional Key Business Parameters as on 30.06.2026",
+    "doc_id": "106683252",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Disclosure pursuant to Regulation 6(1) and 7(1) of the SEBI (LODR) Regulations, 2015",
+    "doc_id": "106683260",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — allotment of equity shares pursuant to exercise of vested stock options under the Karnataka Bank Employees Stock Option Scheme, 2023.",
+    "doc_id": "106683467",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Appointment — Appointment of Mrs as Executive Director of the company w.e.f. July 15, 2026.",
+    "doc_id": "106698694",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — Mrs. Biji Sreekrishnavilas Sankaranarayanan assumed charge as Executive Director of the Bank w.e.f. 15.07.2026",
+    "doc_id": "106698699",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Press Release — a press release dated July 15, 2026, titled \"Karnataka Bank announces joining of Mrs. Biji Sreekrishnavilas Sankaranarayanan as its new Executive Director\".",
+    "doc_id": "106698711",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — allotment of equity shares pursuant to exercise of vested stock options under the Karnataka Bank Employees Stock Option Scheme, 2023.",
+    "doc_id": "106700496",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Appointment — Appointment of Mr Aruna Shyam as Non- Executive Independent Director of the company w.e.f. July 18, 2026.",
+    "doc_id": "106702793",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Press Release — a press release dated July 20, 2026, titled \"Karnataka Bank appoints Dr. M Aruna Shyam as Additional Director\".",
+    "doc_id": "106703731",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — allotment of equity shares pursuant to exercise of vested stock options under the KBL Employees Stock Option Scheme 2018 (ESOS 2018)",
+    "doc_id": "106712384",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — The Karnataka Bank Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715535",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — Press Release on unaudited financial Results for the quarter ended June 30, 2026",
+    "doc_id": "106715585",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Appointment — Appointment of Mr Parthasarathi Periaswamy as Non- Executive Independent Director of the company w.e.f. July 29, 2026.",
+    "doc_id": "106715708",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — updated brief profile of Mr. Parthasarathi Periaswamy, Additional Director of the Bank",
+    "doc_id": "106717726",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Karnataka Bank appoints Mr. Parthasarathi Periaswamy as Additional Director\".",
+    "doc_id": "106718639",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Updates — The Karnataka Bank Limited achieves Rs. 2 Lakh crore Business milestone.",
+    "doc_id": "106720741",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Karnataka Bank launches KBL Finsurance- Insurance Platform\".",
+    "doc_id": "106721551",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release (Revised) — Update on Press Release",
+    "doc_id": "106721738",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Change in Management — change in Management of the Bank",
+    "doc_id": "106746554",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — allotment of equity shares pursuant to exercise of vested stock options under the Karnataka Bank Employees Stock Option Scheme, 2023",
+    "doc_id": "106748663",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Press Release — a press release dated August 19, 2026, titled \"Karnataka Bank empaneled as Arranger for HUDCO Capital Gain Bonds\".",
+    "doc_id": "106749866",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Press Release — a press release dated August 28, 2026, titled \"Karnataka Bank Launches Capital Gains Accounts Scheme to Facilitate Efficient Tax Planning\".",
+    "doc_id": "106760362",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — Allotment of Equity Shares pursuant to exercise of vested Stock Options under the KBL Employees Stock Option Scheme 2018",
+    "doc_id": "106760679",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — Scheduling of 102nd Annual General Meeting of the Bank",
+    "doc_id": "106761637",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — Fixation of Record Date for payment of Dividend",
+    "doc_id": "106761641",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Business Responsibility and Sustainability Report of the Bank for the FY 2025-26",
+    "doc_id": "106763262",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Disclosure in terms of Regulation 36 (1) (b) of the SEBI LODR Regulations, 2015",
+    "doc_id": "106763269",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Change in Management — change in Senior Management of the Bank",
+    "doc_id": "106768469",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — allotment of equity shares pursuant to exercise of vested stock options under the Karnataka Bank Employees Stock Option Scheme, 2023",
+    "doc_id": "106775221",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106777400",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Change in Management — change in Senior Management of the Bank",
+    "doc_id": "106785428",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106787569",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — Scrutinizer's Report and declaration of results of the E-Voting conducted through remote E-Voting in the 102nd Annual General Meeting of the Bank",
+    "doc_id": "106787767",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Press Release — a press release titled- Karnataka Bank s 102nd AGM: Shareholders approve all seven resolutions",
+    "doc_id": "106789861",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106790571",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Provisional Key Business Parameters as on 30.09.2026",
+    "doc_id": "106804793",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'Disclosure in terms of Regulations 6(1) and 7(1) of the SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106810230",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Updates — 'Statement of Debt Securities issued under Private Placement Basis In Accordance with SEBI (Issue and Listing of Non-Convertible Securities) Regulations, 2021- For the Half Year Ended September 30, 2026'.",
+    "doc_id": "106812286",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Press Release — a press release dated October 12, 2026, titled \"Karnataka Bank launches \"Trade Konnect\" - A Digital platform for Import, Export & Outward Remittacne Transactions\".",
+    "doc_id": "106814551",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled \"Karnataka Bank Unveils Nava Dhamaka 2026 - Enhancing Banking Experience\".",
+    "doc_id": "106818469",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — allotment of equity shares pursuant to exercise of vested stock options under the KBL Stock Option Scheme 2018",
+    "doc_id": "106822374",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Change in Management — Change in Senior Management of the Bank - Resignation of Chief Operating Officer of the Bank",
+    "doc_id": "106822431",
+    "opened": false
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106822436",
+    "opened": false
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — The Karnataka Bank Limited has submitted to the Exchange, regarding the Unaudited Reviewed Standalone And Consolidated Financial Results For The Quarter And Half Year Ended September 30, 2026",
+    "doc_id": "106832029",
+    "opened": false
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release- Karnataka Bank Hits all time High of Rs. 2,07,132.41 Crores in Aggregate Business and Rs.435.89 Crores in Net Profit",
+    "doc_id": "106832182",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Appointment — Appointment of Mr Sughosh Nagendra as Chief Technology Officer of the Bank w.e.f. October 30, 2026.",
+    "doc_id": "106837263",
+    "opened": false
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Change in Management — change in Senior Management of the Bank",
+    "doc_id": "106838592",
+    "opened": false
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Cessation — Change in Senior Management Personnel of the Bank",
+    "doc_id": "106859372",
+    "opened": false
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-11-15",
+    "title": "Appointment — Appointment of Chief Compliance Officer of the Bank",
+    "doc_id": "106861600",
+    "opened": false
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-11-15",
+    "title": "Cessation — Cessation of Mr. Raghavendra Srinivas Bhat as Managing Director & CEO",
+    "doc_id": "106861603",
+    "opened": false
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-11-15",
+    "title": "Appointment — Appointment of Mrs. Biji Sreekrishnavilas Sankaranarayanan as Managing Director & CEO on interim basis",
+    "doc_id": "106861609",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release — a press release dated November 16, 2026, titled \"Karnataka Bank appoints veteran banker Mrs. Biji Sreekrishnavilas Sankaranarayanan as its new Managing Director & CEO on interim basis\".",
+    "doc_id": "106862752",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106862864",
+    "opened": false
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106863472",
+    "opened": false
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Appointment — Appointment of Mr Udaya Kumar Hebbar as Additional Director in the capacity of Whole Time Director (Managing Director & CEO) of the company w.e.f. November 18, 2026.",
+    "doc_id": "106864587",
+    "opened": false
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Press Release — a press release dated November 18, 2026, titled \"Karnataka Bank appoints seasoned banker Mr. Udaya Kumar Hebbar as Managing Director & CEO\".",
+    "doc_id": "106865317",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "General Updates — allotment of equity shares pursuant to exercise of vested stock options under the KBL Stock Option Scheme 2018 (ESOS 2018)",
+    "doc_id": "106867736",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106875787",
+    "opened": false
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Appointment — Mr Udaya Kumar Hebbar assumed charge as Managing Director & CEO of the Bank w.e.f. December 04, 2026.",
+    "doc_id": "106878442",
+    "opened": false
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — Mr Udaya Kumar Hebbar assumes charge as Managing Director & CEO of the Bank",
+    "doc_id": "106878452",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Press Release — a press release dated December 04, 2026, titled \"Mr Udaya Kumar Hebbar assumes charge as Managing Director & CEO of the Karnataka Bank Limited\".",
+    "doc_id": "106878911",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Karnataka Bank is a Mangaluru-based private sector bank, founded in 1924, that takes deposits and lends to retail, agricultural, MSME and corporate borrowers through 976 branches, most of them in Karnataka. Interest income for the four quarters to September 2026 was ₹9,364 crore, up from ₹8,941 crore in the four quarters before. At 30 September 2026 it had gross advances of ₹92,015 crore and deposits of ₹1,15,117 crore. Management describes the loan book as 56% retail, 20% mid-corporate and 24% large corporate, with Retail-Agri-MSME (RAM) loans at ₹56,968 crore. Other income was ₹290 crore in Q2 FY27, against ₹2,504 crore of interest income, and core fee income has been flat at about ₹206–207 crore a quarter.",
+  "new": [
+   {
+    "name": "Gold loan push, including the Express Digi Gold Loan",
+    "kind": "product",
+    "what": "Gold loans are an existing product that the bank is now scaling hard. It is the largest single line in retail disbursements: ₹3,065 crore in Q2 FY27, against ₹2,723 crore in Q2 FY26. A digital gold loan journey (Express Digi Gold Loan) went live on 21 September 2026. Management says it will widen reach and speed up new business.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Growth restarted after September 2025, following a slowdown caused by regulatory guidelines; the digital gold loan launched on 21 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 36,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 36% is year-on-year growth of the gold loan book as stated for Q1 FY27 in T2. Gold disbursements (₹3,065 crore in Q2 FY27, P1) are disbursements, not revenue. The documents do not state the size of the gold loan book.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give growth rates and disbursements, but not the gold loan book or the interest income it earns, so its share of the ₹9,364 crore interest income cannot be sized.",
+    "earnings_effect": "Not stated specifically. Management presents retail and gold lending as part of the shift to higher-yield loans that supports margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Express Digi Gold Loan has been launched on 21 st September, 2026, marks a strategic milestone in the bank's digital transformation, delivering a seamless, secure and faster gold loan experiences."
+     },
+     {
+      "doc": "T2",
+      "quote": "Gold loan, it was last quarter, 9.3% and Y-o-Y 36%."
+     }
+    ],
+    "watch": "Fast growth in gold loans has already been interrupted once by regulatory guidelines, and asset quality in a fast-growing book is untested."
+   },
+   {
+    "name": "Wealth, broking and third-party investment platform",
+    "kind": "product",
+    "what": "Under 'Nava Dhamaka 2026' (October 2026) the bank unveiled an online trading and wealth platform that combines demat and broking with wealth management. Loans against mutual funds and shares are in progress. The bank also launched an insurance platform, KBL Finsurance, in August 2026. Management is counting on these to lift fee income, which has been flat.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Trading and wealth platform unveiled 15 October 2026; KBL Finsurance launched August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said: \"Flat income cannot be accepted at all.\"",
+     "market": null
+    },
+    "numbers_note": "No revenue is stated for the platform. Core fee income for the whole bank was about ₹206–207 crore a quarter.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "All fee income together is about ₹206 crore a quarter, roughly 8% of quarterly interest income of ₹2,504 crore, and it has been flat. A new platform within that pool is likely to be a small fraction of total sales.",
+    "earnings_effect": "Fee income needs no capital, but the documents give no figures. Management only says these products 'will add value to the business'.",
+    "evidence": [
+     {
+      "doc": "F090",
+      "quote": "A composite online trading and wealth management platform integrating demat and brokerage facilities with wealth management solutions;"
+     },
+     {
+      "doc": "T1",
+      "quote": "In addition to that, this mutual fund business platform and advance against shares and all those will add value to the business."
+     },
+     {
+      "doc": "T1",
+      "quote": "No sir, like going, on a Y-o-Y basis also, it is flat at INR206 crores, INR207 crores, while we have seen significant increase in disbursements."
+     }
+    ],
+    "watch": "Fee income has stayed flat despite launches, and the CEO who championed these products left on 15 November 2026."
+   },
+   {
+    "name": "Credit cards (secured cards) and credit lines on UPI",
+    "kind": "product",
+    "what": "Interest-bearing credit lines on UPI are live and have won industry awards. Secured credit cards are still under development. The bank already has a card business that books a one-off fee each Q4, and management cites a credit card business as a future fee source.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "UPI credit lines are live by Q2 FY27; secured credit cards have been in the pipeline since at least the Q1 FY27 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No book size, customer count or revenue is given for UPI credit lines or cards.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "A few major solutions that are launched and are now live includes: Digitization of gold loans, interest-bearing credit lines on UPI, SD-WAN implementation, that is software-defined wide area network, CDP (common data platform), Mule Hunter, Sales Buddy, that is AI assistant."
+     },
+     {
+      "doc": "T2",
+      "quote": "In addition to that, the secured credit cards and online trading and advances against shares and mutual funds, all are in the pipeline."
+     }
+    ],
+    "watch": "Secured credit cards are not yet launched, and unsecured consumer credit would carry new credit risk."
+   },
+   {
+    "name": "Commodity-board-linked agri input finance (Tobacco Board tie-up)",
+    "kind": "partnership",
+    "what": "In May 2026 the bank partnered with the Tobacco Board to give tailored credit to registered tobacco growers, with repayment routed through the Board. It is now exploring similar input finance with the Spices, Coffee, Tea and Rubber Boards. The aim is to grow small and marginal farmer lending with assured repayment.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Tobacco Board partnership on 29 May 2026; other boards are at the exploration stage per T1",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Agri disbursement overall was ₹930 crore in Q2 FY27 (P1). No figure is given for the tobacco scheme itself.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No loan amounts are stated for the Board-linked schemes.",
+    "earnings_effect": "Management expects 'assured repayment and recovery through board-supported payment mechanisms', which implies lower credit risk. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "F045",
+      "quote": "Karnataka Bank has entered into a strategic partnership with the Tobacco Board, Government of India, to provide customized financial solutions to registered tobacco growers across Karnataka on May 29, 2026"
+     },
+     {
+      "doc": "T1",
+      "quote": "We are actively exploring the introduction of input finance and other agricultural credit products across various crops covered under their respective boards"
+     }
+    ],
+    "watch": "Drought in Karnataka and Maharashtra could hurt agri repayment before the scheme shows scale."
+   },
+   {
+    "name": "Government and statutory collections business (EPFO, Capital Gains Account Scheme, capital gain bonds)",
+    "kind": "customer_class",
+    "what": "Over 2026 the bank went live on EPFO payments, launched a Capital Gains Account Scheme as one of the banks authorised to offer it, and was empanelled to arrange HUDCO capital gain bonds alongside PFC, REC and IRFC. It aims to become a 'one-stop' bank for statutory payments. This brings in low-cost float and fees.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "EPFO go-live 1 June 2026; HUDCO empanelment August 2026; Capital Gains Account Scheme launched 28 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This business earns fees and low-cost deposits rather than interest income. All fee income is about ₹206 crore a quarter against ₹2,504 crore of quarterly interest income.",
+    "earnings_effect": "Not stated. It could support CASA (low-cost current and savings deposits) and fee income.",
+    "evidence": [
+     {
+      "doc": "F046",
+      "quote": "Karnataka Bank announced the successful go-live of its integration with the Employees' Provident Fund Organization (EPFO), enabling seamless and fully digital payment of provident fund contributions for EPFO members and establishments on June 01, 2026."
+     },
+     {
+      "doc": "F072",
+      "quote": "Karnataka Bank is among the authorized banks permitted to offer the Capital Gains Account Scheme."
+     }
+    ],
+    "watch": "No volumes or fees are disclosed, and the CASA ratio fell to 31.80% in Q2 FY27 from 33.61% in March 2026."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-29",
+    "kind": "partnership",
+    "with": "Tobacco Board, Government of India",
+    "what": "Tailored credit for registered tobacco growers in Karnataka",
+    "opens": "Agri input lending with repayment routed through the Board",
+    "value_cr": null,
+    "doc": "F045",
+    "quote": "Karnataka Bank has entered into a strategic partnership with the Tobacco Board, Government of India, to provide customized financial solutions to registered tobacco growers across Karnataka on May 29, 2026"
+   },
+   {
+    "date": "2026-04-21",
+    "kind": "partnership",
+    "with": "Pine Labs Ltd.",
+    "what": "Point-of-Sale terminal services for customers",
+    "opens": "Merchant acquiring for retail and MSME customers",
+    "value_cr": null,
+    "doc": "F033",
+    "quote": "Karnataka Bank, one of India's leading private sector banks, has entered into a strategic partnership with Pine Labs Ltd., a top provider of Point-of-Sale (PoS) solutions."
+   },
+   {
+    "date": "2026-08-19",
+    "kind": "partnership",
+    "with": "HUDCO",
+    "what": "Empanelment as arranger and collector for HUDCO capital gain bonds",
+    "opens": "Fee-earning distribution of tax-saving bonds",
+    "value_cr": null,
+    "doc": "F071",
+    "quote": "Karnataka Bank is pleased to announce its empanelment as an Arranger & Collector for HUDCO Capital Gain Bonds, further strengthening the Bank's commitment to offering a comprehensive range of investment solutions to its customers."
+   },
+   {
+    "date": "2026-06-01",
+    "kind": "technology_tie_up",
+    "with": "Employees' Provident Fund Organization (EPFO)",
+    "what": "Internet banking integration on the EPFO payment portal",
+    "opens": "Collection of statutory provident fund payments",
+    "value_cr": null,
+    "doc": "F046",
+    "quote": "Karnataka Bank announced the successful go-live of its integration with the Employees' Provident Fund Organization (EPFO), enabling seamless and fully digital payment of provident fund contributions for EPFO members and establishments on June 01, 2026."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The RBI raised the repo rate 25 basis points to 5.50% in October 2026. Most of the bank's loans are floating-rate and reprice within about three months, while its deposits reprice more slowly.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Turning to the broader financial system, the Monetary Policy Committee, MPC, has unanimously voted to increase the policy repo rate by 25 basis points to 5.50% during its October '26 meeting."
+   },
+   {
+    "condition": "Expected credit loss (ECL) provisioning starts on 1 April 2027. Management estimates an impact of 1% to 1.75%, which may be spread over five years.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "this 1% to 1.5%, 1.75% impact, maybe there."
+   },
+   {
+    "condition": "Drought has been declared in Karnataka and Maharashtra, which puts the agri book at risk.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Scanty rainfall this year, no doubt about it."
+   },
+   {
+    "condition": "Energy-driven inflation from the West Asia conflict has made the regulator more hawkish and raised bond yields.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Renewed energy price pressures stoked inflation pressures and prompted a more hawkish stance from the regulator."
+   }
+  ],
+  "summary": "Karnataka Bank is a traditional regional bank in the middle of a turnaround, and little about it is genuinely new. The main change is a faster shift into retail, agri and MSME loans: gross advances grew 25% year on year to ₹92,015 crore, and gold loans are the fastest-growing line, now with a digital journey. Around that core, the bank has launched several adjacent fee products in 2026: a trading and wealth platform, an insurance platform, UPI credit lines, PoS services with Pine Labs, and government collection and capital-gains products. None has disclosed revenue, and total fee income has stayed flat at about ₹206 crore a quarter against ₹2,504 crore of quarterly interest income, so each is likely small against sales for now. The October 2026 repo hike should help margins as floating-rate loans reprice, while ECL provisioning from April 2027 and drought are the main headwinds. Earnings gains so far come from margin, cost and credit-cost improvement, not new businesses. The guidance in these calls came from a CEO who left on 15 November 2026, so whether the new products scale under new leadership is unproven.",
+  "nothing_new_because": null
+ }
+}

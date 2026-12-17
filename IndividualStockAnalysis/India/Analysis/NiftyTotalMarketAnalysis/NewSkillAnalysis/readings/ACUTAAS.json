@@ -1,0 +1,767 @@
+{
+ "symbol": "ACUTAAS",
+ "stamp": "56d12fe7fd036e55d0ee81b80044eaa7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:05:45",
+ "usage": {
+  "input": 95553,
+  "output": 15150,
+  "seconds": 119
+ },
+ "cost_usd": 0.6852119999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1593.0,
+   "sales_prev_ttm_cr": 1096.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 437.0,
+   "sales_growth_latest_quarter": 0.4281045751633987,
+   "opm_pct": 40.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 304
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106840174",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106714068",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106610681",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517563",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106829940",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-24",
+    "title": "Investor presentation",
+    "doc_id": "106709481",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106500762",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106508438",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Acutaas Chemicals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509529",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Q3 FY26 Results\".",
+    "doc_id": "106509560",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'Machine Readable/legible copy of financial results for the quarter ended December 31, 2025 is being submitted'.",
+    "doc_id": "106511641",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'Annual Sustainability Report of the Company for the FY 2024-25'.",
+    "doc_id": "106511774",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — update on acquisition",
+    "doc_id": "106530601",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Acutaas Chemicals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106605314",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"Q4 & FY26 Results\".",
+    "doc_id": "106605351",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — General Updates - Board approves Final Dividend",
+    "doc_id": "106605994",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106627903",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — Change in status ofAcutaas Chemicals Electrolytes Private Limited from Wholly owned Subsidiary to Subsidiary ofAcutaas Chemicals Limited",
+    "doc_id": "106629923",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106670083",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106670524",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106684933",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Acutaas Chemicals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106709435",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Q1 FY27 Results\".",
+    "doc_id": "106709468",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106747937",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106753513",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Press Release — a press release dated August 28, 2026, titled \"Acutaas Chemicals step-down subsidiary Indichem inaugurates Semiconductor Materials Plant at Gongju, The Republic of Korea\".",
+    "doc_id": "106759985",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106761675",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106769452",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106777961",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106792248",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106796083",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106821122",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Acutaas Chemicals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106829894",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Q2 & H1 FY27 Results\".",
+    "doc_id": "106829929",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106840206",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Updates — 'Annual Sustainability Report for FY 2025-26'.",
+    "doc_id": "106852015",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106875576",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106877790",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106879600",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Acutaas Chemicals (formerly Ami Organics) makes advanced pharmaceutical intermediates. It sells them to generic API makers and, under contract development and manufacturing (CDMO) agreements, to innovator drug companies. Management says it has more than 600 customers and more than 100 products. It reports two segments. Pharma Intermediates was 87% of FY26 revenue of ₹1,339 crore and ₹402 crore (about 92%) of Q2 FY27 revenue of ₹437 crore. Specialty Chemicals, at 13% in FY26 and ₹34.9 crore in Q2 FY27, holds three things: legacy commodity chemicals (parabens and MS) that are being phased out, Baba Fine Chem's semiconductor photoresist chemicals, and the new battery electrolyte additives business.",
+  "new": [
+   {
+    "name": "Innovator CDMO business (anchor oncology intermediate plus a basket of contracts)",
+    "kind": "business_line",
+    "what": "The company makes intermediates under long-term contracts for originator drug companies. Its anchor product is an intermediate for the prostate-cancer drug darolutamide, supplied under a 10-year supply contract. CDMO is now the main growth driver of the Pharma Intermediates segment, which grew 53% year on year in Q2 FY27. Management has pulled the ₹1,000 crore CDMO revenue target forward from FY28 to FY27 and set a new target of ₹2,000 crore by FY30.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "The ₹1,000 crore ambition was set in the Q3 FY25 call (January 2025). The anchor contract was already ramping through FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 330,
+     "target": "Rs. 1,000 crores in CDMO revenue in FY '27 (one year ahead of the FY28 target); Rs. 2,000 crore by FY 2030",
+     "market": null
+    },
+    "numbers_note": "Management refuses to disclose the CDMO share of Pharma Intermediates revenue. The ₹330 crore is the investment in the Ankleshwar Unit 2 plant that hosts CDMO production, which ran at 30% utilisation in Q2 FY27.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The ₹1,000 crore FY27 target is about 63% of trailing four-quarter sales of ₹1,593 crore. The ₹2,000 crore FY30 target would exceed today's total sales.",
+    "earnings_effect": "Higher margin than the rest of the business. Management credits the CDMO mix for gross margin of 62.1% and EBITDA margin of 40.3% in Q2 FY27, and says CDMO margins at ₹2,000 crore should stay in the same range as today. Pharma segment EBITDA margin was about 36% in Q1 FY27, against about 24% for Specialty Chemicals.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Based on the current orders of existing as well as new CDMO contracts, we now believe we will achieve this target one year ahead of schedule."
+     },
+     {
+      "doc": "T1",
+      "quote": "It means from Rs. 1,000 crores, the new target we had set is Rs. 2,000 crore by FY 2030."
+     },
+     {
+      "doc": "T1",
+      "quote": "Largely, it should be in the same range what we are getting for the CDMO business as on date."
+     }
+    ],
+    "watch": "Revenue is concentrated in one anchor molecule whose volumes depend on the innovator's sales, and the CDMO split is not disclosed, so investors cannot verify progress against the target."
+   },
+   {
+    "name": "New CDMO molecules beyond the anchor product",
+    "kind": "product",
+    "what": "Four CDMO products were validated with originators during FY26, and new CDMO contracts have been won. In total, management counts 8-9 products entering revenue in the next 12-18 months. Management expects the second ₹1,000 crore of CDMO revenue to be spread across more molecules and customers than the first.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Four products validated in FY26. Orders for new CDMO contracts are expected to contribute from H2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "between INR50 crores to INR100 crores for each year at a peak, per product",
+     "market": null
+    },
+    "numbers_note": "Product-wise revenue is not disclosed.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Four validated products at ₹50-100 crore each at peak come to ₹200-400 crore, or about 13-25% of today's ₹1,593 crore sales. More products are in the pipeline, and management mentions some with billion-dollar potential for the customer.",
+    "earnings_effect": "Management says CDMO margins should stay in the current range.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are happy to share that we have received orders for new CDMO contracts which are expected to start contributing revenue from H2 FY '27."
+     },
+     {
+      "doc": "T1",
+      "quote": "And there are 8-9 products in total you can say that these are getting into revenue stream in next 1 to 1-1/2 year time."
+     },
+     {
+      "doc": "T2",
+      "quote": "And on a revenue potential side, these all products are expected to generate revenue between INR50 crores to INR100 crores for each year at a peak."
+     }
+    ],
+    "watch": "These products depend on the customers' regulatory approvals and launches, which management says are not in its hands."
+   },
+   {
+    "name": "Battery chemicals: electrolyte additives (VC, FEC, third and fourth products)",
+    "kind": "business_line",
+    "what": "A new block at the Jhagadia plant (Phase 1 inaugurated 19 January 2026) makes lithium-ion battery electrolyte additives. Capacity is 2,000 MT of VC and 2,000 MT of FEC, backed by long-term customer contracts. Q2 FY27 was the first quarter of commercial revenue. Supply of a third product has begun, and pilot-scale validation batches of a fourth have been sent to customers. The business won approval for incentives under the government's Electronics Component Manufacturing Scheme.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Plant inaugurated January 2026; first commercial revenue in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 220,
+     "target": "full capacity utilization by end of 3 years; ramp up is expected in next 2-3 quarters",
+     "market": "demand continues to exceed supply; 4,000 MT is described as a very small size as against the full opportunity size"
+    },
+    "numbers_note": "₹220 crore is the stated total electrolyte capex (₹177 crore plus ₹40 crore for Phase 2). A further ₹45 crore of second-phase capex is planned for H2 FY27. Revenue is not disclosed. Management put realisation at 'early teens' without stating a unit.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management expects Pharma's share of sales to fall from 87% to about 80% within three years because of battery and semiconductor growth, which implies Specialty Chemicals at about 20%. As an indicative check only: if 'early teens' means about US$13 per kg, 4,000 MT at full use would be roughly US$52 million, about ₹440 crore at ₹85 per dollar, or about a quarter of today's sales.",
+    "earnings_effect": "Lower margin than Pharma Intermediates but higher than the legacy commodity chemicals. Margins start lower and improve with scale. Contract pricing passes through raw-material and currency changes and does not capture spot-price spikes.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I am happy to say that this was our first quarter of commercial revenue from the Battery Chemicals business."
+     },
+     {
+      "doc": "T2",
+      "quote": "So you know that the plant, we have a capacity of 2,000 metric tons for VC and 2,000 metric tons for FEC."
+     },
+     {
+      "doc": "T4",
+      "quote": "But what I can share is the margin profile will be below the traditional Pharma Intermediates business and above the existing paraben, the commodity chemical business."
+     }
+    ],
+    "watch": "Revenue is undisclosed and only just starting. In T1, management put realisations in the early teens, well below the US$30-35 spot prices an analyst cited, so the revenue potential depends on that contracted price."
+   },
+   {
+    "name": "Indichem semiconductor materials plant, South Korea",
+    "kind": "capacity",
+    "what": "The company holds 75% of Indichem Inc., a joint venture with a Korean industry veteran (J & Materials). Indichem has built a plant at Gongju, South Korea, to refine chemicals into semiconductor grade for photoresist, packaging and etching uses, close to Korean customers. The plant was inaugurated ahead of schedule in August 2026 and is sending qualification batches to customers.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Controlling stake completed February 2026; plant inaugurated 28 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "FY '28 will be a year of ramp-up for initial products; full capacity at Indichem in 3 to 4 years' time",
+     "market": null
+    },
+    "numbers_note": "₹200 crore is the announced total investment in the JV (₹190 crore invested in FY26). Asset turn was guided at about 1x.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About 1x asset turn on about ₹200 crore gives roughly ₹200 crore of peak revenue, about 12% of today's ₹1,593 crore sales. Full capacity takes 3-4 years and the company's sales base will be larger by then, so the share is likely to be in single digits.",
+    "earnings_effect": "Expected margins are in line with the high-margin BFC business. Management says early revenue and profitability will be small while volumes ramp.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I believe FY '28 will be a year of ramp-up for initial products, while we will continue to add more products into the basket."
+     },
+     {
+      "doc": "T3",
+      "quote": "We are expecting around 1x kind of revenue from this plant."
+     },
+     {
+      "doc": "T3",
+      "quote": "It should be in line of the BFC business."
+     }
+    ],
+    "watch": "Semiconductor customer qualification is long and uncertain, and goodwill was booked on the JV before it had any revenue."
+   },
+   {
+    "name": "Baba Fine Chem: non-Heraeus products and Korean/Japanese customers",
+    "kind": "geography",
+    "what": "The acquired photoresist-chemicals business, Baba Fine Chem (BFC), mainly served one US customer's products. It has now started marketing other products and receiving orders from Korean and Japanese customers. The board approved incorporating a new subsidiary named Baba Fine Chemicals Limited in December 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Marketing push described from the Q3 FY26 call; Korean and Japanese orders noted in T1.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "BFC revenue is not disclosed separately. The whole Specialty Chemicals segment was ₹34.9 crore in Q2 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no BFC revenue or target to size it by.",
+    "earnings_effect": "High margin. Management says BFC's recovery lifted Specialty Chemicals EBITDA margin to 29% in Q4 FY26.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "BFC is seeing strong order demand from its U.S. customers, as well as we have started receiving orders from Korean and Japanese customers."
+     },
+     {
+      "doc": "T3",
+      "quote": "New products other than Heraeus’ products are expected to be a meaningful contributor to growth in the coming year"
+     }
+    ],
+    "watch": "Shipments to the main US customer paused in Q2 FY27 after that customer was acquired, which shows how concentrated the business is."
+   },
+   {
+    "name": "Bulk electronic-grade chemicals and solvents plant",
+    "kind": "capacity",
+    "what": "The company has announced capex for bulk electronic-grade chemicals and solvents. These will replace legacy parabens and MS products with higher-margin output. About ₹100 crore of capex is planned in H2 FY27, and production is expected from H1 FY29.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced with the Q2 FY27 results (October 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "first half of FY '29 start of production; at least 3x asset turn",
+     "market": null
+    },
+    "numbers_note": "₹100 crore (Rs 1,000 million) is the H2 FY27 spend. The documents do not say whether this is the total project cost.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "At least 3x asset turn on ₹100 crore implies about ₹300 crore at full use, about 19% of today's sales. Production only starts in H1 FY29, so three years out it is likely to be partly ramped.",
+    "earnings_effect": "Described as better margin than the commodity products it replaces. No figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But what we are saying is it will be a kind of bulk electronic chemical and solvent products."
+     },
+     {
+      "doc": "T1",
+      "quote": "First thing, we are not saying it is a kind of 2x kind of asset and it will be at least 3x kind of asset"
+     },
+     {
+      "doc": "T1",
+      "quote": "will have around Rs. 1,000 million for electronicgrade chemicals"
+     }
+    ],
+    "watch": "There are no named customers, products or realisations yet, and the plant is about 18 months from completion."
+   },
+   {
+    "name": "Pilot plant with OEB-4 high-potency containment",
+    "kind": "capacity",
+    "what": "A new pilot plant was inaugurated at the Sachin site in September 2026 for new product trials and validations. It includes OEB-4 containment, which lets the company develop and scale up highly potent intermediates for high-potency APIs, a capability it did not have before.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Inaugurated 4 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Pilot-plant capex was cited as about ₹20 crore in FY26 within the overall capex. No separate total is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or customer is stated for high-potency work.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "enabling the Company to undertake development and scale-up of highiy potent intermediates used in the manufacture of high potency active pharmaceutical ingredient‘s."
+     }
+    ],
+    "watch": "It is a development facility, and it is unproven that it will lead to commercial high-potency contracts."
+   },
+   {
+    "name": "Generic intermediates for products going off patent",
+    "kind": "product",
+    "what": "The core (non-CDMO) intermediates business grew more than 25% year on year in Q2 FY27. Growth came from new products for generics coming off patent, such as apixaban and rivaroxaban, alongside the top products. The business had pruned low-margin products in FY26.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Ramp-up noted from FY26; portfolio reshuffle completed in FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 25,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "25% is management's 'more than 25%' growth for the core business in Q2 FY27. Its revenue is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company does not disclose the split between core and CDMO business.",
+    "earnings_effect": "Pruning low-margin products lifted margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the generic side, several large products are going off pattern. We have already developed intermediates for those products long back."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are happy to share that we deliver more than 25% year-on-year growth in our core business this quarter driven by ramp up of new products as well as strong growth in top products."
+     }
+    ],
+    "watch": "Generic intermediate prices usually face Chinese and Indian competition once a molecule goes generic."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-27",
+    "what": "Orders for new CDMO contracts expected to contribute revenue from H2 FY27",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We are happy to share that we have received orders for new CDMO contracts which are expected to start contributing revenue from H2 FY '27."
+   },
+   {
+    "date": "2026-04-30",
+    "what": "Customer contracts covering the full VC/FEC electrolyte additive capacity over three years",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "And as we mentioned during last commentary also that this plant is fully covered back by the customer contracts for all the capacities in next 3 years' time."
+   },
+   {
+    "date": "2026-07-24",
+    "what": "Signed supply contract for the third electrolyte additive product",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "We have a signed contract in place."
+   },
+   {
+    "date": "2026-04-30",
+    "what": "10-year long-term supply contract with the anchor CDMO customer",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "for this customer first customer, we have long-term supply contract already in place for 10 years."
+   },
+   {
+    "date": "2026-10-27",
+    "what": "First orders for BFC from Korean and Japanese customers",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "BFC is seeing strong order demand from its U.S. customers, as well as we have started receiving orders from Korean and Japanese customers."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-11",
+    "kind": "joint_venture",
+    "with": "J & Materials Co. Ltd (Indichem Inc., South Korea)",
+    "what": "Completed acquisition of a 75% controlling stake in the Korean JV Indichem Inc., through wholly owned subsidiary Acutaas Advance Material Limited",
+    "opens": "Semiconductor-grade chemical manufacturing in South Korea, close to Korean, Japanese and Taiwanese customers, with the partner's expertise",
+    "value_cr": 190,
+    "doc": "F007",
+    "quote": "With this acquisition comprising of 75% shareholding rights which is in accordance with the executed JV agreement, the acquisition of controlling stake in Indichem Inc stands completed."
+   },
+   {
+    "date": "2026-05-19",
+    "kind": "partnership",
+    "with": "A.R.Z Pharma Ltd",
+    "what": "10% stake in the electrolyte subsidiary ACEPL given to the business partner responsible for electrolyte additive business development and sales",
+    "opens": "Ties in the partner who markets the electrolyte additives",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "Consequent to the said allotment, the shareholding of the Company in ACEPL stands reduced from 100% to 90%."
+   },
+   {
+    "date": "2026-10-17",
+    "kind": "acquisition",
+    "with": "Enchem Ami Organics Private Limited (from own subsidiary ACEPL)",
+    "what": "Intra-group transfer that makes Enchem Ami Organics a direct wholly owned subsidiary",
+    "opens": "Group restructuring only; nothing new is stated",
+    "value_cr": null,
+    "doc": "F026",
+    "quote": "Private Limited has become a direct wholly-owned subsidiary of the Company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Battery electrolyte additive demand exceeds supply",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "From industry point of view, demand continues to exceed supply."
+   },
+   {
+    "condition": "AI-driven growth in memory-chip demand lifting demand for semiconductor materials",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "What we are seeing is that AI is starting to push CPU demand higher and that's pulling memory chip demand up right along with it."
+   },
+   {
+    "condition": "Large drugs going off patent, for which the company already has intermediates",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "On the generic side, several large products are going off pattern. We have already developed intermediates for those products long back."
+   },
+   {
+    "condition": "Government ECMS incentive package approved for the electrolyte additives business",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "F018",
+    "quote": "for the incentive package under the Electronics Component Manufacturing Scheme (“ECMS”) in respect of the Company’s Electrolyte Additives manufacturing business"
+   },
+   {
+    "condition": "Gulf conflict disrupting feedstock supply and raising raw-material costs; management says these costs have been passed on",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "whatever cost pressures we face due to geopolitical issues, we have been able to pass them on successfully."
+   }
+  ],
+  "summary": "Most of what is new at Acutaas is its innovator CDMO business. It is already large: management now expects ₹1,000 crore of CDMO revenue in FY27, a year early and about 63% of trailing sales of ₹1,593 crore, and targets ₹2,000 crore by FY30 at similar margins. Further CDMO molecules worth ₹50-100 crore each at peak are starting to contribute and should reduce dependence on the anchor product. The second new engine is battery electrolyte additives, a business new to the company: a 4,000 MT VC/FEC plant backed by contracts booked its first commercial revenue in Q2 FY27, with third and fourth products following, at margins below pharma but above legacy chemicals. Semiconductor chemicals are the third: the Korean Indichem plant (about ₹200 crore, roughly 1x asset turn, worth about ₹200 crore of peak revenue) is only in customer qualification, with ramp-up in FY28. BFC is adding Korean and Japanese customers, and a bulk electronic-grade chemicals plant (about ₹100 crore capex, at least 3x turn) is due in H1 FY29. On the back of these, management raised FY27 guidance in the latest call to about 30% revenue growth and a 38-40% EBITDA margin, up from 25% and 'similar to FY26' earlier in the year. Unproven so far: the undisclosed CDMO and battery revenues, how quickly Indichem qualifies with customers, and how much the anchor molecule's growth depends on one innovator.",
+  "nothing_new_because": null
+ }
+}

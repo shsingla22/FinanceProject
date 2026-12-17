@@ -1,0 +1,749 @@
+{
+ "symbol": "KALPATARU",
+ "stamp": "11f7625417756a33e06da8ba600136d6",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:03:12",
+ "usage": {
+  "input": 86838,
+  "output": 10621,
+  "seconds": 86
+ },
+ "cost_usd": 0.5597719999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3108.0,
+   "sales_prev_ttm_cr": 2422.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 437.0,
+   "sales_growth_latest_quarter": -0.44962216624685136,
+   "opm_pct": -24.0,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 777
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106840003",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106726491",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106622558",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528238",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106441926",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106835227",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106722646",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025.",
+    "doc_id": "106435920",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — Investor Presentation on the financial results and developments for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106436256",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Kalpataru Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106436276",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Demerger — Withdrawal of Scheme of Arrangement of Demerger of demerged undertaking from Kalpataru Limited to its Wholly Owned Subsidiary, namely, Kalpataru Residency Private Limited.",
+    "doc_id": "106436277",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106457659",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Demerger — Demerger",
+    "doc_id": "106464432",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — receipt of an Order passed by the Joint Commissioner, Office of the Commissioner of CGST, Mumbai",
+    "doc_id": "106482289",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — Disclosure with regard to an Order received by the Subsidiary from Joint Commissioner, CGST Office, Mumbai",
+    "doc_id": "106484546",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — Disclosure with regard to an Order received by the Wholly-owned Subsidiary from Joint Commissioner, CGST Office, Mumbai",
+    "doc_id": "106484547",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — dispatch of postal ballot notice to the shareholders of the Company",
+    "doc_id": "106486434",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Updates — 'Key Operational Updates of the Company for the quarter and nine months ended December 31, 2025'.",
+    "doc_id": "106494830",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Board meeting held on February 06, 2026.",
+    "doc_id": "106524546",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )\".",
+    "doc_id": "106524584",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106524592",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — ''.",
+    "doc_id": "106524608",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — Board meeting held on February 06, 2026.",
+    "doc_id": "106524686",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — Intimation pursuant to Regulations 30 and 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI Listing Regulations\")",
+    "doc_id": "106524687",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Kalpataru Limited has informed the Exchange that its subsidiary has received two separate Orders passed by the Joint Commissioner of State tax.",
+    "doc_id": "106537695",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — outcome of tax litigation - Receipt of an Order by Ananta Landmarks Private Limited, a wholly-owned subsidiary of the Company, passed by Joint Commissioner of State Tax (Appeals VIII) on 23rd February, 2026",
+    "doc_id": "106543301",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Press Release — a press release dated March 12, 2026, titled \"Press release for signing of a redevelopment project at Andheri\".",
+    "doc_id": "106556191",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — This is to inform that the subsidiary of the Company has received Orders from Commissioner of Income Tax (Appeal), (CIT(A)) reducing the additions to income substantially.",
+    "doc_id": "106567131",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — an Order received by Agile Real Estate Private Limited, a subsidiary of the Company, from Joint Commissioner, CGST Office, Mumbai",
+    "doc_id": "106575880",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Updates — 'Key Operational Updates for the quarter and year ended on March 31, 2026'.",
+    "doc_id": "106589535",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Receipt Of An Order Passed By Joint Commissioner Of The State Tax (GST Appellate Authority) To Ananta Landmarks Private Limited, A Wholly-Owned Subsidiary Of The Company",
+    "doc_id": "106615760",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Kalpataru Limited has submitted to the Exchange, the Audited Standalone and Consolidated Financial Results for the quarter and financial year ended March 31, 2026",
+    "doc_id": "106619107",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"KALPATARU LTD. REPORTS STRONG Q4 & FY26 PERFORMANCE\".",
+    "doc_id": "106619169",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106619402",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — 'Amendment in Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information'.",
+    "doc_id": "106619462",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"Press release for signing of Cluster Redevelopment Project in Kandivali East\".",
+    "doc_id": "106638753",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — withdrawal of Scheme of Arrangement for demerger of Demerged undertaking from Kalpataru Properties Limited (formerly known as Kalpataru Properties Private Limited), wholly owned subsidiary of the Company, into the Company",
+    "doc_id": "106652865",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Appeals filed by Deputy Commissioner of Income Tax with Income Tax Appellate Tribunal against Agile Real Estate Pvt Ltd, subsidiary of the Company",
+    "doc_id": "106662799",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — the Appeals filed by Kalpataru Properties (Thane) Ltd, a wholly owned subsidiary of the Company, with GST Appellate Tribunal.",
+    "doc_id": "106666521",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — the Appeals filed by Deputy Commissioner of Income Tax with Income Tax Appellate Tribunal against the Company",
+    "doc_id": "106666523",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — the outcome of litigation with respect to the wholly-owned subsidiary i.e. Abacus Real Estate Private Limited.",
+    "doc_id": "106686655",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Demerger — Order received from National Company Law Tribunal, Mumbai Bench Court III, Special Bench for approving the withdrawal of Scheme of Arrangement of Demerger of undertaking from Kalpataru Properties Limited (formerly known as Kalpataru Properties Private Limited), a step down wholly owned subsidiary of the Company, into the Company",
+    "doc_id": "106691211",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — Scheme of Arrangement (Merger by Absorption) of Kalpataru Hills Residency Private Limited, a step-down wholly-owned subsidiary with Kalpataru Properties (Thane) Limited, a wholly-owned subsidiary of Kalpataru Limited ( KL or the Company ) and their respective shareholders",
+    "doc_id": "106691277",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Kalpataru Limited is intimating that the 38th Annual General Meeting ( AGM ) of the Members of the Company is scheduled to be held on Monday, August 03, 2026 at 04:00 p.m. (IST) through Video Conferencing / Other Audio Visual Means ( VC/OAVM ).'.",
+    "doc_id": "106692698",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'Letter to the shareholders providing the web-link of the Annual Report of the Company for the financial year 2025-26'.",
+    "doc_id": "106694412",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — assessment Order issued by Maharashtra State Electricity Distribution Company Ltd to Kalpataru Retail Ventures Ltd, a wholly owned subsidiary of the Company and Order passed by Hon ble High Court",
+    "doc_id": "106694956",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Updates — 'Key Operational Updates for Q1 FY 2026-27'.",
+    "doc_id": "106695442",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Interim Order passed by the Hon ble Supreme Court with respect to Special Leave Petition filed by Kalpataru Retail Ventures Ltd., a wholly owned subsidiary of the Company.",
+    "doc_id": "106710120",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — The Board of Directors of Kalpataru Limited at its meeting held today, viz. Monday, August 03, 2026, has inter-alia approved the Unaudited Standalone and Consolidated Financial Results for the first quarter ended June 30, 2026.",
+    "doc_id": "106722572",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Kalpataru Ltd. reports resilient Q1 FY27 Performance\".",
+    "doc_id": "106722676",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — the Appeal filed by GST Authority with Hon ble Goods and Services Tax Appellate Tribunal, against the Order in Appeal issued by Principal Commissioner (Appeals-I), Hyderabad GST Commissionerate in relation to Abacus Real Estate Private Limited, a Wholly-owned Subsidiary of Kalpataru Limited ( the Company )",
+    "doc_id": "106782863",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — show cause notice received from GST Department by the wholly-owned subsidiary Ananta Landmarks Private Limited",
+    "doc_id": "106793154",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — Key Operational Updates for the quarter and half year ended on September 30, 2026",
+    "doc_id": "106812764",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — the Show Cause-cum Demand Notice received by Kalpataru Properties Limited - wholly owned subsidiary of the Company",
+    "doc_id": "106820964",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Please find enclosed the Unaudited Standalone and Consolidated Financial Results for the quarter and half year ended September 30, 2026",
+    "doc_id": "106835217",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"KALPATARU LTD. DELIVERS STEADY Q2 & H1 FY27 PERFORMANCE\".",
+    "doc_id": "106835249",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — acquisition of equity shares of Agile Real Estate Private Limited and Agile Real Estate Dev Private Limited, step down Subsidiaries of the Company, by Kalpataru Properties Limited ( KPL ), a Step down Wholly Owned Subsidiary of the Company",
+    "doc_id": "106839388",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Scheme of Arrangement — the receipt of Regional Director confirmation Order for the Scheme of Arrangement (Merger by Absorption) of Kalpataru Hills Residency Private Limited, a step-down wholly-owned subsidiary with Kalpataru Properties (Thane) Limited, a wholly-owned subsidiary of the Company",
+    "doc_id": "106869563",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure with regard to Order received by the Company from Income Tax Appellate Tribunal, Mumbai",
+    "doc_id": "106878848",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Update on acquisition of shares of Agile Real Estate Private Limited and Agile Real Estate Dev Private Limited, step down Subsidiaries of the Company, by Kalpataru Properties Limited, a Wholly Owned Subsidiary of the Company",
+    "doc_id": "106885150",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Kalpataru Limited is a residential-led property developer in the Mumbai Metropolitan Region (MMR) and Pune. It sells luxury, premium and mid-income homes, plus plotted land, to home buyers. Residential is about 95% of its development portfolio and MMR about 75%. The company owns about 74% of its portfolio by developable area, and 79% of ongoing inventory is priced below ₹3 crore. It also earns rent from two offices and one mall (gross rent ₹96 crore in H1 FY27). Most projects recognise revenue only when they are completed, so reported sales swing with handovers: Q2 FY27 revenue was ₹437 crore with a ₹71 crore loss, against pre-sales (bookings) of ₹1,258 crore in the same quarter.",
+  "new": [
+   {
+    "name": "Redevelopment-led project pipeline (Andheri West, Kandivali East, Lokhandwala, Goregaon, Chembur)",
+    "kind": "business_line",
+    "what": "For new projects the company is moving from land it owns to redeveloping Mumbai housing societies and to joint development and joint venture deals. Two new redevelopment agreements were signed during the year: Andheri West (about ₹1,400 crore GDV) and Kandivali East (about ₹1,250 crore GDV). Three redevelopment projects sit in the FY27 launch plan: Vian at Lokhandwala (₹2,320 crore), already launched; Elaara at Goregaon (₹596 crore), already launched; and Suman Nagar at Chembur (₹1,756 crore), due in Q4. This matters because it is how the company plans to add projects without paying for land up front.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Redevelopment has been done for 15 to 20 years. The shift of the future pipeline toward JV, JD and redevelopment was stated in February 2026. New agreements were signed in March and May 2026, and launches followed in June and September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Approximately 9 million square feet of launches over FY27 and FY28, a mix of forthcoming projects and the new pipeline",
+     "market": null
+    },
+    "numbers_note": "All values are gross development value (GDV), which is lifetime sales potential, not revenue. Vian ₹2,320 crore, Suman Nagar ₹1,756 crore, Elaara ₹596 crore, Andheri West ~₹1,400 crore, Kandivali East ~₹1,250 crore. Revenue is booked only on completion.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Redevelopment projects launched or due in FY27 carry about ₹4,672 crore of GDV, against trailing sales of ₹3,108 crore. The documents give no completion dates for them, and revenue is recognised only on completion, so the share of sales three years out cannot be sized.",
+    "earnings_effect": "Management calls JV, JD and redevelopment 'capital light' and 'high margin', with IRR of 25% plus. Spending on new business development keeps net debt flat in FY27 rather than lower.",
+    "evidence": [
+     {
+      "doc": "F020",
+      "quote": "The project spans ~3 acres of prime land with a total potential ~0.4 msf carpet area and estimated Gross Development Value (GDV) of around Rs. 1,400 cr."
+     },
+     {
+      "doc": "F029",
+      "quote": "The project spans ~2.8 acres of prime land with a free sale potential of ~0.37 msf carpet area and estimated Gross Development Value (GDV) of around ₹ 1,250 cr."
+     },
+     {
+      "doc": "T4",
+      "quote": "because they are capital light models and high margin models in the range of 25% of IRR plus."
+     }
+    ],
+    "watch": "Redevelopment depends on approvals and on residents moving out (the Lokhandwala launch was delayed by an environment approval), so launches and completions can slip."
+   },
+   {
+    "name": "Kalpataru Park City, Thane sales ramp-up",
+    "kind": "product",
+    "what": "Kalpataru Park City is a large existing township in Thane that is only now selling fast. Pre-sales rose from ₹167 crore in H1 FY26 to ₹420 crore in H1 FY27. Walk-ins are up 25% and the conversion rate has almost doubled as more residents move in and retail opens. In December 2026 the company bought out the remaining 16.67% of the two Park City project companies, so it now owns them fully.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "The township is older. The ramp-up is visible from Q1 FY27, when pre-sales rose about 350% on a low base.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 130,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "over 3,000 families by the end of next year; management anticipates H2 to be better than H1",
+     "market": null
+    },
+    "numbers_note": "The 130% growth is in pre-sales (bookings), not reported revenue. Thane ongoing projects show GDV of ₹9,005 crore, with ₹6,530 crore of unsold inventory value (100% economic interest).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "H1 FY27 pre-sales of ₹420 crore are about 16% of H1 company pre-sales of ₹2,587 crore. Revenue, however, depends on tower completion dates, which are not given.",
+    "earnings_effect": "Not stated for this project. Full ownership after the buyout raises the company's economic interest in it.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Conversion rate has almost doubled, resulting into a pre-sales growth of 130% at Kalpataru Park City."
+     },
+     {
+      "doc": "T1",
+      "quote": "H1 FY26 was INR 167 crore, and now our H1 FY27 was INR 420 crore."
+     },
+     {
+      "doc": "F053",
+      "quote": "Consequent to the aforesaid acquisitions, KPL now holds 100% of the equity share capital of AREPL and AREDPL."
+     }
+    ],
+    "watch": "Thane has heavy competing supply, and the sales growth comes off a low base."
+   },
+   {
+    "name": "Kalpataru One, Worli (ultra-luxury)",
+    "kind": "product",
+    "what": "Kalpataru One is a low-density, 248-unit ultra-luxury project in Worli, launched in March 2025. It sold ₹850 crore by October 2025 and about ₹400 crore in Q4 FY26, supported by a subvention payment scheme on a limited number of units. It is booked under the project completion method, so none of it is in revenue yet.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Launched in March 2025 (described in November 2025 as 'launched in March last year').",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "on track of our guided sales targets, what we have kept for Kalpataru One over the next five years",
+     "market": null
+    },
+    "numbers_note": "Pre-sales: ₹720 crore in H1 FY26, ₹850 crore including October 2025, and about ₹400 crore in Q4 FY26. No GDV or completion date is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Booked sales of roughly ₹1,250 crore or more are stated, but the project GDV and completion year are not given, so revenue timing cannot be sized.",
+    "earnings_effect": "Management describes the premium projects as giving 'a high margin revenue backlog for the years to come'.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "So, in the first half in Worli, we had sold Rs. 720 crores. If you add October also, we sold Rs. 850 crores in Worli."
+     },
+     {
+      "doc": "T3",
+      "quote": "Worli did about INR 400 crores in Q4 FY26."
+     },
+     {
+      "doc": "T1",
+      "quote": "At Kalpataru One in Worli, we continue to see very strong customer interest in the product."
+     }
+    ],
+    "watch": "In Q2 FY27 management said conversions 'will happen in the next few months', which signals slower luxury sales and reliance on payment schemes."
+   },
+   {
+    "name": "Plotted developments (Nagpur, Karjat)",
+    "kind": "product",
+    "what": "The company sells plotted land in Nagpur (Kalpataru Ardene) and Karjat, alongside apartments. Ardene Phase II (₹271 crore GDV) awaits final approval and is due to launch in Q4 FY27. Management says demand for plots is very good.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Two plotting developments were already under way by November 2025. Ardene Phase II is due in Q4 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Kalpataru Ardene Phase II launch in Q4 FY27",
+     "market": null
+    },
+    "numbers_note": "Ardene Phase II estimated GDV is ₹271 crore. No GDV is stated for Karjat plotting.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Ardene Phase II's ₹271 crore GDV equals about 9% of trailing sales of ₹3,108 crore in total. Spread over several years of sales, that is a low single-digit share per year.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Plotted developments are in Nagpur and in Karjat."
+     },
+     {
+      "doc": "T5",
+      "quote": "Plus, our expertise in plotting, because our two plotting developments are going on. And plotting has done also well."
+     }
+    ],
+    "watch": "The Nagpur launch still needs final approval and RERA registration."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-12",
+    "kind": "partnership",
+    "with": "Shree Mahalakshmi CHS, Andheri West",
+    "what": "Development agreement to redevelop a housing society on about 3 acres off Veera Desai Road",
+    "opens": "A new project in Andheri West with about 0.4 msf of carpet area",
+    "value_cr": 1400,
+    "doc": "F020",
+    "quote": "Kalpataru Ltd. signs redevelopment project in Andheri West with ~₹1,400 crore GDV potential"
+   },
+   {
+    "date": "2026-05-25",
+    "kind": "partnership",
+    "with": "Five societies in Ashok Nagar, Kandivali East (Ashokgram Cluster)",
+    "what": "Development agreement for a cluster redevelopment on about 2.8 acres",
+    "opens": "A new project in Kandivali East with about 0.37 msf of free-sale carpet area",
+    "value_cr": 1250,
+    "doc": "F029",
+    "quote": "Kalpataru Ltd. signs cluster redevelopment project in Kandivali East with ~₹1,250 crore GDV potential"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "acquisition",
+    "with": "Minority holders of Agile Real Estate Pvt Ltd and Agile Real Estate Dev Pvt Ltd",
+    "what": "Purchase of the remaining 16.67% stake in the companies developing Kalpataru Park City, Thane",
+    "opens": "100% ownership of the Park City project companies",
+    "value_cr": null,
+    "doc": "F053",
+    "quote": "Consequent to the aforesaid acquisitions, KPL now holds 100% of the equity share capital of AREPL and AREDPL."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A wave of housing-society redevelopment in Mumbai is supplying land parcels without up-front land purchase",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "As you know, in Mumbai, redevelopment is a strong phase going on."
+   },
+   {
+    "condition": "Buyers are consolidating toward established developers",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Consumer preferences continue to shift towards established and execution-focused developers, leading to consolidation within the sector."
+   },
+   {
+    "condition": "Price increases of 3% to 5% have absorbed cost inflation",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The price rise has happened up to 3%-5% in the projects, and it has taken care of the increase in inflation and cost of product now and what we anticipate in the future."
+   },
+   {
+    "condition": "Construction costs rose after Middle East supply disruptions",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "The construction costs have increased, but it is 2% to 4% of the construction cost and it should not have an impact on us looking at the total value of sales."
+   },
+   {
+    "condition": "Regulatory approval delays push back launches",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "The relatively subdued pre-sales performance this quarter was primarily driven by delay in launch of a couple of projects as a result of delayed regulatory approvals."
+   }
+  ],
+  "summary": "Little at Kalpataru is new to the company. It remains an MMR and Pune home builder, and what is changing is where its next projects come from and which existing projects are selling. The main shift is a pipeline built on society redevelopment and joint development: about ₹4,672 crore of redevelopment GDV is launched or due in FY27 (Vian, Elaara, Suman Nagar), plus about ₹2,650 crore of newly signed agreements in Andheri and Kandivali. That is large against trailing sales of ₹3,108 crore, but revenue is recognised only on completion and no completion dates are given, so its share of sales three years out cannot be sized. Kalpataru Park City in Thane is scaling, with pre-sales up 130% to ₹420 crore in H1 FY27, and the company now owns it fully. Kalpataru One in Worli has booked over ₹1,250 crore, which management calls a high-margin backlog. Management says redevelopment and JV models earn 25%+ IRR. Near-term earnings, though, depend on handovers: the company lost ₹100 crore in H1 FY27, and net debt (₹8,323 crore, 2.1x equity) is now guided flat for FY27. That is weaker than the earlier promise of 1.5x by FY27, and the ongoing area due for completion over FY27 to FY29 was trimmed from about 15 to about 14 million square feet. Still unproven are the timely launch of Suman Nagar, Blossoms and Ardene, and the jump to roughly 60% of the ₹6,500 crore pre-sales guidance in H2.",
+  "nothing_new_because": null
+ }
+}

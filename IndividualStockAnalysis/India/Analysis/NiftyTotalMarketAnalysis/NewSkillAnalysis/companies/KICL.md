@@ -34,7 +34,7 @@ From the documents:
 
 - *annual report, year to 31 Mar 2026* — “Increase in market value of Quoted Shares.”
 
-**Across the industry** (Investment Company): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Investment Company): of the 12 other companies read, 67% have a condition working for them that is at least moderate.
 
 ## Management
 

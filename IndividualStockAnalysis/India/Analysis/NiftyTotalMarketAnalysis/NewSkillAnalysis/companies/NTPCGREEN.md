@@ -216,13 +216,19 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “reduction of the GST rate on renewable energy devices and parts for their manufacture from 12% to 5%”
 - *annual report, year to 31 Mar 2026* — “Counterparty credit risk in the power sector, delays in power sale agreement closure, evolving regulatory standards and technology-related changes can also affect project economics and commissioning schedules.”
 
-**Across the industry** (Power Generation): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Power Generation): of the 19 other companies read, 89% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
-No change of owner, chief executive or chief financial officer in that window.
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 10 Dec 2026 | MD: effective | Sarit Maheshwari takes over from Gurdeep Singh (internal); Managing Director (Additional Director) and Key Managerial Personnel (previously held as Chairman and Managing Director). moved to another role in the company or group | 80 |
+| 10 Dec 2026 | CFO: effective | Nagendra Kumar Mishra takes over from Neeraj Sharma (group company); Chief Financial Officer and Key Managerial Personnel. | 25 |
+| 10 Dec 2026 | CFO: seat vacant — no successor named | no successor named from Jaikumar Srinivasan; Director (Finance). removal | not counted |
+
+From the filings: “Upon recommendation of the Nomination & Remuneration Committee, the Board approved the appointment of Shri Sarit Maheshwari (DIN: 10848488) as Managing Director (Additional Director) and Key Managerial Personnel of the Company with immediate effect, on the terms and conditions approved by the competent authority and subject to applicable statutory requirements and shareholders' approval.”
 
 ## A newer company
 
@@ -243,12 +249,12 @@ The rating comes after the findings and is built from them by fixed tables; the 
 | Part | Score | How |
 |---|---:|---|
 | 1a. New business and products | 86 | 1 × 61 + 0.3 × 58 + 0.15 × 50 (each: the size it can reach × its stage × how new it is) |
-| 1b. A new management | 0 | none found |
+| 1b. A new management | 80 | a new chief executive from inside |
 | 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **81** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **1. Something new** | **93** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **100** | 15% of the rating |
 | **3. New high off a proper base** | **12** | 30% of the rating |
-| **Rating** | **63 — B** |  |
+| **Rating** | **70 — B+** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

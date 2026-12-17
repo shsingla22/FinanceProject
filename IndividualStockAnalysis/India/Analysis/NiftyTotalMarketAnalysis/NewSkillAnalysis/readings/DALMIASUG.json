@@ -1,0 +1,551 @@
+{
+ "symbol": "DALMIASUG",
+ "stamp": "98c5d39243b12b4d742d0d187c91d24d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:12:53",
+ "usage": {
+  "input": 96651,
+  "output": 10417,
+  "seconds": 84
+ },
+ "cost_usd": 0.5949439999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3598.0,
+   "sales_prev_ttm_cr": 3784.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1061.0,
+   "sales_growth_latest_quarter": 0.07280080889787666,
+   "opm_pct": 11.0,
+   "industry": "Sugar",
+   "broad_industry": "Agricultural Food & other Products",
+   "market_value_rank": 967
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — 'Apportionment of cost of acquisition of Equity Shares of Dalmia Bharat Sugar and Industries Limited and Dalmia Bharat Refractories Limited.'.",
+    "doc_id": "106471304",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — 'Disclosure pursuant to Regulation 30(7) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ).'.",
+    "doc_id": "106491596",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Dalmia Bharat Sugar and Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106522488",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press Release on Financial Results for the quarter and nine months endedDecember 31, 2025\".",
+    "doc_id": "106522511",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — 'Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information.'.",
+    "doc_id": "106526793",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106550162",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 05, 2026.",
+    "doc_id": "106550166",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Updates — 'Disclosure under Regulation 30 read with Part A of Schedule Ill of t he SEBI (LODR)Regulations, 2015 - Special Window for Re-lodgement of Transfer Requests of PhysicalShares'.",
+    "doc_id": "106558438",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106597835",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Dalmia Bharat Sugar and Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106610036",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Appointment — Appointment of Shri Gautam Dalmia as Managing Director as Managing Director of the company w.e.f. January 16, 2027.",
+    "doc_id": "106610073",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Appointment — Appointment of Shri Rangaprasad S as SMP as Other of the company w.e.f. May 05, 2026.",
+    "doc_id": "106610074",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"Press Release on Financial Results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106610113",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Dalmia Bharat Sugar and Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106610273",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106624681",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Updates — 'Dispatch of Notice of Annual General Meeting and Annual Report'.",
+    "doc_id": "106665579",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106674264",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Retirement — Retirement",
+    "doc_id": "106681980",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 14, 2026.",
+    "doc_id": "106697465",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106697468",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106697474",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Press Release — a press release dated July 14, 2026, titled \"Press Release\".",
+    "doc_id": "106697481",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Dalmia Bharat Sugar and Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106731406",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Press Release\".",
+    "doc_id": "106731581",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106811687",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — 'Disclosure pursuant to Regulation 30 of SEBI (Listing Obligations andDisclosure Requirements) Regulations, 2015.'.",
+    "doc_id": "106818257",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106824751",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Dalmia Bharat Sugar and Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106842599",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Press Release\".",
+    "doc_id": "106842710",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106842731",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106842736",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Intimation Regarding Change in Corporate Office Address of Registrar and Share Transfer Agent (RTA)'.",
+    "doc_id": "106846944",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Dalmia Bharat Sugar and Industries is an integrated sugar, ethanol and renewable-power producer with six plants in Uttar Pradesh and Maharashtra. Its capacities are 43,200 tonnes of cane crushed per day (TCD), 950 kilolitres per day (KLPD) of distillery, of which 350 KLPD runs on grain, and 138 MW of bagasse-fired cogeneration. It sells sugar to institutional buyers such as Cadbury and Coca-Cola and specialty sugar under the Dalmia Utsav brands, sells ethanol to Oil Marketing Companies, and sells surplus power to state grids. Sugar is about 72% of sales and ethanol about 28%. In FY2026 it demerged its non-core refractory (DMC) and travel (GT) units, leaving it a pure sugar and energy company with ₹3,618 crore of revenue.",
+  "new": [
+   {
+    "name": "Tanzania integrated sugar project (Eagle Agrotech)",
+    "kind": "geography",
+    "what": "The company took a 51% stake in Eagle Agrotech Holdings Limited, an Abu Dhabi holding company whose wholly owned Tanzanian subsidiary controls about 20,000 hectares of land. The partner, holding the other 49%, is the investment company of the founder of Emaar. In July 2026 the board approved a 3,500 TCD sugar mill with a 20 MW cogeneration plant, at an estimated project cost of US$132 million. In October 2026 the Tanzanian subsidiary signed an $87.5 million term loan with CRDB Bank. Work so far is bush clearing and a 50-hectare seed nursery. This is the company's first business outside India.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Shareholders agreement signed September 26, 2025. Subsidiary from December 18, 2025. Project approved July 14, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1122,
+     "target": "factory construction - targeted for completion in approximately three years",
+     "market": "Tanzania remains a sugar-deficit market where domestic realization rates are consistently higher than world market prices."
+    },
+    "numbers_note": "Project cost of US$132 million converted at an assumed ₹85 per US$, because the documents give no exchange rate. The CRDB loan of US$87.5 million is about ₹744 crore at the same rate. Further equity of up to US$19.70 million is approved, on top of US$3 million approved earlier.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The mill's 3,500 TCD is about 8% of the domestic 43,200 TCD. Set against ₹3,598 crore of trailing sales, the project could reach roughly 5–10% of sales at full operation. However, the factory is only targeted for completion in about three years, so the three-year contribution may well be close to nil.",
+    "earnings_effect": "Investment phase with no revenue yet. The company calls it a forward-looking initiative rather than a near-term revenue contributor. It argues that Tanzanian sugar prices above world prices should give superior project returns (IRRs). It also adds debt, with the company backing 51% of the CRDB loan principal through a standby letter of credit.",
+    "evidence": [
+     {
+      "doc": "F020",
+      "quote": "Project relating to Sugarcane Plantation and setting up of a Sugar Manufacturing Unit of 3500 TCD along with Co-gen facility of 20 MW in Tanzania"
+     },
+     {
+      "doc": "F027",
+      "quote": "EATL has on October 20, 2026 executed a Facility Agreement with CRDB Bank Public Limited Company for $87.5 Million (equivalent in Tanzanian currency) Term Loan."
+     },
+     {
+      "doc": "R1",
+      "quote": "Strategically, Eagle Agrotech is framed as a forward-looking initiative rather than a near-term revenue contributor."
+     }
+    ],
+    "watch": "This is a greenfield first overseas project on undeveloped land, so cane yields, timing of the factory, currency risk and the parent's guarantee on the loan are all unproven."
+   },
+   {
+    "name": "Gangapur (Baghauli) 100 KLPD grain distillery",
+    "kind": "capacity",
+    "what": "The company bought the Baghauli sugar mill under the insolvency code in late 2023 and merged it in. It then converted the inherited distillery project from a molasses-based design into a 100 KLPD grain-based plant. The plant began commercial operation in December 2025. It lifts grain-ethanol capacity from 250 to 350 KLPD and total distillery capacity to 950 KLPD. This lets the company keep its distilleries running when the government restricts the use of cane juice for ethanol.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial operations from December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "For FY2027, our focus shifts to asset sweating, targeting sugar capacity utilisation of >93% and distillery utilisation of >85%",
+     "market": null
+    },
+    "numbers_note": "No revenue or capex is stated for this unit alone. The utilisation target given is for the company as a whole.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The plant is 100 of 950 KLPD, about 10.5% of distillery capacity, and ethanol is about 28% of sales. That points to roughly 3% of total sales at company-level utilisation. FY2026 distillery volume rose only 3% to 18.7 crore litres.",
+    "earnings_effect": "Not stated for the unit. The company says grain-cost optimisation and better distillery recovery supported FY2026 results.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Commencing commercial operations in December 2025, this asset scaled our total grain-based distillery capacity to 350 KLPD, providing a robust “Natural Hedge” against changing feedstock regulations and market conditions."
+     },
+     {
+      "doc": "R1",
+      "quote": "FY2026 Steps: Sugar (~72%); Ethanol (~28%); Others (~0%)."
+     }
+    ],
+    "watch": "Grain-ethanol margins depend on grain prices and ethanol purchase prices, and quarterly distillery volumes have not risen visibly (4.7 crore litres in Q4 FY26, 4.3 crore litres in Q1 FY27)."
+   },
+   {
+    "name": "Kolhapur compressed bio-gas (CBG) plant",
+    "kind": "business_line",
+    "what": "The board approved a 13 tonnes-per-day compressed bio-gas plant at Kolhapur. It will turn distillery spent wash, a waste stream, into renewable gas for sale. The budget is ₹58 crore and commissioning was expected by November 2026. This is a new product for the company. It is paired with a ₹49 crore steam-saving project at Jawaharpur.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval in FY2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 58,
+     "target": "expected commissioning by November 2026",
+     "market": null
+    },
+    "numbers_note": "No revenue estimate is given. The 6% EBITDA uplift is stated for the CBG and steam-saving projects together, and applies to the distillery segment only.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "A 13 TPD plant costing ₹58 crore is small next to ₹3,598 crore of trailing sales. Management sizes the benefit only as about 6% EBITDA improvement in the distillery segment, combined with Jawaharpur.",
+    "earnings_effect": "Management projects about a 6% EBITDA improvement in the distillery segment from CBG and Jawaharpur steam-saving together.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Management projects that Kolhapur CBG & Jawaharpur Steam-Saving Projects will deliver about 6% EBITDA improvement in the distillery segment, demonstrating how circular-energy investments can support segment profitability."
+     },
+     {
+      "doc": "R1",
+      "quote": "Board approved 13 TPD Compressed Bio Gas (CBG) plant at Kolhapur utilizing spent wash"
+     }
+    ],
+    "watch": "The filings to December 2026 do not confirm that the plant was commissioned on the November 2026 target, and gas offtake and pricing are not described."
+   },
+   {
+    "name": "Proposed demerger of Hippostores Technology undertaking into DBSIL",
+    "kind": "acquisition",
+    "what": "On November 3, 2026 the board approved a scheme under which an undertaking of Hippostores Technology Private Limited is demerged into the company. Hippostores' shareholders would receive redeemable preference shares. The filing excerpt does not say what the undertaking does, so its business, size and fit cannot be judged.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval November 3, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are given in the excerpt.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not describe the undertaking or give its revenue.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F030",
+      "quote": "Scheme of Arrangement between Hippostores Technology Private Limited (“HTPL” or “Demerged Company”) and Dalmia Bharat Sugar and Industries Limited (“DBSIL” or “Resulting Company”)"
+     }
+    ],
+    "watch": "The nature of the business being taken in, its consideration through preference shares, and approval by the tribunal and shareholders are all unknown."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-18",
+    "kind": "acquisition",
+    "with": "Eagle Agrotech Holdings Limited (Abu Dhabi)",
+    "what": "Acquisition of a 51% stake. The initial deployment was US$1 million. Investment of up to US$22.7 million in total is now approved, about ₹193 crore at an assumed ₹85 per US$.",
+    "opens": "First overseas sugar platform, about 20,000 hectares in Tanzania",
+    "value_cr": 193,
+    "doc": "F002",
+    "quote": "Accordingly, EAHL has become a subsidiary company of the Company with effect from December 18, 2025."
+   },
+   {
+    "date": "2026-07-14",
+    "kind": "joint_venture",
+    "with": "Symphony Global LLC (investment company of Mohamed Ali Rashed Alabbar)",
+    "what": "Joint venture partner holding the other 49% of Eagle Agrotech",
+    "opens": "Local credibility and navigation for the Tanzania project",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "Symphony Global LLC (an investment holding company of H.E. Mr. Mohamed Ali Rashed Alabbar, the founder and Chairman of Emaar Properties, a publicly listed entity in UAE) holds remaining 49% equity stake in EAHL."
+   },
+   {
+    "date": "2026-10-20",
+    "kind": "partnership",
+    "with": "CRDB Bank Public Limited Company",
+    "what": "Term loan facility of US$87.5 million to the Tanzanian subsidiary, about ₹744 crore at an assumed ₹85 per US$. DBSIL provides a standby letter of credit covering 51% of the principal.",
+    "opens": "Debt funding for the US$132 million Tanzania project",
+    "value_cr": 744,
+    "doc": "F027",
+    "quote": "EATL has on October 20, 2026 executed a Facility Agreement with CRDB Bank Public Limited Company for $87.5 Million (equivalent in Tanzanian currency) Term Loan."
+   },
+   {
+    "date": "2026-11-03",
+    "kind": "acquisition",
+    "with": "Hippostores Technology Private Limited",
+    "what": "Scheme to demerge an undertaking of Hippostores Technology into DBSIL, paid for with redeemable preference shares",
+    "opens": "Not described in the documents",
+    "value_cr": null,
+    "doc": "F030",
+    "quote": "Scheme of Arrangement between Hippostores Technology Private Limited (“HTPL” or “Demerged Company”) and Dalmia Bharat Sugar and Industries Limited (“DBSIL” or “Resulting Company”)"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "PwC",
+    "what": "PwC designs the company's multi-year digital and IT roadmap",
+    "opens": "Process automation and AI-based forecasting in operations",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "We partner with technological leaders like PwC to architect our multi-year digital roadmap"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Red Carpet",
+    "what": "Agreement to train 720 women under the company's DIKSHa skilling programme",
+    "opens": "Corporate social responsibility skilling only, with no commercial opening",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "An MoU was signed with Red Carpet to train 720 women under the DIKSHa programme in the automotive and tele-calling sectors."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Removal of ethanol production caps for the 2025–26 ethanol supply year",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "A significant positive development in FY2026 was the removal of ethanol production caps for the ESY 2025–26 season, allowing DBSIL to operate with enhanced flexibility."
+   },
+   {
+    "condition": "Higher sugarcane prices: the Uttar Pradesh State Advisory Price rose ₹30/quintal and the Maharashtra Fair and Remunerative Price rose ₹15/quintal, raising inventory and input costs",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "F024",
+    "quote": "Higher sugarcane prices in the last sugar season increased opening inventory costs. Better sugar prices partly offset these challenges."
+   },
+   {
+    "condition": "Sugar realisations rising: an all-time high of ₹39.7/kg in FY2026 and ₹40.6/kg in Q1 FY2027",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F024",
+    "quote": "Sugar NSR improved from an average of Rs 39.9/kg in Ql FY 2025-26 to Rs 40.6/kg in Ql FY 2026-27."
+   },
+   {
+    "condition": "India has largely reached 20% ethanol blending, which may cap near-term ethanol volume growth",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "However, as India has already progressed materially towards its 20% blending objective, near-term volume upside may remain limited unless further policy measures are introduced."
+   },
+   {
+    "condition": "The oil price spike from the Middle East conflict strengthens the policy case for ethanol but raises freight and fertiliser costs",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "At the same time, according to the Department of Economic Affairs, higher crude prices may increase freight, fertiliser and other input costs, creating inflationary pressure across the operating environment."
+   }
+  ],
+  "summary": "No call transcripts were provided, so this rests on the FY2026 annual report and the year's exchange filings. The largest new thing is the Tanzania sugar project through 51%-owned Eagle Agrotech. A 3,500 TCD mill with 20 MW cogeneration was approved in July 2026 at an estimated US$132 million, about ₹1,122 crore at an assumed ₹85 per US$, with an $87.5 million local bank loan signed in October 2026. At full operation it would be about 8% of domestic crushing capacity, but it has no revenue today, the factory is about three years away, and it adds debt backed by the parent. Closer to home, the 100 KLPD grain distillery at Gangapur started in December 2025 and could add roughly 3% of sales. The ₹58 crore Kolhapur bio-gas plant is a small new product; together with a steam-saving project, management expects about a 6% EBITDA lift in the distillery segment. A November 2026 scheme to absorb an undertaking of Hippostores Technology is too thinly described to size. Meanwhile, trailing sales of ₹3,598 crore are below the prior ₹3,784 crore, and higher cane costs weigh on margins (11% in the latest quarter), so none of the new items is yet visible in earnings.",
+  "nothing_new_because": null
+ }
+}

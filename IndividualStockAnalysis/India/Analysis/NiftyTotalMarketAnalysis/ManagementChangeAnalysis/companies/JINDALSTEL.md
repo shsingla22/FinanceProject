@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## JINDALSTEL — Jindal Steel Ltd.
 
@@ -19,10 +19,10 @@
 
 | | Mar 2024 | Mar 2025 | Mar 2026 |
 |---|---:|---:|---:|
-| Sales (₹ cr) | 50,354 | 50,129 | 53,225 |
-| Sales growth (%) | -5.4 | -0.4 | 6.2 |
-| Operating profit (₹ cr) | 10,202 | 9,488 | 9,644 |
-| Operating profit margin (%) | 20.3 | 18.9 | 18.1 |
+| Sales (₹ cr) | 50,354 | 49,765 | 53,225 |
+| Sales growth (%) | -5.4 | -1.2 | 7.0 |
+| Operating profit (₹ cr) | 10,202 | 9,488 | 9,704 |
+| Operating profit margin (%) | 20.3 | 19.1 | 18.2 |
 | PAT (₹ cr) | 5,943 | 2,846 | 3,361 |
 | PAT growth (%) | 49.5 | -52.1 | 18.1 |
 | PAT margin (%) | 11.8 | 5.7 | 6.3 |
@@ -37,23 +37,21 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/JINDALSTEL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹1,211.10 on 2026-02-19 (the close before) → ₹1,114.80 on 2026-11-26: **-8.0%**; Nifty 500 +3.4% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 No outgoing person or owner is named (a new seat, or the documents do not say).
 
 ### 4. Track record — the incoming management
 
-**Vidya Rattan Sharma** — Additional Director and Managing Director. from: external; experience: four decades; qualifications: Degree in Mechanical Engineering from S.M. Hindu Edu. Inst. and an MBA from the College of Applied Science, UK.
+**Vidya Rattan Sharma** — Additional Director and Managing Director. from: external; experience: four decades of international leadership experience in the steel, power, metal and cement sectors; qualifications: Degree in Mechanical Engineering from S.M. Hindu Edu. Inst. and an MBA from the College of Applied Science, UK.
 
-The filing's own profile: “He brings four decades of international leadership experience in the steel, power, metal and cement sectors. He previously served as the Managing Director of Jindal Steel Limited (formerly known as Jindal Steel & Power Ltd.) from 2019 to 2022 and, before that, as the Deputy Managing Director & Chief Executive Officer of the Company from 2010 to 2014.”
+The filing's own profile: “Mr. Vidya Rattan Sharma holds a Degree in Mechanical Engineering from S.M. Hindu Edu. Inst. and an MBA from the College of Applied Science, UK. He brings four decades of international leadership experience in the steel, power, metal and cement sectors. He previously served as the Managing Director of Jindal Steel Limited (formerly known as Jindal Steel & Power Ltd.) from 2019 to 2022 and, before that, as the Deputy Managing Director & Chief Executive Officer of the Company from 2010 to 2014. Between these tenures, he served as the Group Chief Executive Officer of the AK Steel/KTM Group across the UAE, Africa and India from 2014 to 2019.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Managing Director | Jindal Steel Limited (formerly known as Jindal Steel & Power Ltd.) | 2019 | 2022 |
 | Group Chief Executive Officer | AK Steel/KTM Group | 2014 | 2019 |
-| Deputy Managing Director & Chief Executive Officer | Jindal Steel Limited (formerly known as Jindal Steel & Power Ltd.) | 2010 | 2014 |
+| Deputy Managing Director & Chief Executive Officer | Jindal Steel & Power Ltd. | 2010 | 2014 |
 | Joint Managing Director and Executive Director | Bhushan Power & Steel | — | — |
 | Executive Director | Ispat Industries | — | — |
 

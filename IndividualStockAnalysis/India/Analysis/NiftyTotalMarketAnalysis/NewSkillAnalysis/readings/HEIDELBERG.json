@@ -1,0 +1,563 @@
+{
+ "symbol": "HEIDELBERG",
+ "stamp": "68d6d665edebcab1c3f75f332d098632",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:02:07",
+ "usage": {
+  "input": 33375,
+  "output": 8883,
+  "seconds": 69
+ },
+ "cost_usd": 0.31116,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2416.0,
+   "sales_prev_ttm_cr": 2265.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 568.0,
+   "sales_growth_latest_quarter": 0.109375,
+   "opm_pct": 8.0,
+   "industry": "Cement & Cement Products",
+   "broad_industry": "Cement & Cement Products",
+   "market_value_rank": 1012
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653348",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-05-29",
+    "title": "Investor presentation",
+    "doc_id": "106646622",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-30",
+    "title": "General Updates — Monthly reporting regarding request for re-lodgement of transfer request of physical form.",
+    "doc_id": "106457699",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "General Updates — GST Authority order",
+    "doc_id": "106481421",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — Monthly reporting regarding request for re-lodgement of transfer request of physical form.",
+    "doc_id": "106483724",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — ESG rating by SES ESG Research Private Limited",
+    "doc_id": "106487479",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106506247",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Monthly Reporting regarding request for re-lodgement of transfer request of physical form",
+    "doc_id": "106513051",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Board meeting held on February 06, 2026.",
+    "doc_id": "106523468",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — HeidelbergCement India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106529356",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "General Updates — GST Authority order",
+    "doc_id": "106535813",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — Monthly Reporting regarding request for re-lodgement of transfer request of physical form",
+    "doc_id": "106546652",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "General Updates — GST Authority Order.",
+    "doc_id": "106573404",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Monthly Reporting regarding request for re-lodgement of transfer request of physical form",
+    "doc_id": "106575319",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — Monthly Reporting regarding request for re-lodgement of transfer request of physical form",
+    "doc_id": "106602373",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Updates — 'HeidelbergCement India Limited has informed the Exchange regarding general 'update under Regulation 30 of the SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106628432",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — HeidelbergCement India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106638924",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106638936",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Updates — Monthly Reporting regarding request for re-lodgement of transfer request of physical form.",
+    "doc_id": "106648988",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Updates — 'Annual Secretarial Compliance Report'.",
+    "doc_id": "106649004",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Monthly Reporting regarding request for re-lodgement of transfer request of physical form.",
+    "doc_id": "106681278",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — HeidelbergCement India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715280",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Monthly Reporting regarding request for re-lodgement of transfer request of physical form'.",
+    "doc_id": "106719256",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'Monthly Reporting regarding request for re-lodgement of transfer request of physical form'.",
+    "doc_id": "106762831",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Submission of Business Responsibility and Sustainability Report for FY 2025-26",
+    "doc_id": "106767050",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-13",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI LODR",
+    "doc_id": "106779889",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — Monthly Reporting regarding request for re-lodgement of transfer request of physical form.",
+    "doc_id": "106803574",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — HeidelbergCement India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834135",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Appointment — appointment of Mrs. Anu Mehta as Senior Management Personnel of the Company w.e.f. December 01, 2026.",
+    "doc_id": "106834159",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Cessation — Cessation of Mrs. Poonam Sharma, Director Human Resources, consequent to her superannuation w.e.f. November 30, 2026.",
+    "doc_id": "106834358",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Monthly Reporting regarding request for re-lodgement of transfer request of physical form",
+    "doc_id": "106836459",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Cessation — We hereby inform you that Ms. Poonam Sharma, Director Human Resources, has superannuated from the services of the Company upon completion of her tenure on November 30, 2026 (close of business hours) and accordingly ceased to be the Senior Management Personnel of the Company with effect from the said date.",
+    "doc_id": "106875188",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — monthly reporting regarding request for re-lodgement of transfer request of physical form.",
+    "doc_id": "106877756",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "HeidelbergCement India makes and sells cement, almost all of it blended cement (97% of output), from plants in Central India (Madhya Pradesh units, including Damoh, and a Jhansi unit) plus a smaller unit in Karnataka. Total grinding capacity is about 6.26 million tonnes and clinker capacity about 3.1 million tonnes. FY26 revenue was ₹2,330 crore on 4.91 million tonnes sold. About 81% of sales go to the retail trade channel and 19% to business (B2B) customers. Sales for the four quarters to September 2026 were ₹2,416 crore, up from ₹2,265 crore, but the latest quarter's operating margin of 8% is below the FY26 EBITDA margin of 12.3%.",
+  "new": [
+   {
+    "name": "Khandwa cement blending and grinding unit",
+    "kind": "capacity",
+    "what": "The company is building a cement blending and grinding unit at Khandwa, Madhya Pradesh. Management describes it as adding roughly 30,000–35,000 tonnes of cement a month, about 0.4 million tonnes a year, and the unit will use the company's existing clinker. The Madhya Pradesh Pollution Control Board granted consent to establish on 17 May 2026. The unit lets the company reach a market it finds hard to serve today because Damoh is far from it.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Consent to establish received 17 May 2026; described as under way on the 29 May 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 130,
+     "target": "we can expect this project to be completed within 2 years from now, maybe even earlier",
+     "market": null
+    },
+    "numbers_note": "Capex of about ₹130 crore is spread over two fiscal years and weighted to the later year. The size is given variously as 35,000 tonnes and as 30,000–35,000 tonnes a month; an analyst converted this to about 0.4 million tonnes a year and management agreed.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About 0.4 million tonnes a year of extra cement against FY26 sales volume of 4.912 million tonnes is roughly 8% more volume. If it sells at similar realisations, that would be a similar share of sales.",
+    "earnings_effect": "Not stated. It is an investment phase of about ₹130 crore over two years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we are setting up, and you might have seen in media, a blending unit in Khandwa."
+     },
+     {
+      "doc": "F014",
+      "quote": "from Madhya Pradesh Pollution Control Board for setting up a cement blending and grinding unit(Unit) at Village: Dongaliya, Tehsil: Punasa, Dist: Khandwa, Madhya Pradesh."
+     },
+     {
+      "doc": "T1",
+      "quote": "Cement output capacity, yes, because as of now, we find it difficult to approach that market because Damoh is quite far from that part of the market."
+     }
+    ],
+    "watch": "The unit is not yet built, and its volumes would enter a Central Indian market where management says prices are under pressure from competitors' new capacity."
+   },
+   {
+    "name": "New limestone mining blocks in Madhya Pradesh",
+    "kind": "capacity",
+    "what": "In January 2026 the company was declared preferred bidder for two limestone blocks in Madhya Pradesh. Khajuri Deora holds about 61.77 million tonnes and Kuria-Sivpur about 105.35 million tonnes. In September 2026 it signed a 50-year Mine Development and Production Agreement for the Sukha–Satpara block in Damoh, which holds about 63 million tonnes. Management says these are for future expansions but would not disclose a plan.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Preferred bidder status 22–23 January 2026; Sukha–Satpara MDPA disclosed 13 September 2026 (block won at auction in 2023)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "But we have plans, very firm plans, and we are definitely going to start working on it.",
+     "market": null
+    },
+    "numbers_note": "Reserves are stated in tonnes of limestone only: 61.77, 105.35 and about 63 million tonnes. No capex or capacity figure is given for any expansion based on them.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No expansion size, timeline or capex has been disclosed. Management only said it is 'not in a position to declare an exact date'.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F005",
+      "quote": "the Company has been declared as the ‘Preferred Bidder’ for grant of the Mining Lease for Khajuri Deora Limestone Block over an area of 350 hectares"
+     },
+     {
+      "doc": "F024",
+      "quote": "the Company has entered into a Mine Development and Production Agreement (“MDPA”) for a period of 50 years with the Department of Mineral Resources, Government of Madhya Pradesh"
+     },
+     {
+      "doc": "T1",
+      "quote": "And obviously, this is all keeping in view the future expansions, but I will not be able to reveal right now on the exact plan."
+     }
+    ],
+    "watch": "The limestone only creates value if a new clinker or cement plant follows, and no such plant has been announced."
+   },
+   {
+    "name": "Composite cement (lower-clinker blended cement)",
+    "kind": "product",
+    "what": "The company launched a composite cement with about 17% less clinker than its other cement and is ramping up production. Using less clinker lowers CO2 emissions. It also stretches the company's near-full clinker capacity across more cement output, which management says gives headroom for one to two years.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not dated; described as a recent launch on the 29 May 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I think we will be able to reduce at least maybe 50 basis point to maybe 100 basis points in cement.",
+     "market": null
+    },
+    "numbers_note": "The target refers to the company-wide clinker-to-cement ratio, currently about 60–61%, not to sales of the product.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales or volume figure is given for composite cement.",
+    "earnings_effect": "Not stated directly. Lower clinker content reduces cost and frees clinker for extra cement volume.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yes. I mean just to elaborate an add-on, the launch of a new blended cement where the clinker content is almost 17% low. And we are continuously ramping up production of the same."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's the composite cement."
+     }
+    ],
+    "watch": "Its share of sales and its price against existing blends are not disclosed."
+   },
+   {
+    "name": "Premium cement portfolio",
+    "kind": "product",
+    "what": "Premium products are a three-year strategy that has now reached 52% of the company's trade volumes, up 9% year on year. Trade sales are 81% of total sales. On these figures, premium products are already a large part of what the company sells.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Worked on as a strategy for the last three years (as of May 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "52% is a share of trade volume, not of revenue. Applied to the 81% trade mix, it implies about 42% of total volume. The '+9% y/y' is not defined as either percentage points or growth.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "52% of trade volume times 81% trade share gives about 42% of total volume already.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So 52% of our total trade volumes come from premium products, which is up by 9% on a year-on-year basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "Premium products portfolio, we are working on this and have been working on this consistently as a strategy for the last 3 years."
+     }
+    ],
+    "watch": "The price premium and margin benefit are not quantified, and FY26 gross realisation per tonne still fell 0.3%."
+   },
+   {
+    "name": "Damoh clinker debottlenecking",
+    "kind": "capacity",
+    "what": "The kiln debottlenecking project is complete, mainly done in Q3 FY26. It would lift clinker capacity from about 3.1 to 3.23 million tonnes, but the government approval for the higher capacity is still pending.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Physical work done mainly in Q3 FY26; approval application submitted",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 3.1 to 3.23 million tonne figures were put by an analyst and confirmed by management ('Yes, you're right').",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About 0.13 million tonnes of extra clinker is roughly 4% more clinker. Grinding capacity is unchanged, and the plants already run at about 90–95% utilisation.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our debottlenecking project with respect to this cleaner, we have already done. This was more particular in Q3. And we have already submitted our application to increase our capacity."
+     }
+    ],
+    "watch": "The added capacity cannot be counted on until the official approval arrives."
+   },
+   {
+    "name": "Proposed Gujarat plant",
+    "kind": "geography",
+    "what": "The company has talked about a plant in Gujarat, which would be a new region for it. It is still awaiting environmental clearance from the government. The capacity is not decided, and management says a plant would take about 2.5–3 years after approval.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Discussed on earlier calls; still awaiting clearance as of May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "An analyst cited a capacity of 2.5–4 million tonnes; management said this is not firmly finalized.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No size, capex or timeline has been committed. Clearance is 'not in our hand right now'.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "No, we are still awaiting clearance from the government."
+     },
+     {
+      "doc": "T1",
+      "quote": "Once we receive the EC and we look at the situation, that would be decided."
+     }
+    ],
+    "watch": "Approval timing is outside the company's control, and the project may never proceed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-13",
+    "kind": "licence",
+    "with": "Department of Mineral Resources, Government of Madhya Pradesh",
+    "what": "A 50-year Mine Development and Production Agreement for the Sukha–Satpara limestone block in Damoh, about 216 hectares with about 63 million tonnes of limestone",
+    "opens": "Long-term limestone supply near the existing Damoh operations",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "the Company has entered into a Mine Development and Production Agreement (“MDPA”) for a period of 50 years with the Department of Mineral Resources, Government of Madhya Pradesh"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "New capacity from competitors in Central India (JK expanding, UltraTech ramping up) is keeping cement prices under pressure. FY26 Q4 realisations fell ₹105/t at the gross price level.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But I'm going to be cautious enough to say that yes, for maybe the next quarter and before the monsoon ends, the prices will be under a little bit of pressure."
+   },
+   {
+    "condition": "Higher petcoke, diesel and packaging costs linked to the West Asia conflict. Management expects a hit of ₹100–160/t, which it hopes to pass on to customers with a lag.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "we anticipate that in the near term, the next quarter, our costs would be impacted by anywhere between INR100 to INR150 a ton, given our fuel mix and other things."
+   },
+   {
+    "condition": "Uttar Pradesh elections are expected to lift cement demand in Central India. Management expects regional industry growth of about 7–7.5%.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Upcoming elections in Uttar Pradesh to provide impetus to cement demand in Central India"
+   },
+   {
+    "condition": "The GST rate on cement was cut from 28% to 18% during FY26.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "there exists a tailwind of increase in cement consumption in short to medium term due to decrease in GST rate from 28% to 18% on cement by the Govt. during FY26"
+   }
+  ],
+  "summary": "HeidelbergCement India remains a single-product Central Indian cement maker. What is new is mostly more of the same business, not a new line. The most concrete item is the Khandwa blending and grinding unit: about ₹130 crore of capex and about 0.4 million tonnes a year, roughly 8% on FY26 volume of 4.91 million tonnes, with completion guided within two years of May 2026. The company has also secured three limestone blocks totalling about 230 million tonnes of reserves, but it has disclosed no plant, size or date for using them. It has launched a lower-clinker composite cement, and premium products now make up 52% of trade volume. A Damoh clinker debottlenecking (3.1 to 3.23 million tonnes) awaits approval, and a Gujarat plant still awaits environmental clearance. Against trailing sales of ₹2,416 crore, none of these looks likely to change the business sharply in three years. Meanwhile, Central Indian price pressure and fuel cost inflation weigh on margins: the latest quarter's operating margin was 8% versus 12.3% EBITDA margin in FY26. The unproven parts are execution of Khandwa, whether cost increases can be passed on, and whether the limestone blocks lead to a real expansion.",
+  "nothing_new_because": null
+ }
+}

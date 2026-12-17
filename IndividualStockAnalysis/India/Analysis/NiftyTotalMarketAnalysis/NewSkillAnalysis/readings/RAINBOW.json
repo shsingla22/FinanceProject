@@ -1,0 +1,727 @@
+{
+ "symbol": "RAINBOW",
+ "stamp": "20dcdace7a87cb50aa857c7de1d55ec3",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:47:52",
+ "usage": {
+  "input": 160114,
+  "output": 15032,
+  "seconds": 121
+ },
+ "cost_usd": 0.941096,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1923.0,
+   "sales_prev_ttm_cr": 1566.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 548.0,
+   "sales_growth_latest_quarter": 0.23146067415730331,
+   "opm_pct": 31.0,
+   "industry": "Hospital",
+   "broad_industry": "Healthcare Services",
+   "market_value_rank": 489
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106851162",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106723859",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106651389",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106518521",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451057",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-31",
+    "title": "Investor presentation",
+    "doc_id": "106838546",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106717491",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Rainbow Childrens Medicare Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442214",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Appointment — Appointment of Mr Abrarali Dalal as Chief Executive Officer of the company w.e.f. January 20, 2026.",
+    "doc_id": "106442260",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Press Release on Unaudited Financial Results (Standalone and Consolidated) for the Quarter and Half year ended September 30, 2025.\".",
+    "doc_id": "106442389",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106509253",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Rainbow Childrens Medicare Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509693",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Press Release on Unaudited Financial Results (Standalone and Consolidated) for the Quarter and Nine months ended December 31, 2025\".",
+    "doc_id": "106509765",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Capacity addition — Capacity addition.",
+    "doc_id": "106608200",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company.",
+    "doc_id": "106614358",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Outcome of Board Meeting — Rainbow Childrens Medicare Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106638149",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Press Release — a press release dated May 23, 2026, titled \"Press Release on the Audited Financial Results (Standalone & Consolidated) for the quarter and financial year ended March 31, 2026.\".",
+    "doc_id": "106638176",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Appointment — Appointment of Dr. Ramesh Kancharla as Chairman & Managing Director of the company w.e.f. August 11, 2026.",
+    "doc_id": "106638217",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Appointment — Appointment of Mr Dinesh Kumar Chirla as Whole Time Director of the company w.e.f. August 11, 2026.",
+    "doc_id": "106638221",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Appointment — Appointment of Mr Santanu Mukherjee as Non- Executive Independent Director of the company w.e.f. October 22, 2026.",
+    "doc_id": "106638223",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Appointment — re-appointment of Ms Sundari R. Pisupati as Non- Executive Independent Director of the company w.e.f. September 16, 2026.",
+    "doc_id": "106638225",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Appointment — Appointment of M/s. Lavanya & Associates LLP, KVN Lavanya, Partner as the Cost Auditors of the company for FY 2026-27.",
+    "doc_id": "106638227",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Disclosure of material issue — Rainbow Childrens Medicare Limited has informed regarding Allotment of securities under ESOP",
+    "doc_id": "106675734",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "General Updates — the Business Responsibility & Sustainability Report for FY 2025-26",
+    "doc_id": "106686768",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "General Updates — the intimation of dispatch of letter containing QR Code and web-link to access the Integrated Annual Report for FY 2025-26",
+    "doc_id": "106686779",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — ESG Rating from CRISIL ESG Rating & Analytics Limited",
+    "doc_id": "106707759",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106716239",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106716244",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106716247",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106716306",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106716308",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106716315",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Rainbow Childrens Medicare Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106717285",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 30, 2026.",
+    "doc_id": "106717320",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Appointment — Appointment of Mr Anshuman Jaiswal as senior management personnel of the company w.e.f. July 30, 2026.",
+    "doc_id": "106717331",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Press Release on Un-audited Financial Results (Standalone and Consolidated) for the quarter ended June 30, 2026.\".",
+    "doc_id": "106717516",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Update on Acquisition.",
+    "doc_id": "106743990",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Resignation — Resignation of Mr Vikas Maheshwari as Chief Financial Officer of the company w.e.f. August 31, 2026.",
+    "doc_id": "106755743",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106755802",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Resignation — Resignation of Mr. Srinath Metla as Senior Management Personnel of the company w.e.f. September 05, 2026.",
+    "doc_id": "106762560",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106762567",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — Commencement of operations at Guntur, Andhra Pradesh.",
+    "doc_id": "106781972",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 23, 2026.",
+    "doc_id": "106789807",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Updates — 'Intimation of Contact Details of Key Managerial Personnel authorised under Regulation 30(5) of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106789813",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Appointment — Appointment of Mr Sudarshan Patodia as Chief Financial Officer of the company w.e.f. September 23, 2026.",
+    "doc_id": "106789843",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'execution of lease agreement with APCRDA for development of a children s hospital at Amravati, Andhra Pradesh'.",
+    "doc_id": "106802107",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — Rainbow Childrens Medicare Limited has submitted to the Exchange, the Unaudited Standalone and Consolidated Financial Results for Quarter and Half Year Ended September 30, 2026",
+    "doc_id": "106838484",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Press Release — a press release dated October 31, 2026, titled \"Press Release on Unaudited Standalone and Consolidated Financial Results for the Quarter and Half Year Ended September 30, 2026.\".",
+    "doc_id": "106838554",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Press Release (Revised) — a revised press release dated October 31, 2026, titled \"Revised Press Release on Unaudited Standalone and Consolidated Financial Results for the quarter and half year ended September 30, 2026.\".",
+    "doc_id": "106838562",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — 'Change in Corporate Office Address of Registrar to an Issue and Share Transfer Agent (\"RTA\") of the Company'.",
+    "doc_id": "106876500",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Rainbow Children's Medicare runs a chain of children's and women's hospitals. Pediatric care is sold under 'Rainbow Children's Hospital' and maternity, gynaecology and fertility under 'BirthRight by Rainbow'. The latest presentation lists 26 hospitals in 11 cities with 2,685 beds. Patients pay in cash or through private insurance; government schemes are under 1% of business. In Q2 FY27 (the quarter to September 2026), pediatrics was 65% of revenue, women care 30% and IVF/fertility 5%, and 63.3% of revenue came from cash patients against 36.7% from insurance. Quarterly revenue was ₹548 crore, up 23% year on year, at a 31% EBITDA margin.",
+  "new": [
+   {
+    "name": "IVF / fertility business (BirthRight Fertility)",
+    "kind": "business_line",
+    "what": "Fertility and IVF services are offered inside the hospitals and at a few standalone centres. A Mahadevapura (Bengaluru) IVF centre opened in May 2026. Most patients come from the company's own obstetrics outpatient clinics. The business has grown from about 3% of revenue a year earlier to about 5% in Q2 FY27, and management names it as a driver of higher revenue per occupied bed.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built over roughly the last two to three years; the FY26 calls describe about 40–50% annual growth from a low base.",
+    "numbers": {
+     "revenue_cr": 61.4,
+     "revenue_period": "FY26 (year to March 2026)",
+     "share_of_sales_pct": 5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we expect the fertility business to continue growing at approximately 25% yearon-year for at least the next three years",
+     "market": null
+    },
+    "numbers_note": "FY26 IVF revenue was 3.7% of revenue and 4.1% in Q4 FY26. The 5% share is the Q2 FY27 specialty mix.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "IVF is about 5% of sales today, roughly ₹96 crore on trailing sales of ₹1,923 crore. Management guides 25% a year for IVF against about 20% (or 'high-teens') for the company, so the share should edge up but stay in the 5–10% band.",
+    "earnings_effect": "Management says IVF is not margin-dilutive: it runs in line with, or potentially better than, company EBITDA margins. It does not report IVF margins separately.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "IVF is still a relatively small business for us, although it has grown well and now contributes around 5% of our revenue."
+     },
+     {
+      "doc": "T3",
+      "quote": "Going forward, we expect the fertility business to continue growing at approximately 25% yearon-year for at least the next three years."
+     },
+     {
+      "doc": "T4",
+      "quote": "At this point, we evaluate margins at a broader, company-wide level. IVF is not an EBITDAdilutive segment and is aligned with overall company margins."
+     }
+    ],
+    "watch": "Growth depends on converting the company's own obstetrics patients, since outside referrals from obstetricians 'did not work', so IVF can only grow about as fast as the obstetrics outpatient base."
+   },
+   {
+    "name": "Entry into Northeast India through the Guwahati (Pratiksha) acquisition",
+    "kind": "geography",
+    "what": "In 2025 the company bought a 150-bed running hospital in Guwahati, its first presence in the Northeast, together with Prashanthi Hospital in Warangal. It redid insurance empanelment and started pediatric transport services. It plans to add specialties such as cardiac care and to operationalise more beds; 85 of 150 beds were operational in January 2026. Management wants Guwahati to become the hub for the Northeast, with spokes in smaller cities later.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Operations commenced under Rainbow on 1 September 2025.",
+    "numbers": {
+     "revenue_cr": 26.5,
+     "revenue_period": "Q3 FY26 (quarter to December 2025)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "our expectation is that Guwahati will eventually contribute to company-level EBITDA, similar to Hyderabad and other mature clusters",
+     "market": null
+    },
+    "numbers_note": "The documents give 'approximately INR 26–27 crores' for Q3 FY26; 26.5 is the midpoint. Guwahati and Warangal together contributed about ₹38 crore in Q1 FY27. The acquisition price is not separately stated: Q2 FY26 capex of ₹260.6 crore included both acquisitions.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "At about ₹26–27 crore a quarter, Guwahati runs near ₹106 crore a year, about 5.5% of trailing sales of ₹1,923 crore. Spare bed capacity could lift it, but company growth of about 20% could hold its share near the lower edge of this band.",
+    "earnings_effect": "Guwahati already earns EBITDA margins close to the company average, so it is not dilutive.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Pratiksha hospital in Guwahati, marking Rainbow strategic entry into the Northeast region."
+     },
+     {
+      "doc": "T4",
+      "quote": "Guwahati contributed approximately INR 26–27 crores, and Warangal contributed around INR 7 crores during the quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "Both Guwahati and Warangal are EBITDA-positive operations. Guwahati is already operating at EBITDA margins close to the company average, while Warangal is steadily ramping up and should reach company-level margins over the next year."
+     }
+    ],
+    "watch": "Management says the main constraint in the Northeast is the availability of specialist doctors, and expansion beyond Guwahati is still being evaluated."
+   },
+   {
+    "name": "Entry into Western India: Mumbai (Malad) and Pune",
+    "kind": "geography",
+    "what": "In July 2026 the company signed definitive agreements for a 100-bed brownfield children's and women's hospital at Malad, Mumbai. It sits in a wholly owned subsidiary into which an LLP of three Mumbai doctors is being inducted. This is its first entry into Western India; the hospital is under construction for a Q1 FY28 start. Separately, a 150-bed greenfield hub in Pune has all statutory approvals, is in early construction, and is due in the second half of FY29.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Malad agreement signed 29 July 2026; Pune approvals and excavation reported from January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 90,
+     "target": "I am confident that EBITDA margins should eventually be above 20%, although it is too early to estimate where they will ultimately stabilize",
+     "market": "Within a radius of roughly 10 to 12 kilometres from Malad, there is a population of nearly 8 million people."
+    },
+    "numbers_note": "₹90 crore is the estimated project cost for Malad only. For Pune, management guides capex of about ₹65–70 lakh per bed, which is ₹0.65–0.70 crore per bed.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "These 250 beds are about 9% of the current 2,685-bed network. However, P1 shows new hospitals (0–2 years old) hold 12% of group beds but only 4% of revenue. With Malad opening in Q1 FY28 and Pune in H2 FY29, both are likely to be in the early ramp three years out.",
+    "earnings_effect": "Higher costs but also higher pricing in Mumbai. Management expects EBITDA margins eventually above 20%, below the group's roughly 26% pre-Ind AS margin. New hospitals typically run losses until break-even; the current new-hospital cohort is at about -16% EBITDA.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Our expansion journey also gathering further momentum with the signing of definitive agreement for 100-bed brownfield hospital in Malad, Mumbai. We expect the hospital to commence operations in Q1 FY28. This marks our entry into Western India, an important strategic market where we see significant long-term opportunities."
+     },
+     {
+      "doc": "F020",
+      "quote": "involving an estimated project cost of approximately ₹90 Crore. The proposed project is expected to augment the Company's healthcare delivery network and expand its operational capacity."
+     },
+     {
+      "doc": "T1",
+      "quote": "100-bed brownfield hospital in Malad, Mumbai is in active construction phase. We're fast tracking it to start clinical operation in Q1 FY28."
+     }
+    ],
+    "watch": "Mumbai is a high-cost market new to the company; margins are not yet guided and depend on building a full-time doctor team there."
+   },
+   {
+    "name": "Delhi NCR Gurugram hub (325 beds) and spoke (125 beds)",
+    "kind": "capacity",
+    "what": "The company is building two owned hospitals in Gurugram on its own land: a 125-bed spoke in Sector 56 and a 325-bed super-specialty hub in Sector 44. Together they are the largest single project in its pipeline. The hub is meant to offer high-end pediatric care such as liver and kidney transplants and oncology, and to draw international patients. The company already runs two smaller Delhi hospitals.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Construction under way since 2025; Sector 56 is due in Q3 FY28 and Sector 44 in Q1 FY29.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 400,
+     "target": "our objective would clearly be to drive these hospitals to EBITDA break-even within two years",
+     "market": null
+    },
+    "numbers_note": "The CFO gave remaining Gurugram capex of 'around INR 400 crores' and also 'approximately INR 400–500 crores' over the next two years. About ₹180 crore had already been spent on land, per the Q2 FY26 call.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The 450 beds are about 17% of today's 2,685 beds, and P1's plan takes the network to about 3,875 beds by FY29. New hospitals currently produce about a third of their bed share in revenue (12% of beds, 4% of revenue). That suggests a low-single-digit share of sales in the first years after the FY28–FY29 openings.",
+    "earnings_effect": "This is an investment phase with start-up losses. Management expects 0.5–1% pressure on group EBITDA margin for a few quarters or a year, and plans a phased opening to limit cash burn. Higher prices and a complex case mix should support revenue per bed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Sector 56 of 125 beds is near to completion of the shell and is expected to complete its internal work and ready for operations in Q3 FY28 and Sector 44, 325-bed hub hospital to be completed for clinical operations in Q1 FY29."
+     },
+     {
+      "doc": "T3",
+      "quote": "In addition, we expect to invest approximately INR 400–500 crores in the Gurugram projects over the next two years."
+     },
+     {
+      "doc": "T1",
+      "quote": "There could be some margin pressure for a few quarters or even a year, perhaps in the range of 0.5% to 1%."
+     }
+    ],
+    "watch": "Management declined to quantify Delhi NCR losses or a break-even timeline beyond a two-year objective. The existing Delhi hospital earns only 8–10% EBITDA margins."
+   },
+   {
+    "name": "Entry into Central India: Indore",
+    "kind": "geography",
+    "what": "Rainbow has agreed to exclusively run the pediatric, obstetric and neonatal services inside a partner's operating 200-bed multi-specialty hospital in Indore. Revenue accrues to Rainbow, with about 25 intensive-care beds dedicated. The same owner is building an adjacent dedicated hospital to lease to Rainbow, which will move its practice there. This is the company's first presence in Central India.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Arrangement announced on the May 2026 call; the November 2026 call expected clinical operations to begin in Q3 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "~100 beds independent facility likely to be commissioned by end of FY29",
+     "market": null
+    },
+    "numbers_note": "Investment is guided at ₹65–70 lakh per bed (₹0.65–0.70 crore per bed); no total is stated. The dedicated facility's size is ~100 beds in P1 but 120 beds in T1.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "25 interim beds and a roughly 100-bed facility by the end of FY29 are under 4% of the network. The facility would still be in early ramp three years out.",
+    "earnings_effect": "Revenue accrues to Rainbow under the interim model, and the later facility is leased, so capex is limited to fit-out and equipment. Start-up losses are typical of new hospitals; no specific margin guidance is given.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In the interim, since the 200-bed hospital is already operational, we have been invited to exclusively manage and operate the pediatric, obstetric, and neonatal services within that hospital."
+     },
+     {
+      "doc": "T3",
+      "quote": "It is still at an early stage, but similar to our other regional spoke hospitals, the investment would likely be in the range of INR 65–70 lakhs per bed."
+     }
+    ],
+    "watch": "The model depends on one partner building the dedicated hospital on time, and the documents give no revenue yet."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-29",
+    "kind": "partnership",
+    "with": "Fountainhead TCHM Healthcare LLP (promoted by Drs. Susan Veena Fernandes, Vinay Hanamesh Joshi and Allan Mark Pereira)",
+    "what": "Shareholders' agreement inducting a doctors' LLP into the wholly owned subsidiary that will develop the Malad, Mumbai hospital.",
+    "opens": "Entry into Mumbai and Western India with established local clinicians.",
+    "value_cr": 90,
+    "doc": "F020",
+    "quote": "involving an estimated project cost of approximately ₹90 Crore. The proposed project is expected to augment the Company's healthcare delivery network and expand its operational capacity."
+   },
+   {
+    "date": "2026-07-29",
+    "kind": "acquisition",
+    "with": "Super Prime Medical Care LLP (Prime Children's Hospital, Nellore)",
+    "what": "Acquisition of a 64% partnership interest in a running 70-bed children's hospital at Nellore; completed on 14 August 2026.",
+    "opens": "Extends the coastal Andhra Pradesh network southward towards Chennai.",
+    "value_cr": 19.84,
+    "doc": "F023",
+    "quote": "the Company shall acquire 64% partnership interest and corresponding capital contribution in the LLP from the existing partners thereof for an aggregate consideration of ₹19.84 Cr."
+   },
+   {
+    "date": "2026-07-29",
+    "kind": "partnership",
+    "with": "Landlord of hospital premises at Guntur (not named)",
+    "what": "Long-term lease of a newly built 50-bed hospital building at Guntur; operations began in September 2026.",
+    "opens": "Faster, lower-capex addition in Andhra Pradesh near the Vijayawada hospital.",
+    "value_cr": null,
+    "doc": "F025",
+    "quote": "For implementation of the proposed project, the Company has executed a long-term lease deed in respect of hospital premises situated at Guntur, Andhra Pradesh."
+   },
+   {
+    "date": "2026-09-30",
+    "kind": "partnership",
+    "with": "Andhra Pradesh Capital Region Development Authority (APCRDA)",
+    "what": "60-year lease of about 2 acres in Amaravati for a phased 250-bed super-specialty children's and perinatal hospital, with an initial phase of 150 beds.",
+    "opens": "A hospital in Andhra Pradesh's new capital city.",
+    "value_cr": null,
+    "doc": "F039",
+    "quote": "has entered into a lease agreement with the Andhra Pradesh Capital Region Development Authority (APCRDA), Government of Andhra Pradesh, for approximately 2 acres of land in Amaravati, the capital city of Andhra Pradesh, for a tenure of 60 years."
+   },
+   {
+    "date": "2026-05-25",
+    "kind": "partnership",
+    "with": "Doctor-entrepreneur owner of a 200-bed multi-specialty hospital in Indore (not named)",
+    "what": "Exclusive operation of pediatric, obstetric and neonatal services inside the partner's hospital, followed by a leased dedicated building.",
+    "opens": "Entry into Central India.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "In the interim, since the 200-bed hospital is already operational, we have been invited to exclusively manage and operate the pediatric, obstetric, and neonatal services within that hospital."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Weak seasonal illness demand because of a delayed or deficient monsoon, which lowers occupancy at mature hospitals.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "However, over the last three quarters, we have not witnessed much of the usual seasonal business."
+   },
+   {
+    "condition": "Multi-specialty hospitals and small clinics are re-entering mother-and-child care in core markets such as Hyderabad, which hurts outpatient footfalls.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "Multi-specialty hospitals that earlier lost pediatric and obstetric volumes are now attempting to re-enter mother-and-child care within their broader hospital frameworks."
+   },
+   {
+    "condition": "Private insurance penetration is rising in Tier 2 cities where the company is expanding.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Even in Tier 2 cities, what we have observed recently is that private insurance penetration has increased significantly."
+   },
+   {
+    "condition": "Price caps on oncology drugs, with possible extension to other drugs; management puts exposure at under 0.5% of revenue.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Therefore, as we mentioned earlier, the impact of these price caps on Rainbow would be very insignificant."
+   },
+   {
+    "condition": "Geopolitical disruption to international patient flows from Bangladesh and Africa.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "We previously had a meaningful number of patients coming from Bangladesh, Sudan, and Kenya, two of which were severely affected."
+   }
+  ],
+  "summary": "Rainbow's core is unchanged: pediatric and maternity hospitals in South India. What is new is its spread into new regions and the growth of fertility services. IVF has grown to about 5% of revenue (₹61.4 crore in FY26), is guided to grow about 25% a year, and is said to earn margins in line with the group, so it could reach the 5–10% band. The Guwahati acquisition opened the Northeast; at about ₹26–27 crore a quarter it is already roughly 5% of sales, at near-company margins. Mumbai (100 beds, ~₹90 crore, from Q1 FY28), Pune (150 beds, H2 FY29), Indore and the 450-bed Gurugram project (₹400–500 crore of capex, FY28–FY29) are still being built. They will bring start-up losses; management guides 0.5–1% group margin pressure and break-even within about two years, and in their first years they are likely to add only low-single-digit shares of sales. Management has also stepped up marketing, digital and CRM spending, and the latest call reframes revenue guidance as 'high-teens' growth, against '20%' in the July call. The new geographies are unproven: Mumbai margins are guided only as 'above 20%', Delhi NCR losses are not quantified, and specialist doctor availability limits the Northeast.",
+  "nothing_new_because": null
+ }
+}

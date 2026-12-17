@@ -44,11 +44,17 @@ From the documents:
 - *filing of 17 May 2026* — “due payable, within 30 days, of INR 441.95 crore towards water”
 - *filing of 3 Mar 2026* — “excise duty demand raised against the Company stands deleted.”
 
+**Across the industry** (Breweries & Distilleries): of the 8 other companies read, 88% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
-No change of owner, chief executive or chief financial officer in that window.
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 7 Dec 2026 | CFO: announced, not yet effective | Kaleeswaran Arunachalam takes over from Pradeep Jain (external); Executive Director and Chief Financial Officer. moved to another role in the company or group | 25 |
+
+From the filings: “Mr. Kaleeswaran will assume office as the CFO of the Company with effect from 1st February 2027, in accordance with applicable law and will be considered as a KMP of the Company from the aforesaid date.”
 
 ## A newer company
 
@@ -71,12 +77,12 @@ The rating comes after the findings and is built from them by fixed tables; the 
 | Part | Score | How |
 |---|---:|---|
 | 1a. New business and products | 0 | nothing new found |
-| 1b. A new management | 0 | none found |
-| 1c. New industry conditions | 18 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **11** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1b. A new management | 25 | a new chief financial officer |
+| 1c. New industry conditions | 51 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **37** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **18** | 30% of the rating |
-| **Rating** | **11 — E** |  |
+| **Rating** | **26 — D** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

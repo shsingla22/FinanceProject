@@ -1,0 +1,915 @@
+{
+ "symbol": "ADVENZYMES",
+ "stamp": "deaf8d18732a4a128377563e5f9c4c28",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:09:27",
+ "usage": {
+  "input": 141799,
+  "output": 13808,
+  "seconds": 111
+ },
+ "cost_usd": 0.843356,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 782.0,
+   "sales_prev_ttm_cr": 707.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 215.0,
+   "sales_growth_latest_quarter": 0.16216216216216206,
+   "opm_pct": 34.0,
+   "industry": "Biotechnology",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 986
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106848281",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748581",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106624570",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106525137",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447604",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-31",
+    "title": "Investor presentation",
+    "doc_id": "106838118",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-08",
+    "title": "Investor presentation",
+    "doc_id": "106733335",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Advanced Enzyme Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106438693",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Quarterly Earnings Release\".",
+    "doc_id": "106439641",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106498136",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Advanced Enzyme Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106514332",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106514336",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Press Release — a press release dated January 31, 2026, titled \" titled \"Quarterly Earnings Release dated January 31, 2026\".",
+    "doc_id": "106514471",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106514483",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Resignation — Resignation of Dipak Roda as Other of the company w.e.f. April 09, 2026.",
+    "doc_id": "106554919",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106585308",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Outcome of Board Meeting — Advanced Enzyme Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106615782",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Outcome of Board Meeting — The Board has decided to defer the declaration of an interim dividend. While the Company continues to maintain a healthy financial position and robust liquidity, the Board intends to preserve capital as of now to provide necessary flexibility to the Company to evaluate other potential strategic avenues / corporate actions which can maximize long-term shareholder value. The Board may evaluate this ",
+    "doc_id": "106615799",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Appointment — Appointment of Mr Mukund Madhusudan Kabra as Executive Director of the company w.e.f. April 01, 2027.",
+    "doc_id": "106615802",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Appointment — Appointment of Mr. Pradip Bhailal Shah as Independent Director of the company w.e.f. Jun 12, 2026.",
+    "doc_id": "106615804",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Press Release — a press release dated May 09, 2026, titled \"Quarterly Earnings Release dated May 09, 2026\".",
+    "doc_id": "106615850",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Acquisition — Further to the intimation letter dated August 02, 2025, we hereby inform that the Companyhas completed an additional investment of &#8377; 2.5 million in the wholly owned subsidiaryof the Company Advanced Nutrazyme Private Limited [ ANPL ] by way of investing inthe rights issue of 2,50,000 Equity Shares of &#8377; 10 each. With this, the investment of theCompany in ANPL has increased to &#8377;3 m",
+    "doc_id": "106656976",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106661019",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — the date of the 37th Annual general Meeting of the Company.",
+    "doc_id": "106686175",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the Financial Year 2025-26.",
+    "doc_id": "106690665",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — copy of letter sent to those shareholders who have not registered their e-mail addresses with the Company/Registrar & Share Transfer Agent/Depositories, providing a web-link including the exact path, where complete details of the Annual Report for the FY 2025-26, are available, pursuant to Regulation 36(1)(b) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106690710",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106720835",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — Advanced Enzyme Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106732963",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 08, 2026.",
+    "doc_id": "106732972",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106732975",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Press Release — a press release dated August 08, 2026, titled \"Quarterly Earnings Release\".",
+    "doc_id": "106733326",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Public Announcement - Buyback of Shares — public Announcement - Buyback of Shares",
+    "doc_id": "106737284",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Buyback — Advanced Enzyme Technologies Limited has submitted the Exchange the Board Resolution of Buyback",
+    "doc_id": "106737312",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106741900",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — Intimation of receipt of request from a few promoter group members for reclassification from Promoter Group category to Public category shareholders under Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended)",
+    "doc_id": "106770885",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Extinguishment of Equity Shares'.",
+    "doc_id": "106774410",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — Intimation of receipt of revised request from a few promoter group members for reclassification from Promoter Group category to Public category shareholders under Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended)",
+    "doc_id": "106783455",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Updates — Intimation of receipt of revised request from a promoter group member for reclassification from Promoter Group category to Public category shareholder under Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended)",
+    "doc_id": "106800593",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'Extinguishment of Equity Shares'.",
+    "doc_id": "106809747",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Updates — Intimation of receipt of request from few promoter group members for reclassification from Promoter Group category to Public category shareholder under Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended)",
+    "doc_id": "106814703",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — Intimation of receipt of request from few promoter group members for reclassification from Promoter Group category to Public category shareholder under Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended)",
+    "doc_id": "106818915",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Updates — Intimation of receipt of request from promoter group member for reclassification from Promoter Group category to Public category shareholder under Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended)",
+    "doc_id": "106822133",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "Updates — 'Intimation of receipt of request from promoter group member for reclassificationfrom Promoter Group category to Public category shareholders under Regulation 31Aof the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106822789",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — 'Closure of Buyback' with effect from October 30, 2026.",
+    "doc_id": "106837333",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Closure of Buy Back — Closure of Buy Back with effect from October 30, 2026",
+    "doc_id": "106837370",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — Advanced Enzyme Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106837918",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — The Board of Directors at their meeting held today i.e. October 31, 2026 have analyzed the requests received from the promoter group members for their reclassification from promoter group category to public category shareholders, pursuant to Regulation 31A of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended",
+    "doc_id": "106837926",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Press Release — a press release dated October 31, 2026, titled \"Quarterly EarningsRelease dated October 31, 2026\".",
+    "doc_id": "106838106",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Post Buyback Public Announcement — post Buyback Public Announcement",
+    "doc_id": "106838126",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'submission of application to the Stock Exchanges for Reclassification from Promoter Group to Public Category, pursuant to Regulation 31A of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 [ Listing Regulations ]'.",
+    "doc_id": "106842274",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Extinguishment of Equity Shares'.",
+    "doc_id": "106846455",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Acquisition — Update on acquisition of additional stake of 1.22% in JC Biotech Private Limited, Subsidiary i.e. increase in Shareholding from 95.72% to 96.94%",
+    "doc_id": "106866116",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106870903",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106873173",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — 'Withdrawal of reclassification application by few Promoter Group members'.",
+    "doc_id": "106883858",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106885092",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Advanced Enzyme Technologies makes enzymes and probiotics by fermentation. It sells them to pharma, nutraceutical, food, animal-feed and industrial customers in India, the Americas, Europe and Asia, and runs an effervescent-tablet contract manufacturing subsidiary (SciTech). In Q2 FY27 Human Nutrition was about 60% of sales, Industrial Bio-processing 17% (food 14%, non-food 3%), Animal Nutrition 12% and Specialized Manufacturing 11%. Its largest single product, the anti-inflammatory enzyme serratiopeptidase, was 23% of FY26 revenue. India was 50% of H1 FY27 sales and the Americas 28%.",
+  "new": [
+   {
+    "name": "Food enzymes (baking and other food processing), led by Europe",
+    "kind": "business_line",
+    "what": "The food part of the Bio-processing segment, centred on baking enzymes and sold in Europe, India and elsewhere, is the fastest-growing large piece of the company. It grew 48% year on year in Q2 FY27 and 49% in H1 FY27, and is now about 14% of sales. Management names baking solutions as its Bio-processing focus and says it is talking to possible partners.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ongoing for several years; growth has accelerated since FY26 (food grew 20% in Q4 FY26 and 77% in Q2 FY26).",
+    "numbers": {
+     "revenue_cr": 56.8,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 14,
+     "growth_pct": 49,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Food enzymes opportunity size $1.1 bn; addressable market for the company over next 5 years $385 mn, 7% CAGR (company's own estimate)"
+    },
+    "numbers_note": "₹568 million in H1 FY27 converted at 1 crore = 10 million. Q2 FY27 food revenue was ₹305 million (₹30.5 crore).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Food was ₹56.8 crore of ₹406.2 crore H1 FY27 revenue (14%) and grew 49%. At anything near that pace it stays within 10-25% of sales.",
+    "earnings_effect": "Not stated separately. Management says segments have broadly similar margins and guides group EBITDA margin at 30-32%.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "In this segment, food business grew by 48% to ₹ 305 million on y-o-y basis during Q2 FY27 and 16% on sequential basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "If you really look into the food areas, we have a very robust growth."
+     }
+    ],
+    "watch": "Management itself warns that order sizes vary from quarter to quarter, and the size of the European opportunity is unproven."
+   },
+   {
+    "name": "Specialized Manufacturing (SciTech effervescent / orally dispersible tablets)",
+    "kind": "business_line",
+    "what": "SciTech is the company's contract-manufacturing subsidiary, making effervescent and orally dispersible tablets for pharma, nutraceutical, cosmetic and animal-feed customers. It acquired this business earlier but is only now scaling fast. Revenue grew 32% in H1 FY27, and EBITDA rose 144% as extra shifts and efficiency gains lifted output. The segment is now about 11% of sales.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Acquired earlier (51% stake per the company history); reporting as a segment began around March 2023 according to an analyst on the T1 call.",
+    "numbers": {
+     "revenue_cr": 43.1,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 11,
+     "growth_pct": 32,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Addressable market for the company over next 5 years $100 mn, 8% CAGR (company's own estimate)"
+    },
+    "numbers_note": "Segment revenue is ₹431 million in H1 FY27. SciTech's own H1 FY27 figures are revenue ₹434 million, EBITDA ₹92 million and PAT ₹49 million.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹43.1 crore of ₹406.2 crore H1 FY27 sales (11%), growing 25-32%. Continued growth keeps it in the 10-25% band.",
+    "earnings_effect": "The margin has improved sharply. SciTech H1 FY27 EBITDA was ₹92 million on ₹434 million revenue (about 21%), against ₹38 million on ₹330 million a year earlier. In November 2025 management had expected only 8-10% margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "EBITDA of INR92 million as compared to INR38 million, so this is about 144% of increase."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's more broad-based. We increased a lot of efficiencies out there. We increased some shift working out there."
+     },
+     {
+      "doc": "P1",
+      "quote": "This segment outperformed by 32% on YTD basis to ₹ 431 million in H1 FY27 from ₹ 327 million in H1 FY26"
+     }
+    ],
+    "watch": "Q3 FY26 was flat year on year, and SciTech's margins were in single digits until recently, so the new margin level is not yet proven to last."
+   },
+   {
+    "name": "Biocatalysis enzymes for API manufacturers",
+    "kind": "product",
+    "what": "The company makes enzymes that replace chemical steps in drug (API) manufacturing. This is a small part of Human Nutrition but growing: revenue rose from ₹17.4 crore in FY25 to ₹24.7 crore in FY26, and jumped from about ₹4.5 crore in Q1 FY27 to ₹6.6 crore in Q2 FY27. A couple of products are in advanced plant-level trials with API makers. The company has dropped a plan to move into pharma intermediates.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ongoing; plant-level trials have been under way since at least FY26.",
+    "numbers": {
+     "revenue_cr": 24.7,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 3,
+     "growth_pct": 42,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"This year, we expect in the second half, good growth should come from this area.\"",
+     "market": "Opportunity size $316 mn; addressable market for the company $60 mn over 5 years, 6% CAGR (India only, company's own estimate)"
+    },
+    "numbers_note": "FY26 ₹247 million versus FY25 ₹174 million. Q2 FY27 about ₹66 million. Growth of 42% is computed from those stated figures.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹24.7 crore was about 3% of FY26 sales of ₹745.8 crore. The company's own addressable market of $60 mn caps it near this band.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Current quarter, it was INR66 million, I guess."
+     },
+     {
+      "doc": "T3",
+      "quote": "INR 247 million for the FY26. And last year, it was INR 174 million."
+     },
+     {
+      "doc": "P1",
+      "quote": "Couple of products are under the advanced stage of trials at plant level by the API manufacturers"
+     }
+    ],
+    "watch": "Revenue depends on customer trials converting into steady orders, and management has repeatedly pushed back the timing."
+   },
+   {
+    "name": "Asia and Rest-of-World expansion through product registrations",
+    "kind": "geography",
+    "what": "After several years of product registrations, Asia (excluding India) and the Rest of the World have become growth markets, mainly in animal feed and human nutrition. Asia grew 19% in H1 FY27 and is about 13% of sales. Rest of World grew 54% in H1 FY27 (156% in Q2) from a small base.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Registration work over roughly the last two to four years, according to management.",
+    "numbers": {
+     "revenue_cr": 51.3,
+     "revenue_period": "H1 FY27 (Asia ex-India)",
+     "share_of_sales_pct": 13,
+     "growth_pct": 19,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Asia ₹513 million in H1 FY27. Rest of World was ₹122 million in H1 FY27 versus ₹79 million.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Asia is already 13% of H1 FY27 sales and growing about 19%, so it is likely to stay within 10-25%.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So, when we talk about it, like we did a lot of registration in Asia and other countries. And if you really look into the rest of the world and Asia, those are the two markets which are giving us some results."
+     }
+    ],
+    "watch": "Pending pharma approvals in Asian countries are still awaited, and the timing depends on regulators."
+   },
+   {
+    "name": "EU novel-food approval for the anti-inflammatory enzyme (serratiopeptidase)",
+    "kind": "product",
+    "what": "Two years ago the company filed a novel-food dossier with the European Food Safety Authority (EFSA) for its largest product. If approved, management says it would be the only permitted supplier in Europe for five to ten years. The dossier is still under evaluation.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Dossier filed about two years before May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"I won't be able to give you the numbers, but the interest can be very big.\"",
+     "market": null
+    },
+    "numbers_note": "The product itself was 23% of FY26 revenue, mostly in India. No European figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, market size or target is stated for Europe.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "It's a novel food which we submitted two years back, and we expect this year it should be approved. If it gets approved, then we will be the only person who can supply that product for next five years or ten years."
+     },
+     {
+      "doc": "T2",
+      "quote": "Maybe three months to six months, we should wait."
+     }
+    ],
+    "watch": "Approval timing is up to the regulator; the company notes one earlier EFSA filing has been waiting since 2014."
+   },
+   {
+    "name": "New products: sugar-management enzyme and protein hydrolysis",
+    "kind": "product",
+    "what": "Management estimates that about 7-8% of revenue now comes from new products. Named examples are a sugar-management enzyme (Alternansucrase, with a granted US patent and branding under way) and protein-hydrolysis products, which began selling in Q1 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Protein-hydrolysis sales started in Q1 FY27; the patents were filed and granted in recent years.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management gave an approximate 7-8% of revenue from new products overall and said the figure is not formally tracked.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management's own rough estimate is that new products are about 7-8% of sales today.",
+    "earnings_effect": "Not stated. Management says R&D generally helps margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But if you want the number, maybe around 7%, 8% is coming from the new products."
+     },
+     {
+      "doc": "T2",
+      "quote": "The second one is all the protein hydrolysis and other areas, which we are getting some sales started in this quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "I guess we got one patent on Alternansucrase on the sugar management. We already granted U.S. patent."
+     }
+    ],
+    "watch": "The 7-8% is an approximation the company says it does not track, and no product-level revenue is disclosed."
+   },
+   {
+    "name": "New application areas: detergent, ruminant feed, food beyond baking",
+    "kind": "business_line",
+    "what": "Management says it is extending products into detergent enzymes, ruminant (cattle) feed, and food applications beyond baking. Bioenergy enzymes are still in development, with no revenue, and have been put off until the new R&D centre is running.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Stated on the August 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are expanding some of the products into the animal feed areas, and we are expanding in the ruminant area, in food area besides baking."
+     },
+     {
+      "doc": "T2",
+      "quote": "We are also increasing our presence in detergent area."
+     },
+     {
+      "doc": "T2",
+      "quote": "As of now, we don't have any revenues into this area."
+     }
+    ],
+    "watch": "These are stated intentions with no reported sales yet."
+   },
+   {
+    "name": "New R&D centre at Nashik",
+    "kind": "capacity",
+    "what": "The company is building a large R&D centre focused on strain development, protein engineering and fermentation. Its first phase will triple current R&D capacity. It is expected to become operational in the second half of FY27.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Under construction since FY26; partial capitalisation was targeted for March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 50,
+     "target": "\"we intend to increase in the first phase by the threefold of what current capacity what we have\"",
+     "market": null
+    },
+    "numbers_note": "T2 says ₹50 crore of the FY27 capex of ₹123 crore is for R&D. T3 said overall R&D capex would be about ₹130 crore, so the figures differ. ₹52 crore of total capex had been spent by H1 FY27 (T1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is an enabling investment with no revenue attached.",
+    "earnings_effect": "Higher costs: R&D revenue expenditure is expected to rise by about ₹5 crore (INR 50 million) a year.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In absolute terms, the R&D revenue expenditure is likely to go up by INR 50 million."
+     },
+     {
+      "doc": "T2",
+      "quote": "INR 50 crores will go for R&D, which is already under work in progress."
+     }
+    ],
+    "watch": "Its payoff in new products is long-dated and unmeasured."
+   },
+   {
+    "name": "Possible fermentation capacity expansion",
+    "kind": "capacity",
+    "what": "Fermentation utilisation has risen to 70-75%. Management says the infrastructure is ready to add about 50% capacity quickly, and that a decision on capex was due after September 2026. Capacity may also be added in one subsidiary.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Stated May and August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No decision is reported on the November 2026 call.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capex or revenue figure is tied to the expansion.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are close to 70-75%, and we will take the call in the next quarter, and we may start some of the CapEx expenditure for increasing our capacity."
+     },
+     {
+      "doc": "T3",
+      "quote": "So as of now, currently stand, we do have infrastructure to increase the capacity increment by 50% right away."
+     }
+    ],
+    "watch": "No decision has been disclosed yet."
+   },
+   {
+    "name": "Wellfa consumer brand via Advanced Nutrazyme Pvt Ltd (B2C India)",
+    "kind": "business_line",
+    "what": "The company has moved its Indian consumer brand, Wellfa, into a new wholly owned subsidiary, Advanced Nutrazyme, with a separate team. Sales are negligible, and management does not count on revenue for two to three years.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Advanced Nutrazyme was incorporated in 2025, and the company invested a further ₹2.5 million in June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY26: \"a small sale from around INR 1 crore to INR 1.5 crore\". No guidance beyond that.",
+     "market": null
+    },
+    "numbers_note": "Total investment in the subsidiary is ₹3 million (₹0.3 crore).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹1-1.5 crore against ₹782 crore of trailing sales is about 0.2%, and management expects no meaningful revenue for 2-3 years.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As of now, we are negligible in this quarter as well."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's a long-term future, what we are expecting from it. In the current 2 to 3 years, probably we are not really counting on the revenue basis."
+     },
+     {
+      "doc": "T4",
+      "quote": "As of now, with the way we see it, this year it will be a small sale from around INR 1 crore to INR 1.5 crore for the end of the year."
+     }
+    ],
+    "watch": "Consumer marketing is new to a B2B company, and there is no stated path to scale."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-27",
+    "kind": "acquisition",
+    "with": "Minority shareholders of JC Biotech Pvt Ltd",
+    "what": "Bought the remaining minority stake, taking the subsidiary from 95.72% to 100% in three tranches at ₹90 per share",
+    "opens": "Full ownership of the JC Biotech fermentation subsidiary, which management says can handle solvents and is short of capacity",
+    "value_cr": 7.98,
+    "doc": "F047",
+    "quote": "Accordingly, JCB has become a wholly owned subsidiary of the Company effective from November 27, 2026."
+   },
+   {
+    "date": "2026-01-31",
+    "kind": "joint_venture",
+    "with": "A developer (unnamed), through a special purpose vehicle",
+    "what": "Up to 26% equity in a group captive wind power SPV, replacing an earlier solar project",
+    "opens": "Captive renewable power, relevant given elevated power and fuel costs",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "Approved collaboration of the Company with a developer for setting up of a Group Captive Wind Power Plant through a Special Purpose Vehicle company"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Elevated power, fuel and raw material costs from global energy disruption",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "lower top-line realization, elevated power and fuel costs driven by global energy disruption, and a temporary shift in the sales mix."
+   },
+   {
+    "condition": "Weak US nutraceutical market after tariffs, with recovery only hoped for",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But right now, the situation for the last 3, 4 quarters or maybe a few quarters was not very conductive."
+   },
+   {
+    "condition": "US reciprocal tariff on India cut from 25% to 18%",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "Based on the available news, reciprocal tariff is reduced from 25% to 18%"
+   },
+   {
+    "condition": "Price increases on the largest product (serratiopeptidase) after earlier price competition",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Pricing is better in this particular quarter because we have increased some prices."
+   },
+   {
+    "condition": "Ban on certain fixed-dose combinations involving serratiopeptidase in India",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "There will not be any meaningful impact. Maybe 1% here and there."
+   }
+  ],
+  "summary": "Little here is new to the company. The real story is several existing businesses that are now growing fast. Food enzymes (mainly baking, led by Europe) grew 49% in H1 FY27 to about ₹57 crore, or 14% of sales. The SciTech effervescent contract-manufacturing segment grew 32% to ₹43 crore (11%), with EBITDA margin rising to about 21%. Biocatalysis is smaller, at ₹24.7 crore in FY26 (about 3%), and growing over 40%. Management estimates that 7-8% of sales come from new products such as protein-hydrolysis and sugar-management enzymes. The only business truly new to the company, the Wellfa consumer brand, is negligible, and management does not expect revenue from it for 2-3 years. Two items could add more: a pending EU novel-food approval for the largest product, which would give exclusivity, and a new R&D centre plus possible 50% fermentation capacity addition; none of these has a stated size. On earnings, management guides EBITDA margin of 30-32% and plans R&D spending about ₹5 crore higher. The US business, its higher-margin market, has been weak, and its turnaround is still unproven.",
+  "nothing_new_because": null
+ }
+}

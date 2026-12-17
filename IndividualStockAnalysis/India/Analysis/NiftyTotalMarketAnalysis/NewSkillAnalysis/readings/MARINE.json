@@ -1,0 +1,1000 @@
+{
+ "symbol": "MARINE",
+ "stamp": "ab8e8241b217e371adadce933a70f493",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:03:04",
+ "usage": {
+  "input": 113443,
+  "output": 13490,
+  "seconds": 104
+ },
+ "cost_usd": 0.723572,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1151.0,
+   "sales_prev_ttm_cr": 834.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 405.0,
+   "sales_growth_latest_quarter": 0.8243243243243243,
+   "opm_pct": 12.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 778
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106441270",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106444134",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106448908",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Memorandum of Understanding/Agreements — Memorandum of Understanding/Agreements",
+    "doc_id": "106495081",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106507232",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106507961",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Marine Electricals (India) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530696",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106531120",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106536559",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — 'Please find enclosed herewith press release on the Unaudited Financial Resultsof the Company for the quarter and nine months ended on December 31, 2025.'.",
+    "doc_id": "106537067",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106537638",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106546417",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106553449",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106558249",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106563771",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106564936",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Disclosure of material issue — Marine Electricals (India) Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106570646",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106580429",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106590018",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106591485",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106601110",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106627315",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Disclosure of material issue — Marine Electricals (India) Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106637175",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Disclosure of material issue — Marine Electricals (India) Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106638100",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106641065",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Marine Electricals (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106644009",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Cessation — Cessation of Mr Mohan Rao as Independent Director of the company w.e.f. May 29, 2026.",
+    "doc_id": "106648027",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106652699",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106653982",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Press Release — a press release dated Jun 04, 2026, titled \"Press Release on the Audited Financial Results of the Company for the quarter and financial year ended March 31, 2026\".",
+    "doc_id": "106654706",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106658964",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106659522",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106664165",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106670612",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106688949",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Cessation — Cessation of Mr. Madan Gopal Pendse as Independent of the company w.e.f. July 10, 2026.",
+    "doc_id": "106694139",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106696935",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106709538",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106713077",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Appointment of MR. SHANMUGAM NAGARAJAN as Non- Executive Independent Director of the company w.e.f. August 10, 2026.",
+    "doc_id": "106737855",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Reconstitution the Audit Committee",
+    "doc_id": "106739271",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Marine Electricals (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106745294",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Press Release — a press release dated August 17, 2026, titled \"Press Release for Financial Results for the Quarter Ended 30th June 2026\".",
+    "doc_id": "106746483",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106762195",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106763604",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106769423",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Updates — 'Business Responsibility and Sustainability Reporting FY 2025-26'.",
+    "doc_id": "106771822",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106780944",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — General Updates Press Release Summary Capacity Expansion and New Plant at Goa",
+    "doc_id": "106786022",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106787115",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106787463",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106796467",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106806591",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106806606",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106829797",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Marine Electricals (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845080",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106847176",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106849585",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106861982",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106868683",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106873927",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106876333",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106883514",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Marine Electricals (India) Limited makes electrical power distribution, automation and navigation-and-communication systems. It reports two segments. Marine serves the Indian Navy, defence and commercial shipyards with switchboards, integrated platform management, integrated bridge and navigation-and-communication systems. Industry supplies low-voltage switchboards, bus ducts and power distribution systems for data centres, factories and commercial buildings. In FY2025-26 standalone revenue was ₹746.9 crore: Marine ₹334.2 crore (about 45%) and Industry ₹412.8 crore (about 55%). Consolidated revenue was ₹876.9 crore. Sales for the four quarters to September 2026 were ₹1,151 crore, and the latest quarter grew 82.4% year on year.",
+  "new": [
+   {
+    "name": "Power distribution systems for hyperscale and colocation data centres",
+    "kind": "customer_class",
+    "what": "The Industry segment has turned into mainly a data-centre power distribution business. Customers include Siemens (for a global hyperscaler), Princeton Digital Group, STT Global Data Centres, Digital Edge, Equinix, Web Werks, DXDC, CtrlS and Adaniconnex. In the past year it also took its first general-contractor scope, an MEP GC contract for CtrlS. Data-centre orders are now the largest part of the company's order flow and are driving the jump in sales.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Already present in FY2024-25. Order flow accelerated from November 2025, with orders of ₹140-400 crore each from July 2026 onwards.",
+    "numbers": {
+     "revenue_cr": 412.77,
+     "revenue_period": "FY2025-26, whole Industry segment (standalone), not data centres alone",
+     "share_of_sales_pct": 55.3,
+     "growth_pct": 11.2,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we anticipate further strengthening of our order book during FY 2026–27",
+     "market": "The data-centre footprint, about 16 million sq. ft. in 2025, is expected to expand to around 55 million sq. ft. over the next 5–6 years"
+    },
+    "numbers_note": "Revenue and share are for the whole Industry segment (₹41,277.12 lakh of ₹74,693.71 lakh standalone). The documents do not separate data-centre revenue. Growth is the Industry segment against ₹37,103.63 lakh in FY2024-25.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Industry is already about 55% of standalone sales and about 65% of the order backlog. Orders disclosed from April to December 2026 add up to roughly ₹3,300 crore (counting the duplicate F053/F054 filing once), mostly data-centre power distribution. That is close to three times trailing sales of ₹1,151 crore.",
+    "earnings_effect": "Industry segment PBIT rose to ₹39.98 crore in FY2025-26 from ₹24.95 crore. Its margin on segment revenue improved to about 9.7% from about 6.7%, now level with Marine. The latest quarter's operating margin was 12%.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Industry segment accounts for approximately 65% of our order backlog, with Data Centres and Industrial Infrastructure driving increasing exposure to India’s digitalisation and infrastructure growth."
+     },
+     {
+      "doc": "F038",
+      "quote": "Orders received from SIEMENS Limited for supply of power distribution system to be supplied for a Hyperscaler Project."
+     },
+     {
+      "doc": "F053",
+      "quote": "Order received from CtrlS Datacenters Limited for MEP GC Contract Works."
+     }
+    ],
+    "watch": "Revenue is concentrated in a handful of data-centre operators, and several awards are letters of intent. Execution of ₹3,000+ crore of orders on 4-24 month schedules will test capacity and working capital."
+   },
+   {
+    "name": "Goa plant for data-centre Power Train Units and port shore conversion systems",
+    "kind": "capacity",
+    "what": "In September 2026 the company opened its sixth manufacturing facility, in Goa, with about 160,000 sq. ft. of floor space. It will exclusively make Power Train Units (PTUs) for data centres and shore conversion systems for ports. The plant lets the company build larger packaged power products that it did not previously list.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Operations started 14 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expected to achieve its full manufacturing capacity of approximately 800 PTU’s for Data Centers per year by March 2027",
+     "market": null
+    },
+    "numbers_note": "No price per PTU, revenue or capex is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity is stated at about 800 PTUs a year by March 2027, but no unit value or revenue target is given, so it cannot be sized against ₹1,151 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F049",
+      "quote": "The facility started its operation on 14th September 2026 and will exclusively focus on manufacturing of PTU’s ( Power Train Units ) for Data Centers and Shore Conversion Systems for Ports"
+     },
+     {
+      "doc": "F049",
+      "quote": "is expected to achieve its full manufacturing capacity of approximately 800 PTU’s for Data Centers per year by March 2027."
+     }
+    ],
+    "watch": "Ramp-up to full capacity is only a target, and no PTU orders are identified separately in the filings."
+   },
+   {
+    "name": "Vadodara assembly plant",
+    "kind": "capacity",
+    "what": "A leased plant of about 51,000 sq. ft. at Savli, Vadodara became operational in April 2026. The company says it adds 25% to its assembly shop-floor space and serves customers in the region. It adds volume to the existing panel business rather than a new product.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the 25% addition to assembly floor space is stated. No revenue is tied to the plant.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F019",
+      "quote": "It provides an additional 25% assembly shopfloor space to our existing infrastructure."
+     }
+    ],
+    "watch": "Leased capacity adds fixed cost if order execution slows."
+   },
+   {
+    "name": "Semiconductor fab power distribution",
+    "kind": "customer_class",
+    "what": "The company has won power distribution orders for India's new semiconductor facilities. These include ₹115 crore through Larsen & Toubro for Tata Semiconductor's Dholera fab, ₹37.25 crore direct from Micron, a Micron project through Tata Projects, and an order from CG Semi. Fabs are a customer class not mentioned in its segment descriptions.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "November 2025 (Tata Projects for Micron), April 2026 (L&T for Tata Semiconductor)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 152.25,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order value adds the ₹115 crore (F018) and ₹37.25 crore (F046) orders, which are stated separately. The Tata Projects/Micron and CG Semi orders are bundled with others and not counted.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹152 crore of semiconductor orders, delivered over 4-18 months, is roughly 13% of trailing sales spread over about 1.5 years. Without repeat orders that is a low single-digit share by year three.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "The orders pertain to the supply Installation Testing and Commissioning of LT boards and Branch panels for Tata Semiconductor Manufacturing Private Limited - Semiconductor manufacturing facility at Dholera."
+     },
+     {
+      "doc": "F046",
+      "quote": "Marine Electricals (India) Limited has received an order amounting to Rs. 37.25Cr (excluding taxes) from Micron Semiconductor Technology India Private Limited for Supply of Power Distribution System."
+     }
+    ],
+    "watch": "These are project orders tied to a few fab builds, and repeat business is not shown."
+   },
+   {
+    "name": "EV charging through subsidiary Evigo Charge",
+    "kind": "business_line",
+    "what": "Through its 96.52%-owned subsidiary Evigo Charge, the company offers EV charging solutions for homes, workplaces, fleets and e-buses. It is exploring two- and three-wheeler charging. In January 2026 the company approved a loan, convertible into equity, of up to ₹5.5 crore to Evigo.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Subsidiary incorporated 2018. The new loan was approved January 2026.",
+    "numbers": {
+     "revenue_cr": 4.15,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 0.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5.5,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Turnover is ₹415.49 lakh from Form AOC-1, and the share is against ₹876.9 crore consolidated revenue. The ₹5.5 crore is a convertible loan, not capex.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Turnover of ₹4.15 crore is under 0.5% of consolidated sales. No target or order book is stated.",
+    "earnings_effect": "FY2025-26 PBT was ₹1.70 crore, and PAT was ₹3.19 crore after a tax credit. Reserves are negative at ₹-4.99 crore, and the business needs parent funding.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Through our subsidiary, Evigo Charge Pvt. Ltd., we are pioneering next-generation charging solutions across homes, workplaces, ﬂeets, and e-bus segments."
+     },
+     {
+      "doc": "F004",
+      "quote": "has approved to grant Loan (convertible into Equity) to Evigo Charge Private Limited, subsidiary of the Company amounting upto Rs. 5,50,00,000/- (Five crore fifty lakhs only)."
+     }
+    ],
+    "watch": "The business is still tiny and dependent on parent loans."
+   },
+   {
+    "name": "Integrated electric propulsion for battery-electric vessels",
+    "kind": "product",
+    "what": "The company won an order to supply, integrate and commission a complete electric propulsion package for a battery-electric tug. It also lists electric and battery-powered propulsion and e-ferries among its marine offerings. This moves it from switchboards into propulsion systems.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "November 2026 (San Maritime order)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order sits within a ₹26.10 crore bundle of three orders. Its own value is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only one order is disclosed, with no separate value or target.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F058",
+      "quote": "Awarded Order received from San Maritime India Private Limited for Supply, System Integration, and Commissioning of Integrated Electric Propulsion Package for Battery Electric Tug."
+     }
+    ],
+    "watch": "It is a single first order, and the technology is unproven at scale for the company."
+   },
+   {
+    "name": "Maritime domain awareness: vessel traffic and port systems",
+    "kind": "product",
+    "what": "The company says it has invested significantly in coastal surveillance, port management and vessel traffic systems. In October 2026 it won an order to supply a VTMS (vessel traffic management system) for the Ramayapatnam Port project. Management expects this to become a strong contributor.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY2025-26 investment. First VTMS order October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We expect this segment to become a strong contributor to our growth in the years ahead.",
+     "market": null
+    },
+    "numbers_note": "The VTMS order sits within a ₹393.52 crore bundle of four orders. Its own value is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order value or target is given for this line.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Marine Electricals has invested signiﬁcantly in developing maritime domain awareness solutions, from costal surveillance solutions, port management and vessel traﬃc systems that ensure safer, smarter seas and port operations."
+     },
+     {
+      "doc": "F053",
+      "quote": "The orders pertain to the supply of VTMS for Ramayapatnam Port Project."
+     }
+    ],
+    "watch": "Only one port order is disclosed, and its size is unknown."
+   },
+   {
+    "name": "Indigenous AIS base station with Maritime 3 Group",
+    "kind": "partnership",
+    "what": "The company signed a Head of Terms agreement with Maritime 3 Group to develop and manufacture what it calls India's first indigenous AIS base station with VDES technology. This would add a maritime communication infrastructure product.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "September 2026 (SMM Hamburg)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is a Head of Terms only, with no value, timeline or target.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F051",
+      "quote": "Marine Electricals (ME) and Maritime 3 Group (M3G) have entered into a Head of Terms Agreement for the development and manufacturing of India’s first indigenous Automatic Identification System (AIS) Base Station incorporating VDES (VHF Data Exchange System) technology"
+     }
+    ],
+    "watch": "A Head of Terms is not a binding contract, and no product has been developed yet."
+   },
+   {
+    "name": "Singapore trading subsidiary",
+    "kind": "geography",
+    "what": "In October 2025 the company set up a wholly owned subsidiary in Singapore, MEL Power Systems Pte. Ltd., to trade electrical equipment. It recorded no turnover in FY2025-26. Meanwhile exports fell to ₹47.6 crore from ₹81.0 crore.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "6 October 2025",
+    "numbers": {
+     "revenue_cr": 0,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 0,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Form AOC-1 shows nil share capital and turnover for the Singapore entity.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or plan figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The said subsidiary has been incorporated for carrying on the business of trading in electrical equipment, and the Company holds 100% shareholding in the said entity."
+     }
+    ],
+    "watch": "The subsidiary has had no activity yet, and overall exports are falling."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-31",
+    "what": "Power distribution systems (Princeton Digital Group, 18 months; Classic Electric, 6-8 months)",
+    "customer": "Princeton Digital Group (India) Management Pvt Ltd; Classic Electric",
+    "value_cr": 398.81,
+    "new_segment": false,
+    "doc": "F044",
+    "quote": "amounting to total of Rs 398.81 crores (Approx) Excluding Taxes"
+   },
+   {
+    "date": "2026-10-05",
+    "what": "Data-centre power distribution (Web Werks), MEP GC works (CtrlS), electrical works for a 7500 DWT MPV (GRSE), VTMS for Ramayapatnam Port (Navayuga)",
+    "customer": "Web Werks; CtrlS Datacenters; Garden Reach Shipbuilders & Engineers; Navayuga Engineering",
+    "value_cr": 393.52,
+    "new_segment": false,
+    "doc": "F053",
+    "quote": "awarded orders totaling Rs 393.52 crores (Approx) Excluding Taxes"
+   },
+   {
+    "date": "2026-07-24",
+    "what": "Power distribution for a hyperscaler project via Siemens (21 months), electrical equipment for Titagarh Naval, power distribution for Princeton Digital",
+    "customer": "Siemens Limited; Titagarh Naval Systems; Princeton Digital Group",
+    "value_cr": 376.22,
+    "new_segment": false,
+    "doc": "F038",
+    "quote": "amounting to total of Rs 376.22 crores (Approx) Excluding Taxes"
+   },
+   {
+    "date": "2026-10-27",
+    "what": "Power distribution systems; DXDC award is a letter of intent",
+    "customer": "Princeton Digital Group; DXDC Chennai Pvt Ltd",
+    "value_cr": 362.34,
+    "new_segment": false,
+    "doc": "F055",
+    "quote": "awarded orders totaling Rs 362.34 crores (Approx) Excluding Taxes"
+   },
+   {
+    "date": "2026-01-27",
+    "what": "Power distribution for BOM-2 and LBOM-12 data centres and SHM Shipcare",
+    "customer": "Digital Edge DC (India); Crescon Projects & Services; SHM Shipcare",
+    "value_cr": 284.39,
+    "new_segment": false,
+    "doc": "F006",
+    "quote": "received an order amounting to Rs. 284.39 Cr (excluding taxes)"
+   },
+   {
+    "date": "2026-09-28",
+    "what": "Power distribution systems",
+    "customer": "Digital Edge DC (India); Socomec India; STT Global Data Centres India",
+    "value_cr": 250.78,
+    "new_segment": false,
+    "doc": "F052",
+    "quote": "awarded orders totaling Rs 250.78 crores (Approx) Excluding Taxes"
+   },
+   {
+    "date": "2026-11-16",
+    "what": "Data-centre power distribution (18 months) and DG set plus automation package for a shipyard",
+    "customer": "STT Global Data Centres India; Ganges Shipyard",
+    "value_cr": 233.21,
+    "new_segment": false,
+    "doc": "F059",
+    "quote": "awarded orders totaling Rs 233.21 crores (Approx) Excluding Taxes"
+   },
+   {
+    "date": "2026-09-01",
+    "what": "Power distribution systems over 15 months",
+    "customer": "Digital Edge DC (India) Pvt Ltd",
+    "value_cr": 229.73,
+    "new_segment": false,
+    "doc": "F045",
+    "quote": "orders totaling Rs. 229.73 crores (excluding taxes) from Digital Edge DC (India) Private Limited"
+   },
+   {
+    "date": "2026-05-18",
+    "what": "Power distribution (Adani Infra) and alarm monitoring system (Udupi Cochin Shipyard)",
+    "customer": "Adani Infra (India) Ltd; Udupi Cochin Shipyard",
+    "value_cr": 208.72,
+    "new_segment": false,
+    "doc": "F022",
+    "quote": "amounting to total of Rs 208.72 crores Excluding Taxes"
+   },
+   {
+    "date": "2026-07-28",
+    "what": "Supply, installation, testing and commissioning of power distribution system over 10 months",
+    "customer": "Princeton Digital Group (India) Management Pvt Ltd",
+    "value_cr": 141.74,
+    "new_segment": false,
+    "doc": "F039",
+    "quote": "totaling Rs. 141.74 crores (excluding taxes) from Princeton Digital Group (India)"
+   }
+  ],
+  "order_book": {
+   "value_cr": 1254.6,
+   "as_of": "2026-03-31",
+   "doc": "R1",
+   "quote": "reaching approximately Rs. 12,546 million as at the end of the ﬁnancial year, compared with Rs. 5240 million in FY 2024–25."
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-22",
+    "kind": "technology_tie_up",
+    "with": "Maritime 3 Group",
+    "what": "Head of Terms agreement to develop and manufacture an AIS base station with VDES technology",
+    "opens": "Indigenous maritime communication and navigation infrastructure products",
+    "value_cr": null,
+    "doc": "F051",
+    "quote": "have entered into a Head of Terms Agreement for the development and manufacturing of India’s first indigenous Automatic Identification System (AIS) Base Station"
+   },
+   {
+    "date": "2026-05-22",
+    "kind": "acquisition",
+    "with": "Narhari Engineering Works (now MEL Heavy Industries Pvt Ltd)",
+    "what": "A 99%-held partnership firm converted into a private limited subsidiary",
+    "opens": "Not stated beyond the change of legal form",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "has been converted into a private limited company pursuant to the applicable provisions of the Companies Act, 2013."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Rapid expansion of India's data-centre capacity, helped by infrastructure status and data-localisation policy",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "The data-centre footprint, which stood at approximately 16 million sq. ft. in 2025, is expected to expand to around 55 million sq. ft. over the next 5–6 years."
+   },
+   {
+    "condition": "Naval fleet expansion and indigenisation of warship content",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "the vision of a 200-ship combat ﬂeet by 2035 is a catalyst for unprecedented naval expansion."
+   },
+   {
+    "condition": "Shipbuilding Financial Assistance Policy subsidies for Indian shipyards",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "By oﬀering direct subsidies, the policy seeks to oﬀset operational cost disadvantages, thus making local shipyards more competitive when vying for contracts."
+   },
+   {
+    "condition": "Tariffs and West Asia conflict disrupting supply chains",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "evolving global tariﬀ regimes and geopolitical tensions, including the conﬂict in West Asia, created disruptions across supply chains and capital ﬂows"
+   }
+  ],
+  "summary": "The main new thing at Marine Electricals is how fast its Industry segment has become a supplier of power distribution systems to data centres. Industry was already about 55% of FY2025-26 standalone sales and about 65% of the order backlog. Orders disclosed between April and December 2026 add up to roughly ₹3,300 crore, mostly data centres, against trailing sales of ₹1,151 crore and a year-end order book of about ₹1,255 crore. Sales in the latest quarter rose 82.4%, and Industry segment margins improved to about 9.7% from 6.7%. Newer additions are still small or unsized: a Goa plant for data-centre Power Train Units and port shore conversion systems, first semiconductor-fab orders of about ₹152 crore, a first battery-electric tug propulsion order, a first VTMS port order, an AIS base-station Head of Terms, a dormant Singapore subsidiary, and the Evigo EV-charging subsidiary with ₹4 crore of turnover. What remains unproven is whether the company can execute a backlog several times its annual sales on time, how concentrated it is among a few data-centre operators, and whether the new products produce revenue. Investors may also note the sale of 70% of MEL Shipyard to the promoters, an NSE compliance notice, and a falling export line.",
+  "nothing_new_because": null
+ }
+}

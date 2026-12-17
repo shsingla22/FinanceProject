@@ -1,0 +1,703 @@
+{
+ "symbol": "ERIS",
+ "stamp": "77ccd869f29a63cf4f579e77a52ed0ae",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:26:47",
+ "usage": {
+  "input": 27047,
+  "output": 11562,
+  "seconds": 92
+ },
+ "cost_usd": 0.339428,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3329.0,
+   "sales_prev_ttm_cr": 2997.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 892.0,
+   "sales_growth_latest_quarter": 0.1262626262626263,
+   "opm_pct": 35.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 404
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106834668",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106723310",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641726",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540845",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444727",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-26",
+    "title": "Investor presentation",
+    "doc_id": "106828324",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106715104",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Board meeting held on November 12, 2025.",
+    "doc_id": "106439110",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106439136",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Eris Lifesciences Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440026",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 24, 2025.",
+    "doc_id": "106453258",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Outcome of Board Meeting — Board meeting held on November 24, 2025.",
+    "doc_id": "106453282",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106453295",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — 'Corporate Presentation'.",
+    "doc_id": "106460094",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Updates — 'Corrigendum to the Notice of Postal Ballot dated November 24, 2025'.",
+    "doc_id": "106462090",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — ' Clarification With Respect To Increase In Volume'.",
+    "doc_id": "106465030",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Updates — 'Second Corrigendum To The Notice Of Postal Ballot Dated November 24, 2025'.",
+    "doc_id": "106470689",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Cessation — Cessation of Rajeev Dalal as Non- Executive Independent Director of the company w.e.f. December 18, 2025.",
+    "doc_id": "106471404",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Eris Lifesciences Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106533567",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Board meeting held on February 13, 2026.",
+    "doc_id": "106533575",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — 'Corporate Presentation'.",
+    "doc_id": "106541277",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Press Release — a press release dated February 24, 2026, titled \"Eris Lifesciences Ltd Announces Strategic Partnership with Natco Pharma Ltd for Semaglutide Launch in India\".",
+    "doc_id": "106543299",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106547485",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Appointment — Appointment of Mr. Vineet Varma as Non- Executive Independent Director of the company w.e.f. March 14, 2026.",
+    "doc_id": "106557533",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 20, 2026.",
+    "doc_id": "106562260",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Press Release — a press release dated March 20, 2026, \"Launch of Generic Semaglutide under the Brand \"Sundae\" in India.\".",
+    "doc_id": "106562299",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'closure of the transaction related to acquisition of Probiotics business of Velbiom Probiotics Private Limited'.",
+    "doc_id": "106576206",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Updates — 'INSPECTION OF SWISS PARENTERALS UNITS 1 AND 2 BY HALMED, CROATIA'.",
+    "doc_id": "106594811",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — 'Credit Rating of Eris Therapeutics Limited'.",
+    "doc_id": "106619237",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Eris Lifesciences Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106631341",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106645214",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Updates — 'payment made of theinterest to the holders of Non-convertible Debentures'.",
+    "doc_id": "106657476",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — 'corporate presentation'.",
+    "doc_id": "106670975",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Eris Lifesciences Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106715094",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Agreements — Loan Agreement.",
+    "doc_id": "106727903",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 31, 2026.",
+    "doc_id": "106761979",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Agreements — Loan Agreement",
+    "doc_id": "106776607",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106777830",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Resignation — Resignation of Mr Krishnakumar Vaidyanathan as Executive Director of the company w.e.f. September 30, 2026.",
+    "doc_id": "106778909",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Appointment — Appointment of Mr as Non- Executive Independent Director of the company w.e.f. September 26, 2026.",
+    "doc_id": "106785664",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Resignation — Resignation of Mr Krishnakumar vaidyanathan as Executive Director of the company w.e.f. close of September 30, 2026.",
+    "doc_id": "106806768",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Eris Lifesciences Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106828319",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Agreements — execution of Sanction Letter",
+    "doc_id": "106877568",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Updates — 'Certificate of interest payment & Principal in case of NCD'.",
+    "doc_id": "106880538",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Eris Lifesciences sells branded medicines in India, mainly for chronic conditions. Its Domestic Branded Formulations (DBF) business brought in ₹809 crore of the ₹892 crore consolidated revenue in Q2 FY27, about 91%. Within DBF, chronic therapies are 73%, sub-chronic 13% and acute 15%, and diabetes makes up 37.3% of the portfolio. The rest of sales come mainly from Swiss Parenterals, an injectables exporter with ₹83 crore of Q2 FY27 revenue (about 9%), which is also building an EU contract-manufacturing (CDMO) business.",
+  "new": [
+   {
+    "name": "Generic semaglutide (GLP-1) brand 'Sundae'",
+    "kind": "product",
+    "what": "Eris launched generic semaglutide under the brand 'Sundae' in India in March 2026, in partnership with Natco Pharma. By June 2026 the company says Sundae ranked #1 in prescriptions and units in generic semaglutide, with about 21% prescription share, 20% unit share and 14% value share. Value share is lower because of more accessible pricing. The product gives Eris an early position in what it calls the Indian pharma market's next big market.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Launch press release dated March 20, 2026 (F019); Natco partnership announced February 24, 2026 (F015)",
+    "numbers": {
+     "revenue_cr": 12,
+     "revenue_period": "First full quarter (quarter to June 2026), per P2",
+     "share_of_sales_pct": 1.7,
+     "growth_pct": 165.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Retain #1 rank in volume of prescriptions and sale; keep augmenting value",
+     "market": "₹88 cr generic semaglutide market in its first full quarter (Q1 FY27)"
+    },
+    "numbers_note": "The 1.7% is GLP-1's share of the DBF portfolio in Q1 FY27, not of consolidated sales. The 165.5% is Eris's Q1 GLP-1 growth as shown in P2, against 178% for the market. ₹12 crore against Q1 consolidated revenue of ₹873 crore is about 1.4%.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "At the stated ₹12 crore a quarter, the annual run-rate is about ₹48 crore, roughly 1.4% of the ₹3,329 crore trailing sales. The documents give no revenue target, so any larger band would depend on how fast the ₹88 crore-a-quarter generic market grows.",
+    "earnings_effect": "Not stated directly. P2 says the DBF gross margin fell from 77% to 74% partly because of the 'increasing contribution of Biologics, including Insulins and GLP-1', which implies a lower gross margin than the existing mix.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Eris has established an early leadership in the IPM's next big market"
+     },
+     {
+      "doc": "P2",
+      "quote": "First full quarter: ₹88 cr Gx market · Sundae ₹12 cr"
+     },
+     {
+      "doc": "F015",
+      "quote": "Eris Lifesciences Ltd Announces Strategic Partnership with Natco Pharma Ltd for Semaglutide Launch in India"
+     }
+    ],
+    "watch": "Leadership rests on units at low prices; value share is only about 14%, and many generic entrants could keep pricing and profit thin."
+   },
+   {
+    "name": "In-house recombinant semaglutide",
+    "kind": "technology",
+    "what": "Eris has received permission to run Phase 1 and Phase 3 trials for what it calls India's first recombinant semaglutide. Both the drug substance and the drug product come from its own R&D and manufacturing. This would move Eris from licensing GLP-1 product to making its own biologic version.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Trial approval reported in the Q2 FY27 presentation (October 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no timeline, revenue or market size for the recombinant product, only that the trials have been approved.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Received the nod to conduct Phase 1 and Phase 3 trials for India’s first Recombinant Semaglutide"
+     },
+     {
+      "doc": "P1",
+      "quote": "We also have the strongest pipeline of products going ahead in diabetes"
+     }
+    ],
+    "watch": "Clinical trials and approval are still ahead, and no launch date is given."
+   },
+   {
+    "name": "Human insulins (RHI and Glargine) from the Biocon acquisition",
+    "kind": "acquisition",
+    "what": "Eris sells human insulin (RHI) and Glargine, a business it took over from Biocon. Its share of this ₹2,778 crore market segment has risen from 9% to 16%, and its sales grew 26.4% while the segment itself shrank. Insulin is now 12.5% of the DBF portfolio and is one of the main growth drivers.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Since the Biocon acquisition (date not given in these documents)",
+    "numbers": {
+     "revenue_cr": 412,
+     "revenue_period": "Moving annual total to June 2026 (IQVIA)",
+     "share_of_sales_pct": 12.5,
+     "growth_pct": 26.4,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "₹5,087 cr insulin market (+3.3% YoY, MAT), of which the RHI + Glargine segment Eris serves is ₹2,778 cr and declining 1.2%"
+    },
+    "numbers_note": "₹412 crore is IQVIA market-data sales, not reported revenue. The 12.5% is insulin's share of the DBF portfolio in Q1 FY27; in Q1 Eris insulin grew 27.7% against 4.5% for the market.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹412 crore of annual sales is about 12.4% of the ₹3,329 crore trailing sales, and the company says it still has room to gain share.",
+    "earnings_effect": "Lower gross margin than the existing mix for now: P2 links the 300 bps fall in DBF gross margin partly to rising biologics, including insulins. Moving manufacturing in-house at Bhopal is expected to recover about 100 bps.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "RHI and Glargine – Market share increased from 9% to 16% since Biocon acquisition"
+     },
+     {
+      "doc": "P2",
+      "quote": "Flattish and stable market – Eris’ 16% market share has entirely come from patients switching from competing brands; with additional headroom for growth"
+     },
+     {
+      "doc": "P1",
+      "quote": "Diabetes has emerged stronger after Insulins and Semaglutide launches"
+     }
+    ],
+    "watch": "Growth depends on taking share in a segment that is itself shrinking 1.2% a year."
+   },
+   {
+    "name": "Insulin analogs pipeline",
+    "kind": "product",
+    "what": "Eris does not yet sell insulin analogs, which are the faster-growing half of the Indian insulin market and are dominated by the innovator. It has a pipeline of five analog products set to launch from FY28, and P1 says three more analogs enter the regulatory pathway between December and March. Entering this market is a stated priority.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Pipeline disclosed in P2 (July 2026); launches starting FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 0,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Eris pipeline of 5 products set to launch starting FY28",
+     "market": "₹2,309 cr insulin analogs market growing 9.4% YoY (MAT Jun'26), Eris share 0%"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The addressable market of ₹2,309 crore equals about 69% of Eris's ₹3,329 crore trailing sales, but the documents give no share or revenue target.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "The faster-growing half of the insulin market is dominated by the Innovator — Eris pipeline of 5 products set to launch starting FY28"
+     },
+     {
+      "doc": "P2",
+      "quote": "Enter the non-represented Insulin Analogs market"
+     }
+    ],
+    "watch": "Regulatory approvals are still pending, and the innovator dominates the market."
+   },
+   {
+    "name": "Eris Bionxt Bhopal biologics plant",
+    "kind": "capacity",
+    "what": "Eris has started commercial production of insulin vials and cartridges at its Eris Bionxt facility in Bhopal. Manufacturing is to move fully to Bhopal, with the complete shift expected in the second half of next year. The aim is control over supplies, better margins and fiscal benefits.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercialised by Q2 FY27 (October 2026 presentation)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "+100 bps gross margin gain expected; complete shift expected in the second half of next year",
+     "market": null
+    },
+    "numbers_note": "H1 FY27 capex for the whole group was ₹220 crore; no figure is given for Bhopal alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a margin and supply project that replaces bought-in product rather than adding new sales; no revenue is attached to it.",
+    "earnings_effect": "Positive: about 100 bps of DBF gross margin gain expected. The company also says returns from Eris Bionxt, Swiss and Levim are expected from next year.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Insulin Pack Shots from Eris Bionxt’s Bhopal Facility"
+     },
+     {
+      "doc": "P1",
+      "quote": "Vials and Cartridges now in production"
+     },
+     {
+      "doc": "P1",
+      "quote": "Complete shift expected in the second half of next year"
+     }
+    ],
+    "watch": "The full move to Bhopal is not due until the second half of next year, so the margin gain is still unproven."
+   },
+   {
+    "name": "Swiss Parenterals EU CDMO and new Unit III",
+    "kind": "capacity",
+    "what": "Swiss Parenterals is building a new Unit III block with lines for pre-filled syringes, vials, lyophilized products and cartridges, including dual-chamber. Validation batches are planned by April 2027 and commissioning in FY28. The block is meant to support an EU contract-manufacturing pipeline that the company says remains intact. Meanwhile, Units 1 and 2 are carrying out corrective actions after non-compliance observations from Croatia's regulator, HALMED.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Unit III under construction; CAPA actions underway since the HALMED inspection in March 2026",
+    "numbers": {
+     "revenue_cr": 155,
+     "revenue_period": "H1 FY27 (whole Swiss Parenterals business)",
+     "share_of_sales_pct": null,
+     "growth_pct": 2.3,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "PV batches by Apr 27; Unit-3 commissioning in FY28",
+     "market": null
+    },
+    "numbers_note": "Revenue and growth are for the existing Swiss business after intra-group adjustments; no CDMO revenue figure is given. ₹155 crore is about 8.8% of H1 consolidated revenue of ₹1,766 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No CDMO revenue, contract value or Unit III capacity-to-sales figure is stated.",
+    "earnings_effect": "Negative near term. P2 warns of possible margin contraction in FY27, Q1 Swiss EBITDA fell 19%, and a shutdown is planned in Q3 for the CAPA work.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Base business largely uninterrupted; EU CAPA actions underway"
+     },
+     {
+      "doc": "P1",
+      "quote": "Lines planned: PFS, Vials, Lyophilized and Cartridges (incl. Dual Chamber)"
+     }
+    ],
+    "watch": "EU approvals for Units 1 and 2 must be reinstated before the EU CDMO business can ramp up."
+   },
+   {
+    "name": "Probiotics business acquired from Velbiom",
+    "kind": "acquisition",
+    "what": "Eris bought the probiotics business of Velbiom Probiotics Private Limited, and the deal closed on March 31, 2026. The filings give no price, sales or plans for the business.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Announced March 20, 2026; closed March 31, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or value for the acquired business.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F020",
+      "quote": "We now wish to inform that the transaction has achieved closure."
+     }
+    ],
+    "watch": "Its size and contribution are not disclosed anywhere in these documents."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-24",
+    "kind": "partnership",
+    "with": "Natco Pharma Ltd",
+    "what": "Strategic partnership to launch semaglutide in India",
+    "opens": "Entry into the generic GLP-1 (semaglutide) market, which led to the 'Sundae' brand",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "Eris Lifesciences Ltd Announces Strategic Partnership with Natco Pharma Ltd for Semaglutide Launch in India"
+   },
+   {
+    "date": "2026-03-31",
+    "kind": "acquisition",
+    "with": "Velbiom Probiotics Private Limited",
+    "what": "Acquisition of its probiotics business",
+    "opens": "A probiotics portfolio",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "We now wish to inform that the transaction has achieved closure."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Zorvia Healthcare",
+    "what": "Out-licensing of injectables and part of the acute portfolio (about ₹100 crore of sales). Eris keeps brand ownership and earns a 7% royalty.",
+    "opens": "Lets Eris narrow its focus to chronic therapies and gain gross margin, at the cost of lower reported sales",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Further gross margin gain expected from the out-licensed portfolio"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A fast-growing generic semaglutide (GLP-1) market has opened in India; the IPM GLP-1 segment grew 178% in Q1 FY27",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P2",
+    "quote": "First full quarter: ₹88 cr Gx market · Sundae ₹12 cr"
+   },
+   {
+    "condition": "The RHI + Glargine insulin segment Eris serves is shrinking",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P2",
+    "quote": "Market segment declining −1.2% YoY"
+   },
+   {
+    "condition": "EU regulator HALMED (Croatia) issued non-compliance observations at Swiss Parenterals Units 1 and 2, requiring corrective (CAPA) actions",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Base business largely uninterrupted; EU CAPA actions underway"
+   }
+  ],
+  "summary": "The most important new things at Eris are in diabetes biologics. Insulins taken over from Biocon already sell about ₹412 crore a year, around 12% of sales, and grew 26%. Sundae, the generic semaglutide launched in March 2026 with Natco, sold ₹12 crore in its first full quarter, under 2% of sales, though it leads in prescriptions and units. Coming next are five insulin analogs aimed at a ₹2,309 crore market Eris is not yet in, an in-house recombinant semaglutide now cleared for trials, and the Bhopal biologics plant, which has started making insulin vials and cartridges. Bhopal and the Zorvia out-licensing are each expected to add about 100 bps of DBF gross margin, after biologics pulled that margin down 300 bps in Q1. Swiss Parenterals' EU CDMO plan and new Unit III are still being built while EU corrective actions run, with margin pressure possible in FY27. The latest call transcript (T1) in this pack contains only the filing cover letter, so these conclusions rest on the presentations and filings. Unproven so far are the analog approvals, whether semaglutide can earn decent value share and profit, the timing of the Bhopal shift, and the reinstatement of EU approvals for Swiss.",
+  "nothing_new_because": null
+ }
+}

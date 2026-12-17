@@ -1,0 +1,633 @@
+{
+ "symbol": "RAMCOCEM",
+ "stamp": "477686f8bf0222579cda35b6fc0e6f7f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:18:36",
+ "usage": {
+  "input": 106582,
+  "output": 9671,
+  "seconds": 79
+ },
+ "cost_usd": 0.619748,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 9452.0,
+   "sales_prev_ttm_cr": 8693.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2463.0,
+   "sales_growth_latest_quarter": 0.10004466279589108,
+   "opm_pct": 13.0,
+   "industry": "Cement & Cement Products",
+   "broad_industry": "Cement & Cement Products",
+   "market_value_rank": 367
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106448598",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106448600",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — General Updates - Re-Lodgement Of Transfer Request Of Physical Shares - Report for the month of November 2025",
+    "doc_id": "106464082",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Press Release — a press release dated December 15, 2025, titled \"Press release on our Company's HARD WORKER brand, winning Twin Golds at the ET Brand Equity Shark Awards 2025 - South Chapter\".",
+    "doc_id": "106468262",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — General Updates - Disposal of Non-core Assets",
+    "doc_id": "106473847",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106487048",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106487480",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — General Updates - Update on Ongoing Litigations",
+    "doc_id": "106503624",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'relodgement of Transfer requests of physical shares - Report for the month of December 2025 and for the period from 1st January 2026 to 6th January 2026'.",
+    "doc_id": "106506021",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — The Ramco Cements Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526686",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — General Updates - Investor Update on the performance of the Company for 3QFY26/9MFY26.",
+    "doc_id": "106526724",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Press Release on Standalone Unaudited Results for Q3FY26\".",
+    "doc_id": "106526749",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106526812",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — Disclosure Under Regulation 30 Of SEBI Listing Regulations - ESG Rating for the FY 2025 issued by NSE Sustainability Ratings & Analytics Limited",
+    "doc_id": "106538337",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — General Updates - Disposal of Non-core Assets",
+    "doc_id": "106545708",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — - Compliance of Regulation 6(1) and 7(1) of SEBI LODR",
+    "doc_id": "106578330",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — 'Saksham Niveshak Second 100 days Campaign'. - Information published on Company's social media platform",
+    "doc_id": "106604330",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — General Updates - Update on Ongoing Litigations.",
+    "doc_id": "106629391",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — The Ramco Cements Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106636943",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"Press Release on Standalone Audited Results for FY26.\".",
+    "doc_id": "106636994",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — General Updates - Investor Update on the performance of the Company for Q4FY26 / FY26",
+    "doc_id": "106637001",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"Press Release on our Company's Hard Worker Campaign Winning 6 Honours including the coveted Grey Elephant Grand Prix for the Eco Plaster film at the Kyoorius Creative Awards.\".",
+    "doc_id": "106638975",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — General Updates - Updates On Scheme Of Amalgamation",
+    "doc_id": "106650562",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — General Updates- Update on Ongoing Litigations",
+    "doc_id": "106654588",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "General Updates — General Updates - Update on ongoing litigations",
+    "doc_id": "106662679",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "General Updates — General Updates - Updates on Scheme of Amalgamation",
+    "doc_id": "106668667",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Change in Management — the list of Senior Management Personnel of the company approved by the Board of Directors.",
+    "doc_id": "106668702",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Updates — 'Regualtion 6 (1) and 7 (1) of SEBI LODR '.",
+    "doc_id": "106686576",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — 'Communication To Shareholders - Notice For 68Th AGM And Integrated Annual Report For 2025-26 And Intimation On Tax Deduction At Source On Dividend For FY 2025-26'. - Email Communication sent to shareholders is attached.",
+    "doc_id": "106706291",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — 'Physical Communication To Shareholders - Web Link And Exact Path Of Integrated Annual Report For Financial Year 2025-26'. - Copy of Physical communication sent to shareholders is enclosed.",
+    "doc_id": "106706466",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — General Updates - Disposal of Non - Core Assets",
+    "doc_id": "106725983",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — The Ramco Cements Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026",
+    "doc_id": "106731799",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Press Release on Standalone Unaudited Results for Q1FY27\".",
+    "doc_id": "106731846",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — General Updates - Investors Presentation for the quarter ended 30th June 2026",
+    "doc_id": "106731952",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — General Updates - Intimation regarding cessation of Mineral Bearing Land Tax",
+    "doc_id": "106754186",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Press Release — a press release dated September 09, 2026, titled \"Press Release on our Company's Pandalgudi mine restoration earns international biodiversity recognition\".",
+    "doc_id": "106777383",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Press Release — a press release dated September 18, 2026, titled \"Hard Worker Wins Three Honours at Kyoorius Design Awards 2026, Including the Grand Prix Grey Elephant\".",
+    "doc_id": "106785236",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Capacity addition — Capacity Expansion",
+    "doc_id": "106800409",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Updates — Compliance of Regulaion 6(1) and 7(1) of SEBI LODR",
+    "doc_id": "106807124",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Retirement — Retirement of Internal auditor",
+    "doc_id": "106824966",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "General Updates — General Updates - National Artificial Intelligence Awards",
+    "doc_id": "106827341",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — The Ramco Cements Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106848108",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"PRESS RELEASE ON STANDALONE UN-AUDITED RESULTS FOR Q2FY27\".",
+    "doc_id": "106848224",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — General Updates - Investor Presentation for the quarter ended 30th September 2026",
+    "doc_id": "106848302",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Appointment — Appointment of Mr K Venkatesh as Internal Auditor of the company w.e.f. November 05, 2026.",
+    "doc_id": "106848464",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Amalgamation/Merger — Pronouncement of order by the Honourable National Company Law Tribunal, Chennai Bench in the matter of Scheme of Amalgamation of Ramco Windfarms Limited with The Ramco Cements Limited",
+    "doc_id": "106875320",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Amalgamation/Merger — the receipt of certified true copy of the order from the Honourable National Company Law Tribunal, Chennai Bench in the matter of the Scheme of Amalgamation of Ramco Windfarms Limited with The Ramco Cements Limited",
+    "doc_id": "106881248",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Amalgamation/Merger — Effective date of Scheme of Amalgamation",
+    "doc_id": "106883757",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "The Ramco Cements Limited makes and sells cement, mainly in South and East India. It sells blended cements and ordinary Portland cement to housing, commercial, industrial and infrastructure buyers through about 9,900 dealers and 24,500 sub-dealers, and it also runs wind farms and waste-heat power plants mostly for its own use. In 2025-26 the cement division earned Rs. 8,663.17 crore of the company's Rs. 9,055.92 crore net revenue, about 96%. The construction chemicals division, sold under the Hard Worker brand, earned Rs. 349.40 crore, about 4%. Capacity at 31 March 2026 was 26.44 MTPA of cement and 15.94 MTPA of clinker.",
+  "new": [
+   {
+    "name": "Hard Worker construction chemicals",
+    "kind": "business_line",
+    "what": "Construction chemicals are tile adhesives, waterproofing, block fixing, plasters, wall putty, grouts and repair mortars. The business existed before, with Rs. 210.06 crore of revenue in 2024-25. It was relaunched as the separate Hard Worker brand in August 2025, with 20 products, a fifth plant at Haridaspur in Odisha from July 2025, its own dealer network and a national rollout under way. It is the company's main attempt to build a second business beyond commodity cement.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The brand was launched in August 2025. Construction chemicals were sold before that.",
+    "numbers": {
+     "revenue_cr": 349.4,
+     "revenue_period": "FY2025-26 (year to 31 March 2026)",
+     "share_of_sales_pct": 3.9,
+     "growth_pct": 66,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We have set a target of Rs. 2,000 crores of revenue over the next five years. Elsewhere the annual report says over the next four to five years.",
+     "market": null
+    },
+    "numbers_note": "Share of sales is 349.40 divided by 9,055.92. Growth is 349.40 against 210.06. Q2FY27 revenue was Rs. 130.77 crore, up 50% year on year. Volume rose 80% in FY26 to 5.86 lakh tonnes, but Q1FY27 volume grew only 13% (1.35 against 1.20 lakh tonnes) and Q2FY27 volume grew 38%. Installed capacity is stated at 5.21 lakh TPA. No capex figure is given for this business alone.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The current run-rate is about Rs. 520 crore a year (Q2FY27 revenue of Rs. 130.77 crore times four), roughly 5.5% of trailing sales of Rs. 9,452 crore. The Rs. 2,000 crore target would be about 21% of today's sales, but it is set for four to five years out, so the three-year figure more plausibly lands in the 5-10% band.",
+    "earnings_effect": "The documents do not give a margin for the business. It is in an investment phase: the company hired field staff for the rollout and spent Rs. 15.47 crore more on advertising and sales promotion in FY26. Management presents it as part of its premiumisation and margin strategy.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Our Construction Chemicals business delivered strong growth in 2025-26, generating revenues of Rs. 349.40 crores under the ‘Hard Worker’ brand."
+     },
+     {
+      "doc": "R1",
+      "quote": "We have set a target of Rs. 2,000 crores of revenue over the next five years."
+     },
+     {
+      "doc": "F043",
+      "quote": "Construction chemicals business has registered net revenue of Rs.130.77 Crores during Q2FY27 as against Rs.87.26 Crores during Q2FY26 with a growth of 50%."
+     }
+    ],
+    "watch": "Volume growth slowed sharply in Q1FY27, profitability is never disclosed, and the Rs. 2,000 crore target needs roughly a fourfold rise in a crowded category."
+   },
+   {
+    "name": "Cement capacity expansion to 31.14 MTPA (Kolimigundla Line II and debottlenecking)",
+    "kind": "capacity",
+    "what": "Ariyalur's grinding capacity was raised from 3.5 to 5.5 MTPA (about Feb 2026). Jayanthipuram was debottlenecked in September 2026, taking company clinker capacity to 16.95 MTPA and cement capacity to 27.17 MTPA. Kolimigundla Line II adds 3.15 MTPA of clinker and 3 MTPA of cement (raised from 1.5 MTPA) and is due by March 2027; its cement mill was commissioned in July 2025. Ramasamy Raja Nagar debottlenecking is ongoing. The company targets 31.14 MTPA of cement capacity by March 2027.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Line II was announced in February 2024. Ariyalur was completed by February 2026 and Jayanthipuram on 29 September 2026. Line II is due in March 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The Company is progressing towards a total cement capacity of 31.14 MTPA by 2026-27",
+     "market": null
+    },
+    "numbers_note": "Total FY26 capex of Rs. 996.65 crore covered Kolimigundla, mining lands, WHRS and regular capex together. No separate project cost is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity rises about 18%, from 26.44 to 31.14 MTPA. However, utilisation was only 70-74% in recent quarters, so the extra capacity adds sales only if demand and pricing allow. The documents give no revenue figure for it.",
+    "earnings_effect": "Depreciation is already rising from commissioned facilities. Management says debottlenecking adds capacity with limited capital, but it gives no profit figure for the new capacity.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Further, Line II expansion at Kolimigundla with a capacity of 3.15 MTPA of clinker and 3 MTPA of cement is expected to be commissioned in March 2027."
+     },
+     {
+      "doc": "F038",
+      "quote": "With this the company’s aggregate Clinkerisation capacity stands at 16.95 MTPA and Cement grinding capacity at 27.17 MTPA."
+     }
+    ],
+    "watch": "With utilisation in the low 70s and the industry adding capacity faster than demand, new capacity may depress prices rather than add profitable volume."
+   },
+   {
+    "name": "Proposed cement plant at Bommanahalli, Karnataka",
+    "kind": "capacity",
+    "what": "The company became the successful bidder for the Bommanahalli limestone block in Kalaburagi District, Karnataka. It has bought limestone land and factory land and has received environmental clearance for 4 MTPA of limestone mining. Consent to establish is pending, and the mining lease deed deadline has been extended to May 2027. This would be a new manufacturing location in Karnataka.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "The company was named preferred bidder by the 2024-25 Board's Report and successful bidder by the 2025-26 report.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 266.49,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capex is Rs. 261.25 crore for land plus Rs. 5.24 crore of preliminary mining expenditure, as at 31 March 2026. No plant capacity or total cost is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no plant capacity, cost or timeline, so it cannot be sized within three years.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "As on 31st March 2026, we have acquired 966.725 acres of limestone bearing lands and 83.80 acres of factory land at a cost of Rs. 261.25 crores."
+     },
+     {
+      "doc": "R1",
+      "quote": "Ministry of Environment, Forest and Climate Change (MoEF & CC), New Delhi, has issued the environmental clearance for carrying out the mining operations for a capacity of 4 MTPA of limestone production."
+     }
+    ],
+    "watch": "No plant has been sanctioned, sized or scheduled, and approvals are still pending."
+   },
+   {
+    "name": "Quartzite mining for manufactured sand",
+    "kind": "product",
+    "what": "In January 2026 the Andhra Pradesh government added quartzite to the company's Kolimigundla limestone lease. The company intends to use it for manufactured sand and pozzolanic additives. Mining plan and environmental approvals are still to be obtained.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Approval was received on 3 January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company states the quantity of mineable reserves is not yet determined, and no revenue figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The quartzite proposed to be extracted is intended to be utilised for manufactured sand and pozzolanic additives in the cement industry, or for any other industrial use that may arise in future."
+     },
+     {
+      "doc": "F006",
+      "quote": "The quantum of mineable quartzite reserves has not yet been determined."
+     }
+    ],
+    "watch": "Reserves, approvals and whether this is sold outside or used internally are all unknown."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-08-21",
+    "kind": "acquisition",
+    "with": "Other Ramco group shareholders of Ramco Windfarms Limited",
+    "what": "The company bought the remaining 28.5% of its wind-power subsidiary for Rs. 28.50 lakh. The subsidiary was then merged into the company, effective 10 December 2026.",
+    "opens": "Nothing new as a business. It gives direct ownership of about 39.8 MW of captive wind assets and, as the company states, possible use of the subsidiary's carried-forward losses and unabsorbed depreciation.",
+    "value_cr": 0.285,
+    "doc": "F048",
+    "quote": "Accordingly, the Scheme of Amalgamation has become operative and effective from today (i.e.), 10th December 2026 (‘Effective date’) and consequently Ramco Windfarms Limited stands amalgamated into and with the company and dissolved without being wound up."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Tamil Nadu's mineral-bearing land tax of Rs. 160 per tonne of limestone stopped from 22 August 2026 under the amended MMDR Act. The company paid Rs. 171.78 crore of this tax in 2025-26 and Rs. 79.07 crore so far in 2026-27.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "F035",
+    "quote": "In view of the provisions of the MMDR, the Company is not required to pay Rs.160/- per limestone, towards Mineral Bearing Land Tax, with effect from 22nd August 2026."
+   },
+   {
+    "condition": "The West Asia war raised fuel and packing costs. EBITDA fell 22% in Q1FY27 and 16% in Q2FY27.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "F043",
+    "quote": "EBITDA for Q2FY27 is Rs.331 crores as against Rs.394 crores during Q2FY26 reflecting a decline of 16%, on account of increased costs of fuel and packing materials due to West Asia War."
+   },
+   {
+    "condition": "Industry capacity additions are outpacing demand and keeping cement prices under pressure. Realisation fell 5% year on year in Q1FY27.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "pricing remained under pressure for much of the year as industry capacity additions continued to outpace demand growth."
+   },
+   {
+    "condition": "GST on cement was cut from 28% to 18% from 22 September 2025, which makes construction cheaper for buyers.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Effective 22nd September 2025, the GST rate on cement was reduced from 28% to 18% following the 56th GST Council meeting."
+   },
+   {
+    "condition": "Large industry capacity additions are expected through 2027-28.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "the sector is likely to see significant capacity expansion, with an estimated 160-170 million metric tonnes to be commissioned by 2027-28"
+   }
+  ],
+  "summary": "Ramco is overwhelmingly a regional cement maker. The one genuinely new growth line is construction chemicals, rebranded and relaunched as Hard Worker in August 2025. That business earned Rs. 349.40 crore in 2025-26, about 4% of sales, up 66%, and grew 50% to Rs. 130.77 crore in Q2FY27. Management targets Rs. 2,000 crore in four to five years, which would be about a fifth of today's sales; over three years a 5-10% share looks more plausible from the current run-rate. Its margins are not disclosed, and it is still absorbing launch spending. The other changes are more of the same: capacity rising to a targeted 31.14 MTPA by March 2027, an early-stage limestone and plant project in Karnataka, and quartzite for manufactured sand. The biggest near-term earnings swing comes from conditions outside the company. Tamil Nadu's limestone land tax ended in August 2026, saving roughly Rs. 150-170 crore a year. Against that, West Asia-driven fuel and packing costs and weak pricing cut EBITDA by 16-22% in the first half of FY27. Still unproven are whether Hard Worker can keep growing fast and profitably, and whether the new cement capacity can be filled at decent prices when utilisation is only about 70-74%. No earnings-call transcript was provided, so nothing here reflects management's latest spoken guidance.",
+  "nothing_new_because": null
+ }
+}

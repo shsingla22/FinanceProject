@@ -1,0 +1,572 @@
+{
+ "symbol": "CREDITACC",
+ "stamp": "bdc93dd29764593db0ff8d6ee3f64502",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:17:16",
+ "usage": {
+  "input": 136607,
+  "output": 9064,
+  "seconds": 74
+ },
+ "cost_usd": 0.727708,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6774.0,
+   "sales_prev_ttm_cr": 5758.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1904.0,
+   "sales_growth_latest_quarter": 0.2625994694960212,
+   "opm_pct": 36.0,
+   "industry": "Microfinance Institutions",
+   "broad_industry": "Finance",
+   "market_value_rank": 362
+  },
+  "left_out": [
+   "the end of P1 (it runs to 66,019 characters)",
+   "the end of P2 (it runs to 63,966 characters)",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106828232",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106715499",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106619862",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106507833",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-22",
+    "title": "Investor presentation",
+    "doc_id": "106825160",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-24",
+    "title": "Investor presentation",
+    "doc_id": "106710133",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Outcome of Board Meeting — Board meeting held on December 10, 2025.",
+    "doc_id": "106464934",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 10, 2025.",
+    "doc_id": "106464936",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "Updates — 'Update on Income Tax Demand of INR46.03 Crore for AY 2022-23.'.",
+    "doc_id": "106477428",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — Interim Business Update - December 2025",
+    "doc_id": "106489413",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — Board meeting held on January 20, 2026.",
+    "doc_id": "106502441",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"Press release\".",
+    "doc_id": "106502491",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — CREDITACCESS GRAMEEN LIMITED has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106502536",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "News Verification — The Exchange has sought clarification from CREDITACCESS GRAMEEN LIMITED with respect to recent news item captioned Axis Bank said to be in the lead to buy out CreditAccess Grameen. The response from the Company is awaited.",
+    "doc_id": "106515830",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "News Verification — The Exchange has sought clarification from CREDITACCESS GRAMEEN LIMITED with respect to recent news item captioned Axis Bank said to be in the lead to buy out CreditAccess Grameen. The response from the Company is attached.",
+    "doc_id": "106516505",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — Announcement under Regulation 30 News Article dated February 09, 2026",
+    "doc_id": "106527135",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106538394",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106544410",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106547343",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Press Release — a press release dated March 10, 2026, titled \"CreditAccess Grameen Advances Inclusive Growth With USD 75 Million Syndicated Social Loan Facility\".",
+    "doc_id": "106553378",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — Interim Business Update - March 2026",
+    "doc_id": "106580778",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — CREDITACCESS GRAMEEN LIMITED has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106614922",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a press release dated May 08, 2026, titled \"Press Release\".",
+    "doc_id": "106614984",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Disclosure of material issue — CREDITACCESS GRAMEEN LIMITED has informed regarding Disclosure of material issue",
+    "doc_id": "106647984",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106661362",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Press Release — a press release dated Jun 11, 2026, titled \"Press Release\".",
+    "doc_id": "106661370",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-28",
+    "title": "Press Release — a press release dated Jun 28, 2026, titled \"Press Release\".",
+    "doc_id": "106678762",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — Interim Business Updates",
+    "doc_id": "106686250",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — CREDITACCESS GRAMEEN LIMITED has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106710119",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Press Release\".",
+    "doc_id": "106710142",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106729343",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Press Release — a press release dated September 03, 2026, titled \"Press Release\".",
+    "doc_id": "106768442",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106803586",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — Interim Business Updates -September 2026",
+    "doc_id": "106806838",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Press Release — a press release dated October 12, 2026, titled \"CreditAccess Grameen broadens its Global Lender Base with USD 175 Million Syndicated Social Loan Facility\".",
+    "doc_id": "106814474",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — CREDITACCESS GRAMEEN LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106825123",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Press Release\".",
+    "doc_id": "106825183",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — General Updates- Change in the address of RTA Corporate office",
+    "doc_id": "106842302",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Resignation — Resignation of Mr Udaya Kumar Hebbar as Non- Executive Director of the company w.e.f. November 25, 2026 ,close of Business hours.",
+    "doc_id": "106870725",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106870733",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106870742",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — Interim Business Updates - 15th December 2026",
+    "doc_id": "106887502",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "CreditAccess Grameen is a rural-focused lender. Its main business is small group microfinance loans to low-income women, and it is increasingly adding individual and secured 'retail finance' loans for the same households. As of September 2026, assets under management were ₹30,946 crore. Group loans made up 76.7% of that (₹23,746 crore) and retail finance 23.3% (₹7,200 crore). Within retail finance, individual business loans were 90%, secured business loans 5%, affordable housing loans 4% and two-wheeler loans 1%. The company does not split revenue by segment, but management says yields on microfinance and non-microfinance loans are 'very close to each other', so AUM shares roughly indicate revenue shares.",
+  "new": [
+   {
+    "name": "Individual Business Loans (Unnati and Unnati Lite) for graduated microfinance customers",
+    "kind": "business_line",
+    "what": "These are unsecured individual loans offered to long-standing group-loan borrowers whose household incomes have risen above ₹3 lakh. They are made outside the joint-liability group structure. Unnati carries an average ticket of about ₹1.7 lakh, and Unnati Lite is smaller, at roughly ₹75,000 to ₹1 lakh. In about a year this book has become the company's main growth engine and about one-fifth of AUM. That matters because management expects group lending itself to grow only 10–12% a year.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Retail products were described in May 2026 as 'at least 3 years vintage'; the scale-up came in FY26–FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Retail finance share 'should hit somewhere around 24-25%' by FY27 end; about 6% to 8% of customers to be converted to individual loans each year; microfinance growth 'range bound in the range of anywhere between 10% to 12%' within total AUM growth of 20–25%.",
+     "market": "Rural and semi-urban micro-retail credit of about ₹70 lakh crore (individual MSME ₹51.6 lakh crore) as of March 2026, per the presentation."
+    },
+    "numbers_note": "IBL plus other life-cycle loans was ₹6,504 crore of AUM in Q2 FY27, against ₹2,437 crore in Q2 FY26. Unnati was ₹3,031 crore and Unnati Lite ₹3,474 crore. That is about 21% of total AUM. The company gives no revenue figure for this book, so the AUM share stands in for its sales share.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The book is already about 21% of AUM (₹6,504 crore of ₹30,946 crore), and its yields are similar to group loans. Management guides total AUM growth of 20–25% with group loans growing only 10–12%, which pushes the retail share above 25% within three years. Retail finance alone is guided to reach 24–25% by FY27 end.",
+    "earnings_effect": "Management says the book is 'significantly profitable like the group loans' at similar yields, with lower operating cost and credit cost. Delinquency is reported to be much lower than in group microfinance; Unnati PAR 30 'has never crossed 3%'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Retail Finance AUM grew to INR 7,200 Crore, now 23.3% of the total AUM, up from 20.6% in Q1 FY27."
+     },
+     {
+      "doc": "T2",
+      "quote": "So 91% of our book today in the Retail Finance space is the graduated unsecured business loan book. So that is already significantly profitable like the group loans."
+     },
+     {
+      "doc": "P1",
+      "quote": "IBL – Unnati Loan (Flagship): AUM INR 3,031 Cr"
+     }
+    ],
+    "watch": "Much of this growth moves existing customers from group loans into bigger unsecured individual loans without the group guarantee, and the book has not yet been tested through a full credit cycle at this size."
+   },
+   {
+    "name": "Mortgage lending (Secured Business Loans and Affordable Housing Loans)",
+    "kind": "business_line",
+    "what": "These are property-backed business loans (₹3–20 lakh) and affordable housing loans (₹2–24 lakh). They are offered to graduated customers and, unlike the other products, to open-market customers too. Mortgage was earlier sold only from about 120 dedicated retail branches. In FY27 it was extended through group-loan branches and now covers about 428 branches. It is small today but growing quickly.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "About three years before May 2026, through standalone retail finance branches; rolled out to group-loan branches during FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 60.9,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Breakeven 'as we near maybe INR 800 Crore to INR 1,000 Crore of mortgage book'; 'we expect to scale up a few hundred branches every year'; sourcing mix of about 60% internal and 40% open market.",
+     "market": "Affordable housing ₹13.2 lakh crore in the presentation's market chart (March 2026)."
+    },
+    "numbers_note": "Mortgage AUM was ₹632 crore in Q2 FY27 (SBL ₹321 crore plus AHL ₹311 crore), about 2% of AUM. The 60.9% year-on-year growth is stated for the whole secured book of ₹695 crore, which also includes two-wheeler loans. No revenue figure is given.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The book is about 2% of AUM (₹632 crore of ₹30,946 crore), and the secured book is growing 60.9% a year with branch coverage up from 120 to 428. That points to a low-to-mid single-digit share, held back by lower housing yields of 13–19.5%.",
+    "earnings_effect": "The book is not yet at full breakeven after head-office cost allocation, which management says needs about ₹1,000 crore of book. Yields are lower than microfinance, especially on housing, but credit cost is budgeted at around 2%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Within this, our secured book comprising of Secured Business Loans, Affordable Housing Loans and 2-Wheeler Loans grew 60.9% YoY to INR 695 Crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "Say, for example, mortgage, which used to be done out of 120 branches now. We are doing today right now around 428 branches."
+     },
+     {
+      "doc": "T2",
+      "quote": "Mortgage, we may need something like INR 1,000 Crore to reach a full level breakeven, including HO allocation costs."
+     }
+    ],
+    "watch": "Mortgage PAR 90 rose from 1.1% to 1.5% over the year, NACH bounce rates are 10–15%, and the business still has to reach the scale needed to break even."
+   },
+   {
+    "name": "Two-wheeler loans",
+    "kind": "product",
+    "what": "These are vehicle loans of ₹40,000–1.2 lakh at 22.5%. They are offered only to graduated group-loan customers through more than 950 group-loan branches, with dealers used for fulfilment only. The book roughly tripled in one quarter.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The newest retail product. It was excluded from the 'at least 3 years vintage' retail products in May 2026, and the book was ₹12 crore in Q2 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "TW loans ₹1.9 lakh crore in the presentation's market chart (March 2026)."
+    },
+    "numbers_note": "The book was ₹63 crore in Q2 FY27, against ₹20 crore in Q1 FY27, about 0.2% of AUM.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "At ₹63 crore against ₹30,946 crore of AUM, even several more years of tripling growth would leave it a small share of the total.",
+    "earnings_effect": "Management named it as the one retail product line that was not yet profitable, given its small size.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our 2-Wheeler Loan book witnessed strong traction, having crossed INR 60 Crore compared to INR 20 Crore in Q1."
+     },
+     {
+      "doc": "T2",
+      "quote": "And as a product line also, they have become profitable, except for 2-wheeler, which is a small book at this point of time."
+     }
+    ],
+    "watch": "It is not yet profitable and remains too small to matter to company results."
+   },
+   {
+    "name": "Grameen Mahi customer app and digital lending",
+    "kind": "technology",
+    "what": "This is a vernacular customer app used for repayments, loan-eligibility checks, applications and expressions of interest in graduation products. The product list also includes an 'Individual Digital Lending' loan of ₹10,000–1 lakh. Adoption is rising fast, and digital collections reached 26.3% in Q2 FY27, against 18.1% a year earlier.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "8.4 lakh customers were onboarded in FY26; the app was referenced in the Q3 FY26 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects the app to become 'an anchor for instant loan eligibility checks, small ticket loan availment, lead generation for new customers and retail products and a unified cashless collection ecosystem'.",
+     "market": null
+    },
+    "numbers_note": "17.1 lakh active registered customers, or 38.1% of borrowers, in Q2 FY27. No lending or revenue figures are given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no loan or revenue figures for digital lending; the app is described mainly as a channel for collections and lead generation.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We onboarded 4 Lakh customers on the app during Q1 FY27 alone, taking our overall active base to 15.4 Lakh customers and 34.5% of our total borrower base."
+     },
+     {
+      "doc": "P1",
+      "quote": "38.1% of borrower base registered on Grameen Mahi (customer app)"
+     }
+    ],
+    "watch": "There is no evidence yet that the app produces distinct lending revenue rather than shifting existing collections and leads into a digital channel."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Draft insurance regulation could cut the commission income the company earns on credit-linked insurance.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But the impact we see is around 25 bps to 30 bps on our ROA, which I think we are better placed than anywhere else in case we need to cover it through pricing to protect our ROAs."
+   },
+   {
+    "condition": "A deficient monsoon and emerging drought in about six districts of central Maharashtra. Maharashtra is 21.7% of AUM.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We are seeing a few signs of drought-related challenges in October around certain pockets of Maharashtra, wherein the borrowers are requesting for additional time for repayment, including restructuring options."
+   },
+   {
+    "condition": "Banks have slowed microfinance lending, leaving less competition for NBFC-MFIs. Management sees this as temporary.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Temporarily, we do have an advantage of slightly lesser competition is how I put it."
+   },
+   {
+    "condition": "Regulation now allows NBFC-MFIs a larger share of non-microfinance loans, which enables the retail finance build-out.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "That thesis continues to play out at scale with regulatory support in place."
+   },
+   {
+    "condition": "Rising repo rates could lift borrowing costs, although management expects the cost of borrowing to stay at 9.2–9.3% until March.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "We do acknowledge that the repo rates have gone up, but it will be gradually passed and that will go through."
+   }
+  ],
+  "summary": "What is new at CreditAccess Grameen is its move from pure group microfinance into individual and secured 'retail finance' loans for the same rural households. Retail finance has grown to ₹7,200 crore, or 23.3% of AUM, up from 11.1% a year earlier. Most of it is unsecured individual business loans (₹6,504 crore), which is already a significant business that management says is as profitable as group lending and has lower delinquencies. Mortgage loans (₹632 crore, now sold through about 428 branches) and two-wheeler loans (₹63 crore) are much smaller. Mortgage is not yet at full breakeven, and two-wheeler lending is not yet profitable. Management guides group lending to grow only 10–12% against 20–25% for the whole book, so retail finance should pass a quarter of the business within about three years at broadly similar yields. The latest call also raised FY27 guidance to ROA of 5.2–5.8% and NIM of 14.4–14.7%, but this reflects the credit cycle normalising rather than anything new. What remains unproven is how larger unsecured individual loans to graduated borrowers behave through a full credit cycle, together with nearer-term risks from drought in Maharashtra and possible cuts to insurance commissions.",
+  "nothing_new_because": null
+ }
+}

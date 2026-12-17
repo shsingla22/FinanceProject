@@ -1,0 +1,452 @@
+{
+ "symbol": "ASTRAL",
+ "stamp": "f8d1e74d2e63181b25f948dc6f537afa",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:50:44",
+ "usage": {
+  "input": 14191,
+  "output": 4483,
+  "seconds": 37
+ },
+ "cost_usd": 0.146424,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7196.0,
+   "sales_prev_ttm_cr": 6016.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1988.0,
+   "sales_growth_latest_quarter": 0.2606214331008243,
+   "opm_pct": 13.0,
+   "industry": "Plastic Products - Industrial",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 239
+  },
+  "left_out": [
+   "1 older transcripts of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855079",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748733",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-07-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106683241",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106639280",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528333",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-05-20",
+    "title": "Investor presentation",
+    "doc_id": "106631474",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Astral Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521666",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press Release\".\".",
+    "doc_id": "106521699",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Press Release — \"Press Release - Astral Limited Inclusion in S&P Global Sustainability Yearbook 2026\".",
+    "doc_id": "106540279",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Action(s) taken or orders passed — Intimation Under Regulation 30 - Receipt of GST Order",
+    "doc_id": "106548443",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — Astral Limited has informed the Exchange that Company has entered into Share Subscription and Shareholders Agreement to Meet the captive user requirements for Purchase of renewable energy with Vena Energy Sustainable Power Private Limited",
+    "doc_id": "106558518",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — Grant of patent MULTIPORT WATER OUTLET to Al-Aziz Plastics Private Limited a wholly Owned Subsidiary of the Company",
+    "doc_id": "106564194",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Astral Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106627640",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled \"Press release\".",
+    "doc_id": "106627679",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106627724",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Acquisition — Reg 30 of SEBI LODR Regulation - Acquisition",
+    "doc_id": "106661058",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 25, 2026",
+    "doc_id": "106675762",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106675772",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 05, 2026 - Update on Composite scheme of Arrangement",
+    "doc_id": "106686970",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-05",
+    "title": "Scheme of Arrangement — Update on Composite Scheme of Arrangement",
+    "doc_id": "106686971",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 29, 2026 - Update on Composite Scheme of Arrangement",
+    "doc_id": "106715962",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Scheme of Arrangement — Update on the Composite Scheme of Arrangement",
+    "doc_id": "106715969",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Business Responsibility and Sustainability Reporting FY 2025-26'.",
+    "doc_id": "106719878",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Shareholders Communication on TDS",
+    "doc_id": "106719887",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Astral Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106739054",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Press Release \".",
+    "doc_id": "106739095",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Action(s) taken or orders passed — Intimation Under Regulation 30 - Receipt of GST Order",
+    "doc_id": "106842311",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Astral Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847370",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Press Release\".",
+    "doc_id": "106847511",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Change in Management — change in Management - Senior Management Personnel",
+    "doc_id": "106847547",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Astral Limited has informed the Exchange that due to a technical issue resulting in an error while viewing/downloading the PDF document on the NSE Portal, we are resubmitting the Outcome of Board Meeting and Financial Results for Q2 & H1 FY 2026-27. There is no revision or change in the previously submitted documents, and the resubmission is solely for the convenience of stakeholders'.",
+    "doc_id": "106848273",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — ''Astral Limited has informed the Exchange regarding 'Shareholders Communication-TDS on Interim Dividend- FY 2026-27'.",
+    "doc_id": "106848866",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Change in Management — Change in Senior Management Personnel",
+    "doc_id": "106865022",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106865042",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Change in Management — Change in Senior Management Personnel",
+    "doc_id": "106874494",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106874503",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "The documents give little detail on what Astral sells. The data source labels it 'Plastic Products - Industrial'. The filings show three parts of the group: a chemicals business inside Astral Limited, a subsidiary called Astral Chemie Limited (formerly Astral Coatings Private Limited), and a wholly owned subsidiary called Al-Aziz Plastics Private Limited, which makes water-distribution fittings. Sales over the last four quarters to September 2026 were ₹7,196 crore, up about 19.6% from ₹6,016 crore in the four quarters before. The latest quarter's sales were ₹1,988 crore, up 26.1% on a year earlier, at a 13% operating margin. No document gives a split of sales by segment. The five call 'transcripts' and the presentation supplied are only cover letters that point to the company's website, so they contain no business content.",
+  "new": [
+   {
+    "name": "Acquisition of 60% of Differentiated and Sustainable Solutions LLP",
+    "kind": "acquisition",
+    "what": "On 11 June 2026, Astral Chemie Limited, a wholly owned subsidiary, signed definitive agreements to buy a 60% partnership interest in Differentiated and Sustainable Solutions LLP (DSS) for ₹39.11 crore. Once the deal completes, DSS becomes a step-down subsidiary of Astral. The excerpt does not describe DSS's products, revenue or profit. Because the buyer is the chemicals and coatings subsidiary, the deal appears to add to that business.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Definitive agreements signed 11 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 39.11,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹39.11 crore is the purchase price for the 60% stake, entered under capex_cr. It is not a revenue figure. The documents give no revenue for DSS, and they do not confirm that the deal has completed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only figure is the ₹39.11 crore price, which is about 0.5% of trailing sales of ₹7,196 crore. That points to a small purchase, but with no revenue disclosed for DSS its share of sales cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "has entered into definitive agreements today i.e. 11th June 2026 to acquire a 60% partnership interest in Differentiated and Sustainable Solutions LLP (“DSS”) for an aggregate consideration of ₹ 39.11 Crores."
+     }
+    ],
+    "watch": "The documents do not state what DSS makes, what it earns, or whether the acquisition has completed."
+   },
+   {
+    "name": "Chemicals business and the withdrawn demerger plan",
+    "kind": "business_line",
+    "what": "On 25 June 2026 the board approved a composite scheme to demerge Astral's chemicals business into Astral Chemie Limited and to merge Al-Aziz Plastics into Astral. On 5 July, after stakeholder feedback, the board ordered an independent review. On 29 July it disclosed that the independent consultant had recommended not proceeding with the scheme in its present form, given the current scale of the chemicals business. So the chemicals business stays inside the group, and the consultant's reasoning implies it is still small.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated; the demerger scheme was approved on 25 June 2026 and reviewed in July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue or profit for the chemicals business.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is disclosed. The only sizing signal is the consultant's view that the scheme should not proceed 'in light of the current scale of the Chemical Business', which suggests the business is small today.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "Demerger and Transfer of the Chemicals Business Undertaking along-with all its related assets and liabilities of Astral Limited (the “Demerged Company”)"
+     },
+     {
+      "doc": "F016",
+      "quote": "The Independent Consultant has recommended not to proceed with the Composite Scheme of Arrangement in the present form in light of the current scale of the Chemical Business."
+     }
+    ],
+    "watch": "The chemicals business is too small to justify a separate structure for now, and its growth and profitability are not disclosed."
+   },
+   {
+    "name": "Patented Multiport Water Outlet (Multiport Saddle)",
+    "kind": "product",
+    "what": "Al-Aziz Plastics, a wholly owned subsidiary, was granted a 20-year Indian patent for a 'Multiport Water Outlet'. The 20-year term runs from 1 November 2021. The product provides several household water connections from a single tapping on a main pipe. The filing says it cuts excavation and shortens project timelines, but it says nothing about sales.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Patent term from 1 November 2021; grant disclosed 23 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents state no sales for this product, and do not say whether it is already sold commercially. The 'developing' stage reflects only that no sales are disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or target is disclosed for the product.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F006",
+      "quote": "The Multiport Saddle provides multiple household connections from a single tapping, with flexible outlet configurations and assured equal distribution—optionally supported by an inbuilt flow-control valve."
+     }
+    ],
+    "watch": "A patent does not show demand, and no sales have been disclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-11",
+    "kind": "acquisition",
+    "with": "Differentiated and Sustainable Solutions LLP",
+    "what": "Astral Chemie Limited agreed to acquire a 60% partnership interest.",
+    "opens": "An addition to the group's chemicals subsidiary; the excerpt does not describe DSS's own business.",
+    "value_cr": 39.11,
+    "doc": "F010",
+    "quote": "has entered into definitive agreements today i.e. 11th June 2026 to acquire a 60% partnership interest in Differentiated and Sustainable Solutions LLP (“DSS”) for an aggregate consideration of ₹ 39.11 Crores."
+   },
+   {
+    "date": "2026-03-16",
+    "kind": "partnership",
+    "with": "Vena Energy Sustainable Power Private Limited",
+    "what": "A share subscription and shareholders' agreement under which Astral takes equity in a captive renewable power generator.",
+    "opens": "Renewable electricity for Astral's own use. This is an input-cost and sustainability measure, not a new source of sales.",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "for subscribing to the Equity Shares by the Company to meet the “captive user” requirements for purchase of renewable energy (electricity) generated from the captive generating plant."
+   }
+  ],
+  "industry": [],
+  "summary": "The documents show little that is new at Astral, and their content is thin: the five call transcripts and the investor presentation are only cover letters linking to the website. The new items are a ₹39.11 crore purchase of 60% of Differentiated and Sustainable Solutions LLP by the chemicals subsidiary Astral Chemie, a patent for a multiport water outlet granted to subsidiary Al-Aziz Plastics, and a captive renewable-power equity agreement with Vena Energy, which lowers the company's own energy costs rather than adding sales. The board approved a plan to demerge the chemicals business in June 2026 but reconsidered it in July, after an independent consultant advised against it 'in light of the current scale of the Chemical Business'. That signals the chemicals business is still small against group sales of ₹7,196 crore. None of these items has disclosed revenue, so their potential share of sales cannot be sized. The DSS price alone is about 0.5% of annual sales. No document states an effect on margins or profit. Group sales are growing about 20% a year, but the documents attribute none of that growth to anything new.",
+  "nothing_new_because": null
+ }
+}

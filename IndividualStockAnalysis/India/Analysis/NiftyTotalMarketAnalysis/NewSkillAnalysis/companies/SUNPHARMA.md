@@ -202,15 +202,15 @@ From the documents:
 - *call of 4 Feb 2026* — “generic product for SEMA is launched, it would also improve the access and the market will expand.”
 - *call of 5 May 2026* — “more than $320 billion patented drugs are losing LOE by 2035”
 
-**Across the industry** (Pharmaceuticals): of the 18 other companies read, 89% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 14 May 2026 | ownership: promoter exit | Three Valia family members holding 1.80% were reclassified from Promoter Group to Public under Regulation 31A. Shareholders approved it on 26 September 2026. Promoter group holding fell from 54.48% to 52.68%. No shares were sold and control did not change. | 50 |
+| 14 May 2026 | ownership: promoter exit | Three Valia family members of the promoter group, Sudhir Valia, Raksha Valia and Krishna Valia, were reclassified from promoter group to public. Together they hold 1.80%. Shareholders approved this on 26 September 2026. The promoter group's holding fell from 54.48% to 52.68%. Nobody became a new promoter. | 50 |
 
 From the filings: “On 14 May 2026, the Company received a written request from Mr. Sudhir Vrundavandas Valia, Mrs. Raksha Sudhir Valia and Mrs. Krishna Vrundavandas Valia (collectively, the “Applicants”) seeking reclassification from the ‘Promoter Group’ category to the ‘Public’ category.”
 

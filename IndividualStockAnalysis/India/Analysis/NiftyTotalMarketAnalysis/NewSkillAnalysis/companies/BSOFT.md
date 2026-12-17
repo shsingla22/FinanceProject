@@ -1,36 +1,141 @@
 # Birlasoft Ltd. (BSOFT) — what is new
 
+**In short.** Birlasoft has no genuinely new business line, plant or market. What is new is how its existing IT services are built and sold: around its own agentic AI platforms (Cogito, LynX, Sigma), with about a third of its code now written by AI tools, and with new AI partnerships (OpenAI Select Partner, AWS AI Services Competency, a new phase with PTC). The company does not disclose revenue from AI services, so their size against ₹5,492 crore of trailing sales cannot be measured. All the recent wins are AI-led deals with existing kinds of clients, and none has a stated value. Deal signings were $285 million TCV in H1 FY27, up 15% year on year. Management says AI work is margin-accretive but is reinvesting the gain in sales, holding EBITDA near 15%. Because AI deals require clients' productivity savings to be committed upfront, management itself describes near-term revenue deflation. Growth outside the Americas, now 16.5% of revenue, is the most visible change in the numbers. Still unproven: whether AI-led deals will add net revenue rather than cannibalise existing work, at a time when demand is flat, larger rivals are bidding for mid-sized deals, and a new CEO was appointed in November 2026.
+
 Industry: Computers - Software & Consulting · rank 668 by market value · sales of the last four quarters ₹5,492 cr (latest quarter +6.5% on a year earlier) · judged on 15 Dec 2026.
 
-**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
+**Read by claude-opus-5-5 on 17 Dec 2026:** 5 call transcripts, 2 investor presentations, 30 filings of the year (13 letters opened). Left out for length: 2 older presentations of the year. 1 item of the reading had no quote that could be found in the documents and was dropped.
+
+## What the company does today
+
+Birlasoft is a mid-sized Indian IT services company. It sells digital, data, ERP and infrastructure services, mostly to large and mid-market enterprises in the Americas, which were 83.5% of Q2 FY27 revenue; the rest of the world was 16.5%. By industry, Q2 FY27 revenue was Manufacturing 38.7%, BFSI 25.7%, Lifesciences & Services 19.6% and Energy & Utilities 16.0%. By service line it was Digital & Data 57.4%, ERP 32.0% and Infra 10.6%. Quarterly revenue was ₹1,416 crore ($148.3 million) at a 15.2% EBITDA margin, and the company holds about $300 million of cash.
 
 ## What is new
 
-Not read.
+| # | What | Kind | How new | Stage | Size today | Can become, in about three years |
+|---:|---|---|---|---|---|---|
+| 1 | Faster growth in Europe and the rest of the world | new geography | more of the same | already significant | 16.5% of sales | 10–25% of sales |
+| 2 | Agentic AI in its own delivery (machine-written code) | new technology | next to what it does | growing fast | no figure given | cannot be sized from the documents |
+| 3 | AI-led services built on its own agentic AI platforms (Cogito, LynX, Sigma) | new product | next to what it does | launched, still small | no figure given | cannot be sized from the documents |
+
+### 1. Faster growth in Europe and the rest of the world
+
+Revenue from outside the Americas rose from 11.7% of revenue in Q2 FY26 to 16.5% in Q2 FY27, after peaking at 17.1% in Q1 FY27. The growth followed deals won in Europe and the rest of the world, including an infrastructure deal and ERP milestones. Recent wins include a European banking group and a European logistics organisation. This is a step-up in an existing geography, not a new market.
+
+- **Since:** Europe deal transitions completed around Q2–Q3 FY26 (T5, T4).
+- **Figures the documents give:** 16.5% of the company's sales. The 16.5% share is for Q2 FY27 (P1). No rupee revenue or growth rate is stated for this region.
+- **How big it can become:** 10–25% of sales (sales of the last four quarters: ₹5,492 cr). The region is already 16.5% of Q2 FY27 revenue (P1), up from 11.7% a year earlier. No target is given.
+- **What it does to earnings:** Management said in January 2026 that the region's margin profile had significantly improved with the revenue uptick, and that most of the forex benefit sits in the standalone (Indian/ROW) financials.
+- **Not yet proven:** The region's share slipped from 17.1% to 16.5% in Q2 FY27, and the E&U ramp-down at a European client shows how concentrated it is.
+
+From the documents:
+
+- *call of 4 Feb 2026* — “ROW region has delivered amazing growth for us this quarter.”
+- *call of 13 Nov 2025* — “We are also seeing good growth in Europe thanks to some of the deals that we closed in Q4 where transition is over and it is going to come back.”
+
+### 2. Agentic AI in its own delivery (machine-written code)
+
+Birlasoft now generates about a third of its code with agentic AI tools, up from roughly a quarter a few months earlier. It has redesigned the engineering workflows of 20-plus top service offerings around an AI-first delivery lifecycle (AI-DLC), keeping human-in-the-loop controls. This changes the company's cost base and how it prices work.
+
+- **Since:** Over a quarter of code was AI-generated by July 2026 (T2) and about a third by October 2026 (T1).
+- **Figures the documents give:** none. The only figures given are the share of code generated by AI (about one third) and a '10% increase' in machine-written code in Q2 FY27. This is a delivery method, not a revenue line.
+- **How big it can become:** cannot be sized from the documents (sales of the last four quarters: ₹5,492 cr). This is an internal delivery technology, not a revenue stream. Its effect shows up in margins and pricing rather than as a share of sales.
+- **What it does to earnings:** Management says machine-written code is helping margins, but the gain is being reinvested in sales and capability. Clients also demand that the productivity be passed on to them, which deflates revenue.
+- **Not yet proven:** The productivity gain is industry-wide, so clients may claim it through lower prices faster than Birlasoft can turn it into profit.
+
+From the documents:
+
+- *call of 4 Nov 2026* — “Around a third of our code today, up from almost 25% a few months ago, is now generated using Agentic AI tools.”
+- *call of 4 Nov 2026* — “we had a 10% increase in terms of machines writing code. And that is helping us in margins, which we are going to be reinvesting back in our sales and capability.”
+- *call of 13 May 2026* — “Now what happens in an AI deal is we have to commit to the savings and underwrite some of the savings right up front, which is why you see revenue deflation in the immediate and the medium term.”
+
+### 3. AI-led services built on its own agentic AI platforms (Cogito, LynX, Sigma)
+
+Birlasoft has built its own AI platforms and now sells AI-infused services on them. Cogito is an enterprise agentic AI orchestration platform, LynX is an AI-powered test engineering platform, and Sigma is an agentic AIOps and application-support platform. Management says most recent deal wins carry an AI component, and that offshore-heavy advanced AI work is margin-accretive. This is the main new element of the company's offer, though it extends existing digital, data and ERP work rather than opening a separate business.
+
+- **Since:** The Cogito platform was built over the three years before November 2025 (T5). LynX was launched by Q1 FY27 and Sigma was in use by July 2026 (T2).
+- **Figures the documents give:** none. The company does not disclose revenue from AI services. The Q2 FY27 deal total of $116 million TCV ($285 million for H1) includes 'several AI-led engagements', but it is not split out.
+- **How big it can become:** cannot be sized from the documents (sales of the last four quarters: ₹5,492 cr). No revenue, share or target for AI services is given, so its size against ₹5,492 crore of trailing sales cannot be set. Management only says that all service lines are now 'AI infused' and that most new deals carry an AI component.
+- **What it does to earnings:** Management calls advanced AI engagements margin-accretive and offshore-heavy, but says the extra margin is being reinvested in sales and capability to hold EBITDA near 15%. AI deals also require productivity savings to be committed upfront, which deflates revenue in the near and medium term.
+- **Not yet proven:** AI deals are fiercely contested and price in upfront productivity savings, so they may replace existing revenue rather than add to it.
+
+From the documents:
+
+- *call of 4 Nov 2026* — “Our core enterprise Agentic AI platform Cogito, our AI-powered test engineering platform Lynx, and our Agentic AI Ops and AMS platform Sigma together drive our differentiated AI-led offerings.”
+- *call of 4 Aug 2026* — “We've demonstrated that Birlasoft Cogito MVP platform to 15-plus clients, and they see business value in accelerated delivery with the platform.”
+- *call of 4 Nov 2026* — “Now these are high margin -- I mean, they are margin-accretive engagements, but we are using this, to Chandru's earlier point, to invest heavily in our capability, both in sales as well as service line.”
 
 ## Orders
 
-Not read.
+The documents state no order book.
+
+The year's larger orders, as the documents give them:
+
+| When | What | Customer | Value | Of a year's sales | Of the order book | A new segment? |
+|---|---|---|---|---:|---:|---|
+| 28 Oct 2026 | Multi-year AI-led platform modernisation, cloud adoption and business transformation programme, won on the strength of the AWS AI competency | Leading European logistics organisation | — | — | — |  |
+| 28 Oct 2026 | 3-year AI-led managed services engagement supporting ERP systems | Global industrial manufacturer | — | — | — |  |
+| 28 Oct 2026 | Program governance, AI & data CoE and core digital transformation services | One of the largest medical devices manufacturers in North America | — | — | — |  |
+| 28 Oct 2026 | Multi-year Smart Factory programme rolling out a Manufacturing Execution System across international sites | Leading medical products and technologies organisation | — | — | — |  |
+| 28 Oct 2026 | Merchant onboarding modernisation integrating Salesforce and digital front ends | Leading US private-label credit card issuer | — | — | — |  |
+| 28 Oct 2026 | Development partner for Duck Creek Claims integrations | Leading US medical professional liability insurer | — | — | — |  |
+| 28 Jul 2026 | Multi-year AI-led core application modernisation and cloud migration | Leading banking group in Europe | — | — | — |  |
+| 28 Jul 2026 | Strategic AI partner role, plus a renewed and expanded AI-first run-support engagement | Leading US financial services player | — | — | — |  |
+| 28 Jul 2026 | GenAI solutions across pharmacovigilance operations | One of the world's leading pharma and medtech companies | — | — | — |  |
+| 28 Jan 2026 | Conversational AI and agentic capabilities for an eGRC platform | Leading payments and card client | — | — | — |  |
+
+From the documents:
+
+- *presentation of 28 Oct 2026* — “Secured a strategic AI-led transformation opportunity involving large-scale platform modernisation, cloud adoption, and business transformation for a leading European logistics organisation.”
+- *call of 4 Nov 2026* — “Similarly, for a global industrial manufacturer, we have won a 3-year AI-led managed services engagement to support their ERP systems and drive business innovation.”
+- *presentation of 28 Oct 2026* — “Selected by one of the largest medical devices manufacturers in North America to provide a range of services from program governance, AI & data CoE, and core Digital transformation.”
+- *presentation of 28 Oct 2026* — “Secured a strategic, multi-year Smart Factory transformation engagement with a leading medical products and technologies organisation.”
+- *presentation of 28 Oct 2026* — “Won a strategic engagement with a leading US private-label credit card issuer to modernize and streamline merchant onboarding”
+- *presentation of 28 Oct 2026* — “Secured a new partnership with a leading US medical professional liability insurer to serve as its development partner for Duck Creek Claims integrations”
 
 ## Joint ventures, partnerships and acquisitions
 
-Not read.
+| When | Kind | With | What | What it opens | Value |
+|---|---|---|---|---|---|
+| 8 Oct 2026 | partnership | OpenAI | Named an OpenAI Select Partner | Working with OpenAI to help enterprises build, deploy and scale AI solutions | — |
+| 28 Oct 2026 | technology tie-up | AWS | Earned the AWS AI Services Competency | Validated status for delivering GenAI and agentic AI on AWS at production scale; already credited with winning the logistics deal | — |
+| 1 Dec 2026 | partnership | PTC | New strategic phase of an existing partnership in product lifecycle management | Intelligent product lifecycle transformation work, relevant to its manufacturing clients; details are not given in the filing | — |
+| 28 Oct 2026 | partnership | A large global professional services consulting firm (unnamed) | Joint delivery of IT infrastructure and application separation in an M&A transaction | M&A separation and modernisation work in the US and APAC | — |
+
+From the documents:
+
+- *presentation of 28 Oct 2026* — “Birlasoft has been named an OpenAI Select Partner.”
+- *call of 4 Nov 2026* — “During Q2, the quarter that just went by, Birlasoft earned the AWS AI Services Competency status which recognizes our ability to deliver GenAI and Agentic AI solutions on the AWS platform at production scale.”
+- *filing of 1 Dec 2026* — “Birlasoft and PTC Enter a New Strategic Phase to Accelerate Intelligent Product Lifecycle Transformation”
+- *presentation of 28 Oct 2026* — “Partnering with a large global professional services consulting firm to deliver services in the US and APAC geos around large scale IT Infrastructure and application separation/modernization in a M&A transaction”
 
 ## Industry conditions
 
-Not read.
+| Condition | Kind | For or against the company | Strength |
+|---|---|---|---|
+| Client spending is shifting from traditional services to AI-oriented work | shift in demand | for | moderate |
+| Larger IT firms are now bidding for mid-sized deals | other | against | moderate |
+| Overall demand is flat, neither improving nor worsening | shift in demand | against | weak |
+| US tariffs weighed on manufacturing and medical-device clients | regulation | against | moderate |
 
-**Across the industry** (Computers - Software & Consulting): of the 10 other companies read, 100% have a condition working for them that is at least moderate.
+From the documents:
+
+- *call of 13 May 2026* — “Only the shift of the spending pool is moving from the more traditional side of the businesses to more AI-oriented work, and we are participating in that and winning our share of the business.”
+- *call of 13 May 2026* — “So we are absolutely seeing larger players also bidding for midsized deals.”
+- *call of 4 Nov 2026* — “From a demand perspective, it is still steady. It's not getting worse, but it's not getting better either.”
+- *call of 4 Feb 2026* — “Our issue was more to do with the tariffs that the manufacturing companies and med device companies faced.” *(found with small differences)*
+
+**Across the industry** (Computers - Software & Consulting): of the 25 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 6 Nov 2026 | MD & CEO: announced, not yet effective | Madhavan Hariharan takes over from Angan Guha (group company); Chief Executive Officer and Managing Director. resignation | 100 |
+| 6 Nov 2026 | MD & CEO: effective | Madhavan Hariharan takes over from Angan Guha (group company); Chief Executive Officer and Managing Director. resignation | 100 |
 
-From the filings: “Mr. Guha will accordingly cease to be a Director, CEO and MD and Key Managerial Personnel of the Company with effect from the close of business hours on December 7, 2026.”
+From the filings: “Madhavan succeeds Angan Guha, who led the company through an important phase of its evolution and growth.”
 
 ## A newer company
 
@@ -48,13 +153,13 @@ The rating comes after the findings and is built from them by fixed tables; the 
 
 | Part | Score | How |
 |---|---:|---|
-| 1a. New business and products | — | not read |
+| 1a. New business and products | 50 | 1 × 40 + 0.3 × 22 + 0.15 × 19 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 100 | a new chief executive from outside |
-| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **85** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 62 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **83** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **0** | 30% of the rating |
-| **Rating** | **47 — C** |  |
+| **Rating** | **46 — C** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

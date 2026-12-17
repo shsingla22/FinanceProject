@@ -1,0 +1,999 @@
+{
+ "symbol": "SCHNEIDER",
+ "stamp": "fb5101281436d90b46926ed33d0c196d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:03:33",
+ "usage": {
+  "input": 106134,
+  "output": 11654,
+  "seconds": 91
+ },
+ "cost_usd": 0.657616,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3049.0,
+   "sales_prev_ttm_cr": 2716.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 779.0,
+   "sales_growth_latest_quarter": 0.19846153846153847,
+   "opm_pct": 8.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 293
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856584",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106750738",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106651497",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536712",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106439664",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106849608",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-17",
+    "title": "Investor presentation",
+    "doc_id": "106746374",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106453951",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106453952",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106454940",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106462004",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106469308",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106486057",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "News Verification — The Exchange has sought clarification from Schneider Electric Infrastructure Limited with respect to recent news item captioned Schneider Electric plans Rs 623 cr expansion of Hyderabad facilities. The response from the Company is awaited.",
+    "doc_id": "106506336",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "News Verification — The Exchange has sought clarification from Schneider Electric Infrastructure Limited with respect to recent news item captioned Schneider Electric plans Rs 623 cr expansion of Hyderabad facilities. The response from the Company is attached.",
+    "doc_id": "106506686",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106506720",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106507405",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106529355",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106530288",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Schneider Electric Infrastructure Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532097",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Board meeting held on February 12, 2026.",
+    "doc_id": "106532105",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"Schneider Electric Infrastructure Limited delivers robust performance in Q3 FY26; Revenue up by +20.1% YoY\".",
+    "doc_id": "106532173",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106535301",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 27, 2026.",
+    "doc_id": "106571704",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Updates — 'With reference to Para 3.2 of the SEBI Circular No. SEBI/HO/DDHS/DDHS-RACPOD1/P/CIR/2023/17 dated October 19, 2023, listed entities identified as Large Corporates are required to file an Initial Disclosure within 30 days from the beginning of the financial year.We hereby confirm that Schneider Electric Infrastructure Limited is not identified as a Large Corporate as on March 31, 2026, as per the ",
+    "doc_id": "106592471",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — 'Intimation for merger of Registrar and Share Transfer Agent (RTA) of the Company with another Company.'.",
+    "doc_id": "106619906",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Schneider Electric Infrastructure Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645755",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Appointment — Re-Appointment of Mr Udai Singh as Managing Director & CEO of the company w.e.f. September 15, 2026.",
+    "doc_id": "106645802",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, titled \"Schneider Electric Infrastructure Limitedconcludes FY26 with 27.4% Orders growth, anddelivering resilient performance in Q4 FY26\".",
+    "doc_id": "106645827",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106653598",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "News Verification — The Exchange has sought clarification from Schneider Electric Infrastructure Limited with respect to recent news item captioned Schneider Electric Infra hits 10% upper circuit as parent ties up with Foxconn for AI data centres. The response from the Company is awaited.",
+    "doc_id": "106663446",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "News Verification — The Exchange has sought clarification from Schneider Electric Infrastructure Limited with respect to recent news item captioned Schneider Electric Infra hits 10% upper circuit as parent ties up with Foxconn for AI data centres. The response from the Company is attached.",
+    "doc_id": "106664000",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Resignation — Resignation of Mr Chinmoy Das as Executive Director of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106664503",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106664517",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106664606",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Appointment — Appointment of Mr Soumya Bagchi as Non- Executive Director of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106676917",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Appointment — Appointment of Mr Soumya Bagchi as Senior Management Personnel of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106676952",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 03, 2026.",
+    "doc_id": "106685571",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106685575",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106717646",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Schneider Electric Infrastructure Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106744625",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — a press release dated August 14, 2026, titled \"Press Release - June 30 2026\".",
+    "doc_id": "106744689",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Appointment — Appointment of Mr Soumya Bagchi as Executive Director (WTD) of the company w.e.f. August 14, 2026.",
+    "doc_id": "106744783",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Appointment — Appointment of Ms Nirupa Chander as Non- Executive Director of the company w.e.f. August 14, 2026.",
+    "doc_id": "106744784",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — General Updates on 16th AGM and Annual Report of the Company for 2025-26.",
+    "doc_id": "106748246",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Letter to shareholders with non - Registered mail Ids - 2025-26'.",
+    "doc_id": "106749703",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106776621",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106797987",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "News Verification — The Exchange has sought clarification from Schneider Electric Infrastructure Limited with respect to recent news item captioned Schneider Electric, NFH join hands to explore digital energy grid applications. The response from the Company is awaited.",
+    "doc_id": "106804674",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "News Verification — The Exchange has sought clarification from Schneider Electric Infrastructure Limited with respect to recent news item captioned Schneider Electric, NFH join hands to explore digital energy grid applications. The response from the Company is attached.",
+    "doc_id": "106804834",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-18",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106821413",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 29, 2026.",
+    "doc_id": "106834270",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106834283",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106841502",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Schneider Electric Infrastructure Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847209",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Outcome of Board Meeting November 5, 2026 Press Release\".",
+    "doc_id": "106847298",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release (Revised) — a revised press release dated November 05, 2026, titled \"Outcome of Board Meeting November 5, 2026 Revised Press Release\".",
+    "doc_id": "106848012",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106866363",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 20, 2026.",
+    "doc_id": "106866970",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Appointment — Appointment of Ms Deepika Srivastava as Company Sec of the company w.e.f. January 01, 2027.",
+    "doc_id": "106866973",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Resignation — Resignation of Mr Sumit Goel as Company Secretary & Compliance Officer of the company w.e.f. December 31, 2026.",
+    "doc_id": "106866999",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106867004",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106867362",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106887497",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Schneider Electric Infrastructure Ltd is the listed Indian arm of the Schneider Electric group. It makes and sells power-distribution equipment up to the 33 kV range: transformers, air- and gas-insulated medium-voltage switchgear, ring main units, control and relay panels, vacuum interrupters and circuit breakers, plus grid-automation and SCADA software and services. Its customers are utilities and DISCOMs, metals and mining, metros and railways, renewables, data centres, semiconductor fabs and other industry. For H1 FY26 the company said systems (projects and equipment) were 65% of sales, transactional products 20% and services 15%, with exports about 12% of sales. Power and Grid was described as a shade under 50% of the business. Sales for the four quarters to September 2026 were ₹3,049 crore.",
+  "new": [
+   {
+    "name": "Data centre power distribution",
+    "kind": "customer_class",
+    "what": "The company supplies data centres with transformers, medium-voltage panels, relays, automation and plug-and-play skid-mounted substations. It has won end-to-end orders covering the full power chain. Management treats data centres as an emerging segment that it is deliberately growing. Data centres were already about 10-12% of the order backlog in May 2026.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Orders cited from FY25 onward; called an emerging segment in FY26-FY27 calls",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Share of backlog 'Should go up' (T3)",
+     "market": "India data centre capacity of about 1.6-1.7 GW, expected to reach about 8 GW by 2030; company scope is 2% to 10% of a data centre's electrical spend (T5)"
+    },
+    "numbers_note": "The 10-12% figure is a share of the order backlog, not of sales. In August 2026 management said emerging segments (data centres plus semiconductors) were more than one-fifth of the order bank.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Data centres are already about 10-12% of the backlog, and emerging segments together are more than one-fifth of the order bank. Management expects the data-centre share to rise, which points to a 10-25% share of the ₹3,049 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Maybe if under control of my CFO, maybe typically about 10% to 12%."
+     },
+     {
+      "doc": "T2",
+      "quote": "more than 1/5 of what is coming is on this new emerging segment is what we hold in our order bank."
+     },
+     {
+      "doc": "T1",
+      "quote": "The second one is data center is a unique thing which we have done, which is a skid-mounted station."
+     }
+    ],
+    "watch": "Management could not size the opportunity, and the pace of data-centre build-out is uncertain."
+   },
+   {
+    "name": "Semiconductor fab power trains",
+    "kind": "customer_class",
+    "what": "The company has won repeated orders to supply the full power train (switchgear and transformers, with digital solutions) to front-end semiconductor fabs in Gujarat and Central India. It calls one Gujarat job a mega job and won an award for it. These fab orders are among its largest recent wins.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Engaged for about 2.5-3 years as of May 2026; largest fab orders won in Q3 FY26, Q1 FY27 and Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Order values are not disclosed. Semiconductors are included in the more-than-one-fifth emerging share of the order bank.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value is stated for the semiconductor orders or the segment. It is only grouped with data centres in the more-than-one-fifth emerging share of the order bank.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And this is the largest front-end fab order which we have received from a customer, which is into this area."
+     },
+     {
+      "doc": "T1",
+      "quote": "This is one mega job which we are executing in Gujarat for one of the semiconductor setups."
+     }
+    ],
+    "watch": "Fab orders are lumpy and few in number, so repeat business is unproven."
+   },
+   {
+    "name": "Kolkata vacuum interrupter and breaker capacity (KMVC)",
+    "kind": "capacity",
+    "what": "The company has built a new Kolkata plant to make medium-voltage vacuum interrupters, partly to serve exports and cut imports. It raised the planned capacity twice in 2026. Against an earlier output of 85,000 units, capacity goes to 250,000 units (July 2026) and then to 375,000 units, with a new 18,000-unit-a-year breaker line added in October 2026. The plant is being partly capitalised now, and operations will move from the Salt Lake facility in coming quarters.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Programme started Q3 2023; first furnace producing by November 2025; expansions approved 3 July and 29 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 211,
+     "target": "Vacuum interrupter capacity 375,000 units per annum plus breaker capacity of 18,000 units per annum",
+     "market": "About 55,000-60,000 medium-voltage breakers per year for AIS panels in India (T1)"
+    },
+    "numbers_note": "The ₹211 crore is the capex stated in the Q2 FY27 presentation. The July 2026 filing revised the earlier capex from ₹138 crore to ₹184 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target is given. Exports are 12-13% of sales today, and management expects that mix not to change significantly.",
+    "earnings_effect": "Depreciation is rising as the plant is capitalised. Management says exports give an operating-leverage benefit.",
+    "evidence": [
+     {
+      "doc": "F046",
+      "quote": "Revision in capacity to further enhance Vacuum Interrupter capacity from 250000 to 375000 units per annum and add Breaker capacity of 18000 units per annum."
+     },
+     {
+      "doc": "P1",
+      "quote": "Capex Investment of INR 211 Crores to increase capacity of Vacuum Interrupter and Breakers"
+     },
+     {
+      "doc": "T1",
+      "quote": "We already used to have, we used to make 85,000 pieces."
+     }
+    ],
+    "watch": "Capacity is running well ahead of the domestic breaker market, so use depends on export demand that is not quantified."
+   },
+   {
+    "name": "Battery energy storage system (BESS) offer",
+    "kind": "product",
+    "what": "In 2026 the company launched an integrated battery storage solution. It combines its own power distribution equipment, structure, design and management software with batteries bought from partners. It is targeting India's fast-growing storage build-out but admits it is not the cost leader among 15-25 integrators.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Launched around the Q4 FY26 call (May 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Storage of about 1 GWh today rising to about 210 GWh by 2030 (T3); about 9 GWh to 208 GWh (P1)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No orders, revenue or addressable share are stated. Management said the market is very difficult to quantify.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We are getting battery from somebody who's actually good in making batteries because battery is not our forte."
+     },
+     {
+      "doc": "T3",
+      "quote": "So this is something which we are trying to do a new offer, which is being launched, we are trying to see as to now how do we secure business and this because the demand is just going up."
+     }
+    ],
+    "watch": "There is no disclosed order yet, and the company says it is not cost-competitive against many rivals."
+   },
+   {
+    "name": "EvoPacT HVX 36 kV digital breaker",
+    "kind": "product",
+    "what": "This is a sensor-equipped, SF6-free medium-voltage breaker that is now being produced in Kolkata. The company claims it gives twice the operations and up to 40% lower maintenance than conventional breakers. It targets solar, data centres, BESS and semiconductors.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Unveiled in Kolkata in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales or volume figures are given for this breaker.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This is the breaker which we are now started production in our Kolkata plant."
+     }
+    ],
+    "watch": "It is an upgrade within an existing product line, and customer uptake is unproven."
+   },
+   {
+    "name": "Trihal dry-type transformer made in Baroda",
+    "kind": "product",
+    "what": "The company plans to make the group's global Trihal cast-resin dry-type transformer (33 kV class, high seismic rating) in Baroda. It is aimed at data centres, metros, hospitals and commercial buildings.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volume, capex or revenue figure is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And that is what we are going to bring in Baroda, and we will start catering to especially areas like data centers."
+     }
+    ],
+    "watch": "The production start date and demand are not given."
+   },
+   {
+    "name": "Grid software: One Digital Grid with AI assistant",
+    "kind": "technology",
+    "what": "This is an AI-based grid planning, fault and asset-management platform for DISCOMs, with a chatbot-style assistant. It is available on cloud or on-premise. It supports the company's push into grid modernisation under RDSS, and Q1 FY27 brought digital smart-grid wins.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Showcased in April-May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "RDSS outlay of about ₹18,000 crore for the current year out of ₹3,03,000 crore (T1)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No software revenue is disclosed.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "which is something which we call as One Digital grid."
+     }
+    ],
+    "watch": "DISCOM adoption of software is slow and fragmented by state."
+   },
+   {
+    "name": "GMSeT modular digital gas-insulated switchgear",
+    "kind": "product",
+    "what": "This is a fully India-made, modular and digital primary-distribution gas-insulated switchgear. It was launched for utilities, metros, airports, buildings and data centres.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched Q3 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "which is GMSeT, which is a primary distribution gas-based equipment, which is made fully in India."
+     }
+    ],
+    "watch": "It is a variant within existing switchgear, so its incremental contribution is unclear."
+   },
+   {
+    "name": "SF6-free ring main units",
+    "kind": "technology",
+    "what": "The company is piloting ring main units that do not use SF6, a potent greenhouse gas. It has supplied an outdoor pilot at a South Indian airport and is asking DISCOMs to run pilots.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Pilot in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only pilots are disclosed.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "where we have supplied this SF6-free RMU pilot, which is an outdoor first of its kind being done in the airport in India."
+     }
+    ],
+    "watch": "It depends on utilities moving from pilots to standard purchase."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-06",
+    "what": "Front-end semiconductor fab: medium-voltage switchgear panels and transformers (a mega job in Gujarat)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "Landmark Front-End Fab win, driven by tailored solutions"
+   },
+   {
+    "date": "2026-08-17",
+    "what": "Largest front-end fab order to date: transformers with digital solutions, Central India",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "And this is the largest front-end fab order which we have received from a customer, which is into this area."
+   },
+   {
+    "date": "2026-02-13",
+    "what": "Biggest order from a semiconductor maker building a front-end fab in Gujarat",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "the biggest order which we won from one of the leading semiconductor manufacturers who is putting up a front-end fab in the state of Gujarat."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Largest E-House order, for a glass maker in South India",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Largest E-House order secured through differentiated solution"
+   },
+   {
+    "date": "2026-11-06",
+    "what": "AIS panels for an aluminium refinery",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Major order for AIS panels from a leading aluminium refinery"
+   },
+   {
+    "date": "2026-02-13",
+    "what": "End-to-end data centre order: power transformers, digital AIS panels and a maintenance contract",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "We supplied entire end-to-end solution in one of the data centers in this Q3, where the order was taken for the entire value chain, including power transformers, the digitalized AIS panels, along with the subscriptive maintenance contract."
+   },
+   {
+    "date": "2026-02-13",
+    "what": "765 kV substation modernisation: control and relay panels and SCADA under a TBCB tender",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "we actually got 765 kV modernization and digitalization win, where we are supplying the control and relay panel and substation automation SCADAs."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Integrated medium-voltage skid solution and transformers for data centres",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Integrated MV skid solution & Transformers"
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Solutions for the defence segment",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "Penetration of our Innovative solutions in defence segment"
+   }
+  ],
+  "order_book": {
+   "value_cr": 2701,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "Order Backlog INR 2701 Cr."
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-01",
+    "kind": "partnership",
+    "with": "NFH (reported news; tie-up by Schneider Electric)",
+    "what": "A reported tie-up to explore digital energy grid applications. The exchange sought clarification, and the company's response is attached but not shown.",
+    "opens": "Possible digital grid applications; it is unclear whether this involves the listed entity or the parent.",
+    "value_cr": null,
+    "doc": "F042",
+    "quote": "The Exchange has sought clarification from Schneider Electric Infrastructure Limited with respect to recent news item captioned Schneider Electric, NFH join hands to explore digital energy grid applications."
+   },
+   {
+    "date": "2026-06-15",
+    "kind": "partnership",
+    "with": "Foxconn (with the parent)",
+    "what": "News that the parent tied up with Foxconn for AI data centres. This is at parent level; the company's response is not shown.",
+    "opens": "Indirect data-centre exposure; no role for the listed entity is stated.",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "The Exchange has sought clarification from Schneider Electric Infrastructure Limited with respect to recent news item captioned Schneider Electric Infra hits 10% upper circuit as parent ties up with Foxconn for AI data centres."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Copper, aluminium, steel and transformer oil prices have risen by double digits. This has squeezed gross margin from 39.7% to 35.3% year on year in Q2.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "where the rupee stands devaluated, copper, aluminum, steel have all gone double digit up, and also the repo rate has also sort of become slightly non-conducive."
+   },
+   {
+    "condition": "PSU and large tenders require firm prices with no price-variation clause, so cost pass-through is limited. Only about 20-25% of project orders are protected.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Many orders comes with the prescriptions without variation clause, specifically the PSU or many contracts which comes and prescribe that no variation clause to be added."
+   },
+   {
+    "condition": "Data-centre build-out is backed by data-localisation rules.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The government wants it under DPDP Act and MeitY has issued the guideline."
+   },
+   {
+    "condition": "The RDSS distribution reform scheme has been extended by two years.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "You are right, the program has been extended for another two years."
+   },
+   {
+    "condition": "Rupee depreciation is raising imported cost and dollar expenses. Exports partly hedge this.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "And also it's about 8% is where the rupee has depreciated since the time we started this year."
+   }
+  ],
+  "summary": "The genuinely new parts of this power-distribution equipment maker are its push into data centres and semiconductor fabs, and a much larger Kolkata vacuum interrupter and breaker plant. Data centres are already about 10-12% of the order backlog. Together with semiconductors, these emerging segments are more than one-fifth of the order bank, so they could reach 10-25% of the roughly ₹3,049 crore of sales within about three years. The Kolkata plant, costing ₹211 crore, takes vacuum interrupter capacity from 85,000 units toward 375,000 units and adds an 18,000-unit breaker line, partly for exports, but no revenue target is given. Newer products are early and unsized: a BESS offer built with bought-in batteries, the EvoPacT digital breaker, the GMSeT switchgear, AI grid software and SF6-free ring main units. The order book reached a record ₹2,701 crore in September 2026. However, earnings are falling: Q2 EBIT margin was 7.2% against 12.5% a year earlier, and PAT fell 43%, because of commodity inflation on firm-price contracts. Whether the new segments lift margins, and whether the added Kolkata capacity finds export demand, are both unproven.",
+  "nothing_new_because": null
+ }
+}

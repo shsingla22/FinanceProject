@@ -110,7 +110,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “This has impacted profit margin of Company.”
 - *annual report, year to 31 Mar 2026* — “There is a severe competition observed during the year from various competitors who are the manufactures of alternate pipes like Ductile Iron Pipes, HDPE Pipes and Spirally Welded Steel Pipes, which may impact the Company’s prospects in form of reduction in demand of Pipe products of the Company.”
 
-**Across the industry** (Civil Construction): of the 4 other companies read, 75% have a condition working for them that is at least moderate.
+**Across the industry** (Civil Construction): of the 37 other companies read, 92% have a condition working for them that is at least moderate.
 
 ## Management
 

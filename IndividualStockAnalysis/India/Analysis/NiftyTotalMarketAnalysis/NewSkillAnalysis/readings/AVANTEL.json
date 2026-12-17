@@ -1,0 +1,805 @@
+{
+ "symbol": "AVANTEL",
+ "stamp": "3fb8d1387700338d0306f764601a67f4",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:28:41",
+ "usage": {
+  "input": 113121,
+  "output": 13080,
+  "seconds": 101
+ },
+ "cost_usd": 0.7140839999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 260.39,
+   "sales_prev_ttm_cr": 227.27,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 74.42,
+   "sales_growth_latest_quarter": 0.3428365211115121,
+   "opm_pct": 28.02,
+   "industry": "Aerospace & Defense",
+   "broad_industry": "Aerospace & Defense",
+   "market_value_rank": 909
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106434693",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106452542",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106453780",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106467771",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106479524",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106485857",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — 'Corrigendum to Intimation dated January 02, 2025 Typographical Error in Year'.",
+    "doc_id": "106486068",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106491107",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-25",
+    "title": "Outcome of Board Meeting — Un-Audited Financial Results For The Third Quarter Ended December 31, 2025",
+    "doc_id": "106507487",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-25",
+    "title": "Outcome of Board Meeting — Avantel Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106507492",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106529601",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "Resignation — Resignation of Mrs. Mini Ipe as Non- Executive Independent Director of the company w.e.f. February 21, 2026.",
+    "doc_id": "106541931",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106566521",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106572874",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106580423",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-26",
+    "title": "Outcome of Board Meeting — Avantel Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106600590",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106600610",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-26",
+    "title": "Appointment — Appointment of Mr Dr. Tamilmani Kandasamy (DIN: 07617444) as Independent Director of the company w.e.f. April 26, 2026.",
+    "doc_id": "106600618",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-26",
+    "title": "Appointment — Appointment of Mr Lakshminarasimha Acharyulu Muktevi as Non- Executive Independent Director of the company w.e.f. April 26, 2026.",
+    "doc_id": "106600619",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-26",
+    "title": "Updates — 'Appointment of Statutory Auditor/s'.",
+    "doc_id": "106600621",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106601498",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106609328",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106609527",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106635600",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106639021",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106650739",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106657478",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106673237",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Cessation — Cessation of Mr Myneni Narayana Rao as Independent Director of the company w.e.f. Jun 25, 2026.",
+    "doc_id": "106673258",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — Re-appointment of M/s. Grandhy & Co., Chartered Accountants as the Statutory Auditors of the Company",
+    "doc_id": "106673350",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106681137",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Outcome of Board Meeting — Avantel Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106694732",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106694760",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Appointment — Appointment of Mr Peddi Bala Bhaskar Rao as Executive Director of the company w.e.f. July 11, 2026.",
+    "doc_id": "106694761",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "General Updates — Reconstitution of the Committees of the Board",
+    "doc_id": "106694762",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Announcement Under Regulation 30 - Letters Sent To Shareholders whose e-mail addresses are not registered with the Company",
+    "doc_id": "106701300",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106702543",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106725423",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106747062",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106761426",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 18, 2026.",
+    "doc_id": "106784402",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106784411",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — communication to shareholders whose e-mail addresses are not registered with the Company",
+    "doc_id": "106787513",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106789279",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106804551",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106813383",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Avantel Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106828366",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106828390",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Appointment — Appointment of Mr Nimmagadda Sreenivasa Rao as Executive Director of the company w.e.f. October 26, 2026.",
+    "doc_id": "106828403",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106833891",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — Intimation regarding change in the address of the Corporate Office of the Registrar and Share Transfer Agent (\"RTA\") of the Company",
+    "doc_id": "106874122",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106874313",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Avantel designs and makes strategic electronic and communication equipment in India: software defined radios, satellite communication (Satcom) equipment, HF communication equipment, network management systems and application software, embedded and digital signal processing systems, high-power RF systems and wind profiler radars. Its customers are mainly the Indian Defence Forces and government bodies such as DRDO, ISRO, defence PSUs, shipyards, ordnance factories, Indian Railways and research institutes, plus companies such as L&T and NewSpace India. The company reports a single business, 'Strategic Equipment's', at 100% of turnover, and exports are 6.48% of turnover. Consolidated revenue fell to ₹222.87 crore in FY2025-26 from ₹249.13 crore, and consolidated profit after tax fell to ₹14.99 crore from ₹56.44 crore. Sales have since recovered: ₹260 crore in the four quarters to September 2026, and the latest quarter grew 34.3% at a 28% operating margin.",
+  "new": [
+   {
+    "name": "Zetwerk satellite communication rate contract and firm purchase orders",
+    "kind": "order",
+    "what": "In March 2026 Avantel received a ₹459.90 crore rate contract from Zetwerk Manufacturing Businesses for supply of satellite communication equipment, with 1 year of warranty and 5 years of annual maintenance. Zetwerk has since placed two firm purchase orders under it: ₹83.80 crore in June 2026 and ₹177.35 crore in September 2026, both including taxes. The contract value is about 1.8 times the company's last-four-quarter sales of ₹260 crore. It is the single largest award in the documents.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Rate contract received March 24, 2026 (filed March 25, 2026); firm purchase orders dated June 29, 2026 and September 22, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 459.9,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹459.90 crore rate contract value excludes taxes. The firm purchase orders of ₹83.80 crore and ₹177.35 crore include taxes, so their ₹261.15 crore total is not directly comparable to the contract value. The delivery schedule is not visible in the excerpts.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The ₹459.90 crore contract (excluding taxes) is about 177% of trailing sales of ₹260 crore. The firm purchase orders already total ₹261.15 crore including taxes, roughly equal to a full year of current sales. Even spread over three years this would exceed a quarter of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "the Company has received a Rate Contract worth of Rs.459.90 Crores (Rupees Four Hundred Fifty-Nine Crore and Ninety Lakh Only) exclusive of taxes"
+     },
+     {
+      "doc": "F044",
+      "quote": "the Company has received a firm Purchase Order dated September 22, 2026, from M/s. Zetwerk Manufacturing Businesses Limited, pursuant to the aforesaid Rate Contract, for the supply of Satellite Communication Equipment’s."
+     },
+     {
+      "doc": "F031",
+      "quote": "The total value of the said Purchase Order is Rs.83.80 Crores (Rupees Eighty-Three Crores and Eighty Lakhs Only), inclusive of applicable taxes."
+     }
+    ],
+    "watch": "A rate contract only becomes revenue as firm purchase orders are placed and delivered, and the documents give neither the delivery schedule nor the margin on this work."
+   },
+   {
+    "name": "Wind profiler radar systems for the India Meteorological Department",
+    "kind": "product",
+    "what": "Avantel has developed phased-array wind profiler radars, which its R&D section describes as giving atmospheric wind data before a satellite launch. In March 2026 the India Meteorological Department ordered seven wind profiler systems worth ₹137.12 crore, with 3 years of warranty and 7 years of comprehensive maintenance. This turns an R&D product into a large order from a new government customer.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Supply order by email dated March 27, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 137.12,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order value excludes taxes and includes long warranty and maintenance periods. The execution timeline is cut off in the filing excerpt.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The ₹137.12 crore order equals about 53% of trailing sales of ₹260 crore. Delivered over two to three years, the supply part alone would be roughly 15-25% of annual sales, with maintenance income trailing for 7 years.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "the Company has received a Supply Order, vide email dated March 27, 2026, from the India Meteorological Department, Ministry of Earth Sciences, Government of India, for Supply, Warranty and COAMC of ‘Seven (7) Wind Profiler Systems’."
+     },
+     {
+      "doc": "F014",
+      "quote": "The total value of the said order is Rs.137.12 Crores (Rupees One Hundred Thirty-Seven Crore and Twelve Lakh Only), exclusive of taxes."
+     },
+     {
+      "doc": "R1",
+      "quote": "Our advanced Wind Profiler Radar systems are designed to enhance meteorological assessments and environmental monitoring before launching a satellite."
+     }
+    ],
+    "watch": "This is a first large order for a radar product; successful delivery and acceptance of seven systems, and any repeat orders, are unproven."
+   },
+   {
+    "name": "Space ground segment: ground station antennas and satellite hubs",
+    "kind": "business_line",
+    "what": "Avantel is moving from Satcom terminals into larger space ground-segment systems. In February 2026 NewSpace India ordered S/X-band, Ka-band-ready full-motion antennas worth ₹122.58 crore, for delivery by August 2027. NewSpace India also placed two smaller orders for transponder devices (₹11.19 crore and ₹11.59 crore). In August 2026 DRDO awarded a ₹117.88 crore contract to develop, install and commission a ground segment hub for voice and data. The company also says it has won five defence-innovation challenges in the space domain, the most any firm can win.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "NewSpace India antenna order February 10, 2026; DRDO ground segment hub contract August 29, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 240.46,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹240.46 crore total adds the ₹122.58 crore NewSpace India antenna order (excluding taxes) and the ₹117.88 crore DRDO hub contract (including taxes), so tax treatment is mixed. The smaller NewSpace India transponder orders are not included.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The two large orders total about ₹240 crore against trailing sales of ₹260 crore. The ₹122.58 crore antenna order alone, due by August 2027, implies roughly ₹80 crore a year, about 30% of current sales, while it runs. Averaged with the DRDO hub over about three years, the segment would be in the 10-25% band.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F011",
+      "quote": "the Company has received a Purchase Order worth of Rs.122.58 Crores (Excl. Taxes) vide mail dated February 10, 2026, from M/s. NewSpace India Limited for Supply of S/X-band with Ka-band ready full motion Antennas."
+     },
+     {
+      "doc": "F040",
+      "quote": "The total value of the said contract is Rs. 117.88 Crores (Rupees One Hundred Seventeen Crores Eighty Eight lakhs Only), inclusive of applicable taxes."
+     },
+     {
+      "doc": "R1",
+      "quote": "Avantel has won five such challenges, the maximum limit that any firm can be awarded, in the domain of space and is actively executing them."
+     }
+    ],
+    "watch": "The DRDO hub is a development contract, so technical risk and timing slippage are possible, and the margins on these large system jobs are not stated."
+   },
+   {
+    "name": "Ground Station as a Service (GSaaS) unit in Hyderabad",
+    "kind": "business_line",
+    "what": "Part of the May 2025 rights issue was set aside for 'GSaaS Infrastructure (Hyderabad)': ₹6.17 crore, of which ₹3.26 crore had been spent by March 31, 2026. The company describes a new unit that will provide services such as telemetry, satellite command and control, and mission support. This would be a service business rather than equipment supply.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Funded from the rights issue allotted May 29, 2025; marked 'Ongoing' as of March 31, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 6.17,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capex shown is the rights-issue allocation; ₹3.26 crore of it had been used by March 31, 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, customer or target for the service. The only figure is the ₹6.17 crore investment.",
+    "earnings_effect": "Investment phase; no revenue or margin is stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Additionally, Avantel is expanding its infrastructure capabilities, which will include the establishment of a new unit dedicated to providing integrated services across various operational spectrums."
+     },
+     {
+      "doc": "R1",
+      "quote": "This unit will focus on enhancing our service delivery in areas such as telemetry, satellite command and control, and comprehensive mission support."
+     }
+    ],
+    "watch": "No customers or revenue are disclosed yet, so demand for the service is unproven."
+   },
+   {
+    "name": "New manufacturing facility at Kondaparva and space/defence assembly-integration-test facilities",
+    "kind": "capacity",
+    "what": "The rights issue allotted ₹53.85 crore to a new manufacturing facility at Kondaparva, of which ₹52.33 crore had been spent by March 31, 2026. Management says it is investing in facilities to assemble, integrate and test advanced space and defence components. Shareholders were also asked to raise the borrowing limit from ₹200 crore to ₹350 crore to fund growth and the project pipeline.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Rights issue May 2025; the facility was still 'Ongoing' at March 31, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 53.85,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no capacity figure or revenue potential for the plant.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plant enables execution of the large orders above, but the documents do not quantify the output it adds.",
+    "earnings_effect": "Depreciation and finance costs rose in FY2025-26. Consolidated depreciation went to ₹20.08 crore from ₹11.80 crore and finance cost to ₹5.64 crore from ₹3.05 crore, contributing to lower profit before new capacity earns revenue.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Finally, we are investing in state-of-the-art facilities for assembly, integration, and testing advanced technological components for space and defense, further solidifying our commitment to maintaining and extending our technological leadership in the industry."
+     },
+     {
+      "doc": "R1",
+      "quote": "Considering the expansion of business operations and the Company's growth strategy to scale its activities, including pursuing various project development opportunities and maintaining a strong project pipeline, the Company requires enhanced financial flexibility and timely access to funds."
+     }
+    ],
+    "watch": "It is unproven whether higher fixed costs and borrowing will be absorbed by revenue from the new facility."
+   },
+   {
+    "name": "Imeds Global Private Limited (loss-making subsidiary being merged)",
+    "kind": "business_line",
+    "what": "Imeds Global is Avantel's wholly owned subsidiary, acquired in September 2021 and located in the Andhra Pradesh MedTech Zone; the excerpts do not describe its business. In FY2025-26 it had turnover of ₹1.60 crore and a loss of ₹7.51 crore. Avantel put in ₹10.10 crore of equity and ₹3 crore of convertible debentures during the year. In October 2026 the board approved merging it into Avantel, subject to approval by the National Company Law Tribunal.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Acquired September 3, 2021; merger approved by the board October 26, 2026",
+    "numbers": {
+     "revenue_cr": 1.6,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 0.7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 13.1,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Converted from ₹160.32 lakh turnover and ₹750.62 lakh loss. Capex here is the FY2025-26 investment of ₹10.10 crore equity plus ₹3 crore debentures. Share of sales is against consolidated FY2025-26 revenue of ₹222.87 crore. The newness label is a judgement, because the documents do not state its line of business.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Turnover of ₹1.60 crore is about 0.7% of consolidated sales, and the documents give no target.",
+    "earnings_effect": "Loss-making. Its ₹7.51 crore loss is the main reason consolidated profit after tax (₹14.99 crore) was well below standalone profit (₹22.50 crore) in FY2025-26.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the year under review, the Company has one subsidiary, namely Imeds Global Private Limited, which is a Wholly Owned Subsidiary of the Company."
+     },
+     {
+      "doc": "F048",
+      "quote": "the merger of Imeds Global Private Limited (“Transferor Company”), a wholly owned subsidiary of the Company, into Avantel Limited (“Transferee Company”), pursuant to Sections 230 to 232 and other applicable provisions of the Companies Act, 2013."
+     }
+    ],
+    "watch": "The merger does not by itself remove the losses, and the separately proposed new objects in the company's Memorandum of Association are not described in the documents."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-25",
+    "what": "Rate contract for supply of satellite communication equipment with 1-year warranty and 5-year annual maintenance",
+    "customer": "Zetwerk Manufacturing Businesses Limited",
+    "value_cr": 459.9,
+    "new_segment": false,
+    "doc": "F013",
+    "quote": "the Company has received a Rate Contract worth of Rs.459.90 Crores (Rupees Four Hundred Fifty-Nine Crore and Ninety Lakh Only) exclusive of taxes"
+   },
+   {
+    "date": "2026-09-23",
+    "what": "Firm purchase order under the Zetwerk rate contract for satellite communication equipment (including taxes)",
+    "customer": "Zetwerk Manufacturing Businesses Limited",
+    "value_cr": 177.35,
+    "new_segment": false,
+    "doc": "F044",
+    "quote": "the Company has received a firm Purchase Order dated September 22, 2026, from M/s. Zetwerk Manufacturing Businesses Limited, pursuant to the aforesaid Rate Contract, for the supply of Satellite Communication Equipment’s."
+   },
+   {
+    "date": "2026-03-28",
+    "what": "Supply, warranty and comprehensive maintenance of seven wind profiler systems (excluding taxes)",
+    "customer": "India Meteorological Department",
+    "value_cr": 137.12,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "The total value of the said order is Rs.137.12 Crores (Rupees One Hundred Thirty-Seven Crore and Twelve Lakh Only), exclusive of taxes."
+   },
+   {
+    "date": "2026-02-11",
+    "what": "S/X-band, Ka-band-ready full-motion antennas, due August 2027 (excluding taxes)",
+    "customer": "NewSpace India Limited",
+    "value_cr": 122.58,
+    "new_segment": false,
+    "doc": "F011",
+    "quote": "the Company has received a Purchase Order worth of Rs.122.58 Crores (Excl. Taxes) vide mail dated February 10, 2026, from M/s. NewSpace India Limited for Supply of S/X-band with Ka-band ready full motion Antennas."
+   },
+   {
+    "date": "2026-08-29",
+    "what": "Development, installation and commissioning of a ground segment hub for voice and data communication (including taxes)",
+    "customer": "DRDO, Ministry of Defence",
+    "value_cr": 117.88,
+    "new_segment": false,
+    "doc": "F040",
+    "quote": "The total value of the said contract is Rs. 117.88 Crores (Rupees One Hundred Seventeen Crores Eighty Eight lakhs Only), inclusive of applicable taxes."
+   },
+   {
+    "date": "2026-06-30",
+    "what": "First firm purchase order under the Zetwerk rate contract (including taxes)",
+    "customer": "Zetwerk Manufacturing Businesses Limited",
+    "value_cr": 83.8,
+    "new_segment": false,
+    "doc": "F031",
+    "quote": "The total value of the said Purchase Order is Rs.83.80 Crores (Rupees Eighty-Three Crores and Eighty Lakhs Only), inclusive of applicable taxes."
+   },
+   {
+    "date": "2026-05-25",
+    "what": "Supply, installation, commissioning and maintenance of Satcom products, due August 2027 (including taxes)",
+    "customer": "Coast Guard Headquarters, New Delhi",
+    "value_cr": 28.2,
+    "new_segment": false,
+    "doc": "F025",
+    "quote": "The total value of the said contract is Rs.28.20 Crores (Rupees Twenty-Eight Crores and Twenty Lakhs only), inclusive of applicable taxes."
+   },
+   {
+    "date": "2026-07-18",
+    "what": "Services for Satcom products, due July 2027 (including taxes)",
+    "customer": "Larsen & Toubro Limited",
+    "value_cr": 20.81,
+    "new_segment": false,
+    "doc": "F037",
+    "quote": "from Larsen & Toubro Limited (L&T) for services relating to SATCOM Products, worth of Rs.20.81 Crores (inclusive of applicable taxes)."
+   },
+   {
+    "date": "2025-11-25",
+    "what": "Supply of communication systems, due March 2026 (including taxes)",
+    "customer": "Bharat Electronics Limited",
+    "value_cr": 17.55,
+    "new_segment": false,
+    "doc": "F003",
+    "quote": "the Company has received a Purchase Order worth of Rs.17.55 Crores (Incl. Taxes) vide contract dated November 25, 2025, for supply of Communication Systems from M/s. Bharat Electronics Limited."
+   },
+   {
+    "date": "2025-12-13",
+    "what": "Satcom hub equipment for railways (including taxes)",
+    "customer": "Centre For Railway Information Systems (CRIS)",
+    "value_cr": 13.82,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "the Company has received a Purchase Order worth of Rs.13.82 Crores (Incl. Taxes) vide mail dated December 12, 2025, for supply of Satcom Hub Equipment’s from Centre For Railway Information Systems (CRIS)."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Government push for indigenous defence equipment ('Make in India') favours Avantel, whose products are all developed in-house.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "All the product offerings of the Company have been developed indigenously in house by Avantel R & D wing and truly qualify the “Make in India” requirements being promoted by the Government."
+   },
+   {
+    "condition": "Government defence-innovation challenges give Avantel funded space projects; it has won the maximum five.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Avantel has won five such challenges, the maximum limit that any firm can be awarded, in the domain of space and is actively executing them."
+   },
+   {
+    "condition": "Supply chain disruption risk to production and costs. The company spent ₹39.69 crore of foreign exchange on purchases in FY2025-26, about 18% of turnover.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Disruptions in the supply chain can lead to production delays, increased operational costs, and potential customer dissatisfaction."
+   }
+  ],
+  "summary": "Avantel's main change is a step-up in order size rather than a new industry. In about nine months it won awards that together exceed two years of current sales. The largest are a ₹459.90 crore Zetwerk rate contract for Satcom equipment (₹261.15 crore of firm orders so far, including taxes), ₹137.12 crore for seven wind profiler radars from the India Meteorological Department, ₹122.58 crore of ground-station antennas from NewSpace India and a ₹117.88 crore DRDO ground segment hub. Against trailing sales of ₹260 crore, the Zetwerk programme alone could exceed a quarter of sales, and wind profilers and space ground-segment work could each reach 10-25% over the next few years. Genuinely new to the company is a planned ground-station-as-a-service unit (₹6.17 crore allocated), but it has no revenue or customers yet. Avantel has also nearly finished spending ₹53.85 crore on a new Kondaparva manufacturing facility. The documents state no margins for the new work, and FY2025-26 profit fell sharply on higher depreciation, finance and other costs plus a ₹7.51 crore loss at the subsidiary Imeds, which is now being merged in. The latest quarter's 34.3% growth at a 28% operating margin suggests execution has begun. What remains unproven is delivery timing on rate-contract and development orders, the margins on these large system jobs, and demand for the new service unit; the documents state no order book figure.",
+  "nothing_new_because": null
+ }
+}

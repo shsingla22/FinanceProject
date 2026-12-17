@@ -188,14 +188,14 @@ From the documents:
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 30 Jun 2026 | ownership: stake change no control change | Twin Star Holdings Ltd, part of the promoter group, sold 65,072,990 shares in the June 2026 quarter, cutting its holding from 40.02% to 38.35%. Promoter-group holding fell from 56.38% to 54.72%. Ankit Agarwal sold his 36,300 shares. The promoters remain in control. | not counted |
-| 30 Jul 2026 | CEO: effective | Arun Misra takes over (internal); Executive Director and additionally designated him as Chief Executive Officer and Key Managerial Personnel of the Company. | 80 |
+| 30 Jun 2026 | ownership: stake change no control change | Twin Star Holdings, a promoter-group entity, sold 65,072,990 shares in the quarter to June 2026, cutting its stake from 40.02% to 38.35%. Promoter Ankit Agarwal sold his 36,300 shares. Promoter-group holding fell from 56.38% to 54.72%, and control did not change. | not counted |
+| 30 Jul 2026 | CEO: effective | Arun Misra takes over (internal); Executive Director designated as Chief Executive Officer of the Company. | 80 |
 
-From the filings: “During the Quarter ended June 30, 2026, Twin Star Holdings Ltd (TSHL) (part of the Promoter and Promoter Group of Vedanta Limited) has sold 65,072,990 equity shares.”
+From the filings: “The Board of Directors, on recommendation of Nomination and Remuneration Committee of the Company, on July 30, 2026, have considered and approved the re -appointment of Mr. Arun Misra (DIN: 01835605) as an Executive Director and additionally designated him as Chief Executive Officer and Key Managerial Personnel of the Company for a term of 01 (one) year effective from August 01, 2026 to July 31, 2027, subject to …”
 
 ## A newer company
 

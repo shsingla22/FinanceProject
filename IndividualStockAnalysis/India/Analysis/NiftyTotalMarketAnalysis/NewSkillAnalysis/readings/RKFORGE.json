@@ -1,0 +1,1043 @@
+{
+ "symbol": "RKFORGE",
+ "stamp": "84871378312123a1ce2c1057152f4695",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:54:14",
+ "usage": {
+  "input": 134958,
+  "output": 17397,
+  "seconds": 134
+ },
+ "cost_usd": 0.887772,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4938.0,
+   "sales_prev_ttm_cr": 3944.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1405.0,
+   "sales_growth_latest_quarter": 0.5473568281938326,
+   "opm_pct": 18.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 519
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850621",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717293",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106616776",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106516375",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448385",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106836704",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-24",
+    "title": "Investor presentation",
+    "doc_id": "106709693",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Disclosure of material issue — Ramkrishna Forgings Limited has informed regarding Reclassification Request under SEBI LODR Regulations",
+    "doc_id": "106437983",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Board meeting held on November 12, 2025.",
+    "doc_id": "106439783",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Ramkrishna Forgings Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439794",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Preferential issue — Preferential issue",
+    "doc_id": "106439971",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106440134",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106440544",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106448590",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "General Updates — monthly report on re-lodgement of transfer requests of Physical Shares for the month of November, 2025",
+    "doc_id": "106473114",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106474874",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Capacity addition — Capacity addition by 3,000 Tonnes Per Annum (TPA) of Aluminium Forging Line",
+    "doc_id": "106502445",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Board meeting held on January 27, 2026.",
+    "doc_id": "106508148",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Ramkrishna Forgings Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106508159",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Intimation of Opening Of Special Window pursuant To SEBI Circular Dated January 30, 2026'.",
+    "doc_id": "106528452",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Updates — 'Order of Hon ble National Company Law Tribunal, Kolkata Bench, approving the Scheme of Amalgamation of Mal Metalliks Private Limited and Multitech Auto Private Limited with Ramkrishna Casting Solutions Limited (Formerly JMT Auto Limited) and their respective shareholders and creditors'.",
+    "doc_id": "106547318",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106551566",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Updates — 'Cessation Of Subsidiaries pursuant to a Scheme Of Amalgamation approved By Hon'Ble National Company Law Tribunal, Kolkata Bench.",
+    "doc_id": "106569809",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — Vesting of ESOPs under RKF Limited Employee Stock Option Scheme 2023'",
+    "doc_id": "106570205",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — 'the Board of Directors at its meeting held today i.e. Friday, March 27, 2026, has inter alia:i) recommended to the shareholders, to appoint Mr. Chetan Rameshchandra Desai (DIN 03595319), aged 75 years, as a Non-Executive, Independent Director of the Company, for a consecutive term of five years with effect from April 29, 2026, not liable to retire by rotation.ii) approved the Postal Ballot Notice",
+    "doc_id": "106571662",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Capacity addition — Commercial Production Of Horizontal Casting Line",
+    "doc_id": "106576222",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-11",
+    "title": "Updates — 'Pursuant to Regulation 169(5) of SEBI ICDR Regulations, 2018, please find enclosed herewith a certificate issued by M/s S K Naredi & Co. LLP, Chartered Accountants, Statutory Auditors of the Company, certifying that the Company is in compliance with Regulation 169(4) of SEBI ICDR Regulations, 2018'.",
+    "doc_id": "106587484",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Appointment — Appointment of Mr. Chetan Rameshchandra Desai (DIN: 03595319) as Non- Executive Independent Director of the company for a term of 5 consecutive years w.e.f. April 29, 2026.",
+    "doc_id": "106602884",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Outcome of Board Meeting — Ramkrishna Forgings Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106606924",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Outcome of Board Meeting — Ramkrishna Forgings Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106606937",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Updates — 'Declared 1st Interim Dividend of Re. 1/- per equity share for the financial year 2025-26'.",
+    "doc_id": "106606946",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Appointment — Appointment of Mr Mr. Naresh Jalan as Managing Director of the company w.e.f. November 05, 2026.",
+    "doc_id": "106606972",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Cessation — Cessation of Mr Sandipan Chakravortty as Non- Executive Independent Director of the company w.e.f. May 21, 2026 on account of completion of his 2nd term as an Independent Directors of the Company.",
+    "doc_id": "106606973",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Cessation — Cessation of Mr Partha Sarathi Bhattacharyya as Non- Executive Independent Director of the company w.e.f. May 21, 2026 on account of completion of his 2nd term as an Independent Director of the Company.",
+    "doc_id": "106606974",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Appointment — Appointment of Bijay Kumar & Co. as Cost Auditor of the company for the financial year 2025-26.",
+    "doc_id": "106606979",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "General Updates — Fixed date of 44th Annual General Meeting of the Company and Book Closure of Register of Members",
+    "doc_id": "106606989",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Updates — 'Re-appointment of Managing Director'.",
+    "doc_id": "106607157",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — 'Resignation of Statutory Auditor of Ramkrishna Titagarh Rail Wheels Limited, a material subsidiary of the Company'.",
+    "doc_id": "106618978",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — Second 100 Days Campaign Saksham Niveshak '.",
+    "doc_id": "106625169",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106632165",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Ramkrishna Forgings Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106709616",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106709651",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Appointment — appointment of M/s. Singhi & Co. Chartered Accountants as Internal Auditors of the Company for the financial year 2026-27.",
+    "doc_id": "106709666",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Statement of Deviation for the quarter ended 30 June 2026'.",
+    "doc_id": "106709893",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 27, 2026, titled \"Q1 FY27 Earnings Release\".",
+    "doc_id": "106712017",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — receipt of No-Objection Letter for reclassification of a member of the promoter group of the Company from Promoter and Promoter Group category to Public category.",
+    "doc_id": "106728273",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — 'Letter to Shareholders whose email address are not registered providing web-link of Annual Report'.",
+    "doc_id": "106741159",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Submission of Certificate from Statutory Auditor in terms of Regulation 169(5) of the Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) Regulations, 2018 ( SEBI ICDR Regulations )'.",
+    "doc_id": "106749581",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — Announcement Under Regulation 30 (LODR)-ESG Rating",
+    "doc_id": "106774345",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Announcement Under Regulation 30 (LODR)-ESG Rating",
+    "doc_id": "106784533",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — disclosure under Regulation 30 and 31A of SEBI LODR Regulations, 2015 with respect to Re-classification of MAA Chandi Financial Advisory Services Private Limited, a Member of Promoter Group from \"Promoter and Promoter Group\" category to \"Public\" Category through postal ballot dated 19 September, 2026",
+    "doc_id": "106786276",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — Announcement Under Regulation 30 (LODR)-ESG Rating",
+    "doc_id": "106787161",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — Grant of ESOPs under RKF Limited Employee Stock Option Scheme 2023 to the eligible employees of the Company",
+    "doc_id": "106799908",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — Grant of 5,50,000 Employee Stock Options (ESOPs) to the eligible employees of the Company under the \"RKF Limited Employee Stock Option Scheme 2023''.",
+    "doc_id": "106834261",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Ramkrishna Forgings Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836575",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Ramkrishna Forgings Limited has informed the Exchange that Declared 1st Interim Dividend of Rs. 2/- per Equity share of face value of Rs. 2/- each for the financial year 2026-27.",
+    "doc_id": "106836617",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Appointment — Appointment of Mr Subir Chakraborty and Mr. Anurag Vohra as Non- Executive Independent Director of the company w.e.f. October 30, 2026 for a term of 5 consecutive years. The said appointment is subject to the approval of the shareholders of the Company.",
+    "doc_id": "106836658",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Statement of Deviation or Variation for the quarter ended 30 September, 2026",
+    "doc_id": "106836779",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Q2 & H1 FY27 Earnings Release\".",
+    "doc_id": "106837435",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — communication sent to shareholders for intimation on TDS on 1st Interim Dividend FY 2026-27",
+    "doc_id": "106841591",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — the transfer of Equity Shares pursuant to RKF Limited Employee Stock Option Scheme 2023.",
+    "doc_id": "106841966",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "General Updates — Transfer Of Equity Shares Pursuant To RKF Limited Employee Stock Option Scheme 2023",
+    "doc_id": "106863507",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — Change in Corporate Office address of Registrar to an Issue and Share Transfer Agent with effect from 1st December 2026.",
+    "doc_id": "106865891",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Ramkrishna Forgings Limited has informed the Announcement Under Regulation 30 (LODR)-ESG Rating",
+    "doc_id": "106875378",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Agreements — execution of Power Purchase Agreement",
+    "doc_id": "106881766",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Agreements — Ramkrishna Forgings Limited has informed the Exchange that the Company has signed Share Subscription and Shareholders Agreement and other relevant agreements.",
+    "doc_id": "106881786",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ramkrishna Forgings makes steel forgings and, more recently, castings. It sells mainly to commercial-vehicle makers in India and abroad, and also to railways, mining, farm and earth-moving equipment, passenger and electric vehicles, and oil & gas. Consolidated sales for the four quarters to September 2026 were ₹4,938 crore, with an 18% operating margin in the latest quarter. On a standalone basis in H1 FY27, domestic sales were 66.9% of revenue: domestic auto 48.4%, railways 5.5%, mining, earth-moving and farm equipment 5.7%, and industrial and other 7.3%. Exports were 33.1%, of which export auto was 29.6%. In Q2 FY27, North America took about 71% of exports (₹301.69 crore of ₹424.52 crore) and Europe about 28%.",
+  "new": [
+   {
+    "name": "Rail wheel joint venture (Ramkrishna Titagarh Rail Wheels)",
+    "kind": "business_line",
+    "what": "This is a joint venture with Titagarh that will make forged railway wheels, mainly for Indian Railways' passenger trains, locomotives and Vande Bharat trains. It holds a confirmed Indian Railways order for 80,000 wheels, and the JV partners have committed to take about 25,000 more. The first 300 trial wheels were under railway inspection in November 2026. Partial production is planned for December and about 80% utilisation in Q4 FY27. It is the largest new business the company has, but it has repeatedly started later than planned.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Trial production started around Q1 FY27; commercial supplies were expected from December 2026 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "20,000–25,000 wheels in FY27 (T1, cut from 40,000 in T3); about ₹1,600–1,700 crore of revenue at 80–85% utilisation, expected in FY28 (T5)",
+     "market": "80,000 wheels confirmed from Indian Railways, plus about 25,000 wheels of JV-partner obligation; installed capacity of 230,000 wheels (T3)"
+    },
+    "numbers_note": "The documents do not make clear whether JV revenue will appear in consolidated sales. T4 says it is not counted in consolidated revenue, while F031 calls the company a material subsidiary. In May 2026 (T3), management spoke of ₹400–450 crore of revenue in the first year, based on 40,000 wheels.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The stated ₹1,600–1,700 crore at full ramp would be about 33% of current sales of ₹4,938 crore, but only about 20% of the ₹8,000 crore FY29 sales goal. The FY27 volume target has already been halved, and it is unclear whether the revenue will be consolidated, so the band is set lower than the raw ratio.",
+    "earnings_effect": "Management expects an 18–20% EBITDA margin at optimum utilisation, which is at or above the group's 18%. In the start-up phase the JV has booked forex losses (₹4.84 crore in Q2 FY26).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Whole fiscal year, we are looking at around 20,000, 25,000 wheels in this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, at the optimum utilization, we can achieve around 18% to 20% EBITDA margin."
+     },
+     {
+      "doc": "T5",
+      "quote": "80%, 85% utilization, which we expect to have in FY '28. We are looking at almost Rs. 1,600 crore to Rs. 1,700 crore revenue from that operation and that will be a 17% to 18% opportunity for us in terms of EBITDA margins."
+     }
+    ],
+    "watch": "Start dates have slipped from March 2026 to May, then September–October, then December 2026, and FY27 volume has been cut from 40,000 to 20,000–25,000 wheels."
+   },
+   {
+    "name": "Castings business and first casting exports",
+    "kind": "capacity",
+    "what": "The company has built a castings business through its subsidiary Ramkrishna Casting Solutions and a new 28,800-tonne horizontal casting line at RKFL, which started on 31 March 2026. Total casting capacity is 62,400 tonnes. Casting sales volume in Q2 FY27 was 11,583 tonnes, up 126.5% year on year, and utilisation was 88%. In Q2 FY27 it won ₹447 crore of casting orders, including ₹272 crore from a new North American light-vehicle customer, which is its first casting export business.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The casting plant was capitalised in Q4 FY26; the new RKFL line started on 31 March 2026 (F019).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 126.5,
+     "order_book_cr": null,
+     "order_value_cr": 447,
+     "capex_cr": null,
+     "target": "Another ₹400–500 crore of full-year revenue from the new casting capacity (T3)",
+     "market": null
+    },
+    "numbers_note": "The 126.5% growth figure is casting sales volume in tonnes, Q2 FY27 against Q2 FY26 (P1). Q2 FY27 casting realisation was ₹1.33 lakh per tonne.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Q2 FY27 casting volume of 11,583 tonnes at ₹1.33 lakh per tonne is about ₹154 crore for the quarter, or roughly ₹616 crore a year. That is about 12% of ₹4,938 crore, and it rises further as the ₹447 crore of casting orders start.",
+    "earnings_effect": "Casting margins are about 15–16%, below the forging business, so management says consolidated margins may stay somewhat muted.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Worth mentioning against the new order wins, Rs. 447 crores comes from the casting side of our business, against which Rs. 272 crores is for the North American export market for light vehicle applications. This also opens our door to the exports market from our casting business."
+     },
+     {
+      "doc": "T3",
+      "quote": "Margins in the casting will be somewhere around 15% to 16%, Aditya."
+     },
+     {
+      "doc": "T1",
+      "quote": "Now we are also spending in the casting business where margins are lower as compared to the forging business."
+     }
+    ],
+    "watch": "The North American casting order needs 6–9 months of validation before regular supplies begin, and casting capacity is already 88% utilised."
+   },
+   {
+    "name": "Railway bogie assemblies and railway castings",
+    "kind": "product",
+    "what": "The company now supplies Indian Railways with fully assembled bogies, frames, bolsters and cast components, not just individual forgings. Bulk supplies of bogie assemblies have started. Management describes a passenger-bogie market of over ₹2,000 crore a year, of which the company qualifies for up to 60%. Railway sales rose to 7.5% of standalone revenue in FY26 but were 5.5% in H1 FY27, with sales roughly flat from quarter to quarter.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Bulk dispatches of assembled bogie frames began around Q2–Q3 FY26 (T5, T4).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 5.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Double-digit share of revenue from railways (T3)",
+     "market": "An annual requirement of more than ₹2,000 crore for Indian Railways' passenger segment, with the company qualifying for 60% (T4)"
+    },
+    "numbers_note": "Share is standalone H1 FY27 (P1). An analyst on T1 put quarterly railway sales at about ₹64–65 crore; management did not confirm the figure.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Railways is already 5.5–7.5% of standalone sales, and management targets a double-digit share. Recent quarters have been flat, so 5–10% is the supported band.",
+    "earnings_effect": "Management calls it a highly accretive margin business.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "It's an annual requirement of almost more than Rs. 2,000 crores for Indian Railways for passenger segment. So, we qualify to get 60% order. So, this is a highly accretive margin business for us."
+     },
+     {
+      "doc": "T3",
+      "quote": "Railway business as an overall 7.5% is overall in terms of our railway business which is performing and we are looking at double digit almost to achieve the number by this year from railways."
+     }
+    ],
+    "watch": "The railway share has fallen from 7.5% in FY26 to 5.5% in H1 FY27, so the double-digit target is not yet showing up in the numbers."
+   },
+   {
+    "name": "Passenger and electric vehicle components (including cold forging)",
+    "kind": "customer_class",
+    "what": "The company is moving beyond its core commercial-vehicle customers into passenger and electric vehicles, in India and abroad. In Q1 FY27 it won ₹278 crore of auto orders, 82% of them passenger-vehicle and all domestic. In Q2 FY27 it won ₹272 crore of North American light-vehicle casting business from a new customer. Its 25,000-tonne cold-forging capacity mainly serves passenger vehicles and was above 50% utilised in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Orders from passenger-vehicle makers in India and abroad were reported from FY26 (T4).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 500,
+     "capex_cr": null,
+     "target": "almost 10% plus growth to come in from passenger vehicles by CY28 or FY29 (T1); 10%-plus of revenue from passenger vehicles by FY28 (T4)",
+     "market": null
+    },
+    "numbers_note": "The ₹500 crore order value is the sum of ₹228 crore in Q1 FY27 (T2/P2) and ₹272 crore in Q2 FY27 (T1); both are lifetime values over about four years.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management targets a passenger-vehicle share of 10%-plus of revenue within about two years. That would be roughly ₹500 crore or more on current sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are looking at almost in the next 2 years by CY28 or FY29 basically, we are looking at almost 10% plus growth to come in from passenger vehicles."
+     },
+     {
+      "doc": "T2",
+      "quote": "Out of Rs. 278 crores, approximately 82% of these orders are in passenger vehicle segment, and 18% from two-wheeler segment."
+     },
+     {
+      "doc": "T3",
+      "quote": "And in terms of cold forging, we are at 40% because approvals in cold forging is mainly to the passenger vehicle sector."
+     }
+    ],
+    "watch": "Passenger-vehicle approvals are slow; cold forging was meant to reach 75–85% utilisation but was only just above 50% in Q2 FY27."
+   },
+   {
+    "name": "Aluminium forging",
+    "kind": "capacity",
+    "what": "A 3,000-tonne-a-year aluminium forging line started commercial production on 20 January 2026. It makes the company's first non-steel forgings, mainly for electric-vehicle makers, and the output is exported to North America. Utilisation was above 50% in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "20 January 2026 (F010)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capacity is 3,000 tonnes per annum. Management cites an aluminium commodity price of about ₹400 per kg.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "At full use, 3,000 tonnes at a raw-material price of about ₹400 per kg is about ₹120 crore of material value alone. That is roughly 2–3% of ₹4,938 crore.",
+    "earnings_effect": "The EBITDA margin is about 14–15%, which management says gives a higher absolute contribution per kg because realisations are high.",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "The production capacity is 3,000 Tonnes Per Annum (TPA)."
+     },
+     {
+      "doc": "T3",
+      "quote": "Margins are close to around 14% to 15% at the absolute numbers."
+     },
+     {
+      "doc": "T1",
+      "quote": "And our capacity utilization in both these lines are more than 50%."
+     }
+    ],
+    "watch": "Utilisation is only just above 50%, against an earlier expectation of 85% by around March–April 2026."
+   },
+   {
+    "name": "Aerospace, robotics and semiconductor non-ferrous forgings (titanium, Inconel)",
+    "kind": "business_line",
+    "what": "The company plans to make forgings in titanium, Inconel and other special alloys for aerospace engines and frames, robotics and semiconductors. It says it is talking directly with aerospace OEMs. It is installing heating arrangements and is quoting on requests for quotation, but it has no orders yet. Some stainless-steel forging orders were expected from Q4 FY27.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Discussed from Q3 FY26 (T4); trials of titanium and other alloys had started at that time.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 0,
+     "order_value_cr": null,
+     "capex_cr": 20,
+     "target": "Meaningful contribution at least two years away; no revenue before FY29 (T3)",
+     "market": null
+    },
+    "numbers_note": "Capex is the upper end of the stated ₹10–20 crore for immediate needs (T2). The order book of zero was stated in July 2026 (T2).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There are no orders, revenue or capacity figures to size it by.",
+    "earnings_effect": "Not stated; an analyst described it as high-margin, but management did not quantify it.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "I think we have zero exposure right now to any aerospace activity right now."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's not that we are going forward with any Tier 1, Tier 2s. We are in discussion directly with OEMs."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, we are we are not looking anything in terms of our revenue before FY29."
+     }
+    ],
+    "watch": "Aerospace approval cycles are long and no order has been won yet."
+   },
+   {
+    "name": "Mexico machining plant",
+    "kind": "geography",
+    "what": "The company has a machining plant in Monterrey, Mexico, which brings it closer to its North American customers. Production started in Q1 FY27 with about ₹6 crore of revenue, and management expected significant revenue from Q3 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Production started in Q1 FY27 (T2).",
+    "numbers": {
+     "revenue_cr": 6,
+     "revenue_period": "Q1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "significant revenues from Mexico from third quarter (T2)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity or revenue target is given beyond ₹6 crore in Q1 FY27.",
+    "earnings_effect": "Loss-making while ramping up: losses of ₹3 crore in Q2 FY26 and ₹4.5 crore in Q4 FY26.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "In terms of our Mexico project, production has started, and I think from third quarter you'll see some significant revenues from Mexico. Already this quarter, I think close to around Rs. 6 crores revenues have come from Mexico in terms of our top-line."
+     }
+    ],
+    "watch": "No Mexico revenue has been disclosed since Q1 FY27, and the unit has made losses so far."
+   },
+   {
+    "name": "Energy storage and oil & gas components for North America",
+    "kind": "customer_class",
+    "what": "The company has won large non-auto orders for forgings and castings used in North American energy storage devices (₹258 crore in Q4 FY26) and in oil & gas (₹189 crore in Q3 FY26). These open a non-vehicle end market in exports.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Q3–Q4 FY26 (T4, T3)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 447,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹447 crore order value is ₹258 crore (energy) plus ₹189 crore (oil & gas), both lifetime program values. Oil & gas was only 0.2% of standalone H1 FY27 revenue (P1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The orders total about ₹447 crore over roughly four years, about ₹110 crore a year or about 2% of sales, but no revenue run-rate is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And we have received a lot of orders from companies which are very doing very good in energy space in the North America market."
+     },
+     {
+      "doc": "T1",
+      "quote": "Oil and gas products demands are also strong."
+     }
+    ],
+    "watch": "Revenue from these orders is not yet visible; oil & gas remains about 0.2% of standalone sales."
+   },
+   {
+    "name": "Trailer axles (assembled B2C product)",
+    "kind": "product",
+    "what": "The company sells trailer axles, an assembled product that it describes as its first B2C business. Sales were about ₹120 crore in FY26 with a 4–5% market share, and it aims to double them in FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Started a few years ago (T3).",
+    "numbers": {
+     "revenue_cr": 120,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "almost doubling this business to Rs. 250 crores and to a market share of about 10% (T3)",
+     "market": null
+    },
+    "numbers_note": "₹120 crore is management's rough figure.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹250 crore is about 5% of ₹4,938 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, I think in trailer axle, we roughly had an around Rs. 120 crores business from there in last year."
+     },
+     {
+      "doc": "T3",
+      "quote": "And I think this year, we are looking at almost doubling this business to Rs. 250 crores and to a market share of about 10%."
+     }
+    ],
+    "watch": "There has been no update on progress since May 2026."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-27",
+    "what": "Q3 FY26 new orders with a four-year program life (CV ₹406 crore, oil & gas ₹189 crore, PV ₹26 crore, EV ₹18 crore)",
+    "customer": null,
+    "value_cr": 680,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "the Company secured new orders worth Rs. 680 crores with a program life of 4 years."
+   },
+   {
+    "date": "2026-10-30",
+    "what": "Q2 FY27 new orders across CV, LV, farm equipment and EV; 52% export",
+    "customer": null,
+    "value_cr": 673,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "During the quarter, the company secured new order wins worth Rs. 673 crores across CV, EV, LV and Farm Equipment segments."
+   },
+   {
+    "date": "2026-05-04",
+    "what": "Q4 FY26 new orders (CV ₹323 crore, energy ₹258 crore)",
+    "customer": null,
+    "value_cr": 594,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "During the Q4, the Company secured new orders worth Rs. 594 crores for the program life of four years."
+   },
+   {
+    "date": "2026-07-24",
+    "what": "Q1 FY27 domestic auto orders, 82% passenger vehicle and 18% two-wheeler",
+    "customer": null,
+    "value_cr": 278,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "During First quarter FY27, we have secured business worth Rs. 278 crores with a program life of four years from automobile segment."
+   },
+   {
+    "date": "2026-10-30",
+    "what": "Casting order for a North American light-vehicle application, from a new customer for a new product",
+    "customer": "New North American light-vehicle customer (not named)",
+    "value_cr": 272,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "So, to answer you with regard to the casting orders which we have received, out of Rs. 447 crores, Rs. 272 crores is for a North American light vehicle application."
+   },
+   {
+    "date": "2026-05-04",
+    "what": "Energy-storage forgings and castings for North America",
+    "customer": null,
+    "value_cr": 258,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "And in the Non-Auto sector, Rs. 258 crores came from the energy segment itself and Rs. 2 crores from the off-highway."
+   },
+   {
+    "date": "2026-01-27",
+    "what": "Oil & gas segment orders",
+    "customer": null,
+    "value_cr": 189,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "In Q3 FY26, non-auto orders amounting to Rs. 189 crores, out of the Rs. 230 crores is from the oil and gas segment."
+   },
+   {
+    "date": "2026-10-30",
+    "what": "Farm equipment orders",
+    "customer": null,
+    "value_cr": 90,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We have also secured orders worth Rs. 90 crores from the farm equipment."
+   },
+   {
+    "date": "2026-07-24",
+    "what": "Confirmed order for 80,000 forged wheels for the rail wheel JV",
+    "customer": "Indian Railways",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "In terms of the wheel, we have an 80,000 confirmed order from the Railways, and Railways are going to use these wheels for manufacturing of passenger trains, locomotives, and Vande Bharat."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Titagarh (Ramkrishna Titagarh Rail Wheels Limited)",
+    "what": "Joint venture to make forged railway wheels, with a planned capacity of 230,000 wheels; about ₹50–56 crore of further equity is still to be invested",
+    "opens": "Forged railway wheel supply to Indian Railways, and potentially exports later",
+    "value_cr": null,
+    "doc": "F031",
+    "quote": "Ramkrishna Titagarh Rail Wheels Limited (“RTRWL”), a material subsidiary of the Company"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "partnership",
+    "with": "AMPIN C&I Power Private Limited and AMPIN C&I Power Forty-Two Private Limited",
+    "what": "Captive solar power purchase agreement, with equity and debenture investment in the power producer",
+    "opens": "Renewable power supply for its plants, which could lower energy costs",
+    "value_cr": 8.6,
+    "doc": "F058",
+    "quote": "for inter-alia investment of Rs. 8.60 Crores by the Company, in tranches, in the form of equity and debentures in the Power Producer."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Strong Indian vehicle demand after the GST rate cut",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The automotive sector has witnessed particularly strong demand with commercial vehicle and passenger vehicle sales growing by 28.7% and 30.7%, respectively, during Q2 FY27."
+   },
+   {
+    "condition": "Sharp recovery in North American demand after a slow, tariff-hit year",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "North America suddenly went for a V-curve recovery after they were lull for the last year."
+   },
+   {
+    "condition": "Higher shipping costs, only partly passed on to customers",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And the impact on this quarter on the shipping cost is around Rs. 8 crores to Rs. 9 crores to the company, net impact."
+   },
+   {
+    "condition": "Indian steel price increases that cannot be fully passed on in export contracts",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, we have not gained anything, rather we have some negative carry on account of price increase of raw material, that is about Rs. 6 crores to Rs. 7 crores."
+   },
+   {
+    "condition": "High energy prices linked to the West Asia conflict",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Energy is one of the biggest ingredients in overall our forging setup, may it be for steelmaking or whether it is for forging as such."
+   }
+  ],
+  "summary": "Ramkrishna Forgings is still mainly a commercial-vehicle forging maker, but several new businesses are under way. The largest is the rail wheel joint venture. It has a confirmed Indian Railways order for 80,000 wheels and an earlier FY28 revenue goal of ₹1,600–1,700 crore at an 18–20% margin, which would be roughly a third of today's ₹4,938 crore sales. However, it has slipped repeatedly, and FY27 volume has been cut to 20,000–25,000 wheels with production only starting in December 2026. Castings are already scaling: Q2 FY27 volume rose 126% to 11,583 tonnes, and ₹447 crore of new casting orders include a first ₹272 crore North American export win. Castings could be over 10% of sales, but at a 15–16% margin they hold back group margins. Railway bogie assemblies (5.5% of standalone sales, flat recently) and the passenger/electric-vehicle push (management targets 10%-plus of revenue) are adjacent extensions. Aluminium forging, trailer axles and the Mexico plant are small. Aerospace and other special-alloy work has no orders and no revenue expected before FY29. Margin gains currently depend on higher utilisation and exports, while shipping, steel and energy costs are pressures; the wheel ramp-up and the casting export validation are the main things still to be proven.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,697 @@
+{
+ "symbol": "TRIDENT",
+ "stamp": "962ebeda2c0ce5331b53290c04cd3a9c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:58:45",
+ "usage": {
+  "input": 43720,
+  "output": 8605,
+  "seconds": 70
+ },
+ "cost_usd": 0.34698,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6713.0,
+   "sales_prev_ttm_cr": 7025.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1719.0,
+   "sales_growth_latest_quarter": -0.03805260212646899,
+   "opm_pct": 18.0,
+   "industry": "Other Textile Products",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 546
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842750",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-25",
+    "title": "Investor presentation",
+    "doc_id": "106710934",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Trident Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106441664",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release titled \"Trident Limited announces Q2 FY26 Results\".",
+    "doc_id": "106444223",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — 'IEPF Letter dispatched to Shareholders - Transfer of equity shares of the Company to Investor Education and Protection Fund (IEPF) Authority'.",
+    "doc_id": "106448719",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Press Release — a press release dated November 21, 2025, titled \"Press Release Visionary Expansion plan for Punjab\".",
+    "doc_id": "106451837",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Resignation — change in senior management personnel.",
+    "doc_id": "106486316",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106489357",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Acquisition — update on Acquisition",
+    "doc_id": "106492007",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Trident Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526203",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Diversification/Disinvestment — Diversification/Disinvestment",
+    "doc_id": "106526207",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106526210",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"S&P GLOBAL UPDATES CSA AND ESG SCORES OF TRIDENT LIMITED\".",
+    "doc_id": "106528925",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Trident Limited announces Q3/9M FY26 Results\".",
+    "doc_id": "106528990",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Ratings",
+    "doc_id": "106538182",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Capacity addition — Trident Limited has informed the Exchange that the Company has successfully commissioned the additional capacity of 5.40 MWp rooftop Solar Power Project at Budhni, Madhya Pradesh.",
+    "doc_id": "106570773",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Ratings",
+    "doc_id": "106579073",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Ratings",
+    "doc_id": "106579076",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106622560",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106624645",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Trident Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106629767",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 19, 2026.",
+    "doc_id": "106629850",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 19, 2026.",
+    "doc_id": "106629851",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 19, 2026.",
+    "doc_id": "106629861",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106629901",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Email Communication to Shareholders - TDS on Dividend",
+    "doc_id": "106635735",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"Trident Limited announces Q4/FY26 Results\".",
+    "doc_id": "106636975",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Resignation — Resignation of Mr Avneesh Barua as Chief Financial Officer of the company w.e.f. May 29, 2026.",
+    "doc_id": "106639171",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106639239",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106639399",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"TEXPROCIL HONOURS TRIDENT GOLD TROPHY IN THE CATEGORY OF HIGHEST GLOBAL EXPORTS\".",
+    "doc_id": "106643310",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — 'Letter dispatched to Shareholders - Transfer of equity shares of the Company to InvestorEducation and Protection Fund (IEPF) Authority'.",
+    "doc_id": "106656321",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting - Trident Employees Stock Option Plan 2026",
+    "doc_id": "106688068",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — ' 'Business Responsibility and Sustainabily Report for FY 2025-26'.",
+    "doc_id": "106692680",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Letter to Members'.",
+    "doc_id": "106692710",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Trident Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106705578",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 21, 2026.",
+    "doc_id": "106705612",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Acquisition — Incorporation",
+    "doc_id": "106705622",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"Trident Limited announces Q1FY27 Results \".",
+    "doc_id": "106707126",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Change in Management — change in Management - Mr.Pardeep Kumar Markanday has been designated as Chief Executive Officer Yarn (Punjab and Madhya Pradesh)",
+    "doc_id": "106708664",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Acquisition — update on Incorporation",
+    "doc_id": "106747481",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Ratings",
+    "doc_id": "106748062",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Ratings",
+    "doc_id": "106748069",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 27, 2026.",
+    "doc_id": "106758756",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Appointment — Appointment of Mr Amit Gupta as Chief Financial Officer of the company w.e.f. August 27, 2026.",
+    "doc_id": "106758762",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Authorization to Key Managerial Person(s) for determining the materiality of any events and disclosure to stock exchanges'.",
+    "doc_id": "106758763",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — dispatch of Intimation Letter to holders of physical securities for furnishing of KYC details",
+    "doc_id": "106797752",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Resignation — Resignation of Mr Samir Prabodhchandra Joshipura as Chief Executive Officer of the company w.e.f. September 30, 2026.",
+    "doc_id": "106798987",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106798993",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106799026",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106817255",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Ratings",
+    "doc_id": "106820205",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Ratings",
+    "doc_id": "106838807",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Trident Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106840059",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 02, 2026.",
+    "doc_id": "106840067",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Capacity addition — Capacity Expansion and Modernization Project",
+    "doc_id": "106840088",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Trident Limited announces Q2FY27 Results \".",
+    "doc_id": "106842819",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Updates — 'Intimation regarding change in the address of the Corporate Office of the Registrar and Share Transfer Agent'.",
+    "doc_id": "106866282",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Press Release — a press release dated December 08, 2026, titled \"Trident Strengthens Its Home Textile Innovation Portfolio with U.S. Patent Grant for Advanced Fitted Sheet Technology\".",
+    "doc_id": "106881585",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Trident Ltd. is an integrated textile maker. It sells yarn, bed and bath linen (terry towels and bed sheets), wheat-straw-based paper and chemicals, and it also generates its own energy. Exports were 53% of income in Q2 FY27, served through offices in the US, UK, Dubai, Singapore and India. In H1 FY27 bed and bath linen made up 52% of revenue, yarn 31% and paper 17%. At the reporting-segment level, textiles were 83% of Q2 FY27 standalone revenue and paper and chemicals 17%.",
+  "new": [
+   {
+    "name": "₹4,650 crore capacity expansion led by a new yarn plant at Dhar",
+    "kind": "capacity",
+    "what": "On November 02, 2026 the board approved a ₹4,650 crore expansion and modernisation programme across the business. It includes a new yarn plant at Dhar, Madhya Pradesh with 1,99,680 spindles, for which 179.2 acres of leasehold land has already been bought for about ₹106.09 crore. It also adds 99,840 spindles at the existing Budhni yarn plant and modernises 48,000 old spindles into 70,176 new spindles on finer counts. The rest of the programme adds 336 looms to the sheeting business, raises paper capacity by 28 TPD and builds a hybrid renewable power project. The programme cost is about 69% of trailing four-quarter sales of ₹6,713 crore, so it is very large for the company. It expands businesses Trident is already in rather than opening a new one.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval on November 02, 2026; land at Dhar already acquired (date not stated)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 4650,
+     "target": null,
+     "market": "The Indian Home Textile Market was USD 11.81 billion in 2025 and is expected to reach USD 16.76 billion by 2031 at a 7.08% CAGR (Mordor Intelligence, cited in P1)"
+    },
+    "numbers_note": "The ₹4,650 crore covers the whole programme: yarn, sheeting looms, paper and renewable power. The documents do not split it by part. Land at Dhar cost about ₹106.09 crore. No timeline, funding plan or revenue target appears in the documents shown, and the filing text is truncated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capex of ₹4,650 crore is about 69% of trailing sales of ₹6,713 crore. The documents do not state existing spindle or loom capacity, expected revenue or a completion date, so the added sales cannot be sized. Yarn is already about 31% of revenue in H1 FY27.",
+    "earnings_effect": "Not stated. The documents give no margin or return target for the new capacity. Standalone net debt was ₹7,215 million (₹722 crore) at September 2026 against a ₹4,650 crore spend, so depreciation and finance costs will rise as it is built.",
+    "evidence": [
+     {
+      "doc": "F054",
+      "quote": "the Board in its meeting held on November 02, 2026 (today) has inter-alia considered and approved the capacity expansion and modernisation project of INR 4650 Crores across the business segment(s) of the Company"
+     },
+     {
+      "doc": "F054",
+      "quote": "Setting up of a new yarn manufacturing facility at Dhar, Madhya Pradesh, with a capacity of 1,99,680 spindles, for which the Company has already acquired 179.2 acres of leasehold land at a cost of approximately INR 106.09 Crores."
+     },
+     {
+      "doc": "F054",
+      "quote": "Capacity addition of 99,840 Spindles at the existing yarn manufacturing facility at Budhni, Madhya Pradesh, along with modernization and replacement of older machinery"
+     }
+    ],
+    "watch": "There is no stated timeline, funding plan or demand evidence, and a spend this large against current sales could weigh on returns and debt if yarn prices or volumes are weak."
+   },
+   {
+    "name": "Captive renewable power: 5.40 MWp solar commissioned, 60 MW hybrid project approved",
+    "kind": "capacity",
+    "what": "In March 2026 Trident commissioned an extra 5.40 MWp of rooftop solar at Budhni for about ₹10 crore, taking solar capacity there to 57.32 MWp. In November 2026 the board approved a hybrid renewable project of 60 MW wind and 20 MW solar (AC) as part of the ₹4,650 crore programme. This power is for the company's own plants, not for sale, so it affects costs rather than sales.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Solar addition commissioned March 27, 2026; hybrid project approved November 02, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 10,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹10 crore is the approximate cost of the 5.40 MWp rooftop solar addition only. The hybrid project's cost sits inside the ₹4,650 crore programme and is not stated separately.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The power is for captive use to support operations and improve energy efficiency. The documents do not say any of it will be sold, so it adds little or nothing to sales.",
+    "earnings_effect": "The company says it is meant to support sustainable operations and improve energy efficiency. No cost saving is quantified.",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "we are pleased to inform that the Company has successfully commissioned the additional capacity of 5.40 MWp rooftop Solar Power Project at Budhni, Madhya Pradesh."
+     },
+     {
+      "doc": "F054",
+      "quote": "Setting up of 60 MW Hybrid Renewable Energy Project comprising 60 MW Wind Power and 20 MW Solar Power (AC) to support sustainable operations and improve energy efficiency"
+     }
+    ],
+    "watch": "The energy-cost benefit is not quantified, so its effect on margins is unproven."
+   },
+   {
+    "name": "New subsidiary for overseas brand-building, with emphasis on the US",
+    "kind": "geography",
+    "what": "In February 2026 the board approved a new wholly owned subsidiary to build the brand and to sell and market Trident products overseas, with special emphasis on the US. In July 2026 it approved a further overseas brand-building and marketing subsidiary. That subsidiary was incorporated on August 17, 2026 as Trident Global Industries Limited. Trident already exports about half its output, so this is a step towards selling its own brand abroad rather than a new market.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Approved February 09, 2026; Trident Global Industries Limited incorporated August 17, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No investment, revenue or target is stated. The documents do not say whether the February-approved subsidiary was incorporated separately from Trident Global Industries Limited.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, budget or target for branded overseas sales. Exports were already 53% of income in Q2 FY27.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "Incorporation of a New Domestic Wholly Owned Subsidiary (DWOS), to enhance brand presence, brand-building initiatives, selling and marketing for Trident products in overseas markets, with a special emphasis on the U.S. market."
+     },
+     {
+      "doc": "F039",
+      "quote": "Trident Global Industries Limited has been incorporated as a New Domestic Wholly Owned Subsidiary of Trident Limited on August 17, 2026."
+     }
+    ],
+    "watch": "Brand-building abroad usually costs money first, and no plan, spend or sales goal has been disclosed."
+   },
+   {
+    "name": "US patent for a fitted-sheet design",
+    "kind": "product",
+    "what": "In December 2026 Trident was granted a US patent for a fitted sheet for mattresses. The design is meant to reduce wrinkling, loosening and bunching and to fit mattresses of different thicknesses. It sits inside the existing bed-linen business and fits the company's stated push into differentiated products that earn a premium.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Patent announced December 08, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales, launch or customer information for products using the patent.",
+    "earnings_effect": "Not stated for this product. The company describes differentiated products in general as a way to earn a premium.",
+    "evidence": [
+     {
+      "doc": "F057",
+      "quote": "The patented technology addresses common challenges associated with conventional fitted sheets, including wrinkling, loosening, bunching, and inadequate fit across mattresses of varying thicknesses."
+     },
+     {
+      "doc": "P1",
+      "quote": "Developing new differentiated and innovative products leveraging consumer sentiments and behavior to earn premium."
+     }
+    ],
+    "watch": "A patent is not a product sale, and nothing shows customers have adopted it."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-08",
+    "kind": "acquisition",
+    "with": "MYTRIDENT.COM LIMITED",
+    "what": "Trident acquired an unlisted company with nil turnover and ₹1 lakh paid-up capital as a wholly owned subsidiary, then sold the entire stake about a month later, effective February 09, 2026.",
+    "opens": "Nothing lasting. The stake was sold within a month and the documents do not state a purpose.",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "the equity shares of MYTRIDENT.COM LIMITED have been duly transferred to the Company on January 08, 2026"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The India-UK free trade agreement removed tariffs on textile products.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "India-UK FTA signed in July’25 has eliminated tariffs on textile products, which will boost trade."
+   },
+   {
+    "condition": "Home textile demand is projected to grow steadily, at about 6% a year globally and 7% in India.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "The Global Home Textile Market size stood at USD 145.29 billion in 2026, up from USD 136.25 billion in 2025, and is projected to reach USD 197.28 billion by 2031 at a 6.31% CAGR."
+   },
+   {
+    "condition": "An ESG rater cut its score, citing an ongoing Punjab pollution matter and the statutory auditor's emphasis of matter. This is company-specific rather than industry-wide.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F040",
+    "quote": "The moderation in the ESG Score reflects the rating agency's reassessment inter alia based on low female representation, ongoing Punjab pollution matter and statutory auditor’s emphasis of matter."
+   }
+  ],
+  "summary": "Little at Trident is truly new; the main change is scale. On November 02, 2026 the board approved a ₹4,650 crore programme, about 69% of trailing sales of ₹6,713 crore. Its centrepiece is a new 1,99,680-spindle yarn plant at Dhar, where land has already been bought for about ₹106 crore. It also adds spindles at Budhni, 336 sheeting looms, 28 TPD of paper capacity and a 60 MW wind plus 20 MW solar captive power project. The documents give no timeline, funding plan or revenue target, so the extra sales cannot be sized. Smaller steps include a new subsidiary for overseas brand-building with a US emphasis (Trident Global Industries Limited, incorporated August 2026) and a US patent for a fitted-sheet design. Neither has any figures attached. Recent earnings improved: Q2 FY27 consolidated EBITDA margin was 19.37% against 12.85% a year earlier, even as income fell 3.67%. That gain came from the existing textile business, whose EBIT margin rose to 18.32% from 9.37%, while paper and chemicals EBIT margin fell to 11.90% from 17.44%. What remains unproven is whether the large yarn-led capex earns adequate returns and how it will be funded.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,1021 @@
+{
+ "symbol": "TI",
+ "stamp": "ffbaca2eb098d685f13477a12cdb5def",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:43:21",
+ "usage": {
+  "input": 106041,
+  "output": 13305,
+  "seconds": 105
+ },
+ "cost_usd": 0.690264,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3653.0,
+   "sales_prev_ttm_cr": 1531.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1035.0,
+   "sales_growth_latest_quarter": 1.600502512562814,
+   "opm_pct": 14.0,
+   "industry": "Breweries & Distilleries",
+   "broad_industry": "Beverages",
+   "market_value_rank": 473
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850590",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106723424",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652202",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540270",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449001",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106837286",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-27",
+    "title": "Investor presentation",
+    "doc_id": "106712436",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Tilaknagar Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442571",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Tilaknagar Industries Ltd. announces Q2 & H1 FY26 results\".",
+    "doc_id": "106442819",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Appointment — Appointment of Mr. Jenamejayan Kamalam Shivan (DIN: 09008166) as Independent Director of the company w.e.f. November 13, 2025.",
+    "doc_id": "106442875",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106443845",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106446533",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106447786",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Press Release — a press release dated November 20, 2025, titled \"Tilaknagar Industries Makes a Big Entry into Premium Whisky, Debuting a New Style with Seven Islands Pure Malt Whisky. \".",
+    "doc_id": "106450785",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "General Updates — Update on completion of acquisition of Business Undertaking of Pernod Ricard India Private Limited for Imperial Blue Brands",
+    "doc_id": "106457806",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Press Release — a press release dated December 01, 2025, titled \"Tilaknagar Industries Completes Acquisition of ImperialBlue Business Division from Pernod Ricard India\".",
+    "doc_id": "106457809",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — General Business Updates",
+    "doc_id": "106500495",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106508011",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106508023",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Tilaknagar Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534110",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Press Release\".",
+    "doc_id": "106534132",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Appointment — Appointment of Ms. Ina Bajwa as Chief People Officer, a senior management personnel, of the company w.e.f. March 09, 2026.",
+    "doc_id": "106553087",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Change in Management — regarding Appointment of Ms. Ina Bajwa as Chief People Officer, a senior management personnel, of the company w.e.f. March 09, 2026.",
+    "doc_id": "106553100",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Updates — 'Unaudited Financial Results along with Limited Review Reports for the period ended December 31, 2025, which was earlier filed on February 13, 2026. The same has now been filed in machine readable format. format. Kindly note that there are no changes in the earlier intimation filed by the Company'.",
+    "doc_id": "106554054",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106575839",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"India's Largest-Selling Premium Brandy Mansion House Hits 10 Million Cases In Sales\".",
+    "doc_id": "106577225",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Press Release — a press release dated April 08, 2026, titled \"Tilaknagar Industries Named Among FinanceAsia s Best Companies in Asia 2026\".",
+    "doc_id": "106583108",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'Intimation regarding Second 100 Days Campaign Saksham Niveshak '.",
+    "doc_id": "106585048",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Cessation — Cessation of Mr. Abhinav Gupta , Chief of Internal Audit and an Senior Management Personnel (SMP) of the Company w.e.f. close of business hours on April 20, 2026.",
+    "doc_id": "106594555",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106594589",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106595740",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106595743",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Press Release — a press release dated April 24, 2026, titled \"House of TI, Tilaknagar Industries Luxury Portfolio, Wins Four Awards at the London Spirits Competition.\".",
+    "doc_id": "106599186",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Tilaknagar Industries Subsidiary Prag Distillery Gets Government Nod to Commence Production at the Expanded Capacity in Andhra Pradesh\".",
+    "doc_id": "106622198",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Tilaknagar Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106648038",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Appointment — re-appointment of Mr Amit Dahanukar as Chairman & Managing Director of the company w.e.f. November 07, 2026.",
+    "doc_id": "106648119",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Appointment — re-appointment of Mr Chemangala Ramachar Ramesh as Whole-Time Director and Key Managerial Personnel of the company w.e.f. November 13, 2026.",
+    "doc_id": "106648139",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Appointment — Appointment of Ms Swapna Shah as Non- Executive Director of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106648163",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Amalgamation/Merger — Tilaknagar Industries Limited has informed the Exchange that the Board at its Meeting today i.e. Friday, May 29, 2026, has inter-alia considered and approved, subject to the receipt of requisite approval, consents and sanctions, the Scheme of Amalgamation under Section 230 to 232 and other applicable provisions of the Companies Act, 2013 read with relevant rules framed thereunder, for amalgamation",
+    "doc_id": "106648216",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Press Release — a press release dated May 29, 2026, titled \"TI achieves record volume of 8 mn cases in Q4 FY26 and 20 mn cases in FY26 \".",
+    "doc_id": "106648311",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Acquisition — Incorporation of a wholly-owned subsidiary in Nigeria, under such name and style as may be proposed by the Company and made available/approved by the concerned regulatory authorities, subject to compliance with applicable laws and necessary approvals.",
+    "doc_id": "106648339",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Cessation — Cessation of Mr Kishorekumar Ganpatrao Mhatre as Non- Executive Independent Director of the company w.e.f. Jun 08, 2026.",
+    "doc_id": "106657706",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106657737",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Press Release — a press release dated Jun 15, 2026, titled \"Tilaknagar Industries Flagship Brands Achieve Global Recognition in Drinks International's Millionaires' Club 2026.\"",
+    "doc_id": "106663308",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — Further Investment in Round the Cocktails Private Limited ( Bartisans )",
+    "doc_id": "106677381",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Press Release — a press release dated Jun 26, 2026, titled \"Tilaknagar Industries Doubles Down on Bartisans with Strategic Growth Capital\".",
+    "doc_id": "106677427",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — Update on Further Investment in Round the Cocktails Private Limited (Bartisans)",
+    "doc_id": "106689781",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Press Release — a press release dated July 08, 2026, titled \"Tilaknagar Industries Records Highest-Ever Monthly Sales Of 3.4 Million Cases in June 2026\".",
+    "doc_id": "106690115",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Tilaknagar Industries Limited has submitted to the Exchange, the financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106712334",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Appointment — Appointment of Ms Bhumika Batra as Independent Director of the company w.e.f. July 27, 2026.",
+    "doc_id": "106712359",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106712370",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 27, 2026, titled \"Tilaknagar Industries Ltd. announces Q1 FY 27 Results - Tilaknagar Industries Reports its First-Ever Quarterly Net Revenue of &#8377;1,000 Crore + in Q1 FY27\".",
+    "doc_id": "106712405",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Cessation — Cessation of Ms Aparna Praveen Chaturvedi as Non- Executive Independent Director of the company w.e.f. July 30, 2026.",
+    "doc_id": "106717652",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106717686",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Tilaknagar Industries & Imperial Blue Record Highest-Ever Sales in Karnataka in July 2026\".",
+    "doc_id": "106727983",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI LODR",
+    "doc_id": "106746226",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Press Release — a press release dated August 21, 2026, titled \"Tilaknagar Industries Takes Indian Spirits to Times Square, Marking a Moment of Indian Pride\".",
+    "doc_id": "106752649",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI (LODR) Regulation, 2015 )",
+    "doc_id": "106758117",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106763266",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'Intimation for Book Closure and Record Date for payment of Dividend'.",
+    "doc_id": "106763277",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — the Letter sent to Shareholders containing the weblink (including navigating path) and QR code for accessing the Notice for 91st Annual General Meeting and Annual Report for financial year 2025-26 to those Members who have not registered/ updated their email addresses with Company/Registrar and Share Transfer Agent/ Depositary Participant",
+    "doc_id": "106763281",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Investment in Black Tiger Distilleries Private Limited",
+    "doc_id": "106765637",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Press Release — a press release dated September 02, 2026, titled \"Press Release pursuant to Regulation 30 of the SEBI (LODR) Regulations 2015 Tilaknagar Industries enters the Tequila market through a &#8377;22 Crore Strategic Investment in Black Tiger Distilleries, Maker of Bodega Suprema No. 5",
+    "doc_id": "106765671",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — Investment in Black Tiger Distilleries Private Limited Update",
+    "doc_id": "106770527",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — Allotment of 4,24,025 Shares towards ESOP Allotment",
+    "doc_id": "106774944",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — Completion of first tranche of investment in Black Tiger Distilleries Private Limited",
+    "doc_id": "106781132",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Resignation — Resignation of Mr Rajesh Choudhary as Chief Financial Officer of the company w.e.f. October 08, 2026.",
+    "doc_id": "106811735",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106811739",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106812517",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106814587",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Action(s) initiated or orders passed — a disclosure under Regulation 30 of SEBI Listing Regulations.",
+    "doc_id": "106826734",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Tilaknagar Industries Limited has submitted to the Exchange, the unaudited financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106837228",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled Results Update pursuant to Regulation 30 of the SEBI (LODR) Regulations 2015 Q2 & H1 FY27 Results.",
+    "doc_id": "106837308",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Appointment — Appointment of Lt. Gen Shailesh Tinaikar (Retd) (DIN: 11992935) as Independent Director of the company w.e.f. October 30, 2026.",
+    "doc_id": "106837340",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Appointment — Appointment of Mr. Sanjay Saxena (DIN:09210552) as Independent Director of the company w.e.f. October 30, 2026.",
+    "doc_id": "106837355",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Cessation — Cessation of Maj Gen Dr. Dilawar Singh (Retd.) (DIN: 08216047) as Independent Director of the company w.e.f. October 30, 2026.",
+    "doc_id": "106837366",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Cessation — Cessation of Mr. Satish Chand Mathur (DIN: 03641285) as Independent Director of the company w.e.f. October 30, 2026.",
+    "doc_id": "106837373",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106837381",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed by Directorate of Revenue Intelligence, Mumbai Zonal Unit issued a seizure memo under the provisions of Section 110 of the Customs Act, 1962.",
+    "doc_id": "106850799",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Press Release — a press release dated November 26, 2026, titled \"Tilaknagar Industries Strengthens Credit Profile with Upgrade to Crisil A Rating and Positive Outlook.\".",
+    "doc_id": "106871650",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — Allotment of 1,40,000 Shares towards ESOP Allotment",
+    "doc_id": "106878844",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Tilaknagar Industries makes and sells Indian-made foreign liquor in the Prestige & Above price bands. Its two flagship brands are Imperial Blue whisky, bought from Pernod Ricard India in November 2025, and Mansion House brandy; Courrier Napoleon brandy and Mansion House whisky sit alongside them. A small luxury and craft portfolio (Monarch, Seven Islands, Samsara gin via Spaceman Spirits Lab) completes the range. It sells through state-run corporations and private retail, historically mostly in South India and now pan-India across 28+ markets. In Q2 FY27 it sold 8.9 million cases, of which Imperial Blue was 5.5 million and the existing business 3.4 million. On LTM Mar-26 data, whisky is 65%+ and brandy 30%+ of volume. Sales over the last four quarters were ₹3,653 crore, against ₹1,531 crore the year before.",
+  "new": [
+   {
+    "name": "Imperial Blue whisky acquisition",
+    "kind": "acquisition",
+    "what": "The company bought the Imperial Blue business from Pernod Ricard India on a slump-sale basis, effective 1 December 2025, for ₹3,442 crore plus EUR 28 million deferred to FY30. This turned a South-India brandy company into a pan-India whisky-and-brandy company. Imperial Blue is now the larger part of the business. Over 90% of its volume has moved off the transition manufacturing agreement (TSMA) with Pernod, and the last state is due to move by end FY27.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Completed 30 November 2025; consolidated from December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 3442,
+     "capex_cr": null,
+     "target": "double-digit growth in IB business for the entire year of FY27; cost savings to give 250-400 bps margin expansion on the acquired business",
+     "market": "Imperial Blue described as the 3rd largest selling whisky in India; distribution gives access to a 200 million+ cases opportunity"
+    },
+    "numbers_note": "Imperial Blue revenue is not disclosed separately. In Q2 FY27 it was 5.5 of 8.9 million cases, about 62% of volume. Management said its realisation per case is about ₹20-30 above the combined ₹1,174 per case. The ₹3,442 crore is the consideration paid, not revenue.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Imperial Blue was 5.5 of 8.9 million cases in Q2 FY27 at a realisation slightly above the company average, so it is already more than half of sales. It is the main reason trailing sales rose from ₹1,531 crore to ₹3,653 crore.",
+    "earnings_effect": "Imperial Blue ran at about an 11.7% steady-state EBITDA margin before the acquisition, below Tilaknagar's ~15%. Management targets 250-400 bps of savings on it and a combined 16-18% EBITDA margin by FY29. The deal brought ₹35 crore a quarter of acquisition amortisation, finance cost of ₹69 crore in Q2 FY27 (₹2 crore a year earlier) and TSMA exceptional costs of ₹10-11 crore a quarter through Q4 FY27. As a result, reported Q2 PAT fell to ₹22 crore from ₹53 crore.",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "the Company has successfully completed the acquisition of the Business Undertaking of Pernod Ricard India Private Limited, as a going concern, on a slump sale basis"
+     },
+     {
+      "doc": "T4",
+      "quote": "in the presentation, we have mentioned the steady-state margin of Imperial Blue before acquisition, which is around 11.7%."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, from that perspective, we still stick to our earlier guidance that we had provided of double-digit growth in IB business for the entire year of FY27."
+     }
+    ],
+    "watch": "Several things are unproven: whether the promised cost savings and margin expansion arrive while glass and ENA costs inflate, whether the ₹2,202 crore of gross debt comes down as targeted, and how the customs dispute over Scotch imports for Imperial Blue is resolved."
+   },
+   {
+    "name": "House of TI luxury portfolio (Monarch Legacy brandy, Seven Islands malt whisky)",
+    "kind": "product",
+    "what": "These are the company's own luxury brands. Monarch Legacy Edition is a 100% grape brandy with an MRP of ₹5,000. Seven Islands Pure Malt Whisky, launched in November 2025, has an MRP of ₹4,500. Both are being rolled out state by state (now in 9 states, including West Bengal and Assam) and through premium hotel and bar accounts, using Imperial Blue's distribution network.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Monarch launched before FY26; Seven Islands launched November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Key account establishments from <500 (2025) and ~1,400 (2026) to 10,000+ (2030E); Seven Islands into 10+ states",
+     "market": "Luxury / Super Premium industry : ~11 Mn cases"
+    },
+    "numbers_note": "No revenue or volume is disclosed for the luxury brands.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only account-count targets and an industry size of about 11 million cases, with no sales figure for the brands. Their share of the ₹3,653 crore sales cannot be sized from what is stated.",
+    "earnings_effect": "The presentation calls these brands long-term margin expansion contributors, but no margin figures are given. They are being built through marketing spend.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Seven Islands Pure Malt Whisky: Launched in Nov-25"
+     },
+     {
+      "doc": "T1",
+      "quote": "We have also expanded the presence of our luxury brands, Monarch Legacy Edition Brandy, Seven Islands Pure Malt Whisky and Samsara Gin owned by Spaceman Spirits Lab (SSL) in Assam during the quarter."
+     }
+    ],
+    "watch": "No sales are disclosed, and luxury volumes may stay too small to matter against a business selling about 9 million cases a quarter."
+   },
+   {
+    "name": "Spaceman Spirits Lab craft spirits (Samsara gin, Amara vodka, Sitara rum)",
+    "kind": "partnership",
+    "what": "The company holds a minority stake in Spaceman Spirits Lab (21.36% as of November 2025) and distributes its brands under a usership agreement. These include Samsara gin, Amara vodka, Sitara rum and the House:Pour Picante ready-to-pour drink. This gives Tilaknagar gin, vodka and rum at premium prices, categories it did not have. SSL's sales more than doubled in Q1 FY27, and Samsara grew 50% in H1 FY27.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Usership agreement distribution began in Q2 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "launch SSL brands in Southern, Northern, Eastern and North-Eastern Markets over the course of FY27",
+     "market": null
+    },
+    "numbers_note": "The 50% growth is for Samsara in H1 FY27 against the prior year. Management said SSL business sits in net revenue on a royalty basis and is not included in case volumes. H1 is about 35% of SSL's year.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure for SSL or the royalty income is given, so its share of sales cannot be sized.",
+    "earnings_effect": "Described as a niche, highly profitable play; no figures stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "As on date, we own 21.36% of SSL with a clear intent to increase our stake in times to come."
+     },
+     {
+      "doc": "T1",
+      "quote": "Samsara has grown by 50% in the first half compared to last year."
+     },
+     {
+      "doc": "T2",
+      "quote": "SSL has more than doubled their sales in Q1 FY27 v/s Q1 FY26, demonstrating strong market for craft spirits in India."
+     }
+    ],
+    "watch": "The economics flow mainly through a minority stake and royalties, so even fast growth may add little to consolidated sales."
+   },
+   {
+    "name": "Entry into tequila via Black Tiger Distilleries (Bodega)",
+    "kind": "partnership",
+    "what": "In September 2026 the company agreed to invest ₹22 crore for a 30% stake in Black Tiger Distilleries, maker of Bodega Suprema No. 5, a 100% Blue Weber Agave tequila. The investment is in two tranches; ₹6 crore has been paid. The deal includes partnerships with Mexican producer Productos Finos de Agave and distributor Mansha Group. Bodega is sold in Maharashtra, Karnataka, Goa and Delhi.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 22,
+     "capex_cr": null,
+     "target": "we are fairly confident that we should be able to drive a very strong tequila business out of India",
+     "market": "India's tequila market grew at ~60% CAGR between 2020 and 2025"
+    },
+    "numbers_note": "₹22 crore is the investment for a 30% fully diluted stake (₹6 crore paid, ₹16 crore within 12 months). Black Tiger's net worth at 31 March 2026 was negative ₹20.8 lakh (about -₹0.21 crore).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a 30% minority stake in a young company with negative net worth at March 2026, bought for ₹22 crore. No sales are stated for it against the company's ₹3,653 crore sales.",
+    "earnings_effect": "Not stated; as a minority investment it would show through share of associate results rather than operating margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have agreed to invest Rs. 22 crore for a 30% stake in the company, over 2 tranches - Rs. 6 crore, which has already been invested and, another Rs. 16 crore will be invested in the next 12 months."
+     },
+     {
+      "doc": "F055",
+      "quote": "BTD is a private limited company incorporated under the laws of India, engaged in the business of tequila and agave spirits."
+     }
+    ],
+    "watch": "The business is very early and in only four markets, and its target had negative net worth, so it may stay immaterial."
+   },
+   {
+    "name": "Bartisans ready-to-drink cocktails stake",
+    "kind": "partnership",
+    "what": "The company raised its stake in Round the Cocktails (Bartisans), a cocktail and mixer brand, to 41.45% with a further ₹2 crore. The money is to fund quick-commerce expansion and joint launches with TI, such as a mixer made for Monarch.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Original investment September 2024; stake increased June-July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 2,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹2 crore is the follow-on investment, not revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a minority stake with a ₹2 crore follow-on investment and no stated revenue, set against ₹3,653 crore of company sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F038",
+      "quote": "Post the completion of the aforesaid investments, the Company’s shareholding percentage in Bartisans shall stand increased to 41.45%."
+     }
+    ],
+    "watch": "It is too small to move results."
+   },
+   {
+    "name": "Prag Distillery bottling expansion in Andhra Pradesh",
+    "kind": "capacity",
+    "what": "Bottling capacity at the Prag subsidiary in Andhra Pradesh, one of the company's largest states, rose sixfold, from 6 lakh to 36 lakh cases a year, for about ₹59 crore. The government approved production in May 2026. The aim is to secure supply and cut bottling costs.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Government nod May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 59,
+     "target": "savings in bottling costs to the tune of INR 10 crore per annum",
+     "market": null
+    },
+    "numbers_note": "In July 2026 management said about 60-70% of the savings were already in the numbers.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost and supply measure for existing products, not a new revenue line.",
+    "earnings_effect": "About ₹10 crore a year of bottling savings, small against Q2 FY27 EBITDA of ₹146 crore a quarter.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The capacity has now increased from 6 lakh cases per annum to 36 lakh cases per annum."
+     },
+     {
+      "doc": "T3",
+      "quote": "On the back of this expansion, TI expects savings in bottling costs to the tune of INR 10 crore per annum."
+     }
+    ],
+    "watch": "Most of the saving is already in the numbers, so the remaining upside is small."
+   },
+   {
+    "name": "Nigeria subsidiary",
+    "kind": "geography",
+    "what": "The board approved a wholly owned subsidiary in Nigeria, with an analyst citing investment of up to ₹30 crore. It is built around an existing Nigerian business of about 2.5 lakh cases that came with Imperial Blue, where Pernod had invested over a couple of years.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval 29 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "existing business in Nigeria for around 2.5 lakh cases"
+    },
+    "numbers_note": "The 'up to ₹30 crore' figure was stated in an analyst's question and was not restated by management, so it is left out of the numbers.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "2.5 lakh cases a year is under 1% of a company selling about 8.9 million cases a quarter (about 35 million a year).",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So we have an existing business in Nigeria for around 2.5 lakh cases, and that is what we see the opportunity there."
+     },
+     {
+      "doc": "F034",
+      "quote": "Incorporation of a wholly-owned subsidiary in Nigeria"
+     }
+    ],
+    "watch": "There have been no updates since approval, and it is tiny relative to the company."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-30",
+    "kind": "acquisition",
+    "with": "Pernod Ricard India Private Limited",
+    "what": "Slump-sale acquisition of the Imperial Blue business",
+    "opens": "Pan-India whisky scale and distribution beyond South India",
+    "value_cr": 3442,
+    "doc": "F008",
+    "quote": "the Company has successfully completed the acquisition of the Business Undertaking of Pernod Ricard India Private Limited, as a going concern, on a slump sale basis"
+   },
+   {
+    "date": "2026-09-02",
+    "kind": "partnership",
+    "with": "Black Tiger Distilleries (Bodega), with Productos Finos de Agave and Mansha Group",
+    "what": "30% stake for ₹22 crore in two tranches",
+    "opens": "Entry into tequila and agave spirits",
+    "value_cr": 22,
+    "doc": "F055",
+    "quote": "BTD is a private limited company incorporated under the laws of India, engaged in the business of tequila and agave spirits."
+   },
+   {
+    "date": "2026-06-26",
+    "kind": "partnership",
+    "with": "Round the Cocktails Private Limited (Bartisans)",
+    "what": "Follow-on investment raising stake to 41.45%",
+    "opens": "Ready-to-drink cocktails and mixers, quick-commerce channel",
+    "value_cr": 2,
+    "doc": "F038",
+    "quote": "Post the completion of the aforesaid investments, the Company’s shareholding percentage in Bartisans shall stand increased to 41.45%."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Spaceman Spirits Lab",
+    "what": "Minority stake plus usership agreement to distribute SSL brands",
+    "opens": "Craft gin, vodka and rum at premium price points",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "As on date, we own 21.36% of SSL with a clear intent to increase our stake in times to come."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Packaging (glass) inflation since the West Asia crisis, now joined by rising ENA (grain spirit) prices",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "While exiting Q2 FY27, ENA prices have also started to show an inflationary trend with rising fuel and grain costs."
+   },
+   {
+    "condition": "Karnataka excise reform cut consumer prices and lifted Prestige & Above volumes",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "During Q2, Imperial Blue Whisky recorded its highest ever quarterly volumes in the state with market shares crossing 40%, a massive 900 bps increase on a quarter-on-quarter basis."
+   },
+   {
+    "condition": "India-UK FTA halves customs duty on Scotch imported for Imperial Blue (150% to 75%). In July management expected the benefit from Q3 FY27; in October it declined to say, citing a classification issue, and a DRI seizure memo followed (F072).",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So, with respect to UK FTA, the kind of benefits that we have taken as a part of the upper end of the margin guidance of 18% is approximately 100 basis points on a consolidated basis on a full year perspective."
+   },
+   {
+    "condition": "Early ordering reforms in Tamil Nadu, the largest brandy market, where the company sells under 0.5 million cases against a past peak of about 3 million",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Further, there are early signals of reform in Tamil Nadu, the largest brandy market in India."
+   },
+   {
+    "condition": "Maharashtra-Made Liquor category, introduced in 2025, took volume from the prestige whisky segment in Maharashtra",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "it has certainly had an impact in the relevant category for Imperial Blue, which is a prestige category"
+   }
+  ],
+  "summary": "The big new thing is Imperial Blue, the whisky business bought from Pernod Ricard for ₹3,442 crore in late 2025. It is already more than half of volume and the main reason trailing sales rose from ₹1,531 crore to ₹3,653 crore, so it is the business itself rather than an add-on. It also brought ₹35 crore a quarter of amortisation, about ₹69 crore a quarter of interest and TSMA exit costs, so reported Q2 FY27 profit fell to ₹22 crore from ₹53 crore. Management targets a 16-18% EBITDA margin by FY29 (14.1% in Q2 FY27) through cost savings, price increases and lower Scotch duty under the India-UK FTA. Packaging and ENA inflation (about ₹25 crore a quarter) and a customs dispute over Scotch imports now cloud that path. Around it sit small new bets with no disclosed revenue: own luxury brands (Monarch, Seven Islands), craft spirits via a Spaceman Spirits Lab stake, a 30% stake in Bodega tequila for ₹22 crore, a Bartisans cocktails stake and a small Nigeria business. None of these is likely to exceed a few percent of sales on what the documents state. Management's step-up to mid-teens volume growth from FY28 rests on new launches not yet disclosed. Karnataka excise reform is a clear tailwind today, and Tamil Nadu reform is a possible future one.",
+  "nothing_new_because": null
+ }
+}

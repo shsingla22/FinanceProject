@@ -1,0 +1,806 @@
+{
+ "symbol": "MASTEK",
+ "stamp": "b5c47128e5ef185bfd035c2ee95b2949",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:46:28",
+ "usage": {
+  "input": 104419,
+  "output": 13877,
+  "seconds": 110
+ },
+ "cost_usd": 0.6952160000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3848.0,
+   "sales_prev_ttm_cr": 3630.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1019.0,
+   "sales_growth_latest_quarter": 0.08404255319148946,
+   "opm_pct": 14.0,
+   "industry": "Computers - Software & Consulting",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 844
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106831567",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106714024",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106599816",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106510250",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-23",
+    "title": "Investor presentation",
+    "doc_id": "106826454",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-21",
+    "title": "Investor presentation",
+    "doc_id": "106705749",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Change in Management — appointment of Chief Financial Officer",
+    "doc_id": "106437799",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — Mastek Appoints Deepak Kedia as Chief Financial Officer",
+    "doc_id": "106439415",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Press Release — a press release dated December 30, 2025, titled \"Press Release titled Mastek Strengthens its Board with the Appointment of Google Tech Leader Marc Berson , which is being issued by Mastek Inc, a step-down subsidiary of the Company in the United States\".",
+    "doc_id": "106482176",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — initiation of the process of voluntary winding up of Mastek Systems (Malaysia) Sdn. Bhd., a step-down subsidiary of the Company.",
+    "doc_id": "106493343",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Board meeting held on January 20, 2026 for approval of Financial Results Q3 FY 2025-26 and Interim Dividend.",
+    "doc_id": "106502963",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Mastek Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106502964",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — a press release dated January 21, 2026, titled \"Press Release Q3FY26\".",
+    "doc_id": "106502968",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Mastek Expands Leeds Office, Strengthening AI-Led Innovation and Long-Term Commitment to the UK \".",
+    "doc_id": "106529551",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \" Mastek Recognized as a Leader for AI-led Digital Transformation in the Mid-Market Segment \".",
+    "doc_id": "106533608",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Press Release — a press release dated February 25, 2026, titled \"Mastek (UK) Ltd. Recognised by EcoVadis for Sustainability Excellence\".",
+    "doc_id": "106544376",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Press Release — a press release dated February 27, 2026, titled Mastek Secures 5 Year £49m Home Office Biometrics Application Development & Environment Service (HADES) 2026 with UK's Home Office's Biometrics Portfolio .",
+    "doc_id": "106546491",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Press Release — a press release dated March 05, 2026, titled \"Mastek Secures £85m Framework Engineering Contract with UK Home Office's Migration & Borders Technology Portfolio to Scale the ATLAS Platform\".",
+    "doc_id": "106550163",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Press Release — a press release dated March 17, 2026, titled \"Mastek secures initial £15million contract with the Financial Conduct Authority to strengthen its digital delivery capability.\".",
+    "doc_id": "106558940",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Intimation of Grant of Options to identified employees under Employee Stock Options Plans",
+    "doc_id": "106576513",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 17, 2026.",
+    "doc_id": "106592693",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Outcome of Board Meeting — Mastek Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106592698",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Press Release — a press release dated April 17, 2026, titled \"Press Release and Investor Presentation\".",
+    "doc_id": "106592744",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — execution of MOU for Sale of Asset",
+    "doc_id": "106599949",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Change in Management — change in Senior Management Personnel",
+    "doc_id": "106628064",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled \" Mastek Appoints Amit Gajwani as Chief Operating Officer \".",
+    "doc_id": "106628151",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Action(s) taken or orders passed — Intimation of receipt of Final Assessment Order from the Income Tax Department for the FY 2022-23",
+    "doc_id": "106654173",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Action(s) taken or orders passed — resubmission of Intimation regarding receipt Final Assessment Order from the Income Tax Department for FY 2022 23 pursuant to clarification sought by BSE Limited.",
+    "doc_id": "106655344",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Press Release — a press release dated Jun 29, 2026, titled \"Mastek Partners with Yanbu Cement Company to Modernise its Production to Dispatch Operations .",
+    "doc_id": "106679149",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Press Release — a press release dated July 03, 2026, titled \"Press Release titled Mastek Featured in 100 Years in Monarchy and Democracy Publication for Contributions to the United Kingdom \".",
+    "doc_id": "106685315",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 21, 2026.",
+    "doc_id": "106705493",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Mastek Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106705513",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"Press Release/ Media Release\".",
+    "doc_id": "106705747",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \" Mastek and Innovaccer Partner to Accelerate AI-Powered Healthcare Transformation\".",
+    "doc_id": "106721940",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Updates — 'Intimation of date of 44th Annual General Meeting of the Company. '.",
+    "doc_id": "106739295",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — the letter to shareholders - Annual Report FY 2025-26.",
+    "doc_id": "106745527",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — Update on Sale of Assets.",
+    "doc_id": "106747606",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — Intimation of cancellation of Non-Deal Roadshow scheduled to be held on August 26, 2026",
+    "doc_id": "106755642",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Change in Management — Cessation of Directorship upon Completion of Tenure of an Independent Director",
+    "doc_id": "106769840",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Press Release — a press release dated October 05, 2026, titled \"Mastek Reimagines Enterprise Software with AI-Native Services as Software (SaS)\".",
+    "doc_id": "106806670",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Press Release — a press release dated October 08, 2026, titled \"Mastek Selected by Staffordshire County Council to Drive AI Enabled -Oracle Cloud Transformation\".",
+    "doc_id": "106810765",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Press Release — a press release dated October 12, 2026, titled Mastek and CORT Win ISG Paragon Partnership of the Year 2026 for North America, Recognizing a Decade of Digital Transformation",
+    "doc_id": "106814162",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Mastek Limited has submitted to the Exchange regarding outcome of the Board Meeting for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106826388",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"Press Release and Investor Presentation\".",
+    "doc_id": "106826441",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled, Mastek Expands Trichy Centre to Create Future-Ready Technology and Talent Hub\".",
+    "doc_id": "106831840",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Appointment of Mr. Niraj Khemka as Vice President Finance and is leading Investor Relations",
+    "doc_id": "106835850",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Intimation regarding change in Corporate office & Correspondence address of RTA of the Company - Kfin Technologies Limited.'.",
+    "doc_id": "106846800",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "General Updates — Intimation of Compounding Order from the Reserve Bank of India.",
+    "doc_id": "106862520",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "General Updates — Appointment of M/s. B S R & Co. LLP as the Statutory Auditors of the Company.",
+    "doc_id": "106865446",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — 'Intimation of cancellation of Analyst / Institutional Investor Meet scheduled to be held on November 27,2026'.",
+    "doc_id": "106872483",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Action(s) taken or orders passed — Imposition of Fines by Stock Exchanges.",
+    "doc_id": "106874847",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Press Release — a press release dated December 10, 2026, titled University of Portsmouth partners with Mastek to accelerate finance and procurement transformation with Oracle Fusion Cloud\".",
+    "doc_id": "106883539",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Mastek is an IT services company that sells digital and application engineering, Oracle cloud and enterprise application implementation, data and AI services, and managed services. Its customers are mainly UK government bodies, healthcare organisations and private companies. In Q2FY27, UK & Europe made up 67.8% of revenue, the US 21.2% and Asia-Pacific/Middle East (AMEA) 11.0%. By industry, Government & Education was 44.4%, Health & Life Sciences 18.4% and Financial Services 16.9%, and 57.1% of revenue was time-and-material against 42.9% fixed price. Quarterly revenue first crossed ₹1,000 crore in Q2FY27 at ₹1,018.7 crore, with an operating EBITDA margin of 14.4%.",
+  "new": [
+   {
+    "name": "AI-led deals (AI transformation, AI foundation and AI productivity)",
+    "kind": "technology",
+    "what": "Mastek is recasting itself as an 'AI transformation' company and now reports AI deals separately. The number of AI deals per quarter rose from 26 in Q3FY26 to 53 in Q2FY27. Management says AI deals were about 45% of the order book. AI order intake was $64.0m in Q1FY27 and $41.3m in Q2FY27, and AI revenue will be disclosed from next quarter.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "AI deals tracked from Q2FY26 (25 deals, $7m AI order book); the push to 'AI for business' began in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 396,
+     "target": "AI revenue to be disclosed from next quarter; CEO says AI is 'already contributing a significant percentage of our overall revenue'",
+     "market": null
+    },
+    "numbers_note": "order_value_cr is the Q2FY27 AI order intake of $41.3m, converted at ₹95.84/$. That rate is implied by P1's backlog of ₹2,742.8 crore = $286.2mn. AI revenue is not disclosed.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "AI deals are stated as about 45% of the order book. AI order intake over the last four reported quarters was $16.9m + $27.5m + $64.0m + $41.3m = $149.7m, against FY26 revenue of $421.2m. Much of this, however, is existing-type work delivered with AI.",
+    "earnings_effect": "Mixed. Per T1, AI transformation and AI foundation deals earn 40%+ gross margin, sometimes above 50%. AI productivity deals are price-aggressive and compress margins up front. This changed from April 2026 (T3), when management said AI deals were 'within the same range of our current gross margin percentages'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As mentioned by Umang, our AI momentum continues, and in this quarter, we closed 53 orders, which were AI deals, and almost 45% of the total order book were AI deals."
+     },
+     {
+      "doc": "T1",
+      "quote": "From a margin standpoint on AI businesses, AI transformation or AI foundation kind of deals are running with a good margin of 40% plus gross margin and sometimes even running north of 50% plus gross margin kind of businesses."
+     },
+     {
+      "doc": "P1",
+      "quote": "AI deals gaining traction; 53 new deals this quarter compared to 43 in the previous quarter including foray into cybersecurity solutions"
+     }
+    ],
+    "watch": "AI order intake fell from $64.0m to $41.3m quarter on quarter, AI revenue is not yet disclosed, and AI productivity deals cut prices on existing work."
+   },
+   {
+    "name": "Service-as-a-Software (SaS)",
+    "kind": "product",
+    "what": "This is a new offering that combines Oracle/Salesforce, engineering and data skills to replace clients' traditional SaaS software with AI-native systems that Mastek builds and runs. Mastek first used it internally for its own CRM, recruitment, payables and expense systems. It launched it externally in Q2FY27 (press release 5 October 2026) and has closed its first few deals. The largest is a multi-million-dollar contract with a US senior care provider: a 16-month build followed by 36 months of operations.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Launched in Q2FY27 (July–September 2026); press release dated 2026-10-05",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The senior care deal is described only as 'multi-million dollar'; no value is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order book or target for SaS, only 'first few deals' and one multi-million-dollar contract.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As we launch these learnings into the market, we've already closed our first few deals on Service-as-a-software, and we are seeing good momentum as we go forward."
+     },
+     {
+      "doc": "P1",
+      "quote": "The engagement includes a 16-month build phase followed by 36 months of operations."
+     }
+    ],
+    "watch": "It is unproven whether clients will replace established SaaS products with bespoke builds at scale, and whether these build-and-run contracts are profitable."
+   },
+   {
+    "name": "Innovaccer partnership in healthcare AI",
+    "kind": "partnership",
+    "what": "In August 2026 Mastek partnered with Innovaccer, a healthcare data platform company. Mastek says it will be one of Innovaccer's largest partners globally, delivering AI transformation for healthcare and life sciences clients on Innovaccer's platform. A pipeline has already been built.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Press release dated 2026-08-03",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "target": null,
+     "market": "Pipeline visibility of $50m+ (about ₹479 crore)"
+    },
+    "numbers_note": "The $50m+ is pipeline, not orders. It is converted at ₹95.84/$, the rate implied by P1's backlog.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The only sizing is a $50m+ pipeline (about ₹479 crore), against last-four-quarter sales of ₹3,848 crore. Even if all of it were won and delivered over several years, it would be a low single-digit share of annual sales.",
+    "earnings_effect": "Not stated specifically. Management says AI transformation deals of this kind earn 40%+ gross margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And we will be partnering with Innovaccer as one of their largest partners globally to help transform Healthcare & Life Sciences businesses on the back of the contextual data platform that Innovaccer provides."
+     },
+     {
+      "doc": "P1",
+      "quote": "Rapid build up in pipeline, visibility of $50m+"
+     }
+    ],
+    "watch": "No orders from the partnership are stated yet, and Mastek's healthcare revenue is currently shrinking."
+   },
+   {
+    "name": "UK Energy & Utilities vertical",
+    "kind": "customer_class",
+    "what": "Mastek has entered energy and utilities in the UK, a sector it did not previously serve. It is using the same framework- and RFP-based approach it uses with the public sector. It has landed three frameworks in about 90–120 days and has started winning contracts under them.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Q2FY27 (frameworks landed over the 90–120 days before the 26 October 2026 call)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No values are given for the frameworks or the contracts won under them.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Happy to report that we've landed three new frameworks in energy and utilities and also started landing new contracts within these frameworks."
+     }
+    ],
+    "watch": "Frameworks do not guarantee spend, and no contract values have been disclosed."
+   },
+   {
+    "name": "Cybersecurity for AI (UK public sector)",
+    "kind": "product",
+    "what": "Mastek added cyber assurance to its 'AI foundation' offering after investing in it within its UK public sector business. In Q2FY27 it won its first significant contracts, including a multi-year, multi-million-dollar role as Cyber Security Service Delivery Partner to a UK central government department.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First wins in Q2FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The central government deal is described only as 'multi-million dollar'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order value or target is stated.",
+    "earnings_effect": "Not stated specifically. AI foundation deals, which include security, are said to run at 40%+ gross margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And this quarter, again, we saw our first few significant wins in the Cyber for AI space."
+     },
+     {
+      "doc": "P1",
+      "quote": "Mastek secured a strategic role as Cyber Security Service Delivery Partner, strengthening international cyber resilience for one of the UK’s most security-critical departments."
+     }
+    ],
+    "watch": "Security-cleared, localised staffing in the UK is the same factor management blames for a 200 bps margin drop."
+   },
+   {
+    "name": "Financial Services as a third major vertical (UK regulators and banks)",
+    "kind": "customer_class",
+    "what": "Financial Services was a small vertical until recently. Wins such as the Bank of England, an initial £15m Financial Conduct Authority contract and a circa $20m new account are now making it Mastek's fastest-growing industry. Its share of revenue rose from 12.6% in Q2FY26 to 16.9% in Q2FY27, and it grew about 16% sequentially in Q2FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Large wins from FY26 (Bank of England earlier in FY26, a circa $20m account in Q3FY26, FCA in March 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Q2FY27",
+     "share_of_sales_pct": 16.9,
+     "growth_pct": 16.4,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "growth_pct is sequential (QoQ) growth per P1. The CFO said 15.3% and the CEO 'more than 16%'. Rupee revenue is not stated separately.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The vertical is already 16.9% of Q2FY27 revenue, up from 12.6% a year earlier.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Strong momentum in key verticals, sequential growth led by Financial Services (16.4%) and Government & Education (7.1%)"
+     },
+     {
+      "doc": "T4",
+      "quote": "gives us the confidence of developing financial services as the third sector after Healthcare and Public Sector for Mastek"
+     }
+    ],
+    "watch": "Growth rests on a few UK regulator accounts, and North American financial services is still described as 'early stages'."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-05",
+    "what": "£85m framework engineering contract to scale the ATLAS platform",
+    "customer": "UK Home Office, Migration & Borders Technology Portfolio",
+    "value_cr": 1039,
+    "new_segment": false,
+    "doc": "F012",
+    "quote": "Mastek Secures £85m Framework Engineering Contract with UK Home Office's Migration & Borders Technology Portfolio to Scale the ATLAS Platform"
+   },
+   {
+    "date": "2026-02-27",
+    "what": "Five-year £49m HADES biometrics application development contract, a renewal with expanded scope",
+    "customer": "UK Home Office Biometrics Portfolio",
+    "value_cr": 599,
+    "new_segment": false,
+    "doc": "F011",
+    "quote": "Mastek Secures 5 Year £49m Home Office Biometrics Application Development & Environment Service (HADES) 2026 with UK's Home Office's Biometrics Portfolio"
+   },
+   {
+    "date": "2026-07-22",
+    "what": "Five-year $25m AI transformation deal on Salesforce Agentforce. Its start has been delayed until after the US mid-term elections.",
+    "customer": "US Federal security agency",
+    "value_cr": 237,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "for example, the deal that we've signed in North America, it's a 5-year deal, $25 million."
+   },
+   {
+    "date": "2026-01-21",
+    "what": "Circa $20m deal with a new large financial services account (value at ₹85/$ by default)",
+    "customer": null,
+    "value_cr": 170,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "And now this quarter, we are very happy to announce that we've won one new large account in a circa $20 million deal."
+   },
+   {
+    "date": "2026-03-17",
+    "what": "Initial £15m digital delivery contract",
+    "customer": "Financial Conduct Authority (UK)",
+    "value_cr": 183,
+    "new_segment": false,
+    "doc": "F013",
+    "quote": "Mastek secures initial £15million contract with the Financial Conduct Authority to strengthen its digital delivery capability."
+   },
+   {
+    "date": "2026-10-26",
+    "what": "Five-year, $10m+ AI-productivity POD services deal that replaced an incumbent",
+    "customer": "NYSE-listed global dental technology company",
+    "value_cr": 96,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "And it's a 10 million plus transaction, another large deal for North America in this quarter"
+   },
+   {
+    "date": "2026-10-23",
+    "what": "Multi-million-dollar Service-as-Software build-and-run contract for an AI-powered clinical platform",
+    "customer": "US multi-practice senior care and skilled nursing provider",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "Mastek secured a Service-as-Software engagement with a US multi-practice senior care and skilled nursing provider to build and operate a bespoke, AI-powered core clinical platform tailored to the client’s care workflows."
+   },
+   {
+    "date": "2026-10-23",
+    "what": "Multi-year cybersecurity service delivery partner role",
+    "customer": "UK central government department",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "Mastek secured a strategic role as Cyber Security Service Delivery Partner, strengthening international cyber resilience for one of the UK’s most security-critical departments."
+   },
+   {
+    "date": "2026-07-21",
+    "what": "Five-year healthcare transformation and managed services engagement",
+    "customer": "Listed hospital group, Saudi Arabia",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Mastek secured a strategic five-year engagement with one of KSA’s fastest-growing listed hospital groups to power a major Vision 2030 healthcare transformation."
+   },
+   {
+    "date": "2026-10-08",
+    "what": "AI-enabled Oracle Cloud transformation",
+    "customer": "Staffordshire County Council",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F035",
+    "quote": "Mastek Selected by Staffordshire County Council to Drive AI Enabled -Oracle Cloud Transformation"
+   }
+  ],
+  "order_book": {
+   "value_cr": 2742.8,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "12 months order backlog is at Rs 2,742.8 crore ($286.2mn) as on 30th September 2026 reflecting 10.4% growth in rupee terms on Y-o-Y basis and 2.3% growth in dollar terms on Y-o-Y basis."
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-03",
+    "kind": "partnership",
+    "with": "Innovaccer",
+    "what": "A partnership to deliver AI-powered healthcare transformation on Innovaccer's contextual data platform, with Mastek as one of its largest global partners",
+    "opens": "AI transformation deals with healthcare and life sciences clients globally, especially in North America; pipeline of $50m+",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "Mastek and Innovaccer Partner to Accelerate AI-Powered Healthcare Transformation"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "AI makes IT work faster, so clients demand steep price cuts at renewal and productivity give-backs. Discounts are typically about 15% and up to 20–25% in a few cases.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "The renewals clearly are being extremely price competitive."
+   },
+   {
+    "condition": "Demand for AI-native transformation work is rising, and those deals close and execute faster",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "because those deals are consistently coming in, and the demand cycle on those is much stronger and much higher."
+   },
+   {
+    "condition": "The new UK government is asking for more localised, security-cleared staff. Management puts the resulting adverse project-mix effect at about 200 bps of margin. The UK is 60–65% of the business.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "There is definitely a big ask in the UK in the current cabinet or the minister, wherein they're asking for more localization and security cleared resources."
+   },
+   {
+    "condition": "A change of UK prime minister and a pending budget have put some UK public sector contracts on hold or cancelled them, which softened Q2 order intake",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "few of the contracts that were to be decided have been put on hold or canceled"
+   },
+   {
+    "condition": "West Asia geopolitical instability is delaying Middle East orders and collections, raising bench costs",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "However, the overall outlook for Middle East continues to be uncertain."
+   }
+  ],
+  "summary": "Mastek is mostly an established UK-centred IT services firm. What is new is its push into AI-led work. AI deals rose to 53 in Q2FY27, are about 45% of the order book, and AI order intake was $41.3m in the quarter, but AI revenue is not yet disclosed and much of it is AI applied to existing services. Smaller genuinely new lines are at first-order stage with no values stated: Service-as-a-Software (an AI-native replacement for clients' SaaS), UK energy and utilities frameworks, cybersecurity for AI, and the Innovaccer healthcare partnership, which has a $50m+ pipeline (about ₹479 crore). Financial Services, built on UK regulator wins, is the one new vertical already visible in the numbers, at 16.9% of revenue against 12.6% a year earlier. On earnings, AI transformation work is said to carry 40%+ gross margins, but AI productivity deals compress prices. The operating EBITDA margin has fallen to 14.4%, against 16.5–17% targeted in January 2026; management now aims to recover at least 160 bps in the medium term. Still unproven: the 12-month backlog fell 7.7% in dollar terms in Q2 as the $25m US federal deal was delayed; a £100m+ UK NHS contract is only being bid for; and none of the new offerings has disclosed revenue.",
+  "nothing_new_because": null
+ }
+}

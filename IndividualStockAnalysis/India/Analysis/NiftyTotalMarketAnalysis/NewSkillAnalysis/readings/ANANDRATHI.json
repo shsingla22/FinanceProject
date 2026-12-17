@@ -1,0 +1,703 @@
+{
+ "symbol": "ANANDRATHI",
+ "stamp": "c462b60827f32347bf8f5512c82b7d80",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:54:41",
+ "usage": {
+  "input": 118056,
+  "output": 12269,
+  "seconds": 98
+ },
+ "cost_usd": 0.717604,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1244.0,
+   "sales_prev_ttm_cr": 1030.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 344.0,
+   "sales_growth_latest_quarter": 0.1582491582491583,
+   "opm_pct": 34.0,
+   "industry": "Financial Products Distributor",
+   "broad_industry": "Capital Markets",
+   "market_value_rank": 252
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106819864",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106698205",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106589162",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106500661",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-09",
+    "title": "Investor presentation",
+    "doc_id": "106812949",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-09",
+    "title": "Investor presentation",
+    "doc_id": "106692487",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Acquisition — Infusion of Capital in Anand Rathi Wealth UK Limited",
+    "doc_id": "106448010",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Acquisition — infusion of further capital in Anand Rathi Wealth UK Limited",
+    "doc_id": "106454321",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — full authorisation granted by Financial Conduct Authority (FCA) to Anand Rathi Wealth UK Limited",
+    "doc_id": "106460948",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106471643",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Outcome of Board Meeting — Outcome of the Board meeting held on Monday, January 12, 2026 as under: 1. Unaudited Financial Results (Standalone & Consolidated) of the Company for the third quarter and nine months ended 31st December, 2025;2. Appointment of Mr. Adesh Kumar Gupta (DIN:00020403) as an Additional Director in the category of Non-Executive Independent Director;3. Appointment of Mr. Debasish Panda (DIN: 06479085) as",
+    "doc_id": "106495036",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Outcome of Board Meeting — Anand Rathi Wealth Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106495057",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Press Release — a press release dated January 12, 2026, titled \"Anand Rathi Wealth Limited has informed the Exchange regarding a press release dated January 12, 2026\".",
+    "doc_id": "106495062",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — Intimation of grant ESOPs",
+    "doc_id": "106495092",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106495122",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Cessation — Completion of tenure of Mr Mohan Vasant Tanksale as Independent Director of the company w.e.f. February 05, 2026.",
+    "doc_id": "106522189",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Corrigendum to Postal Ballot Notice dated 12th January, 2026.",
+    "doc_id": "106524319",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "General Updates — Intimation of incorporation of Wholly Owned Subsidiary",
+    "doc_id": "106536996",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Cessation — Cessation of Mr. Kishan Gopal Somani, Mr. Ramesh Chandak and Mrs. Sudha Pravin Navandar as Independent Directors of the company w.e.f. March 14, 2026.",
+    "doc_id": "106557669",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — Anand Rathi Wealth Limited has informed the Exchange SEBI has taken on record final Private Placement Memorandum for the launch of new scheme/(s) of ARWL NIFTY Accelerator Series I by Anand Rathi AIF III Trust (Anand Rathi Wealth Limited as a sponsor)",
+    "doc_id": "106558521",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — Anand Rathi Wealth Limited has informed the Exchange in furtherance to our intimation dated 30th March, 2026, regarding proposed Board Meeting scheduled to be held on Thursday, i.e. 09th April, 2026, this is to inform you that the Board of Directors in its meeting inter-alia would also consider a proposal for Issuance of Bonus Shares to the shareholders of the Company.",
+    "doc_id": "106580462",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Outcome of Board Meeting — Anand Rathi Wealth Limited has submitted to the Exchange, Board has approved/taken on record the following matters: 1. Audited financial results (standalone and consolidated) for the fourth quarter and financial year ended March 31, 2026;2..Final Dividend of Rs. 7 per equity share (140 % of face value of Rs. 5/- each) for the financial year 2025-26, subject to approval by the Members of the Compan",
+    "doc_id": "106584827",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Bonus — Anand Rathi Wealth Limited has informed the Exchange that the Board of Directors at its meeting held on April 09, 2026, have considered and approved bonus at the ratio of 1 : 1, i.e 1 Equity Shares for every 1 Equity Shares held.",
+    "doc_id": "106584867",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Press Release — a press release dated April 09, 2026, titled \"Press Release dated 09th April, 2026\".",
+    "doc_id": "106584886",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Press Release — a press release dated April 10, 2026, titled \"Press Release dated 10th April, 2026 Anand Rathi Wealth Limited crosses Rs. 1 Lakh Crores in Asset Under Management\".",
+    "doc_id": "106586449",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the financial year 2025-26",
+    "doc_id": "106601723",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — the resolutions passed by the members in the 31st AGM of the Company",
+    "doc_id": "106634889",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Change in Management — appointment of Mr. Chirag Ramesh Muni as Chief Process Officer.",
+    "doc_id": "106651643",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — Intimation of Allotment of Bonus Equity Shares",
+    "doc_id": "106654410",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Change in Management — Appointment of Mr. Chintak Shah as Head-NRI .",
+    "doc_id": "106663495",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Outcome of Board Meeting — Anand Rathi Wealth Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026. Board has approved/taken on record the following matters: 1. Unaudited financial results (standalone and consolidated) for the first quarter ended June 30, 2026;2. Limited Review Report on the unaudited financial results (standalone and consolidated) of the Company for the first quart",
+    "doc_id": "106692337",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Press Release — a press release dated July 09, 2026, titled \"Press Release dated 09th July, 2026\".",
+    "doc_id": "106692390",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Outcome of Board Meeting — Revised Outcome of Board meeting held on Thursday, 09th July, 2026 board has, approved the following:1. Unaudited financial results (standalone and consolidated) for the first quarter ended June 30, 2026;2. Limited Review Report on the unaudited financial results (standalone and consolidated) of the Company for the first quarter ended 30th June, 2026 issued by Statutory Auditor, M/s kkc & associat",
+    "doc_id": "106692590",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — Anand Rathi FME (IFSC) Private Limited, a wholly owned subsidiary of Anand Rathi Wealth Limited has received In-principle approval from the International Financial Services Centres Authority (IFSCA)",
+    "doc_id": "106699777",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Acquisition — Intimation of further investment through subscribing right issue of equity shares of its wholly owned subsidiary \"Anand Rathi FME (IFSC) Private Limited",
+    "doc_id": "106766246",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "General Updates — ARFME has received a certificate of registration from IFSCA as a Registered Fund Management Entity (Non-retail) at the International Financial Services Centre (\"IFSC\"), Gift City, Gujarat",
+    "doc_id": "106779985",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Outcome of Board Meeting — Anand Rathi Wealth Limited has submitted to the Exchange, Board has approved/taken on record the following matters:1.Unaudited financial results (standalone and consolidated) for the second quarter and half year ended 30th September, 2026; 2.Limited Review Report on the unaudited financial results (standalone and consolidated) of the Company for the second quarter and half year ended 30th Septembe",
+    "doc_id": "106812846",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Press Release — a press release dated October 09, 2026, titled \"Press Release dated 09th October, 2026\".",
+    "doc_id": "106812854",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Acquisition — Intimation under Regulation 30 of SEBI (LODR) Regulation, 2015 - Investment in Anand Rathi Wealth UK Limited",
+    "doc_id": "106862362",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release — Press Release titled as Gifting of Anand Rathi Wealth Limited Shares by Shri. Anand Rathi (Promoter) from his personal shareholding\".",
+    "doc_id": "106862421",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Acquisition — Acquisition of 4,500 Unsecured, Unrated and Unlisted Optionally Convertible Debentures aggregating to Rs. 45.00 Crores.",
+    "doc_id": "106866493",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — -Proceedings of Postal Ballot",
+    "doc_id": "106870500",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Anand Rathi Wealth is a private wealth manager for rich Indian families. It distributes mutual funds and structured products (market-linked debentures, mostly issued by group NBFC Anand Rathi Global Finance) through 431 relationship managers to 14,309 client families, with ₹1,08,377 crore of AUM at September 2026. In Q2 FY27, mutual fund distribution earned ₹144.5 crore of ₹356.6 crore total revenue (about 41%). 'Other financial products', mainly structured products, earned ₹197.9 crore (about 55%). IT-enabled services and other income made up the rest. Small digital businesses also exist: Digital Wealth for the mass affluent (₹2,531 crore AUM) and the OFA software platform for mutual fund distributors.",
+  "new": [
+   {
+    "name": "GIFT City fund management entity (Anand Rathi FME (IFSC))",
+    "kind": "business_line",
+    "what": "The company set up a wholly owned subsidiary in GIFT City in February 2026 and put more capital into it through a rights issue. IFSCA registered it as a non-retail Fund Management Entity in September 2026. Management plans two funds within two to three months of the October 2026 call. The funds would bring money from NRIs and foreign investors into India, offering the company's existing mix of mutual funds and structured products. Management says it will only bring money in, not take it out.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Subsidiary incorporated 16 February 2026; in-principle approval July 2026; registration certificate 11 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Two funds in the next 2-3 months; nothing provisioned in FY27 revenue or PAT guidance",
+     "market": null
+    },
+    "numbers_note": "The rights-issue amount (F029) is not stated in the text provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says it does not want to 'count my eggs today' and has put nothing for GIFT City into its FY27 guidance of ₹1,415 crore revenue. No size, AUM or revenue target is given.",
+    "earnings_effect": "Not stated. It is in an investment phase and excluded from guidance.",
+    "evidence": [
+     {
+      "doc": "F030",
+      "quote": "Pursuant to the aforesaid Certificate of Registration, ARFME shall commence its business activities and is authorised to undertake fund management activities in accordance with the applicable laws, regulations and conditions prescribed by IFSCA."
+     },
+     {
+      "doc": "T1",
+      "quote": "Vishal sir, two and in the next 2- 3 months, latest."
+     },
+     {
+      "doc": "T1",
+      "quote": "Should I plan as any revenue you should go with, for my first 20%-25% PAT growth or revenue guidance for this year, I have not provisioned anything."
+     }
+    ],
+    "watch": "No fund has launched yet, and it is unproven whether foreign or NRI investors will buy the India proposition through this platform."
+   },
+   {
+    "name": "Own mutual fund (AMC) licence application",
+    "kind": "business_line",
+    "what": "In July 2026 the board approved applying for a mutual fund (AMC) licence. The AMC would be a wholly owned subsidiary of the listed company, which would move it from pure distribution into product manufacturing. In October 2026 the CFO said the application data was nearly ready and filing was expected around 20 October or by month-end. The joint CEO says the AMC will not offer 'me-too' long-only funds, but he has not said what it will offer. Between T2 and T1 the plan moved from board consent to near-filing; no licence has been granted.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board consent disclosed on the July 2026 call; filing expected October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "On T1 the CFO first says 'we applied' and then says filing can happen 'up to 20th of October', so whether it has actually been filed is not confirmed in the documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no product plan, AUM or revenue target for the AMC. Management deliberately withheld details.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So yes, we have just got a Board consent approval to apply for an AMC license."
+     },
+     {
+      "doc": "T1",
+      "quote": "but I'm so happy and excited for the fact that the group has decided an AMC inside this company."
+     },
+     {
+      "doc": "T1",
+      "quote": "What we will build will again, of course, unfold for people to see, but it's not going to be me-too, for sure."
+     }
+    ],
+    "watch": "The licence is not yet granted. Running its own funds could also create a conflict with the company's distribution model and its 'selling what you buy' stance."
+   },
+   {
+    "name": "UK wealth subsidiary (Anand Rathi Wealth UK)",
+    "kind": "geography",
+    "what": "A wholly owned UK subsidiary received full FCA authorisation in December 2025. It has started operations in London to serve NRIs and UK investors in India. It has built a tax-efficient fund-of-funds structure listed in the UK with 11 schemes. In November 2026 the company approved up to GBP 500,000 more equity, on top of about GBP 500,000 put in during November 2025.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "FCA authorisation December 2025. Operations began around Q1 FY27 per T2; T1 says 'last quarter'.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capital infused is about GBP 0.5 million (GBP 100 plus GBP 499,900) plus up to GBP 500,000 approved. The documents give no GBP-to-rupee rate, so no crore figure is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, AUM or client figure is given. Management says it will build the business brick by brick and that shareholders should not worry about it on a 5-10 year view.",
+    "earnings_effect": "Not stated. It is an early investment phase.",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "we hereby inform about full authorisation granted by Financial Conduct Authority (FCA) to Anand Rathi Wealth UK Limited (wholly-owned subsidiary)."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have made a fund of fund there, 11 schemes, which are listed there, which is very tax efficient."
+     },
+     {
+      "doc": "F033",
+      "quote": "has approved investment of an amount upto GBP 500,000 (Five Hundred Thousand Pounds Only) for subscription to additional equity shares of Anand Rathi Wealth UK Limited, a wholly owned subsidiary of the Company."
+     }
+    ],
+    "watch": "No numbers have been disclosed, and management itself downplays near-term scale."
+   },
+   {
+    "name": "Distribution of third-party structured products",
+    "kind": "product",
+    "what": "Until FY26 the company sold only structured products (market-linked debentures) issued by group NBFC Anand Rathi Global Finance. From about Q3 FY26 it began also distributing products of third-party issuers. Third-party primary issuance was ₹213 crore in Q3 FY26, ₹168 crore in Q4 FY26 and ₹312 crore in Q1 FY27. This reduces reliance on a single group issuer, although management says the group share will stay larger because of credit-risk caution.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q3 FY26 (nil in Q3 FY25)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The figures given are primary issuance volumes (₹312 crore of ₹2,187 crore total primary issuance in Q1 FY27), not revenue.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Third-party issues were about 14% of Q1 FY27 primary issuance (312/2,187). Structured-product-linked 'other financial products' revenue is about 55% of total (₹197.9 crore of ₹356.6 crore in Q2 FY27). If third-party revenue tracked that issuance share it would be roughly 5-8% of sales, but the company does not split the revenue.",
+    "earnings_effect": "Not stated. The yield on structured products overall is about 1.17% per annum on an equivalent basis.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Yes, out of INR 1,815 crores, INR 213 crores were from the third-party compared to nil in the Q3FY '25."
+     },
+     {
+      "doc": "T2",
+      "quote": "INR312 crores of the primary issuances of the third parties."
+     },
+     {
+      "doc": "T3",
+      "quote": "So in Q4, it was INR 168 crores. And for Q3, it was INR 213 crores."
+     }
+    ],
+    "watch": "Management keeps third-party issuance small because of credit risk, so its growth may stay capped."
+   },
+   {
+    "name": "Sponsored AIF – ARWL NIFTY Accelerator Series I",
+    "kind": "product",
+    "what": "The company is sponsor of Anand Rathi AIF III Trust. In March 2026 SEBI took on record the final private placement memorandum for a new scheme, 'ARWL NIFTY Accelerator Series I'. This is a step towards the company sponsoring its own investment vehicle rather than only distributing. None of the calls discusses its size or launch.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "16 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No commitments, AUM or revenue are stated for the AIF in any document.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "SEBI has taken on record final Private Placement Memorandum for the launch of new scheme/(s) of ‘ARWL NIFTY Accelerator Series I’ by Anand Rathi AIF III Trust (Anand Rathi Wealth Limited as a sponsor)."
+     }
+    ],
+    "watch": "Management has not mentioned it on any call, so whether it has raised money is unknown."
+   },
+   {
+    "name": "Platinum segment for the largest client families",
+    "kind": "customer_class",
+    "what": "About two and a half years ago the company created a 'Platinum' segment for its largest families, offering more concentrated strategies aimed at extra risk-adjusted return. The segment grew from about 40-45 families at launch to 211 by March 2026 and about 230 by June 2026. Management projects 450-500 within two years. Clients with ₹50 crore or more of AUM already hold 31% of AUM.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Launched about two and a half years before July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "about 450 to 500 Platinum families in the next 2 years",
+     "market": null
+    },
+    "numbers_note": "The 31% figure is the AUM share of clients with ₹50 crore or more, not formally the Platinum segment.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Revenue for the segment is not split out. Management says fees are not discounted for large clients, so revenue would broadly track AUM.",
+    "earnings_effect": "Management says yields are the same or marginally better than for smaller clients, because no fee discount is given.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "I think Platinum clients would be about 230 now approximately from 211."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, you will see my projection of the platinum number of clients in the next 2 years is about 450 to 500."
+     }
+    ],
+    "watch": "This is a regrouping of existing clients rather than a new revenue line, and its revenue contribution is not disclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-19",
+    "kind": "acquisition",
+    "with": "Anand Rathi Towers Limited (group company, formerly Anand Rathi Home Finance)",
+    "what": "Subscription to unsecured, unrated, unlisted optionally convertible debentures",
+    "opens": "A treasury investment in a group company; it does not open a new business",
+    "value_cr": 45.0,
+    "doc": "F035",
+    "quote": "Company has acquired 4,500 (Four Thousand Five Hundred) Unsecured, Unrated and Unlisted Optionally Convertible Debentures (“OCDs”) of face value of Rs 1,00,000 (Rupees One Lakh only) each, on a private placement basis aggregating to Rs. 45.00 crore."
+   },
+   {
+    "date": "2026-11-16",
+    "kind": "acquisition",
+    "with": "Anand Rathi Wealth UK Limited (wholly owned subsidiary)",
+    "what": "Additional equity of up to GBP 500,000",
+    "opens": "Funds the UK wealth business for NRI and UK clients",
+    "value_cr": null,
+    "doc": "F033",
+    "quote": "has approved investment of an amount upto GBP 500,000 (Five Hundred Thousand Pounds Only) for subscription to additional equity shares of Anand Rathi Wealth UK Limited, a wholly owned subsidiary of the Company."
+   },
+   {
+    "date": "2026-09-02",
+    "kind": "acquisition",
+    "with": "Anand Rathi FME (IFSC) Private Limited (wholly owned subsidiary)",
+    "what": "Rights issue subscription to capitalise the GIFT City fund manager",
+    "opens": "Funds management from GIFT City for inbound foreign and NRI money",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "has infused additional capital through subscribing Rights Issue of Equity Shares of its wholly owned subsidiary, Anand Rathi FME (IFSC) Private Limited (\"Subsidiary\")."
+   },
+   {
+    "date": "2026-02-16",
+    "kind": "acquisition",
+    "with": "Anand Rathi FME (IFSC) Private Limited (newly incorporated subsidiary)",
+    "what": "Incorporation of a wholly owned subsidiary in GIFT City",
+    "opens": "Entry into IFSC fund management",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "has incorporated a wholly-owned subsidiary company viz. ‘Anand Rathi FME (IFSC) Private Limited’ in Gift City, Gujarat effective 16th February 2026."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Anand Rathi Global Finance Limited (group NBFC, about 8% held)",
+    "what": "Rights issue subscription to keep the company's roughly 8% stake",
+    "opens": "Maintains its stake in the main issuer of the structured products it sells; does not open new business",
+    "value_cr": 40.0,
+    "doc": "T3",
+    "quote": "So the total issue size, which was INR 512 crores, about 8% of that, that was about INR 40 crores that has been subscribed by Anand Rathi Wealth Limited just to continue to hold its holding in the NBFC at a price of INR 500 (per share)."
+   },
+   {
+    "date": "2025-12-18",
+    "kind": "acquisition",
+    "with": "Aqua Proof Wall Plast Private Limited",
+    "what": "Sale of the company's shares in subsidiary Freedom Wealth Solutions",
+    "opens": "An exit from a non-material subsidiary; nothing new is opened",
+    "value_cr": 5.37,
+    "doc": "F004",
+    "quote": "Freedom Wealth Solutions Private Limited (a Non-Material Subsidiary Company), by the Company to Aqua Proof Wall Plast Private Limited at a consideration aggregating to Rs. 5.37 crs."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Weak Indian equity market in Q2 FY27 caused a mark-to-market loss on client AUM, and some structured products returned less than their maximum",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, there is INR 2,000 crores mark-to-market loss this quarter."
+   },
+   {
+    "condition": "In the weak market, clients put in record new money and referred friends hurt by aggressive strategies elsewhere",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The highest net flow ever in the history of Anand Rathi Wealth of the last 20 years happened in this quarter"
+   },
+   {
+    "condition": "SEBI's new mutual fund expense-ratio (TER) structure from April 2026 may squeeze distributor commissions slightly",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "Do I see any material change in 1.09, not significant."
+   },
+   {
+    "condition": "RBI circular on bank guarantees for capital-market entities is expected to curb high-frequency derivative trading volumes",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "Second, what will be the impact on us? Negligible or nil."
+   },
+   {
+    "condition": "SEBI move to let portfolio managers run mutual fund portfolios helps registered investment advisers, a potential competitor channel",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So, does it have a huge merit for registered investment advisories to move into mutual fund PMS platform? The answer is yes."
+   }
+  ],
+  "summary": "The core business is unchanged: distributing mutual funds (about 41% of revenue) and mainly group-issued structured products (about 55%) to rich families. It continues to grow about 16-17% in revenue and 22% in adjusted profit. What is new is a set of early platform bets. A GIFT City fund manager has been registered and plans two funds within months. A UK subsidiary is FCA-authorised and operating. A mutual fund (AMC) licence application is being filed, which would move the company into manufacturing its own products. The company is also sponsoring an AIF scheme. None of these has disclosed any revenue, and management explicitly put nothing for GIFT City into its FY27 guidance of ₹1,415 crore revenue and ₹460 crore PAT. Their potential share of the company's roughly ₹1,244 crore of annual sales therefore cannot be sized from the documents. The one new line with numbers is distribution of third-party structured products: about ₹312 crore of issuance in Q1 FY27, around 14% of primary issuance, perhaps 5-10% of sales if revenue follows issuance. The earnings effects of all these ventures are unstated and they are in an investment phase. Licences, fund launches and investor demand all remain unproven.",
+  "nothing_new_because": null
+ }
+}

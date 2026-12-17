@@ -1,0 +1,591 @@
+{
+ "symbol": "JLHL",
+ "stamp": "b70b875e9ab7416199692b9c7c8f7ad1",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:14:41",
+ "usage": {
+  "input": 71659,
+  "output": 10975,
+  "seconds": 87
+ },
+ "cost_usd": 0.506136,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1620.0,
+   "sales_prev_ttm_cr": 1417.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 456.0,
+   "sales_growth_latest_quarter": 0.15736040609137047,
+   "opm_pct": 23.0,
+   "industry": "Hospital",
+   "broad_industry": "Healthcare Services",
+   "market_value_rank": 627
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106834953",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106730870",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106633295",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106521942",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106442433",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-23",
+    "title": "Investor presentation",
+    "doc_id": "106826583",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-31",
+    "title": "Investor presentation",
+    "doc_id": "106719718",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Scheme of Arrangement — Order passed by Hon'ble National Company Law Tribunal, Mumbai Bench ('NCLT'), in relation to the Scheme of Amalgamation",
+    "doc_id": "106448997",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting dated January 30, 2026.",
+    "doc_id": "106513358",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Commencement of operations at Jupiter Hospital, Dombivli, Mumbai Metropolitan Region.",
+    "doc_id": "106513436",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Bagging/Receiving of orders/contracts — The Company has received a letter from Mumbai Metropolitan Region Development Authority (MMRDA) conveying the acceptance of its tender for allotment of land on lease basis",
+    "doc_id": "106571083",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Resignation — Resignation of Dr. Bhaskar Shah as Non- Executive & Non- Independent Director of the company w.e.f. May 14, 2026.",
+    "doc_id": "106625088",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting dated May 15, 2026",
+    "doc_id": "106625419",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Stock split — Jupiter Life Line Hospitals Limited has informed the Exchange that the Board of Directors at its meeting held on May 15, 2026, has considered and approved subdivision of 1 equity shares of Rs. 10 each into 327830110 equity shares of Rs. 2 each.",
+    "doc_id": "106625421",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Appointment & Change in Designation of Dr. Ajay Thakker as Chairman & Whole Time Director of the company w.e.f. July 17, 2026.",
+    "doc_id": "106625528",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Appointment of Mr. Aditya Gupta as Senior Vice President- Corporate Affairs of the company w.e.f. May 15, 2026.",
+    "doc_id": "106625529",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Appointment of Dr.. Tushar Patil as Head Operations- Dombivli of the company w.e.f. May 15, 2026.",
+    "doc_id": "106625530",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Appointment of M/s V.J Talati & Co as Cost Auditor of the company w.e.f. May 15, 2026.",
+    "doc_id": "106625531",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Appointment of M/s Varma & Varma, Chartered Accountants as Internal Auditor of the Company of the company w.e.f. May 15, 2026.",
+    "doc_id": "106625532",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Resignation — Resignation of Mr Sivasis Sen as Chief Financial Officer of the company w.e.f. May 31, 2026.",
+    "doc_id": "106627513",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Resignation — Intimation pursuant to Regulation 30 of the SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015 ( Listing Regulations )- Resignation Letter of Dr. BhaskarShah",
+    "doc_id": "106628302",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Updates — Annual Secretarial Compliance Report of the Company for the Financial Year endedMarch 31, 2026",
+    "doc_id": "106628322",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — 'Letter to Shareholders- Weblink of AGM Notice and Annual Report'.",
+    "doc_id": "106679218",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting dated July 31, 2026",
+    "doc_id": "106719393",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Appointment — Appointment of Mr. Harshad Purani as Chief Financial Officer of the company w.e.f. July 31, 2026.",
+    "doc_id": "106719394",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Adoption of new line(s) of business — Adoption of new line(s) of business",
+    "doc_id": "106719406",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Intimation under Regulation 30(5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements Regulations), 2015 ( Listing Regulation )",
+    "doc_id": "106719761",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Agreements — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulation ) Execution of Hypothecation Agreement.",
+    "doc_id": "106821759",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on Friday, October 23, 2026",
+    "doc_id": "106826487",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on Friday, October 23, 2026",
+    "doc_id": "106826488",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Agreements — Agreements",
+    "doc_id": "106826741",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Capacity addition — Addition of approximately 40-50 beds to the existing Thane Hospital.",
+    "doc_id": "106856641",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Updates — 'Intimation of change in the registered office of the Company'.",
+    "doc_id": "106867708",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Jupiter Life Line Hospitals runs multi-specialty tertiary and quaternary care hospitals in Western India: Thane, Pune and Indore, plus a new hospital at Dombivli in the Mumbai Metropolitan Region that opened in February 2026. Operational capacity is 1,259 beds. The company serves local communities within about a 45-minute drive and says it relies very little on foreign patients. In H1 FY27 total income was ₹867.5 crore: in-patient ₹678.5 crore (about 78%), out-patient ₹150.3 crore (about 17%) and other operating income ₹38.7 crore. By payer, insurance companies were 54.8% of revenue, self-paying patients 44.2% and government schemes 1.0%. A pharmacy subsidiary supplies its hospitals.",
+  "new": [
+   {
+    "name": "Dombivli hospital (500-bed structure, ~200 beds operating)",
+    "kind": "capacity",
+    "what": "This is the company's first greenfield hospital since listing, in a new micro-market of the Mumbai Metropolitan Region. The structure is built for 500 beds and fit-outs are complete for about 300 beds, at a capex of roughly ₹425 crore. About 200 beds were opened in Phase 1 after the inauguration on February 15, 2026. Occupancy rose from 25-30% in Q1 FY27 to the mid-30s in Q2 FY27. Insurance empanelment and NABH accreditation are still pending, and transplants and radiation oncology have not yet started.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Inaugurated February 15, 2026; Q1 FY27 was its first full quarter",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 425,
+     "target": "By end of year 2, we expect to be EBITDA breakeven.",
+     "market": "Management says there is no large provider in the region and the area is densely populated."
+    },
+    "numbers_note": "The company does not disclose Dombivli's revenue. Its EBITDA loss was ₹9.4 crore in Q4 FY26, ₹9.5 crore in Q1 FY27 and ₹0.2 crore in Q2 FY27. Management says part of the Q2 improvement came from seasonal infectious-disease admissions. Earlier guidance was an EBITDA loss of ₹2-3 crore a month.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Operational beds rose from about 1,061 to 1,259 with Dombivli, so it holds roughly 16% of today's beds, with fit-outs done for 300 and a structure for 500. Management says its revenues should eventually be in line with the Thane hospital. Its occupancy (mid-30s) and its ARPOB (average revenue per occupied bed) are currently below the group's.",
+    "earnings_effect": "It is in the investment phase. Management guided EBITDA losses for about two years, with break-even by the end of the second year (calendar 2027-28). It has also added depreciation. Q2 FY27 was close to break-even, but management has not revised its guidance.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "This was a phenomenal project execution effort wherein we were able to complete the entire construction for the 500-bed, fitouts for over 300 beds and all biomedical equipment installation in just over 24 months and at a capex of roughly INR425 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "At Dombivli, the ramp-up is continuing well. The EBITDA impact on the hospital was INR20 lakhs in Q2 compared to INR9.5 crores in Q1."
+     },
+     {
+      "doc": "T1",
+      "quote": "Currently, occupancy should be in mid-30s."
+     }
+    ],
+    "watch": "Management expects Q3 occupancy to moderate, so the near break-even in Q2 may not hold; cashless insurance empanelment has not yet arrived."
+   },
+   {
+    "name": "Pune South (Pune II) 500-bed hospital",
+    "kind": "capacity",
+    "what": "This is a 500-bed greenfield hospital under construction at Bibvewadi, Pune, expected to open in calendar 2028. About ₹220 crore has been spent so far. In October 2026 the board approved buying the leased land for ₹150 crore, of which ₹100 crore is incremental cash because a ₹50 crore deposit is adjusted. Management says the project remains on schedule.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Construction began in Q3 FY26; the land purchase was approved on October 23, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 320,
+     "target": "Pune South is on track to open in calendar year '28, as we had committed.",
+     "market": null
+    },
+    "numbers_note": "The ₹320 crore is ₹220 crore spent to date plus the ₹100 crore incremental land payment, as stated in T1. The presentation gives capex of ₹1.2 crore per bed excluding land.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The hospital opens in calendar 2028, so about three years out it would have roughly one year of operation. The documents give no revenue ramp for it.",
+    "earnings_effect": "It will be loss-making in its early years, in line with the company's model of about two years of EBITDA drag for a new hospital. It is funded partly by a new ₹500 crore term loan.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, Pune, so far, we have spent around INR220 crores. Now we spend another INR100 crores on the land."
+     },
+     {
+      "doc": "F024",
+      "quote": "the company is entering into a sale agreement for the acquisition of land admeasuring to ~11,452.07 square metres, situated at Village Pune City (Bibvewadi), District Pune, for a total consideration of ₹150 Crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "Pune South is on track to open in calendar year '28, as we had committed."
+     }
+    ],
+    "watch": "Construction timing and the drag on group margins after opening are not yet proven."
+   },
+   {
+    "name": "Mira-Bhayandar 300-bed hospital",
+    "kind": "capacity",
+    "what": "This is a planned 300-bed greenfield hospital at Mira Road. The land has been bought, and about ₹75-80 crore has been spent so far. The project is in the regulatory approval stage, and the next phase of work is expected to start before the end of FY27. Expected opening is calendar 2029.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Land bought; regulatory stage as of October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 80,
+     "target": "Expected to be operational CY29 (presentation table)",
+     "market": null
+    },
+    "numbers_note": "The capex figure uses the upper end of the ₹75-80 crore spent to date. The presentation gives ₹1.3 crore per bed excluding land.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It is expected to open only in calendar 2029, so within about three years it would contribute little or no revenue.",
+    "earnings_effect": "Not stated beyond the company's general model of early-year losses for new hospitals.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At Mira Bhayandar, the project is currently in the regulatory stage, and we expect to commence the next phase of activities before the end of this financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Around INR75 cores, INR80 crores have been spent on Mira Road, because currently, as I said, it is still in the regulatory phase."
+     }
+    ],
+    "watch": "Regulatory timelines are unpredictable, as management itself says."
+   },
+   {
+    "name": "BKC 400-bed quaternary hospital",
+    "kind": "capacity",
+    "what": "In March 2026 MMRDA accepted the company's tender for an 80-year lease of about 10,026 sq m of land at Bandra-Kurla Complex, for about ₹354 crore. The land is for a roughly 400-bed quaternary care hospital in a premium Mumbai location. Management frames this as competing at the highest level of the market, which is a step up from its community-hospital positioning. The project is in the planning and regulatory stage, with expected opening in calendar 2031.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Tender acceptance March 27, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 354,
+     "target": "Expected to be operational CY31 (presentation table)",
+     "market": "Management says more than half of Mumbai's residents live within a 45-minute drive of the site."
+    },
+    "numbers_note": "The ₹354 crore is the land lease amount only. 25% had been paid by May 2026, with the rest due in FY27. The presentation gives construction capex of ₹1.5 crore per bed excluding land.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It is expected to open only in calendar 2031, beyond the three-year window.",
+    "earnings_effect": "Not stated. It adds to the capex cycle, which management plans to fund from internal accruals and debt kept under 3x EBITDA.",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "The said allotment pertains to land admeasuring an area of ~10,026.44 sqm on lease basis, for an amount of ~ Rs. 354 Crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "Putting up a 400-bed quaternary care hospital on over 1 lakh square feet of land there, is not just another hospital."
+     },
+     {
+      "doc": "T1",
+      "quote": "BKC is in the planning stage and will soon go into the regulatory clearance process."
+     }
+    ],
+    "watch": "Approvals, final scope and cost are not yet fixed, and it is a long-dated project in a premium, competitive market."
+   },
+   {
+    "name": "IV fluids manufacturing (Sulcus acquisition)",
+    "kind": "business_line",
+    "what": "The company's pharmacy subsidiary bought 100% of Sulcus Private Limited for ₹3.78 crore. Sulcus brings a site near Ujjain on which to set up IV-fluid manufacturing. Management calls this backward integration for its pharmacy, aimed at cost management and margin improvement, and says it is not entering the pharma business. It puts the cost of one IV-fluid line at ₹35-40 crore including infrastructure.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Acquisition taken on record July 31, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 3.78,
+     "capex_cr": 40,
+     "target": null,
+     "market": "Captive use across a line of sight to around 3,000 beds"
+    },
+    "numbers_note": "The capex is the upper end of management's ₹35-40 crore for one line. Goodwill of ₹5.1 crore arose because Sulcus carried roughly ₹7-10 crore of debt.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It is meant for internal supply to the group's own pharmacy, not for outside sales. The investment is small next to ₹1,620 crore of annual sales.",
+    "earnings_effect": "Management describes it as a cost-management and margin-improvement strategy. No figure is given.",
+    "evidence": [
+     {
+      "doc": "F019",
+      "quote": "Taken on record that Jupiter Hospital Pharmacy Private Limited (JHPPL), a subsidiary of the Company, has acquired 100% of the equity share capital of Sulcus Private Limited (“Sulcus”) for a consideration of ₹3.78 crore."
+     },
+     {
+      "doc": "T2",
+      "quote": "So this is more of a backward integration for our pharmacy unit."
+     }
+    ],
+    "watch": "Manufacturing is a new skill for a hospital operator, and no saving has been quantified."
+   },
+   {
+    "name": "Thane hospital expansion (40-50 beds)",
+    "kind": "capacity",
+    "what": "In November 2026 the Thane Municipal Corporation gave an LOI permission to add about 40-50 beds to the Thane hospital. Thane runs at about 70-75% occupancy. Management had said that without new beds, inflation-linked pricing was Thane's only growth lever.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "LOI received November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "In the same call (T1) Thane's occupancy is given as both 70% and around 75%.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Adding 40-50 beds to 1,259 operational beds is about 3-4% more capacity, at a mature hospital where occupancy is high.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "The proposed expansion involves the addition of about 40-50 beds to the existing bed capacity of the Thane Hospital."
+     },
+     {
+      "doc": "T1",
+      "quote": "On Thane front, occupancy is already high, 70%. So, unless the new beds do come in, inflation remains the only lever."
+     }
+    ],
+    "watch": "Only an LOI has been received; there is no timeline or capex figure yet."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-31",
+    "kind": "acquisition",
+    "with": "Sulcus Private Limited",
+    "what": "The pharmacy subsidiary bought 100% of the company.",
+    "opens": "In-house IV-fluid manufacturing as backward integration for the pharmacy.",
+    "value_cr": 3.78,
+    "doc": "F019",
+    "quote": "Taken on record that Jupiter Hospital Pharmacy Private Limited (JHPPL), a subsidiary of the Company, has acquired 100% of the equity share capital of Sulcus Private Limited (“Sulcus”) for a consideration of ₹3.78 crore."
+   },
+   {
+    "date": "2026-10-23",
+    "kind": "acquisition",
+    "with": "Landowner of the Pune South site",
+    "what": "Purchase of the leased land under the Pune South hospital.",
+    "opens": "Ownership of the land, which removes long-term lease risk at a key growth site.",
+    "value_cr": 150,
+    "doc": "F024",
+    "quote": "the company is entering into a sale agreement for the acquisition of land admeasuring to ~11,452.07 square metres, situated at Village Pune City (Bibvewadi), District Pune, for a total consideration of ₹150 Crores."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Demand for organised, high-quality hospital beds far exceeds supply in Indian cities.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "As the demand supply stands today, even now as we speak, there is a huge mismatch at a national level."
+   },
+   {
+    "condition": "A 30% margin cap on oncology drugs, effective November 1 per an analyst on the call. Management has not modelled the impact.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, the margin cap on onco drugs has already, I think, come out and will be effective from 1st November, if I'm not wrong."
+   },
+   {
+    "condition": "The Supreme Court is examining markups on medicines and consumables in private hospitals; the outcome is pending.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Recently, the Supreme Court has raised concerns regarding the commercialization of private healthcare, particularly the markups on medicines and the pricing of medical consumables."
+   },
+   {
+    "condition": "A depreciating rupee is raising the cost of imported equipment during a heavy capex cycle.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "On the cost side, the only thing that I am watching out for very keenly is the depreciating rupee and the cost of capex, so that is kind of a national reality."
+   },
+   {
+    "condition": "A national shortage of nurses.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "So nurses is a national challenge, and there is nothing new."
+   }
+  ],
+  "summary": "What is new at Jupiter is mostly more of the same: new hospital capacity in its existing Western India markets, plus one small new venture. The only expansion already earning revenue is the Dombivli hospital, opened in February 2026 with about 200 of 500 beds running. Its occupancy has reached the mid-30s and its EBITDA loss narrowed from ₹9.5 crore in Q1 FY27 to ₹0.2 crore in Q2, helped partly by seasonal admissions. With roughly 16% of operational beds, Dombivli could become 10-25% of sales within about three years if it ramps toward Thane-like economics, as management expects. Pune South (500 beds, calendar 2028), Mira-Bhayandar (300 beds, calendar 2029) and BKC (400 beds, calendar 2031) will add little revenue within three years. They will, however, raise depreciation and interest costs: gross debt is now about ₹600 crore and net debt about ₹170 crore, against roughly zero net debt in July (T2). The ₹3.78 crore Sulcus deal for IV-fluid manufacturing and the Thane LOI for 40-50 beds are small. What remains unproven is whether Dombivli's near break-even survives a seasonally weaker Q3 and the wait for insurance empanelment, and how much the new oncology drug margin cap hurts.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,625 @@
+{
+ "symbol": "SPLPETRO",
+ "stamp": "b61babce10e3c03d78e688c031759e39",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:30:38",
+ "usage": {
+  "input": 89813,
+  "output": 13583,
+  "seconds": 109
+ },
+ "cost_usd": 0.630912,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6502.0,
+   "sales_prev_ttm_cr": 5431.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1957.0,
+   "sales_growth_latest_quarter": 0.7790909090909091,
+   "opm_pct": 8.0,
+   "industry": "Petrochemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 418
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106838258",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106723693",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106606365",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106509440",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-23",
+    "title": "Investor presentation",
+    "doc_id": "106827093",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-27",
+    "title": "Investor presentation",
+    "doc_id": "106712658",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Newspaper publication regarding opening of special window for re-lodgement of transfer requests of physical shares.\".",
+    "doc_id": "106439989",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Disruption of Operations — Disruption of Operations",
+    "doc_id": "106462047",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Commencement of commercial production/operations — Restoration of Operations at Manali Plant, Chennai, Tamil Nadu",
+    "doc_id": "106464437",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Closure of operations — temporary closure/shutdown of operations of Company s mABS Plant at Amdoshi, Nagothane (Maharashtra)",
+    "doc_id": "106474044",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106474203",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106475188",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — Supreme Petrochem Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106502532",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106514466",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106551504",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Rating",
+    "doc_id": "106562542",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106589561",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — Supreme Petrochem Limited has submitted to the Exchange, the Audited Standalone and Consolidated Financial Results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106599961",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Appointment — Re-Appointment of Mr Nageswaran Gopal as Manager of the Company for a further period of around 3 years w.e.f. April 20, 2026 to March 31, 2029 subject to approval of members at the ensuing AGM.",
+    "doc_id": "106599971",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — Dividend",
+    "doc_id": "106599978",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — Annual General Meeting and Cut-Off Date",
+    "doc_id": "106599979",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Appointment — Re-Appointment of Mr Nageswaran Gopal as Manager of the Company for a further period of around 3 years w.e.f. April 20, 2026 to March 31, 2029 subject to approval of members at the ensuing AGM.",
+    "doc_id": "106600020",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Updates — 'Secretarial Compliance Report for the year ended March 31, 2026'.",
+    "doc_id": "106648842",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — Business Responsibility and Sustainability Report (BRSR) including Independent Assurance Statement for BRSR Core for Financial Year 2025-26",
+    "doc_id": "106665822",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — ESG Rating by CRISIL ESG Ratings & Analytics Limited",
+    "doc_id": "106683350",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Supreme Petrochem Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106712303",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106712319",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — ESG Rating by NSE Sustainability Ratings & Analytics Limited",
+    "doc_id": "106737322",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Supreme Petrochem Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106826960",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Change in the Corporate Office of the Registrar and Share Transfer Agent (RTA)'.",
+    "doc_id": "106857069",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106864130",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106865322",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Supreme Petrochem makes styrene-based plastics at Amdoshi in Maharashtra and Manali near Chennai. Its products are polystyrene (GPPS and HIPS, 300,000 TPA), expandable polystyrene or EPS (115,000 TPA at Amdoshi plus 33,000 TPA at Manali), mass ABS (70,000 TPA), speciality compounds and masterbatches (50,000 TPA) and XPS insulation board (72,000 m3). It sells mainly to appliance and consumer-durable makers, packaging, construction and cold-chain users, and management says sales are split roughly 50-50 between OEM and non-OEM customers. It claims a polystyrene market share of about 60% and says speciality grades are about 40% of the mix. Trading was about 22% of Q2 FY27 sales. The documents give no revenue split by segment; standalone revenue was ₹5,338 crore in FY26 and ₹3,649 crore in H1 FY27.",
+  "new": [
+   {
+    "name": "Mass ABS plant, line 1 (70,000 TPA)",
+    "kind": "product",
+    "what": "This is India's first continuous mass-ABS plant, built on Versalis (Italy) technology. It was commissioned in September 2025 and shut in December 2025 when a critical proprietary equipment failed. It restarted in March 2026 under a modified arrangement capped at 65% of design capacity, and it currently runs at about 85% of that reduced level. The plant takes the company from polystyrene into an engineering plastic that India largely imports.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Commissioned September 2025; suspended December 2025; partially restored March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "An analyst estimated about 40,000 tons of ABS sales for the full year from 85% of 65% utilisation; management replied 'So far this is the number I have'. In April 2026 it had said 85-90% of the truncated capacity this year.",
+     "market": "India's ABS imports are about 130,000-140,000 tons a year (analyst figure; management said this year's ABS imports would be 'almost similar')"
+    },
+    "numbers_note": "The documents give no ABS revenue because management does not disclose ABS volumes separately. ABS import bookings were quoted at US$2,300-2,400 per ton, about ₹230/kg landed at ₹95 per US$, and management said local prices were below that. F025 states line-1 utilisation as 60%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About 40,000 tons a year at under ₹230/kg would be up to roughly ₹900 crore, about 14% of trailing sales of ₹6,502 crore. Reaching the full 70,000 TPA after the equipment is repaired would raise this further.",
+    "earnings_effect": "Depreciation rose by about ₹8 crore a quarter once ABS and the new SPC lines were capitalised. Management says raw-material pass-through is better in ABS compounds than in plain ABS. It gives no ABS margin.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Continuous mass ABS plant of 70,000 MTPA, with Technology from Versalis S.p.A., Italy commissioned in September 2025."
+     },
+     {
+      "doc": "T4",
+      "quote": "However, operations were suspended in December 2025 due to malfunctioning of a critical production equipment."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we had announced that we will be operating at 65% of our rated capacity and of that 85% we are utilizing currently."
+     }
+    ],
+    "watch": "The failed equipment had still not been fully repaired or replaced as of the October 2026 call, so full 70,000 TPA output is unproven."
+   },
+   {
+    "name": "ABS compounds for auto components and electric two-wheelers",
+    "kind": "customer_class",
+    "what": "The company is converting its own mass ABS into compounds and selling them to appliance and battery makers. It has also entered auto components and is now targeting electric two-wheelers. Internal transfers of PS and ABS to compounding and XPS rose to 11,711 MT in H1 FY27 from 4,354 MT a year earlier, and management says this growth mainly came from compounding.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "ABS compounding began in Q3 FY26; auto-component entry was described in the October 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Once 140,000 tons of ABS is in place, the mix will be 'primarily it will be the appliances and autos and autos include batteries also'",
+     "market": null
+    },
+    "numbers_note": "The rise in internal transfers from 4,354 MT to 11,711 MT is taken from P1. No growth percentage is stated in the documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or volume for auto or EV sales, and management says this is at 'initial stages'.",
+    "earnings_effect": "Management agrees raw-material pass-through is better in ABS compounds than in plain ABS. It says the compounds business provides a cushion against volatility.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have entered the auto components. I can't really predict how things will shape up."
+     },
+     {
+      "doc": "T1",
+      "quote": "we are now targeting next stage supplying to the electric mobility of two-wheelers. And we have got certain acceptance also from the two-wheeler segment."
+     },
+     {
+      "doc": "T1",
+      "quote": "But then this growth has mainly come from our compounding businesses for polystyrene and ABS."
+     }
+    ],
+    "watch": "OEM approvals take a long time, and the auto and EV business has no stated revenue yet."
+   },
+   {
+    "name": "Mass ABS line 2 (70,000 TPA)",
+    "kind": "capacity",
+    "what": "In November 2026 the company signed a technology agreement with Versalis for a second 70,000 TPA mass-ABS line. This would double ABS nameplate capacity to 140,000 TPA. The stated investment is ₹450 crore, funded from internal accruals.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Technology agreement dated November 12, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 450,
+     "target": "Mechanical completion by December 2028 (F025). The presentation lists March 2029 and the CFO said Q3 FY29. Management expects compounding capacity to be fully used in FY29-30.",
+     "market": "Rationale stated: 'Growing Demand of ABS Products in India'"
+    },
+    "numbers_note": "The ₹450 crore figure is from F025's annexure. Completion dates differ across documents (December 2028, Q3 FY29, March 2029).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Another 70,000 tons at the ABS prices quoted (below ₹230/kg) would be up to about ₹1,600 crore at full use, roughly a quarter of trailing sales of ₹6,502 crore. It would only start ramping around early 2029.",
+    "earnings_effect": "Management called ABS 'the most capital-intensive' project. It says asset turns across all expansions should be about 2x at full capacity.",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "Technology Agreement with M/s. Versalis S.p.A Italy for 2nd line of 70 KTPA of mABS"
+     },
+     {
+      "doc": "T1",
+      "quote": "And our own second line of ABS should be ready by third quarter of FY29."
+     }
+    ],
+    "watch": "Line 1 is not yet running at full capacity, so committing to line 2 depends on fixing and scaling line 1."
+   },
+   {
+    "name": "Compounding capacity 50,000 → 80,000 TPA",
+    "kind": "capacity",
+    "what": "The company is adding 30,000 TPA of compounding, aimed mainly at ABS compounds. In the meantime it will also compound other polymers. The project is under construction and 'making progress as planned'.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Initiated by Q1 FY27 (July 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Full utilisation in FY29-30",
+     "market": null
+    },
+    "numbers_note": "The completion date has slipped from June 2027 (T2) to September 2027 (P1) and to 'third quarter of FY28' (T1). The documents do not split out its capex.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "30,000 tons at the FY26 average realisation (₹5,338 crore ÷ 363,203 t, about ₹1.47 lakh/t) would be about ₹440 crore, about 7% of trailing sales. Much of the input will be the company's own ABS and PS, so the incremental sales are likely smaller.",
+    "earnings_effect": "Management says compounds carry better pass-through and lower volatility than commodity polymers.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "New line of wide width XPS Insulation Board with capacity of 150,000 M3 and expansion of Compounding capacity from 50,000 TPA to 80,000 TPA are making progress as planned."
+     },
+     {
+      "doc": "T1",
+      "quote": "this whole capacity would be fully utilized in the financialyear FY29-30"
+     }
+    ],
+    "watch": "The completion date has slipped twice, and the capacity depends on ABS supply from line 1."
+   },
+   {
+    "name": "Wide-width XPS insulation board line (150,000 m3)",
+    "kind": "capacity",
+    "what": "This new wide-width XPS insulation-board line would more than triple XPS capacity from 72,000 m3. It targets energy-efficient buildings and the cold chain. Commercial production is due in Q1 FY28.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Initiated by Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Full 150,000 m3 'absorbed in the market in the next 24 months to 30 months'",
+     "market": null
+    },
+    "numbers_note": "The 150,000 m3 line is included in the ₹900 crore project total; no separate capex is given. The existing XPS line ran at about 70% utilisation (T4).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No XPS revenue or price per cubic metre is stated anywhere in the documents.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Commercial production will start in the first quarter of FY27-28 and the capacity"
+     }
+    ],
+    "watch": "XPS sales are seasonally weak in the monsoon, and demand for this much larger capacity is unproven."
+   },
+   {
+    "name": "Fifth polystyrene line (80,000 TPA)",
+    "kind": "capacity",
+    "what": "The Board approved a new 80,000 TPA polystyrene line at Amdoshi in July 2026 at an estimated cost of ₹325 crore. It will lift polystyrene capacity from 300,000 to 380,000 TPA. Management cites appliance makers expanding under the PLI scheme and running at full capacity in peak months.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval July 27, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 325,
+     "target": "Completion December 2028 (P1/T2) or March 2029 (P2)",
+     "market": "Indian polystyrene demand 'upwards of around 375,000 tons' in FY27-28"
+    },
+    "numbers_note": "The ₹325 crore figure is from F021.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "80,000 tons at the FY26 average realisation of about ₹1.47 lakh/t would be about ₹1,175 crore, about 18% of trailing sales, if fully sold. It will only ramp from 2029.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "New line of Polystyrene with capacity of 80,000 TPA at it’s Amdoshi Complex in Maharashtra approved by the Board of the Company."
+     }
+    ],
+    "watch": "This adds to an existing business whose margins swing with global styrene spreads."
+   },
+   {
+    "name": "EPS Phase II expansion",
+    "kind": "capacity",
+    "what": "The Amdoshi EPS capacity was raised from 85,000 to 115,000 TPA in April 2026 for ₹54 crore. The aim is packaging, construction and cold-chain demand, plus future exports to Europe, where the company's grades are approved.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commissioned April 14, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 0,
+     "capex_cr": 54,
+     "target": null,
+     "market": "Indian EPS demand of '1,65,000 to 1,70,000 tons' this year"
+    },
+    "numbers_note": "The ₹54 crore investment is from F011. Total EPS capacity including Chennai is about 148,000 TPA.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "30,000 tons at about ₹1.47 lakh/t would be about ₹440 crore, roughly 7% of trailing sales, if fully sold.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "enhancing the EPS capacity from 85,000 tons per annum to 115,000 tons per annum at Amdoshi complex"
+     }
+    ],
+    "watch": "EPS exports to Europe are on hold because of freight and styrene constraints."
+   },
+   {
+    "name": "Xmold Polymers turnaround",
+    "kind": "acquisition",
+    "what": "Xmold is a subsidiary that supplies engineering-thermoplastic compounds to automotive and appliance customers near Chennai and Sri City, with 15,000 TPA of capacity. Management dropped poor-paying customers, onboarded two AC makers and an auto tier-1 supplier, and says Xmold's numbers have almost doubled year on year.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Acquired before FY27; the turnaround has been under way through FY26-FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Utilisation 'close to say 70% of that capacity' in FY27, against 41-45% in FY26",
+     "market": null
+    },
+    "numbers_note": "Xmold's revenue is not given in the documents.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "15,000 TPA at about ₹1.47 lakh/t would be roughly ₹220 crore at full use, about 3% of trailing sales.",
+    "earnings_effect": "Management says credit discipline and a changed product profile have improved margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Compared to the last quarter and the year-on-year its numbers have almost doubled."
+     },
+     {
+      "doc": "T3",
+      "quote": "we should be doing close to say 70% of that capacity or 65 to 70% of that capacity"
+     }
+    ],
+    "watch": "It is small, and its revenue and profit are not disclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-12",
+    "kind": "technology_tie_up",
+    "with": "Versalis S.p.A., Italy",
+    "what": "Technology agreement for a second 70 KTPA mass-ABS line",
+    "opens": "Doubles ABS nameplate capacity to 140,000 TPA, which feeds the ABS compounds, auto and appliance strategy",
+    "value_cr": 450,
+    "doc": "F025",
+    "quote": "Technology Agreement with M/s. Versalis S.p.A Italy for 2nd line of 70 KTPA of mABS"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia war and the closure of the Strait of Hormuz stopped styrene supply from the Gulf. All three regional styrene plants shut, so exports were cut and the company had to source from other regions at higher freight cost.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P2",
+    "quote": "Closure of Strait of Hormuz due to war in West Asia resulted in complete stoppage of all liquid and container cargoes from Gulf."
+   },
+   {
+    "condition": "Styrene prices have roughly doubled to about US$1,600-1,650 per ton. Management says this is passed through with a lag, but it swelled inventory and hurt non-OEM demand.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "because the raw material prices have almost doubled in the last year"
+   },
+   {
+    "condition": "The unusually wide styrene-to-polystyrene spreads that lifted Q1 FY27 operating margin to 19.5% have shrunk. Higher freight squeezed the deltas, and Q2 margin fell back to about 7.6%. In T2 management had called the Q1 margin an 'aberration'.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "lncreased freight rates have caused the deltas to shrink"
+   },
+   {
+    "condition": "A temporary government waiver of import duty on polymers until July 15, 2026 drew in large PS and ABS imports and pressed local prices. The waiver has since been withdrawn.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "With duty free imports of polymers allowed till July 15, 2026 by Government of India, large volumes of PS and ABS were imported from ASEAN countries and China which put pressure on local selling prices in the first two months of Q2FY27."
+   },
+   {
+    "condition": "Appliance and air-conditioner makers are building new Indian capacity under the PLI scheme, including for export. This is driving polystyrene and ABS demand.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "All the major air conditioning and the appliance guys are setting up new units, availing the benefits of PlL."
+   }
+  ],
+  "summary": "The genuinely new business is mass ABS, an engineering plastic the company did not make before. It started in September 2025 but is held to about 85% of a 65%-truncated capacity because a critical equipment has not been fully repaired. Management confirmed analysts' estimate of about 40,000 tons of ABS sales this year; at the quoted import-parity prices that is up to roughly ₹900 crore, about 14% of trailing sales of ₹6,502 crore. A second 70,000 TPA ABS line (₹450 crore, Versalis agreement signed November 2026, due around December 2028 to early 2029) could make ABS a quarter or more of today's sales. The company is also converting its ABS into compounds and has entered auto components and electric two-wheelers, but these have no stated revenue yet. The other projects mainly add more of the same: a 5th polystyrene line, EPS Phase II (done April 2026), compounding going to 80,000 TPA and a 150,000 m3 XPS line, together about ₹900 crore funded from cash. Earnings recently swung on industry conditions rather than on new products: Q1 FY27 margin hit 19.5% on Gulf-war-driven spreads, then fell to about 7.6% in Q2 as spreads shrank and duty-free imports pressed prices. ABS profitability, the equipment repair and the auto and EV traction all remain unproven.",
+  "nothing_new_because": null
+ }
+}

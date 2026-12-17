@@ -171,6 +171,8 @@ From the documents:
 - *call of 6 Feb 2026* — “some of our exports, for example, dried onion, etc., would get now preferential access with almost no duties”
 - *call of 11 Aug 2026* — “we think with the kind of negotiations we are doing also with the institutional customers for larger diameter pipes, we see a lot more kind of surplus demand coming through.”
 
+**Across the industry** (Plastic Products - Industrial): of the 9 other companies read, 89% have a condition working for them that is at least moderate.
+
 ## Management
 
 *This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*
@@ -197,11 +199,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 68 | 1 × 55 + 0.3 × 32 + 0.15 × 27 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 0 | none found |
-| 1c. New industry conditions | 36 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **50** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 62 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **56** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **8** | 30% of the rating |
-| **Rating** | **30 — D** |  |
+| **Rating** | **33 — D** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

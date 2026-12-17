@@ -1,0 +1,653 @@
+{
+ "symbol": "IMFA",
+ "stamp": "95655ccec0413af10d88e14c42a52be7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:16:48",
+ "usage": {
+  "input": 117916,
+  "output": 13374,
+  "seconds": 106
+ },
+ "cost_usd": 0.739144,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3394.0,
+   "sales_prev_ttm_cr": 2571.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 968.0,
+   "sales_growth_latest_quarter": 0.3463143254520167,
+   "opm_pct": 24.0,
+   "industry": "Ferro & Silica Manganese",
+   "broad_industry": "Ferrous Metals",
+   "market_value_rank": 730
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855548",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106737101",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106654076",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106534753",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444147",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106723735",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106452144",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "General Updates — General Updates regarding Order from Regional Director, Eastern Region, Ministry of Corporate Affairs, in the matter of Compounding Offences under the Companies Act, 2013.",
+    "doc_id": "106479673",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Appointment — Appointment of Ms Kiran Dhingra as Non- Executive Independent Director of the company w.e.f. February 04, 2026.",
+    "doc_id": "106519427",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Indian Metals & Ferro Alloys Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521367",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Retirement — Retirement",
+    "doc_id": "106521381",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press release of Unaudited Financial Result for the quarter ended 31st December,2025\".",
+    "doc_id": "106521406",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106546843",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106554774",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106558169",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106590428",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106601645",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Rescission/termination(s) — Rescission/termination(s)",
+    "doc_id": "106622626",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106640344",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Indian Metals & Ferro Alloys Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106643185",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — General Updates about Outcome Of Board Meeting - Fixation Of Annual General Meeting Date",
+    "doc_id": "106643354",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106643396",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Appointment — Appointment of Dr Deepak Kumar Mohanty as Non- Executive Independent Director of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106681965",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106709083",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Indian Metals & Ferro Alloys Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106723718",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — Indian Metals & Ferro Alloys Limited has informed the Exchange about",
+    "doc_id": "106723733",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Appointment — Appointment of Mr Mr Sanjaya Kumar Satapathy as Other of the company w.e.f. August 04, 2026.",
+    "doc_id": "106723767",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Appointment — Appointment of Mr G V Rakesh as Senior General Manager Manufacturing (FA) & EIC, Therubali as Senior Management Personnel of the company w.e.f. August 04, 2026.",
+    "doc_id": "106723768",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106726613",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106738469",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106756324",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Appointment — Appointment of Mr Partha Satpathy as Non- Execut of the company w.e.f. September 08, 2026.",
+    "doc_id": "106775330",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106788307",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 06, 2026.",
+    "doc_id": "106808371",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Updates — 'Allotment of Equity Shares of JSW Renew Energy Twelve Limited'.",
+    "doc_id": "106839892",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Indian Metals & Ferro Alloys Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844045",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106844480",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106863829",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Indian Metals & Ferro Alloys (IMFA) is a fully integrated producer of high-carbon ferro chrome, the alloy stainless-steel makers use. It mines its own chrome ore at Sukinda and Mahagiri, runs 200 MW of captive coal-based power plus 4.55 MW of solar, and smelts at Therubali, Choudwar and, since 2026, Kalinganagar. Exports make up most of its sales: ₹793.61 crore of ₹960.45 crore revenue in Q1 FY27, and ₹2,396.21 crore of ₹2,826.31 crore in FY26. Buyers are mainly stainless-steel producers in the Far East, including China, Japan, Taiwan and POSCO, mostly under long-term contracts. Ferro chrome is essentially its only product line today.",
+  "new": [
+   {
+    "name": "Kalinganagar-2 (KNR-2): ferro chrome plant acquired from Tata Steel",
+    "kind": "acquisition",
+    "what": "IMFA bought Tata Steel's Kalinganagar ferro chrome plant. It has four working furnaces able to make about 100,000 tonnes a year and a partly built 33 MVA furnace that can add about 50,000 tonnes. The deal closed on 27 February 2026. All four furnaces were switched on in March 2026 and the plant shipped about 14,000 tonnes in Q1 FY27. Transformer problems held output back in the first half; it ran at about 84,000 tpa in October and is due to reach 100,000 tpa by December 2026, with the fifth furnace targeted for July 2027.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Agreement signed 4 November 2025; acquisition completed 27 February 2026; furnaces switched on 11 and 16 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 610,
+     "capex_cr": 50,
+     "target": "about 100,000 tons per annum from the existing four furnaces by December; partially built furnace expected operational around July 2027",
+     "market": "a roughly 17 million, 18 million ton industry (global ferro chrome)"
+    },
+    "numbers_note": "The ₹610 crore is the stated base purchase price, excluding GST and working capital; management put the total for the full 150,000 tonnes at about ₹700-750 crore. The ₹50 crore is the estimated cost to finish the fifth furnace (T5/T4); the August 2026 call said another ₹15-20 crore had been approved for it.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Once the fifth furnace runs, KNR-2's 150,000 tonnes would be about 30% of the FY28 volume guidance of about 475,000 tonnes, at the same product price as the rest of the business.",
+    "earnings_effect": "Management expects Kalinganagar (KNR-1 and KNR-2 together) to lift EBITDA by about ₹1,500-2,000 a tonne through better logistics, from Q4 FY27 once start-up inefficiencies clear. The May 2026 call had cited a ₹3,000-4,000 a tonne cost reduction; the latest call says ₹1,500-2,000. Start-up costs and unused renewable-power corridor charges weighed on Q2 FY27 costs.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "This is for 99 MVA furnace capacity, which is four furnaces totaling 66 MVA which are complete and ready to operate and can produce about 100,000 tons of ferrochrome and a 33 MVA furnace which is under construction and when complete can produce about 50,000 tons of ferrochrome."
+     },
+     {
+      "doc": "P1",
+      "quote": "KNR-2 acquisition fully integrated, with all four furnaces operational; ~14,000 MT of material dispatched from the plant in Q1 FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "in the month of October, we have reached a rated capacity of roughly about 84,000 tons per annum production, which will go up to the full rated capacity of about 100,000 tons per annum from the existing four furnaces by December"
+     }
+    ],
+    "watch": "The plant had been idle for long and needed transformer replacements; the fifth furnace still awaits environmental clearances, so its July 2027 date is not firm."
+   },
+   {
+    "name": "Kalinganagar-1 (KNR-1): greenfield 100,000 tpa ferro chrome plant",
+    "kind": "capacity",
+    "what": "IMFA built a new two-furnace, closed-design ferro chrome plant at Kalinganagar with about 100,000 tonnes a year of capacity. The first furnace tapped metal on 25 August 2026 and the second on 17 November 2026. Together with KNR-2, it takes installed capacity past half a million tonnes. Management expects to cross 100,000 tonnes of output in Q3 FY27 for the first time.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "First furnace hot metal tapping 25 August 2026; second furnace 17 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 800,
+     "target": "volume guidance for FY27 continues to be 380,000 tons; volume guidance for FY28 remains to around 475,000 tons (company-wide)",
+     "market": null
+    },
+    "numbers_note": "₹800 crore is the stated total Kalinganagar project capex plan (T4). It includes about ₹120 crore for an 8.7 MW waste heat recovery power plant (T5).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "KNR-1's about 100,000 tonnes would be roughly 21% of the FY28 company volume guidance of about 475,000 tonnes.",
+    "earnings_effect": "Same product and prices as the rest of the business. Kalinganagar's logistics are expected to add about ₹1,500-2,000 a tonne to EBITDA once stable. Start-up power and heating costs raise costs until it does.",
+    "evidence": [
+     {
+      "doc": "F032",
+      "quote": "We are pleased to inform you that the first tapping of hot metal from the second furnace in the greenfield ferro chrome expansion project in Kalinganagar (KNR-1) has commenced from today."
+     },
+     {
+      "doc": "T1",
+      "quote": "in Q3, we're expecting crossing 1 lakh tons of output, and in Q4, it should move up a little bit more in order to get to 3,80,000, which is what we are still maintaining."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect EBITDA to be about INR1500 to INR2000 a ton higher because of the more efficient logistics of Kalinganagar."
+     }
+    ],
+    "watch": "FY27 guidance was already cut from 400,000 to 380,000 tonnes, partly due to lower KNR-1 output, and prices are moderating as the volume arrives."
+   },
+   {
+    "name": "Shift to domestic Indian stainless-steel customers",
+    "kind": "customer_class",
+    "what": "IMFA has sold about 90% of its output abroad. It is now moving toward a 60:40 export-to-domestic split, about 200,000 tonnes of domestic sales out of half a million tonnes. Domestic sales were about 19% in Q1 FY27. Management says practically all medium and large Indian stainless-steel producers are now customers.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Signalled in late 2025; Q4 FY26 showed the first pivot, and Q1 FY27 reached about 19% domestic",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 19,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "out of half a million tons production we are targeting about 300,000 tons of exports and about 200,000 tons of domestic sales",
+     "market": "India's stainless steel per capita consumption remains at about 3.5 kilograms"
+    },
+    "numbers_note": "The 19% is a share of Q1 FY27 sales volume stated on the August 2026 call, not a share of revenue.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The stated target is about 200,000 of about 500,000 tonnes, or 40% of volume. Domestic and export prices are roughly at parity, so the revenue share would be similar.",
+    "earnings_effect": "Little price difference between domestic and export sales because of low duty protection. Earlier calls cited outbound freight savings of about ₹1,000-1,500 a tonne from serving domestic customers out of Kalinganagar.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, in absolute terms out of half a million tons production we are targeting about 300,000 tons of exports and about 200,000 tons of domestic sales"
+     },
+     {
+      "doc": "T2",
+      "quote": "Yes, around 19% we have sold in domestic."
+     },
+     {
+      "doc": "T1",
+      "quote": "Practically all the medium and large sized stainless-steel producers are our customers and we are selling tonnages there."
+     }
+    ],
+    "watch": "Domestic sales are mostly priced lot by lot rather than under long-term contracts, and other Indian producers are also adding capacity."
+   },
+   {
+    "name": "120 KLD grain-based ethanol plant at Therubali",
+    "kind": "business_line",
+    "what": "IMFA is building a 120 kilolitre-a-day grain-based ethanol plant at Therubali. It reuses land and rail sidings there as ferro chrome output shifts toward Kalinganagar. This is the company's first business outside ferro alloys. Commissioning has slipped repeatedly, from March 2026 to Q2 FY27 to November 2026; an analyst on the latest call cited January 2027 and management did not dispute it.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Under construction through FY26; commissioning targeted March 2026, now delayed into FY27",
+    "numbers": {
+     "revenue_cr": 320,
+     "revenue_period": "expected annual revenue (projection)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": "Overall the revenue is expected to be INR320 crores and EBITDA to be around 10%",
+     "market": null
+    },
+    "numbers_note": "The ₹320 crore is a management projection at regulated ethanol prices, not reported revenue.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Projected revenue of ₹320 crore is about 9.4% of last-four-quarter sales of ₹3,394 crore. The share would be lower against the larger ferro chrome sales base FY28 volumes imply.",
+    "earnings_effect": "Lower margin than ferro chrome: about 10% EBITDA, against roughly 24-29% for recent quarters. Management cites a 15% internal IRR and 13-15% ROCE, depending on grain prices.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Overall the revenue is expected to be INR320 crores and EBITDA to be around 10%."
+     },
+     {
+      "doc": "T4",
+      "quote": "The capex for the 120 KLD unit is INR150 crores, not INR250 crores"
+     },
+     {
+      "doc": "T1",
+      "quote": "We have an internal IRR of 15%."
+     }
+    ],
+    "watch": "The plant is not yet commissioned after repeated delays, and its returns depend on grain costs and government-regulated ethanol prices."
+   },
+   {
+    "name": "Low-carbon ferro chrome",
+    "kind": "product",
+    "what": "On 4 November 2026 the board approved capex to produce low-carbon ferro chrome, a value-added grade IMFA does not make today. Part of one furnace's high-carbon output will become feed for it. Management targets 20,000 tonnes a year by early 2028, at a significantly higher price and margin.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Capex approved by the board on 4 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we will be producing 20,000 tons of low carbon ferrochrome ... which we hope to be by early 2028",
+     "market": null
+    },
+    "numbers_note": "The ₹375 crore approved covers both this project and the Mahagiri mine expansion; no split was given.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "20,000 tonnes is about 4% of the FY28 volume guidance of about 475,000 tonnes. It carries a higher price, but some high-carbon output is given up to make it.",
+    "earnings_effect": "Management says it will bolster margins, with a significantly higher price per tonne and margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But net-net, we will be producing 20,000 tons of low carbon ferrochrome, which has a significantly higher price per ton and margins."
+     },
+     {
+      "doc": "T1",
+      "quote": "the board has approved the capex of about INR375 crores for two things."
+     }
+    ],
+    "watch": "This is a new process for IMFA with no output yet, and the early-2028 date is a hope rather than a commitment."
+   },
+   {
+    "name": "Low-phosphorus niche ferro chrome for Japan",
+    "kind": "product",
+    "what": "IMFA has started making a low-phosphorus ferro chrome grade (0.015% phosphorus maximum) that sells at a premium. It produces about 10,000-12,000 tonnes a year. It has signed a long-term contract for 2027 placing about 70% of that output with a Japanese customer.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Production of the niche grade had started by February 2026; 2027 long-term contract concluded by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The premium was given as about 25% in February 2026 and as 15-20% in November 2026.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "10,000-12,000 tonnes at a 15-20% premium is roughly 2.5-3% of revenue against FY28 volume of about 475,000 tonnes.",
+    "earnings_effect": "Sells at a 15% to 20% premium per tonne, according to the latest call.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, niche grades at the moment we produce about 10,000 to 12,000 tons per annum of low-phos material, which is 015 phosphorus max, which has a 15% to 20% premium."
+     },
+     {
+      "doc": "T1",
+      "quote": "we have recently just concluded a long-term contract for 2027, which will enable us to place about 70% of that output with a Japanese customer."
+     }
+    ],
+    "watch": "Volumes are small, and the premium has already narrowed from about 25% to 15-20%."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Long-term contract for 2027 to supply about 70% of IMFA's low-phosphorus ferro chrome output (10,000-12,000 tpa)",
+    "customer": "A Japanese customer (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "we have recently just concluded a long-term contract for 2027, which will enable us to place about 70% of that output with a Japanese customer."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-27",
+    "kind": "acquisition",
+    "with": "Tata Steel Limited",
+    "what": "Asset purchase of Tata Steel's Kalinganagar ferro chrome plant (99 MVA) for a base consideration of ₹610 crore",
+    "opens": "About 150,000 tpa of extra smelting capacity near IMFA's mines, customers and Paradip port, making it India's largest ferro chrome producer",
+    "value_cr": 610,
+    "doc": "F007",
+    "quote": "we wish to inform you that the Company has completed the acquisition of Ferro Chrome plant of Tata Steel Limited ('TSL') situated at Kalinganagar, Dist: Jajpur, Odisha"
+   },
+   {
+    "date": "2026-11-02",
+    "kind": "partnership",
+    "with": "JSW Renew Energy Twelve Limited (JSW Energy)",
+    "what": "Equity investment under a captive structure for a 70 MW hybrid renewable power supply. Shares were allotted in two tranches: ₹12.81 crore in November 2025 and ₹25.61 crore in November 2026.",
+    "opens": "Long-term fixed-rate renewable power for the Kalinganagar plants",
+    "value_cr": 38.42,
+    "doc": "F029",
+    "quote": "the Company's shareholding JRETL stands at 26 % of its paid-up share capital."
+   },
+   {
+    "date": "2026-05-25",
+    "kind": "partnership",
+    "with": "EG Urja Strot Private Limited (Enfinity Global)",
+    "what": "29-year power purchase agreement for 65 MW of hybrid renewable power under a captive consumer structure, expected from June 2027",
+    "opens": "Takes contracted renewable power to 135 MW, which management expects to cover about 35-40% of energy use in FY28",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "for 29 years to supply hybrid renewable power of 65 MW Contracted Demand"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "High chrome ore costs and limited ore availability for non-integrated producers are supporting ferro chrome prices, while IMFA uses its own ore",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "it is actually cost pressures because of availability of ore and pricing of ore, which is supporting ferrochrome prices."
+   },
+   {
+    "condition": "South African ferro chrome output is reviving under special power tariffs, which could pressure prices if Chinese output does not fall in step",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "ferro chrome production in South Africa had fallen drastically in 2025, and there is clearly a revival underway. Thanks to the special tariffs which have been approved."
+   },
+   {
+    "condition": "Metallurgical coke prices are rising and squeezing per-tonne margins",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Primarily, metallurgical coke is moving up, so margins might tighten a little bit, but we will more than make it up with volumes."
+   },
+   {
+    "condition": "Ferro chrome prices are easing from the Q1 FY27 peak",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "While prices have moderated a little bit from Q1 to Q2, and we see a slight moderation happening in Q3 as well."
+   },
+   {
+    "condition": "Indian stainless steel capacity is growing, supporting domestic ferro chrome demand",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Having said that, I think India is also joining the party now in terms of significant increases in stainless steel capacity,"
+   }
+  ],
+  "summary": "Most of what is new at IMFA is a large step-up in its existing ferro chrome business. The Kalinganagar acquisition from Tata Steel (about 150,000 tpa including a furnace still to be completed) and its own greenfield KNR-1 (about 100,000 tpa) take volumes from about 265,000 tonnes in FY26 to 380,000 tonnes guided for FY27 and about 475,000 tonnes for FY28. Together these sites could account for roughly half of output, and management expects about ₹1,500-2,000 a tonne better EBITDA from their logistics. That is down from the ₹3,000-4,000 a tonne cost saving it cited in May. Alongside, the company is moving from 90% exports toward a 60:40 split with about 200,000 tonnes sold in India. Genuinely new businesses are smaller. A ₹150 crore ethanol plant is projected at about ₹320 crore of revenue (about 9% of current sales) at only about 10% EBITDA, and is not yet commissioned. A low-carbon ferro chrome line of 20,000 tpa is targeted for early 2028, and a premium low-phosphorus grade is already contracted to a Japanese buyer. The main open questions are whether the ramp-up runs smoothly and how prices hold as South African supply returns and coke costs rise. Critical-mineral ambitions remain at the bidding stage with no success so far.",
+  "nothing_new_because": null
+ }
+}

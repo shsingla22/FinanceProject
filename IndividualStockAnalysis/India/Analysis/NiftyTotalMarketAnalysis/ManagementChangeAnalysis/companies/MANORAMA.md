@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## MANORAMA — Manorama Industries Ltd.
 
@@ -8,7 +8,7 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director (outgoing holder's seat was written as "Chairman & Managing Director")** | Ashish Ramesh Saraf (resignation; last day 2026-11-12) | Deep Saraf (promoter family; from 2026-11-12) | effective | 2026-11-12 |
+| **Chairman & Managing Director (outgoing); Managing Director (incoming)** | Ashish Ramesh Saraf (resignation; last day 2026-11-11) | Deep Saraf (promoter family; from 2026-11-12) | effective | 2026-11-12 |
 
 - **Why Ashish Ramesh Saraf is leaving, in the filing's words:** “consequent to his resignation and in the interest of continuity of management” Stays on as: President - Strategic Planning and Business Development (Senior Management Personnel).
 - In the documents: “Based on the recommendation of Nomination and Remuneration Committee, the Board has approved the appointment of Mr. Deep Saraf (DIN: 00183529) as Managing Director of the Company for a period of 5 (Five) years from November 12, 2026 to November 11, 2031 (both days inclusive), subject to approval of the members of the Company.” — [2026-11-12 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/MANORAMA_12112026193412_SignedFinaloutcome.pdf) · [2026-11-12 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/MANORAMA_12112026193916_SignedFinaloutcome.pdf) · [2026-11-12 Resignation](https://nsearchives.nseindia.in/corporate/MANORAMA_12112026200843_SignedFinaloutcome.pdf) · +1 more
@@ -17,51 +17,48 @@
 
 ### 2. Financials — the last three years
 
-| | Mar 2025 | Mar 2026 |
-|---|---:|---:|
-| Sales (₹ cr) | 771 | 1,367 |
-| Sales growth (%) | — | 77.3 |
-| Operating profit (₹ cr) | 186 | 361 |
-| Operating profit margin (%) | 24.1 | 26.4 |
-| PAT (₹ cr) | 110 | 225 |
-| PAT growth (%) | — | 104 |
-| PAT margin (%) | 14.3 | 16.5 |
-| EPS (₹) | 18.4 | 37.7 |
-| Cash from operations (₹ cr) | -57.0 | 250 |
-| Free cash flow (₹ cr) | -89.0 | 196 |
-| ROCE (%) | 35.0 | — |
-| ROE (%) | 23.9 | 33.0 |
-| Borrowings (₹ cr) | 482 | 356 |
-| Debt / equity (x) | 1.1 | 0.5 |
-| Working-capital days | 103 | 98.0 |
+| | Mar 2024 | Mar 2025 | Mar 2026 |
+|---|---:|---:|---:|
+| Sales (₹ cr) | 457 | 771 | 1,358 |
+| Sales growth (%) | 30.2 | 68.7 | 76.1 |
+| Operating profit (₹ cr) | 74.0 | 191 | 368 |
+| Operating profit margin (%) | 16.2 | 24.8 | 27.1 |
+| PAT (₹ cr) | 40.0 | 112 | 233 |
+| PAT growth (%) | 33.3 | 180 | 108 |
+| PAT margin (%) | 8.8 | 14.5 | 17.2 |
+| EPS (₹) | 6.7 | 18.8 | 39.1 |
+| Cash from operations (₹ cr) | — | -57.0 | 250 |
+| Free cash flow (₹ cr) | — | -89.0 | 196 |
+| ROCE (%) | — | 35.0 | — |
+| ROE (%) | 11.9 | 24.2 | 33.5 |
+| Borrowings (₹ cr) | 346 | 482 | 355 |
+| Debt / equity (x) | 1.0 | 1.0 | 0.5 |
+| Working-capital days | — | 103 | 98.0 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/MANORAMA.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹2,035.00 on 2026-11-11 (the close before) → ₹1,866.70 on 2026-11-26: **-8.3%**; Nifty 500 +1.3% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
-**Ashish Ramesh Saraf** — Managing Director (outgoing holder's seat was written as "Chairman & Managing Director"), in the seat since FY2025 per the annual reports on file.
+**Ashish Ramesh Saraf** — Chairman & Managing Director (outgoing); Managing Director (incoming), in the seat since FY2025 per the annual reports on file.
 
-The company's results while they held the seat (the year before they took it, to the last full year they held it; the statements on file start later than the tenure):
+The company's results while they held the seat (the year before they took it, to the last full year they held it):
 
-| Mar 2025 → Mar 2026 | At the start | At the end | Change |
+| Mar 2024 → Mar 2026 | At the start | At the end | Change |
 |---|---:|---:|---|
-| Sales (₹ cr) | 771 | 1,367 | +77.3% a year over 1 year |
-| Operating profit (₹ cr) | 186 | 361 | +94.1% a year over 1 year |
-| PAT (₹ cr) | 110 | 225 | +104.5% a year over 1 year |
-| Operating profit margin (%) | 24.1 | 26.4 | +2.3 pts |
-| ROCE (%) | 35.0 | — | — |
-| ROE (%) | 23.9 | 33.0 | +9.1 pts |
-| Borrowings (₹ cr) | 482 | 356 | -126 |
+| Sales (₹ cr) | 457 | 1,358 | +72.4% a year over 2 years |
+| Operating profit (₹ cr) | 74.0 | 368 | +123.0% a year over 2 years |
+| PAT (₹ cr) | 40.0 | 233 | +141.4% a year over 2 years |
+| Operating profit margin (%) | 16.2 | 27.1 | +10.9 pts |
+| ROE (%) | 11.9 | 33.5 | +21.6 pts |
+| Borrowings (₹ cr) | 346 | 355 | +9 |
 
 - Also on file: CFO at SKFINDIA (FY2023–FY2026, annual reports).
 
 ### 4. Track record — the incoming management
 
-**Deep Saraf** — Managing Director (outgoing holder's seat was written as "Chairman & Managing Director"). from: promoter family; experience: over two decades.
+**Deep Saraf** — Chairman & Managing Director (outgoing); Managing Director (incoming). from: promoter family; experience: over two decades.
 
-The filing's own profile: “Mr. Deep Saraf has been associated with the Company since its inception and possesses over two decades of experience in manufacturing operations, business management and strategic leadership. He has been instrumental in the Company’s capacity expansion, operational excellence, product development and business growth.”
+The filing's own profile: “Mr. Deep Saraf has been associated with the Company since its inception and possesses over two decades of experience in manufacturing operations, business management and strategic leadership. He has been instrumental in the Company's capacity expansion, operational excellence, product development and business growth.”
 
 ### 5. On the calls
 

@@ -189,9 +189,11 @@ From the documents:
 - *call of 19 Nov 2026* — “On the second one, on the spectrum, which is due in the month of December, there are eight circles where the spectrum is due.”
 - *call of 18 Aug 2026* — “We believe the telecom industry is well positioned for growth as need for connectivity is driven by a fast-growing economy, a growing and young population, rising technology adoption across all age groups and lower rural tele-density.”
 
+**Across the industry** (Telecom - Cellular & Fixed line services): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

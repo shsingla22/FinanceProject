@@ -1,0 +1,558 @@
+{
+ "symbol": "KDDL",
+ "stamp": "7f70d441b11cc4a429f6b4a45fdb76d7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:47:36",
+ "usage": {
+  "input": 80686,
+  "output": 12830,
+  "seconds": 101
+ },
+ "cost_usd": 0.579344,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2491.0,
+   "sales_prev_ttm_cr": 1874.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 685.0,
+   "sales_growth_latest_quarter": 0.3249516441005802,
+   "opm_pct": 14.0,
+   "industry": "Gems, Jewellery And Watches",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 839
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106869952",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106642466",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450890",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106860179",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106725261",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — KDDL Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435618",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106468699",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106484758",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Name Change — Intimation of Name Change of Subsidiary Company",
+    "doc_id": "106498542",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Postal Ballot - Outcome'.",
+    "doc_id": "106515683",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Unaudited Financial Results (Standalone and Consolidated) of the Company for the quarter and nine months ended 31st December, 2025",
+    "doc_id": "106529815",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Unaudited Financial Results (Standalone and Consolidated) of the Company for the quarter and nine months ended 31st December, 2025",
+    "doc_id": "106529819",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Unaudited Financial Results (Standalone and Consolidated) of the Company for the quarter and nine months ended 31st December, 2025",
+    "doc_id": "106529838",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — KDDL Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106630398",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Resignation — Resignation of Mr Hanspeter Pieth as Non- Executive Director of the company",
+    "doc_id": "106669903",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106670189",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Cessation — Cessation of Mr. Nagarajan Subramanian as Independent Director of the company w.e.f. July 28, 2026.",
+    "doc_id": "106713064",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — KDDL Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106724968",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Record Date'.",
+    "doc_id": "106755026",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — Annual Report for FY 25-26",
+    "doc_id": "106755047",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — Record Date",
+    "doc_id": "106755050",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — Business Responsibility and Sustainability Reporting (BRSR)",
+    "doc_id": "106755053",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — KDDL Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106859658",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Appointment — Appointment of Mr. Suman Jyoti Khaitan as Non- Executive Independent Director of the company w.e.f. January 01, 2027.",
+    "doc_id": "106859682",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106859694",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "KDDL makes watch components (dials, hands, indexes and steel bracelets) under the Taratec name for Swiss and other global watch brands. It also makes precision stampings for export customers through its Eigen division, and luxury packaging through Ornapac. It owns Swiss units Estima AG (watch hands and dials) and Silvercity Brands (the Favre-Leuba watch brand, 80%), and holds 50.11% of the luxury watch retailer Ethos. The documents do not state Ethos's share of sales. Standalone revenue of ₹495.8 crore was about 23% of FY26 consolidated revenue of ₹2,153.4 crore. Within FY26, management gave watch components at about ₹240 crore, Eigen at ₹200 crore, bracelets at about ₹40 crore and Ornapac at ₹23 crore. Exports are about 75% of company sales.",
+  "new": [
+   {
+    "name": "Eigen precision engineering: fast scale-up in EV and battery-storage parts",
+    "kind": "business_line",
+    "what": "Eigen makes custom metal stampings, connector components and busbars, mainly for export customers in the US and Europe. It has existed since 2006 but is now growing much faster than the rest of KDDL. Revenue rose 35% to ₹200 crore in FY26 and grew close to 50% in H1 FY27, which management called a surprise. Alternate energy (EV and battery energy storage) was about 40% of Eigen revenue in November 2025, and management says that share has not changed significantly since.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Division established 2006; growth accelerated over FY26 and H1 FY27",
+    "numbers": {
+     "revenue_cr": 200,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 9.3,
+     "growth_pct": 35,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "medium-term goal continues to be in the range of 20% to 25% CAGR; upside possible if current trend continues",
+     "market": "Management says its share of the precision stamping market is extremely small; the documents state no market size"
+    },
+    "numbers_note": "The 9.3% share is ₹200 crore divided by FY26 consolidated revenue of ₹2,153.4 crore. H1 FY27 growth was close to 50%; the H1 revenue figure is not disclosed.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Growing ₹200 crore at the guided 25% for three years gives about ₹390 crore, roughly 16% of the ₹2,491 crore trailing sales. This is a lower share if the rest of the group also grows.",
+    "earnings_effect": "Eigen operates at an EBITDA margin of around 20%, slightly below the standalone level of about 23%. Its gross margin is slightly lower than watch components, so its faster growth pulls the blended gross margin down a little.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "In the Precision Engineering business, the revenue during the year is INR200 crores compared to the previous year revenue of INR147 crores, reflecting a growth of 35% plus Y-o-Y."
+     },
+     {
+      "doc": "T1",
+      "quote": "The business has delivered close to 50% revenue growth in H1 FY '27."
+     },
+     {
+      "doc": "T1",
+      "quote": "And our medium-term goal continues to be in the range of 20% to 25% CAGR."
+     }
+    ],
+    "watch": "Growth is concentrated in EV and battery-storage busbars, and US requests for quotes have slowed since the tariffs, so 50% growth may not last."
+   },
+   {
+    "name": "Eigen capacity expansion and in-house rack plating (Units 2A and 2B)",
+    "kind": "capacity",
+    "what": "KDDL installed a rack plating line in a new Unit 2A about 6 km from the existing Eigen plant, bringing plating in-house as a backward integration step. Trial samples have been sent to customers, and commercial supply is expected within one to two months. It has also expanded Unit 1 and finalised an agreement for an adjacent plot for Unit 2B, expected to run from the middle of FY28. FY27 capex was raised from about ₹50 crore to ₹70–75 crore because of this acceleration.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Expansion started FY26; plating line commissioned H1 FY27; Unit 2B expected mid-FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 72.5,
+     "target": "typically, we go by the norm of 3:1 on the capex",
+     "market": null
+    },
+    "numbers_note": "₹72.5 crore is the midpoint of the stated ₹70–75 crore FY27 capex. That figure covers all standalone businesses, not only Eigen, and the documents give no Eigen-only split.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "At the stated 3:1 revenue-to-capex norm, ₹70–75 crore of capex supports about ₹210–225 crore of revenue, roughly 8–9% of ₹2,491 crore. This overlaps with the Eigen growth above.",
+    "earnings_effect": "Not stated, beyond management saying in-house plating improves quality and consistency. Some debt is being added to fund the capex.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have already installed the rack plating line as a backward integration step in Unit 2A, a new facility located about 6 kilometers from our existing plant and shifted a set of other machines there, too."
+     },
+     {
+      "doc": "T1",
+      "quote": "In addition, we have also finalized the agreement for an adjacent plot for Unit 2B in order to provide us with additional manufacturing space."
+     },
+     {
+      "doc": "T1",
+      "quote": "During the year, we will be spending in the range of around INR70 crores, ~75 crores for the capex."
+     }
+    ],
+    "watch": "Commercial plating supplies still depend on customer approval of the samples."
+   },
+   {
+    "name": "Steel watch bracelets",
+    "kind": "product",
+    "what": "KDDL began commercial production of steel watch bracelets at Dobbaspet, Karnataka in 2024. The unit is 100% export, mainly to Swiss brands. Revenue was about ₹40 crore in FY26, capacity utilisation was about 75–80% of roughly 75,000 units, and capacity is planned to reach 110,000–120,000 units. In May 2026 management expected good growth, but by November 2026 H1 FY27 sales had been hit by weak Swiss export demand; management expects new customers to show results from the next quarter.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial production commenced 2024",
+    "numbers": {
+     "revenue_cr": 40,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 1.9,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "~20–25% CAGR (5-7 years); expand capacity from about 75,000 to about 110,000 to 120,000 units over 12 months",
+     "market": "Swiss mid-to-high-end segment; management says about 80% of metal bracelets in the world are steel"
+    },
+    "numbers_note": "The 1.9% share is ₹40 crore divided by FY26 consolidated revenue of ₹2,153.4 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹40 crore grown at the targeted 25% for three years gives about ₹78 crore, roughly 3% of ₹2,491 crore.",
+    "earnings_effect": "Management said the unit was already profitable in November 2025. Margins may be moderated in the near term because newer customers buy at lower price points.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Based on current visibility, we expect the Bracelets business to continue delivering good revenue growth in this financial year and the next financial year, though margins may be moderated in the near term due to lower price points of newer customers, which are fueling growth."
+     },
+     {
+      "doc": "T1",
+      "quote": "The bracelet business caters to international customers and its performance during H1 FY '27 was impacted by a relatively subdued demand environment in the export segment."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think we are going to expand from the current or from the original level of about 75,000 over the next 12 months to about 110,000 to 120,000."
+     }
+    ],
+    "watch": "Export demand slowed in H1 FY27, and it is not yet proven that new non-Swiss customers will refill the new capacity."
+   },
+   {
+    "name": "Ornapac luxury packaging",
+    "kind": "business_line",
+    "what": "Ornapac makes premium watch, jewellery and gift boxes, mainly for international luxury brands selling in India. It is starting to supply some of those brands for export as well. Revenue rose about 37% to ₹23 crore in FY26 and grew over 30% in H1 FY27. It reached positive PBT in Q2 FY27, ahead of the May 2026 expectation of profitability in the second half.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "New packaging unit started around end-FY25/FY26",
+    "numbers": {
+     "revenue_cr": 23,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 1.1,
+     "growth_pct": 37,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "₹80–100 Cr opportunity (5-7 years)",
+     "market": "Domestic (watches, jewelry) & Exports"
+    },
+    "numbers_note": "The 1.1% share is ₹23 crore divided by FY26 consolidated revenue of ₹2,153.4 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Even reaching the stated ₹80–100 crore opportunity, which is over 5–7 years, would be about 3–4% of ₹2,491 crore; in three years it would be less.",
+    "earnings_effect": "Loss-making in its ramp-up phase. PBT turned positive in Q2 FY27, and management expects profitability to continue.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Ornapac, where the base is much lower, the last year revenue was around INR17 crores and during the current year, we reported INR23 crores, representing a growth of almost 37%."
+     },
+     {
+      "doc": "T1",
+      "quote": "An important milestone during the period was achieving positive PBT in quarter 2 of FY '27."
+     }
+    ],
+    "watch": "The business is very small, and its new export traction with international brands is not yet visible in the figures."
+   },
+   {
+    "name": "Favre-Leuba watch brand (Silvercity Brands)",
+    "kind": "acquisition",
+    "what": "KDDL acquired the Swiss watch brand Favre-Leuba in 2023 and is relaunching it globally through Silvercity Brands, in which it holds 80%. This takes KDDL into selling finished branded watches. At FY26 end the brand was in over 20 countries with more than 80 points of sale; by November 2026 management said it was in over 35 countries, with almost half its doors outside Ethos. Management expects sales to more than double in FY27 and calls ₹1,000 crore a feasible target, but discloses no revenue or volumes.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Acquired 2023; global relaunch under way",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "more than double the sales in FY27; INR1,000 crores ... a feasible number to go after",
+     "market": null
+    },
+    "numbers_note": "Management declines to disclose sales or quantities. The ₹1,000 crore figure has no timeline.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is no current revenue figure to size it from. The ₹1,000 crore aspiration, about 40% of today's ₹2,491 crore, has no date attached.",
+    "earnings_effect": "Initially loss-making by plan because of brand-building costs, with losses below budget. Management says it will break even in FY27.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We expect to more than double the sales in FY27 and greatly expand our global footprint with exciting new product launches."
+     },
+     {
+      "doc": "T1",
+      "quote": "And I want to tell you that we will achieve breakeven already in this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "INR1,000 crores is something that we have sort of spoken about that number, and we believe it's a feasible number to go after."
+     }
+    ],
+    "watch": "With no disclosed revenue, there is no way to check the brand's size or the breakeven claim, and an analyst noted a previous owner lost about $40 million on it."
+   },
+   {
+    "name": "Watch-component customers beyond Switzerland (Japan, Germany, UK, US)",
+    "kind": "customer_class",
+    "what": "KDDL has stepped up efforts to win watch-component customers outside Switzerland, in markets where watchmaking is reviving or where it has not been present, such as Japan. These customers buy at different price points from Swiss luxury brands. Dials and hands grew about 30% in H1 FY27, driven by volume from both domestic and export customers.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Intensified over the quarters before May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Dials & Hands ~10–12% CAGR",
+     "market": "Swiss, Indian, and Japanese brands"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue from non-Swiss customers. Switzerland is still described as by far the largest market by value.",
+    "earnings_effect": "Lower price points from newer customers may moderate margins. Domestic sales carry slightly lower gross margins than exports.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Over the last few quarters, we have intensified our customer diversification efforts beyond Switzerland."
+     },
+     {
+      "doc": "T2",
+      "quote": "These customers operate at different price points compared to traditional Swiss luxury brands and represent a very good medium- to long-term potential for us."
+     },
+     {
+      "doc": "P1",
+      "quote": "Rising demand from Japanese brands; growth in handcrafted & enamel work"
+     }
+    ],
+    "watch": "The size of non-Swiss demand and the margin cost of serving it are both undisclosed."
+   },
+   {
+    "name": "Artisan Watch Products: artisanal dials subsidiary",
+    "kind": "product",
+    "what": "Artisan Watch Products Pvt Ltd is a subsidiary incorporated in March 2025 to manufacture artisanal dials. In December 2025 KDDL put ₹2.4 crore into it through a rights issue. This supports the stated push into handcrafted and enamel work.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Incorporated 19 March 2025; ₹2.4 crore rights subscription December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2.4,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹2.4 crore is equity invested by KDDL, not capex disclosed by the subsidiary.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given for this unit.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "by way of subscription to the Rights Issue of “ARTISAN WATCH PRODUCTS PRIVATE LIMITED”"
+     },
+     {
+      "doc": "P1",
+      "quote": "Manufacturing of Artisanal Dials"
+     }
+    ],
+    "watch": "It is too small and too new to judge, and has no disclosed revenue."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-31",
+    "kind": "acquisition",
+    "with": "Artisan Watch Products Private Limited (subsidiary)",
+    "what": "Subscription to a rights issue of 24 lakh shares at par",
+    "opens": "Funding for a subsidiary that makes artisanal dials",
+    "value_cr": 2.4,
+    "doc": "F003",
+    "quote": "by way of subscription to the Rights Issue of “ARTISAN WATCH PRODUCTS PRIVATE LIMITED”"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Weak Swiss watch industry, with UAE and China demand disturbed, is slowing export offtake of bracelets and hurting Estima",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As you know, in the Swiss watch industry, there have been some challenges. So that has led to a little bit of a slowdown in offtake over there."
+   },
+   {
+    "condition": "US tariffs have slowed Eigen's US requests for quotes, offset by Europe",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "From the U.S., there is a slight slowdown post the tariff issue."
+   },
+   {
+    "condition": "Global customers diversifying supply away from China are bringing work to India",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "if they want to come out of China or if they want to concentrate on some other countries or to derisk from one supplier, then they come to the countries like India and the other places."
+   },
+   {
+    "condition": "Growing localisation of watch components and packaging in India",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "We expect the domestic business to continue to remain robust, supported by healthy demand trends and increasing localization opportunities within India, which will show up in our growth numbers."
+   },
+   {
+    "condition": "Swiss-made rules do not cover bracelets, so Swiss brands can source them from India",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "Bracelets are not covered under the Swissness criteria for Swiss watches, and this provides an advantage to manufacturing of our bracelets in India in the long run."
+   }
+  ],
+  "summary": "The main new driver at KDDL is the Eigen precision engineering division. It is not a new business, but it is now ₹200 crore, about 9% of consolidated sales, and grew close to 50% in H1 FY27 on EV and battery-storage busbars sold to US and European customers. Management keeps 20–25% CAGR guidance, which would take Eigen to about ₹390 crore, roughly 16% of today's ₹2,491 crore sales, in three years. To support this, KDDL raised FY27 capex from about ₹50 crore to ₹70–75 crore, commissioned in-house rack plating at a new Unit 2A, and plans Unit 2B for mid-FY28. The newer lines are still small: steel bracelets (about ₹40 crore, 2024 start) stalled in H1 FY27 on weak Swiss demand, and Ornapac packaging (₹23 crore) only turned PBT-positive in Q2 FY27. Each could reach only 2–5% of sales. The Favre-Leuba watch brand is the one business genuinely new to KDDL, with a ₹1,000 crore aspiration and expected FY27 breakeven, but it discloses no revenue, so its size is unproven. On earnings, Eigen's roughly 20% EBITDA margin is a little below the standalone level, while Ornapac and Favre-Leuba are moving from losses toward breakeven. The documents disclose no order book or large orders. Cases and related parts (₹50–75 crore opportunity) is still only a plan."
+ }
+}

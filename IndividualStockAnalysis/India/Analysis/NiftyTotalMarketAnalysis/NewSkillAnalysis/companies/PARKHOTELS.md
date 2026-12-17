@@ -219,7 +219,7 @@ From the documents:
 - *call of 24 Nov 2026* — “The good news in India is also on faith and spiritual tourism. This business is showing a remarkably strong growth.”
 - *call of 3 Jun 2026* — “The government change which has happened is also very, very positive.”
 
-**Across the industry** (Hotels & Resorts): of the 5 other companies read, 80% have a condition working for them that is at least moderate.
+**Across the industry** (Hotels & Resorts): of the 16 other companies read, 94% have a condition working for them that is at least moderate.
 
 ## Management
 

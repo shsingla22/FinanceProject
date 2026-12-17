@@ -1,0 +1,879 @@
+{
+ "symbol": "POLYMED",
+ "stamp": "ba6018606f227810295c6eca6afcf3da",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:26:57",
+ "usage": {
+  "input": 144220,
+  "output": 16402,
+  "seconds": 125
+ },
+ "cost_usd": 0.90492,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2135.0,
+   "sales_prev_ttm_cr": 1712.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 581.0,
+   "sales_growth_latest_quarter": 0.3085585585585586,
+   "opm_pct": 24.0,
+   "industry": "Medical Equipment & Supplies",
+   "broad_industry": "Healthcare Equipment & Supplies",
+   "market_value_rank": 403
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855137",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106745727",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106647299",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106529934",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106443567",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847038",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106731463",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — Investor/Analyst Calls to be held on enclosed schedules.",
+    "doc_id": "106437272",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — the Investors/Analysts Call",
+    "doc_id": "106449746",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — Analysts/Investors Call",
+    "doc_id": "106451095",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "General Updates — Investors/Analyst Calls",
+    "doc_id": "106452491",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — Analysts/Investors Virtual Call",
+    "doc_id": "106471227",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Board meeting held on February 05, 2026 for the approval of Unaudited Financial Results (Standalone & Consolidated) for the third quarter and nine months ended on 31st December, 2025 and other business matters.",
+    "doc_id": "106521482",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Poly Medicure Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521501",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — Grant of 2,000 Stock Options Under ESOS, 2020 of the Company.",
+    "doc_id": "106521530",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "General Updates — Investors/Analysts Call to be held on 02nd March, 2026",
+    "doc_id": "106547412",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — Investors/Analysts Meet to be held on 06th March, 2026",
+    "doc_id": "106548392",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "General Updates — Investors/Analysts Call/Meet on 09th March, 2026 and 10th March, 2026.",
+    "doc_id": "106552195",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — Investors/Analyst Call.",
+    "doc_id": "106553674",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — Investors/Analysts Call/Meet On 19Th March, 2026",
+    "doc_id": "106555898",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — Analyst/Investor Call on 20th March, 2026.",
+    "doc_id": "106559102",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — Investors/Analysts Call/Meet On 24Th March, 2026 and cancellation of Investors/Analysts Call/Meet Schedulled On 20Th March, 2026",
+    "doc_id": "106561512",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — Analyst/Investors call for 30th March, 2026",
+    "doc_id": "106567807",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Acquisition of Subsidiary",
+    "doc_id": "106606416",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — Investor/Analysts Calls",
+    "doc_id": "106633979",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "General Updates — Grant Of Stock Options- Disclosure Under Regulation 30 Of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106637717",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Poly Medicure Limited has submitted to the Exchange, the Audited financial results(Standalone & Consolidated) for the quarter and year ended March 31, 2026.",
+    "doc_id": "106639072",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — Statement of Declaration on Unmodified Opinion of the Audited Financial Results (Standalone & Consolidated) for the quarter and Financial Year ended 31st March, 2026.",
+    "doc_id": "106640007",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — Statement on Declaration of Unmodified opinion for the Audited Financial Results (Standalone & Consolidated) for the quarter and year ended 31st March, 2026.",
+    "doc_id": "106640082",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — Poly Medicure Limited has informed that Investors Call Scheduled To Be Held On 27 May, 2026 Is Cancelled - Updates On Call",
+    "doc_id": "106641280",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Appointment — Appointment of Mr. Indranil Mukherjee as Chief Executive Officer Asia Pacific and India Business, Senior Management Personnel of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106651484",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — Analysts/Investors Meet",
+    "doc_id": "106652675",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — the Analyst/Investor Meet to be held on 08th June, 2026.",
+    "doc_id": "106653805",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — Investors/Analysts Meet Schedule",
+    "doc_id": "106659823",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — Investor/Analyst Meet",
+    "doc_id": "106662105",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed on receipt Of An Order Passed By Office of Divisional Commissioner, Government of the NCT of Delhi, Revenue Department: Stamp & Registration Branch, through the Collector of Stamps",
+    "doc_id": "106664652",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — Update in relation to the proceedings before the Hon''ble Delhi High Court regarding stamp duty matter",
+    "doc_id": "106690295",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Poly Medicure Limited has informed the outcome of Board Meeting held on today i.e. 07th August, 2026 and submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106731032",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Resignation — Resignation of Ravi Prakash, Deputy Company Secretary as KMP of the company w.e.f. August 10, 2026.",
+    "doc_id": "106731106",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106733218",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106745624",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106745646",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — Investor Call Scheedule to be held on 20th August, 2026 is Cancelled",
+    "doc_id": "106751349",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — POLYMED: Intimation On Rescheduling Of Investor/Analyst Meet",
+    "doc_id": "106756596",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106766181",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106784670",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106786582",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106789955",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Poly Medicure Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846945",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Intimation of revision of policies and/or code of conduct of Company'.",
+    "doc_id": "106847700",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — Poly Medicure Limited has informed the Exchange for the Conference Call/Meet with the Analyst/ Institutional Investors.",
+    "doc_id": "106858245",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Poly Medicure makes and sells disposable medical devices and, increasingly, higher-technology devices. It sells to hospitals in India and through more than 1,000 distributors in over 125 countries, and runs 15 plants in 5 countries. In H1 FY27 consolidated revenue was ₹1,105.9 crore: Infusion Therapy ₹541.6 crore (about 49%), Renal ₹93.8 crore (about 8.5%), Orthopaedics ₹91.9 crore (about 8.3%), Cardiology ₹55.6 crore (about 5%), and 'Others' (critical care, transfusion and similar) ₹316.5 crore (about 29%). By geography, India was about 29% of H1 sales, Europe about 36% and the rest of the world about 34%.",
+  "new": [
+   {
+    "name": "Orthopaedics via the Citieffe acquisition",
+    "kind": "acquisition",
+    "what": "The company bought Italy-based Citieffe, a trauma and extremities implant maker, in November 2025. This took it into orthopaedics, a segment it had no presence in before. Citieffe is now fully consolidated, and the company plans to add plates to the product range and push harder in the US. A new Faridabad/Palwal plant will make orthopaedic products.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Acquisition closed on 6 November 2025",
+    "numbers": {
+     "revenue_cr": 91.9,
+     "revenue_period": "H1 FY27 (Apr-Sep 2026)",
+     "share_of_sales_pct": 8.3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Standalone growth of 8%-10% on a secular basis, rising 'into the mid-teens' with synergies; EBITDA margin 'close to 20%' over three to five years",
+     "market": "Ortho expands the total addressable market 'by around $70 billion globally'"
+    },
+    "numbers_note": "The 8.3% share is ₹91.9 crore out of H1 consolidated revenue of ₹1,105.9 crore. Citieffe's CY2025 revenue was about €17.7 million; the documents give no euro-rupee rate, so it is not converted. There is no year-earlier comparison because the business was not owned then.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The H1 run-rate of ₹91.9 crore annualises to about ₹184 crore, which is about 8.6% of the ₹2,135 crore trailing sales. Management expects growth to rise only from 3%-4% now to the mid-teens later, so the share stays in the 5-10% band.",
+    "earnings_effect": "This is a lower-margin business than the parent: Citieffe runs at a mid-teens EBITDA margin against a standalone margin of about 27%. The target is to lift it to about 20% through synergies.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Orthopaedics contributed to INR92 crores in H1 and INR43 crores in Q2, reflecting consolidation at Citieffe."
+     },
+     {
+      "doc": "T1",
+      "quote": "Citieffe is up about 3%-4% on a year-to-date basis between April and September."
+     },
+     {
+      "doc": "T5",
+      "quote": "With this move, we are venturing into Ortho segment, expanding our total addressable market by around $70 billion globally."
+     }
+    ],
+    "watch": "Growth is only 3%-4% because Italian public tenders have been delayed, and the synergies depend on regulatory approvals that take one to three years."
+   },
+   {
+    "name": "Cardiology (PendraCare catheters plus domestic drug-eluting stents)",
+    "kind": "business_line",
+    "what": "The company entered cardiology in 2024 and launched drug-eluting stents (DES) in India in 2025. In September 2025 it bought the Netherlands-based catheter maker PendraCare. About 18,000 stents had been implanted by October 2026, and a 2,000-patient stent registry has enrolled 1,150 patients. A Noida plant is planned to expand the cardiology business.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Entered in 2024; DES launched in 2025; PendraCare acquired on 23 September 2025",
+    "numbers": {
+     "revenue_cr": 55.6,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 5.0,
+     "growth_pct": 478.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "PendraCare to return to mid-teens growth; recovery of its EBITDA margin expected in 'calendar year 2027 or FY28'",
+     "market": null
+    },
+    "numbers_note": "Growth is H1 FY27 against H1 FY26 (₹9.6 crore) and is mostly the acquisition. In May 2026 management said stents alone were 'maybe INR10 crores, INR12 crores'. PendraCare's CY2025 revenue was about €8.2 million and is not converted.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Q2 FY27 cardiology revenue of ₹27 crore annualises to about ₹108 crore, which is about 5% of the ₹2,135 crore trailing sales. The new products and the Noida plant could lift this, but no target revenue is stated.",
+    "earnings_effect": "This is currently a drag. PendraCare is loss-making at the EBITDA level because of lost Middle East revenue and higher raw material costs.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Revenue rose to Rs 55.6 crore (H1 FY27) from Rs 9.6 crore, driven by the impact of consolidation of revenue due to PendraCare acquisition"
+     },
+     {
+      "doc": "T1",
+      "quote": "As in October, we have implanted close to 18,000 drug-eluting stents."
+     },
+     {
+      "doc": "T1",
+      "quote": "PendraCare currently, because of the challenges on the revenue side, is currently making losses at the EBITDA level."
+     }
+    ],
+    "watch": "PendraCare's recovery depends on the Middle East reopening and on an OEM contract that only starts in mid-2027, and the domestic stent business is still small."
+   },
+   {
+    "name": "Intravascular lithotripsy (IVL) and drug-eluting balloons (DEB)",
+    "kind": "product",
+    "what": "These are in-house developed, high-priced cardiology devices. The company describes them as import substitutes in an Indian market served more than 90% by imports. DCGI approval came in early 2026, and IVL was launched in August 2026.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "DCGI approval in early 2026; IVL launched in August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "India: 'around 50,000 DEBs are sold or maybe around 10,000 IVLs are sold', expected to become 2x-3x in 3-5 years"
+    },
+    "numbers_note": "ASP is stated as 'in excess of INR1,15,000'. No revenue is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give unit volumes for the Indian market and a price, but no company revenue, share target or capacity for these products.",
+    "earnings_effect": "Not stated specifically. Management says moving into higher-technology products should keep improving gross margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have also launched the IVL, a minimally invasive technology that uses sonic pressure waves to break up calcium in heavily calcified arteries."
+     },
+     {
+      "doc": "T4",
+      "quote": "Both of these products are high-end technology product with ASP in excess of INR1,15,000, respectively."
+     },
+     {
+      "doc": "T4",
+      "quote": "probably in India, I would say around 50,000 DEBs are sold or maybe around 10,000 IVLs are sold."
+     }
+    ],
+    "watch": "Adoption by cardiologists against multinational incumbents is unproven, and exports need two to three more years of approvals."
+   },
+   {
+    "name": "Critical care (domestic build-out)",
+    "kind": "business_line",
+    "what": "Critical care products for ICU, neonatology and oncology have long been sold through the Italian subsidiary Plan1 Health. In India the company set up a team about 18 months ago, launched 20-plus products and reached 500 hospitals. Management says the Indian business is now 'starting to take off'.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Critical care segment from 2019 (Plan1 Health); domestic team set up about 1.5 years before November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Critical care sits inside 'Others' (₹316.5 crore in H1 FY27, up 22.8%) together with transfusion and other products. It is not disclosed separately.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No separate revenue or target for critical care is given.",
+    "earnings_effect": "Management says it has more profit potential because there are fewer competitors: 'Critical would be more potential in terms of profitability.' There is no figure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "While our domestic business, which we set up the team about a year and a half back, and it took time for us to develop the product and build relationship with the customers in India, that business is really starting to take off in the Indian market."
+     },
+     {
+      "doc": "T5",
+      "quote": "over last 12 months, we have launched 20 plus new products, established presence in 500 hospitals."
+     }
+    ],
+    "watch": "Its size is not disclosed, so its contribution cannot be tracked."
+   },
+   {
+    "name": "Renal care and dialysis machines",
+    "kind": "product",
+    "what": "The company makes dialyzers and has sold dialysis machines in India, with about 1,250 sold cumulatively. It fights Chinese imports through an anti-dumping case and may benefit from a new single-use rule from DGHS. It plans to take renal products to Southeast Asia, but its focus for the next 12-18 months is India.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Renal care since 2018; machine placements ramped in FY26 (about 450 machines)",
+    "numbers": {
+     "revenue_cr": 93.8,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 8.5,
+     "growth_pct": 7.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Full-year FY27 renal growth of 'around 15% to 18% ... maybe close to 20%' (August 2026); 'over 20%' (May 2026)",
+     "market": "India dialysis market share about 10%, target 15%-17% (February 2026); 'Still 90% market is import-driven'"
+    },
+    "numbers_note": "FY26 renal revenue was ₹187 crore. Q2 FY27 renal revenue was ₹50.6 crore, up 19.6%.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Renal is already about ₹187 crore a year (about 9% of the ₹2,135 crore trailing sales). Guided growth of about 20% roughly matches group growth, so the share stays near 10%.",
+    "earnings_effect": "Not stated as a margin figure. Chinese pricing pressure led the company to raise prices rather than defend volume.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Renal business recovered well, growing 7.5% to INR94 crores in H1 and 20% to INR51 crores in Q2."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have cumulatively sold now approximately 1250 machines till date."
+     }
+    ],
+    "watch": "The outcome of the anti-dumping case is still pending, and growth has repeatedly fallen short of earlier 30%-plus hopes."
+   },
+   {
+    "name": "Direct presence in Brazil (Medyneo)",
+    "kind": "geography",
+    "what": "The company bought Medyneo, a Brazilian company holding ANVISA and import licences, so it can sell directly in Brazil instead of only through distributors. A CEO was hired in August 2026, and the first shipments were dispatched in October 2026.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Medyneo acquired on 29 April 2026; first shipment in October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Brazil medical device market of 'approximately USD13–15 billion'"
+    },
+    "numbers_note": "Acquisition cost was about $40,000 (about ₹0.34 crore at 85 per US$).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target for the Brazil subsidiary is stated.",
+    "earnings_effect": "This is in an investment phase. Set-up costs for Brazil and the UK are absorbed in H1 EBITDA.",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "MEDYNEO has become a wholly owned subsidiary of Polymed Brazil LIDA and a step-down subsidiary of the Poly Medicure Limited effective April 29, 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have also started dispatching our goods, first shipments to Brazil, the new subsidiary in October."
+     },
+     {
+      "doc": "T1",
+      "quote": "It is important to know that H1 operating EBITDA of INR266 crores also absorbs the set-up cost for our new U.K. and Brazil subsidiaries."
+     }
+    ],
+    "watch": "Building a direct sales team in a new country is untested for the company, and there are no revenue figures yet."
+   },
+   {
+    "name": "Direct presence in the UK under the India-UK FTA",
+    "kind": "geography",
+    "what": "The company has established a direct UK presence to use the India-UK free trade agreement. It is working on three projects due to go live between this year and Q3 of next financial year. It is also looking at similar direct presences in Europe under the India-EU agreement.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Established before the November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, contract values or targets are given for the UK projects.",
+    "earnings_effect": "Set-up costs are included in H1 FY27 EBITDA. No other effect is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We also established a direct presence in the U.K. This has been done to capture new opportunities under the India-UK FTA agreement."
+     }
+    ],
+    "watch": "The project timings are given loosely and the values are undisclosed."
+   },
+   {
+    "name": "US market expansion",
+    "kind": "geography",
+    "what": "After tariff setbacks in 2025, US projects have picked up. The group has 15 FDA approvals with 10-plus more in the pipeline, GPO contracts signed, and a new 510(k) approval for an irrigation set. Management guides US sales of US$7-8 million this year, rising to US$15-25 million in three to four years.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "US expansion stalled in 2025 because of tariffs and restarted in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'about USD7 million-USD8 million sale at the group level' in FY27; 'between USD15 million to USD25 million' in the next three to four years",
+     "market": null
+    },
+    "numbers_note": "At 85 per US$ (no rate is stated in the documents), US$7-8 million is about ₹60-68 crore and US$15-25 million is about ₹128-213 crore. In August 2026 management cited US exports of only US$3.5-4 million for the year, which was probably standalone only; by November the stated figure was group-level US$7-8 million.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "US$15-25 million is about ₹128-213 crore at 85 per US$, which is about 6%-10% of the ₹2,135 crore trailing sales. It would be smaller if group sales double as targeted.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I think we will achieve the guidance from the U.S. that we had given of achieving about USD7 million-USD8 million sale at the group level from the U.S. geography."
+     },
+     {
+      "doc": "T1",
+      "quote": "we have mentioned clearly that next three, four years, we will build up to between USD15 million to USD25 million, and that is the plan."
+     }
+    ],
+    "watch": "US tariff and policy changes have derailed this before, and management itself says it is 'too early' to judge."
+   },
+   {
+    "name": "New plants at Faridabad/Palwal and Noida (YEIDA)",
+    "kind": "capacity",
+    "what": "Two plants are under construction. The Faridabad/Palwal plant is for orthopaedics, transfusion and extra infusion capacity and is due by March 2027. The Noida (YEIDA Medical Devices Park) plant is to expand cardiology, with commercial start in Q1 FY28. FY27 capex is guided at ₹200-225 crore, of which ₹124 crore was spent in H1.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Construction initiated in 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 225,
+     "target": "Faridabad Palwal 'by March 27'; Noida 'commercially quarter 1 of FY28'",
+     "market": null
+    },
+    "numbers_note": "₹225 crore is the top of the FY27 group capex guidance of ₹200-225 crore. It is not specific to these plants.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management states asset turns of 1.2-1.4x but gives no plant-level capacity or revenue.",
+    "earnings_effect": "Depreciation is rising (consolidated depreciation up 39.9% year on year in Q2 FY27). No plant margin is stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The Faridabad Palwal facility should come online by March '27, most probably, that's the time line we are looking at, so first quarter of next year."
+     },
+     {
+      "doc": "T2",
+      "quote": "Noida, we are already planning to expand our cardio business basically out of the Noida facility."
+     },
+     {
+      "doc": "T2",
+      "quote": "The asset turns for us if you look, remains between 1.2 to 1.4, and we expect on a balance sheet similar kind of asset turn to continue."
+     }
+    ],
+    "watch": "Utilisation depends on the new orthopaedic and cardiology businesses scaling, and timelines have slipped before."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-05",
+    "what": "PendraCare won a large OEM customer; revenue is expected from mid-2027",
+    "customer": "Unnamed large OEM",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "They have also got one big breakthrough with a large OEM. Revenue for that should start accruing to them from mid of calendar year 2027."
+   },
+   {
+    "date": "2026-02-06",
+    "what": "New contracts with the UK NHS and in Germany for infusion and vascular access products",
+    "customer": "NHS (UK) and German customers",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "we have won new contracts in NHS, we have won new contracts in Europe, mainly in Germany, and that's the reason for this change."
+   },
+   {
+    "date": "2026-11-05",
+    "what": "30 new international customers added in six months",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In international markets, we have added 30 new customers in last six months"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-29",
+    "kind": "acquisition",
+    "with": "Medyneo Comercio de Produtos para Saude Ltda (Brazil)",
+    "what": "100% acquisition of a Brazilian company holding ANVISA and import licences",
+    "opens": "Direct sales in Brazil, saving 18-24 months of licensing",
+    "value_cr": 0.34,
+    "doc": "T3",
+    "quote": "From an acquisition standpoint, it was about $40,000."
+   },
+   {
+    "date": "2025-11-06",
+    "kind": "acquisition",
+    "with": "Citieffe Group (Italy)",
+    "what": "100% acquisition of an orthopaedic trauma and extremities implant maker (EV about €31.0 million)",
+    "opens": "Entry into orthopaedics, with sales in Europe, the US and Latin America",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "on 06th November 2025 we have closed the acquisition of Italy-based Citieffe Group, a leading player in orthopedic trauma space and in the extremities business."
+   },
+   {
+    "date": "2025-09-23",
+    "kind": "acquisition",
+    "with": "PendraCare Group (Netherlands)",
+    "what": "90% acquisition of an interventional cardiology catheter maker (EV €18.8 million)",
+    "opens": "Cardiology manufacturing in Europe, OEM relationships and FDA-approved products",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "The other acquisition we contemplated was of the Netherlands-based PendraCare Group on 23rd September 2025."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia war has disrupted shipping and raised freight costs, cutting Middle East sales (Middle East was down 32% in Q1 FY27) and hurting PendraCare.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Our ROW market is down 7% in quarter 2, reflecting the consistent geopolitical challenge that we are seeing because of West Asia war."
+   },
+   {
+    "condition": "Crude-linked raw material costs rose about 20%. The company largely offset this with price hikes of 4%-5%, inventory and product mix.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "we see there was an impact of around 20% on an aggregate basis in raw materials and a meaningful headwind to the gross margin."
+   },
+   {
+    "condition": "Chinese dumping in dialyzers, routed duty-free via ASEAN. The company's anti-dumping application against China and Malaysia is still pending.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Despite the continued dumping from Chinese players, our dialysis machine business continues to scale."
+   },
+   {
+    "condition": "A DGHS circular of late October 2026 requires single use of medical devices. This could end the reuse of dialyzers four to five times and raise demand.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "there is a recent notification from Government of India, DGHS, to use medical devices only one time."
+   },
+   {
+    "condition": "The India-UK FTA and the coming India-EU trade agreement are opening direct-sales opportunities in Europe.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "We also see similar opportunities in other parts of Europe under India-EU trade agreement, which is going to be operationalized soon."
+   }
+  ],
+  "summary": "Most of what is new at Poly Medicure was bought or built in the past two years. Orthopaedics came through Citieffe (₹91.9 crore in H1 FY27, about 8% of sales) and cardiology through PendraCare plus domestic stents, IVL and DEB (₹55.6 crore, about 5%). Together these took reported consolidated growth to about 31%, while organic growth was about 14%. Smaller new steps are direct sales subsidiaries in Brazil (first shipments in October 2026) and the UK, a US push targeting US$15-25 million in three to four years (about 6%-10% of current sales at 85 per US$), and two plants due in March 2027 and Q1 FY28. Renal care, including about 1,250 dialysis machines sold, is already about 9% of sales and could gain from an anti-dumping case and a new single-use rule. For earnings the new businesses currently dilute results: consolidated EBITDA margin is 24% against about 27% standalone, Citieffe earns mid-teens margins, PendraCare is loss-making at the EBITDA level, and the Brazil and UK set-up costs are being absorbed. What remains unproven is whether the acquired businesses reach mid-teens growth and about 20% margins, whether the new cardiology devices win share against multinationals, and whether West Asia logistics and US policy allow the export plans to work.",
+  "nothing_new_because": null
+ }
+}

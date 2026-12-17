@@ -197,7 +197,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “Growing demand from governments, utilities, and corporates for geospatial inputs that underpin flood-risk modelling, urban heat-island mapping, green-infrastructure planning, and ESG reporting.”
 - *annual report, year to 31 Mar 2026* — “Full enforcement of India’s Digital Personal Data Protection (DPDP) Act 2023, stricter client contractual obligations and growing global privacy regulations (GDPR, etc.) heighten exposure.”
 
-**Across the industry** (IT Enabled Services): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (IT Enabled Services): of the 20 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

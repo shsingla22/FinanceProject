@@ -86,7 +86,7 @@ From the documents:
 
 The documents speak of no condition in the industry that changes the company's prices, demand or supply.
 
-**Across the industry** (Holding Company): of the 3 other companies read, 33% have a condition working for them that is at least moderate.
+**Across the industry** (Holding Company): of the 6 other companies read, 50% have a condition working for them that is at least moderate.
 
 ## Management
 
@@ -114,11 +114,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 13 | 1 × 11 + 0.3 × 8 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 0 | none found |
-| 1c. New industry conditions | 27 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **19** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 40 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **27** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **9** | 30% of the rating |
-| **Rating** | **13 — E** |  |
+| **Rating** | **18 — E** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

@@ -1,0 +1,881 @@
+{
+ "symbol": "M&MFIN",
+ "stamp": "9ee1041be38d8cbbed247e1d79f2cfd3",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:46:10",
+ "usage": {
+  "input": 159458,
+  "output": 12158,
+  "seconds": 100
+ },
+ "cost_usd": 0.880992,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": null,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "",
+   "sales_latest_quarter_cr": null,
+   "sales_growth_latest_quarter": 0.18105849582172695,
+   "opm_pct": 22.0,
+   "industry": "Non Banking Financial Company (NBFC)",
+   "broad_industry": "Finance",
+   "market_value_rank": 215
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106830348",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106712192",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106605634",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106518280",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-21",
+    "title": "Investor presentation",
+    "doc_id": "106823690",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-21",
+    "title": "Investor presentation",
+    "doc_id": "106705064",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — Mahindra & Mahindra Ltd. (M&M) and The Manufacturers Life Insurance Company (Manulife) agree to establish 50:50 Life Insurance Joint Venture (JV company) in India",
+    "doc_id": "106440858",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Updates — Transfer of Equity Shares from Mahindra & Mahindra Financial Services Limited Employees' Stock Option Trust to eligible persons",
+    "doc_id": "106455258",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Outcome of Board Meeting — Mahindra & Mahindra Financial Services Limited has informed the Exchange that Board of Directors at its meeting held on 08th December, 2025, has approved appointment of Mr. Parag Rao (DIN: 02436612) as an Additional Director (Non-Executive Non- Independent Director) of the Company.",
+    "doc_id": "106462983",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Appointment — Appointment of Mr. Parag Rao as Non- Executive Director of the company w.e.f. December 07, 2025.",
+    "doc_id": "106462987",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Updates — ' Mahindra & Mahindra Financial Services Limited has informed the Exchange regarding Transfer of Equity Shares from Mahindra & Mahindra Financial Services Limited Employees' Stock Option Trust to eligible persons'.",
+    "doc_id": "106481425",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Cessation — Cessation of Mr Bijoy Thaplial as Other of the company w.e.f. December 31, 2025.",
+    "doc_id": "106484460",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Change in Management — change in Senior Managerial Personnel",
+    "doc_id": "106484485",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Updates — 'Business Update for Q3 FY26'.",
+    "doc_id": "106486627",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106486872",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Mahindra & Mahindra Financial Services Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509712",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — Intimation under Regulation 30 and Regulation 51 of the SEBI Listing Regulations",
+    "doc_id": "106509862",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Change in Management — change in Senior Management Personnel",
+    "doc_id": "106509886",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Financial Results Quarter 3 FY26, Standalone & Consolidated Results\".",
+    "doc_id": "106509939",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — General Updates under Reg 30 of the Listing Regulations.",
+    "doc_id": "106526421",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — Transfer of Equity Shares from Mahindra & Mahindra Financial Services Limited Employees' Stock Option Trust to eligible persons",
+    "doc_id": "106532603",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Ratings",
+    "doc_id": "106540082",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Action(s) taken or orders passed — - Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106547013",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Updates — Fourth Amendment to Mahindra & Mahindra Financial Services Limited Employees Stock Option Trust Deed.",
+    "doc_id": "106553973",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — Transfer of Equity Shares from Mahindra & Mahindra Financial Services Limited Employees' Stock Option Trust to eligible persons",
+    "doc_id": "106571927",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Appointment — Appointment of Mr. Baneswar Banerjee as Other of the company w.e.f. April 09, 2026.",
+    "doc_id": "106576308",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — 'Business Update for Q4 FY26'.",
+    "doc_id": "106578302",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Issue of Securities — NCD Issuance",
+    "doc_id": "106598037",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — Mahindra & Mahindra Financial Services Limited has submitted to the Exchange, the Audited Standalone and Consolidated Financial Results of the Company for the fourth quarter and financial year ended 31st March 2026",
+    "doc_id": "106599635",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Press Release — a press release dated April 24, 2026, titled \"Financial Results Quarter 4 and Full year FY26, Standalone & Consolidated Results\".",
+    "doc_id": "106599672",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — Outcome of Board Meeting - Final Dividend",
+    "doc_id": "106599692",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Appointment — Appointment of Mr Krishna Kumar Sukumaran Nair (DIN: 11673376) as Non- Executive Director of the company w.e.f. Jun 23, 2026.",
+    "doc_id": "106599725",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Change in Management — Change in Senior Management Personnel",
+    "doc_id": "106599733",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — General Updates - Outcome of Board Meeting",
+    "doc_id": "106599742",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 24, 2026.",
+    "doc_id": "106599778",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106599934",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Issue of Securities — Issuance of NCDs",
+    "doc_id": "106612935",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Issue of Securities — issue of NCDs",
+    "doc_id": "106622544",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — Transfer of Equity Shares from Mahindra & Mahindra Financial Services Limited Employees' Stock Option Trust to eligible persons'.",
+    "doc_id": "106647863",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Updates — 'Communication to shareholders pertaining to Dividend for FY2026: Intimation to submit documents for availing tax exemption or lower tax deduction by Monday, 6th July 2026'.",
+    "doc_id": "106654966",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Issue of Securities — issue of NCDs",
+    "doc_id": "106663450",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Change in Management — change in Director on Board of the Company",
+    "doc_id": "106669779",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the financial year 2025-26",
+    "doc_id": "106676181",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "General Updates — Letter to the Members of the Company providing web-link and QR Code , to access the Notice of the 36th Annual General Meeting and Integrated Annual Report for FY 2025-2026.",
+    "doc_id": "106678529",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — Transfer of Equity Shares from Mahindra & Mahindra Financial Services Limited Employees' Stock Option Trust to eligible persons.",
+    "doc_id": "106681541",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Quarterly Business Update - Q1 FY27",
+    "doc_id": "106684668",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Ratings",
+    "doc_id": "106698961",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Mahindra & Mahindra Financial Services Limited has submitted to the Exchange - Outcome of Board Meeting - Unaudited Standalone and Consolidated Financial Results of the Company for the first quarter ended 30th June 2026",
+    "doc_id": "106704867",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"Standalone and Consolidated financial results of the Company for the first quarter ended 30th June 2026\".",
+    "doc_id": "106705033",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106715123",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Amalgamation/Merger — Outcome of Board Meeting - Scheme of Merger",
+    "doc_id": "106725694",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Updates — 'Transfer of Equity Shares from Mahindra & Mahindra Financial Services Limited Employees Stock Option Trust to eligible persons.'.",
+    "doc_id": "106760502",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106767858",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Updates — 'ESOP Transfer'.",
+    "doc_id": "106786700",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106787164",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Issue of Securities — issue of NCDs",
+    "doc_id": "106791354",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — ESOP Transfer",
+    "doc_id": "106793609",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "General Updates — Quarterly Business Update for Q2FY27",
+    "doc_id": "106806118",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Outcome of Board Meeting — Mahindra & Mahindra Financial Services Limited has submitted to the Exchange, the Outcome of Board Meeting- Unaudited Standalone and Consolidated Financial Results for the Second Quarter and Half Year Ended 30th September 2026.",
+    "doc_id": "106823658",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Press Release — a press release dated October 21, 2026, titled \"Press Release for Q2 FY2027\".",
+    "doc_id": "106823734",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — the change in address of the Corporate Office of the Registrar to an Issue and Share Transfer Agent.",
+    "doc_id": "106843072",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Issue of Securities — issue of Non- Convertible Debentures on Private Placement basis.",
+    "doc_id": "106855161",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'ESOP Transfer'.",
+    "doc_id": "106857007",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Rumour Verification - Regulation 30(11) — - Clarification on News Article",
+    "doc_id": "106868930",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106881510",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Issue of Securities — issue of NCDs",
+    "doc_id": "106883754",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Mahindra & Mahindra Financial Services is a deposit-taking, upper-layer NBFC controlled by Mahindra & Mahindra (52.48%). It lends mainly to rural and semi-urban, often self-employed, customers. Standalone business assets were ₹1,46,512 crore at September 2026, up 15% year on year. By asset class the book was 40.1% passenger vehicles, 18.0% commercial vehicles and construction equipment, 12.0% pre-owned vehicles, 12.2% tractors, 6.6% SME, 3.0% three-wheelers and 8.2% others (trade advances, personal loans, leasing, implements, prime housing). Consolidated, it also owns a rural housing finance company (MRHFL), an insurance broker (MIBL), an asset-management joint venture with Manulife and a Sri Lankan finance company. Consolidated revenue from operations was ₹5,936 crore in Q2 FY27, up 18% year on year; 80% of the ₹1,56,311 crore consolidated lending AUM is vehicle ('wheels') lending.",
+  "new": [
+   {
+    "name": "Non-wheels lending diversification (SME, personal loans, leasing, mortgages)",
+    "kind": "business_line",
+    "what": "Management is deliberately shifting the loan book away from vehicle finance toward SME loans, mortgages, personal loans to existing customers, and leasing. Non-wheels lending is now 20% of consolidated lending AUM, a figure that includes seasonal trade advances. Non-wheels disbursals grew 52% year on year in Q2 FY27, against 21% for wheels. Management's medium-term plan relies on these businesses compounding at 30% or more so that the whole book grows 16–18% a year.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Pushed since FY24–FY26. The Q3 FY26 call set a goal of taking non-wheels from 12% to 30% of the book by FY30.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 52,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Wheels down to 70% of the loan book by FY30 end, so non-wheels rises from 12% to 30%; new businesses to compound at 30% plus",
+     "market": "Mortgage and SME described as the two large revenue pools after mobility"
+    },
+    "numbers_note": "The 52% is Q2 FY27 non-wheels disbursal growth. Non-wheels is 20% of the ₹1,56,311 crore consolidated lending AUM, including trade advances. Standalone SME was 6.6% of business assets and ₹831 crore of Q2 disbursals (up 13%). The documents give no revenue split by business.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Non-wheels is already about 20% of lending AUM (including trade advances), and management targets 30% of the book by FY30. Interest income should roughly follow the AUM share, so these businesses could plausibly reach 10–25% or more of revenue.",
+    "earnings_effect": "Management says mortgage may create an initial ROA drag and needs investment and higher opex. SME is said to be giving encouraging ROA signs. The overall aim is still a 2.2–2.5% ROA.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The core business grew 21% and the nonwheels business at 52% is a healthy sign in that direction."
+     },
+     {
+      "doc": "T4",
+      "quote": "We want to get that down to 70%. That means the mix from the other asset categories will have to grow which is 12% to 30%."
+     },
+     {
+      "doc": "T2",
+      "quote": "And the new businesses will have to compound at a 30% plus."
+     }
+    ],
+    "watch": "The fast growth is off a small base, and the reported non-wheels share is inflated by seasonal trade advances that earn no interest."
+   },
+   {
+    "name": "Merger of MRHFL (rural housing finance) into the parent to scale mortgages",
+    "kind": "business_line",
+    "what": "The board approved a scheme to merge the 98.43%-owned housing finance subsidiary MRHFL into the listed parent on 5 August 2026. The aim is to build mortgages (affordable housing, loan against property and some prime housing) on one platform and cut duplicated branches. MRHFL has been turned around after losses. In Q2 FY27 it disbursed ₹1,126 crore (vs ₹598 crore a year earlier), earned total income of ₹346 crore and a PAT of ₹35 crore, with gross Stage 3 at 2.28%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Evaluation approved 28 January 2026; scheme approved 5 August 2026; appointed date 1 April 2027, effective date targeted for June–July 2027.",
+    "numbers": {
+     "revenue_cr": 346,
+     "revenue_period": "Q2 FY27 (MRHFL total income)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Appointed date 1st April 2027; effective date somewhere in June–July 2027",
+     "market": "Mortgage described as one of the large lending revenue pools; many wheels customers need affordable mortgage loans"
+    },
+    "numbers_note": "MRHFL loans and advances were ₹9,602 crore at September 2026. Total income rose from ₹283 crore to ₹346 crore year on year, which works out to about 22% growth (calculated here, not stated in the documents).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "MRHFL's ₹346 crore Q2 total income is about 6% of consolidated Q2 revenue of ₹5,936 crore. Its loans are growing faster than the group, which points to a 5–10% share.",
+    "earnings_effect": "MRHFL is now profitable (₹35 crore Q2 PAT vs ₹11 crore a year earlier). Management says mortgage may drag ROA in its first years, but the merger should cut duplicated costs.",
+    "evidence": [
+     {
+      "doc": "F045",
+      "quote": "The proposed merger is intended to consolidate the lending businesses of MMFSL and MRHFL into a single listed platform with a broader retail lending franchise, a simplified operating architecture, and enhanced operating leverage."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have 400 branches in MRHFL. We have 1,400 in MMFSL. There's duplication happening."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, I think appointed date for this merger is 1st April 2027."
+     }
+    ],
+    "watch": "The merger still needs NCLT and regulatory approvals, and mortgages face banks and HFCs with cheaper funding."
+   },
+   {
+    "name": "Prime housing loans in the parent",
+    "kind": "product",
+    "what": "The parent started prime housing lending in August 2026, adding to the affordable housing that MRHFL already does. It is reported inside the 'others' category and is described as very early. Management says it will disclose the business separately once it grows.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Prime housing is included in Q2 'Others' disbursals of ₹708 crore, with no separate figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says it is not yet a big part of the 8.2% 'others' AUM share and gives no size or target.",
+    "earnings_effect": "Not stated specifically. Management says mortgage overall does not have the most attractive ROA profile at first.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And what you will see also build up there, which I will carve out separately is our prime housing, which we started doing in August."
+     },
+     {
+      "doc": "T1",
+      "quote": "It is very early days, but it won't be a big part of that 8.2."
+     }
+    ],
+    "watch": "Prime housing is a highly competitive, low-yield segment where banks have a funding-cost advantage."
+   },
+   {
+    "name": "Insurance distribution under its own corporate agency licence",
+    "kind": "business_line",
+    "what": "The company received a composite corporate agency licence from IRDAI. It now sells life, general and motor insurance directly through its roughly 1,300–1,400 branches, rather than only through its broking subsidiary. This, along with dividends from MIBL, lifted fee and other income from 1.1% of average assets in FY25 to 1.6% in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Licence received in FY25; benefits seen over roughly the last four to five quarters, per the October 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Fee income taken from 1% to 1.6% of assets; earlier said 1.5–1.6% is the medium-term headroom",
+     "market": null
+    },
+    "numbers_note": "Fee, investment and other income was 1.6% of average assets against total income of 12.7% in Q2 FY27. That fee line also includes investment income and MIBL dividends, and the insurance commission amount is not stated. Management said FY26 life insurance commission 'possibly' doubled from about ₹150 crore in FY25, but did not confirm a figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "All fee, investment and other income together is roughly an eighth of total income (1.6% vs 12.7% of assets). The insurance part is not separated, and a pending rule could cut commissions.",
+    "earnings_effect": "Fee income is capital-light and has lifted margins and ROA. Management warns a new insurance commission regime could 'shave off' some fee income.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we talked about increasing from 1% to 1.6% fee-based income."
+     },
+     {
+      "doc": "T3",
+      "quote": "Yes, fair to say if most of our fee income has doubled, this possibly would have doubled also."
+     }
+    ],
+    "watch": "The insurance regulator's draft consultation paper on commissions could materially cut this income if it is implemented as drafted."
+   },
+   {
+    "name": "Distribution of the planned Mahindra–Manulife life insurance JV's products",
+    "kind": "partnership",
+    "what": "The parent, Mahindra & Mahindra, and Manulife agreed to set up a 50:50 life insurance joint venture in India. The company signed a term sheet under which it will distribute that JV's products through its corporate agency once the JV is incorporated.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "13 November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only a term sheet exists, and the documents give no figures for the arrangement.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F001",
+      "quote": "the Company has executed a Term Sheet with M&M and Manulife, basis which the distribution arrangements for JV company’s products will be formalized"
+     }
+    ],
+    "watch": "The JV has yet to be incorporated and licensed, and commission rules are under regulatory review."
+   },
+   {
+    "name": "Digital/AI-orchestrated lending, operations and collections",
+    "kind": "technology",
+    "what": "After moving 100% of wheels disbursals onto its 'Udaan' digital stack, the company is using AI agents in loan origination (top-ups, used vehicles, personal loans), back-office processing and collections. AI-orchestrated disbursements reached ₹1,663 crore in Q2 FY27, about 10% of disbursals. AI agent coverage of back-office workflows rose to 75%, and AI vernacular bots cover 28% of collections calling.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Digital stack completed in FY26; AI channel figures reported from Q4 FY26 (₹990 crore) to Q2 FY27 (₹1,663 crore).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹1,663 crore is quarterly disbursement through the digital/AI channel, not revenue. Q1 FY27 material cited a 30% lower acquisition cost for this channel.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a sourcing and cost tool rather than a separate revenue line, so it cannot be sized as a share of sales.",
+    "earnings_effect": "Management says it lowers acquisition cost and supports cost-to-income, which fell from above 40% to 36.7% in H1 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Glad to report that if you see the sequential swap-in benefits of the AI toolkits, it is adding material value to our disbursements, which are now 1,663 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "It definitely comes in at a lower cost of acquisition."
+     }
+    ],
+    "watch": "Management says it is too early to see any differentiated asset-quality behaviour in these loans."
+   },
+   {
+    "name": "Co-lending with banks under the new system-integrated rules",
+    "kind": "partnership",
+    "what": "The company wants to originate prime vehicle loans, which it cannot price competitively on its own balance sheet, and share them with banks through co-lending, earning distribution value. In July 2026 management said it had gone live in passenger vehicles with one bank. In October 2026 it said it had not yet been able to restart under the new rules and was still integrating systems with a couple of banks.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Earlier co-lending was paused after new rules took effect from 1 January (2026); restart is in progress.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management called July 2026 volumes 'not material'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volumes, partners or targets are disclosed.",
+    "earnings_effect": "Not stated, beyond the aim of participating in prime business that is margin-dilutive on its own book.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are working with a couple of banks in integrating systems."
+     },
+     {
+      "doc": "T2",
+      "quote": "I'm happy to share that we have gone live in the PV business with one bank in this quarter."
+     }
+    ],
+    "watch": "The latest call (T1) walks back the July go-live, so the launch timing is uncertain."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-13",
+    "kind": "partnership",
+    "with": "Mahindra & Mahindra and Manulife (planned 50:50 life insurance JV)",
+    "what": "Term sheet for the company to distribute the JV's life insurance products",
+    "opens": "A captive life insurance product to sell through its corporate agency and branches",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "the Company has executed a Term Sheet with M&M and Manulife, basis which the distribution arrangements for JV company’s products will be formalized"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "A couple of banks (unnamed)",
+    "what": "Co-lending with system-to-system integration",
+    "opens": "Participation in prime vehicle and other loans as an originator rather than a balance-sheet lender",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We are working with a couple of banks in integrating systems."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A repo rate hike, with markets expecting more, is raising borrowing costs. Most of the loan book is fixed-rate, so the higher costs cannot be passed on fully.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, overall, I believe that the cost of funds for us will be towards an upward trajectory."
+   },
+   {
+    "condition": "The insurance regulator's draft consultation paper would restrict distribution commissions, which matter to both the corporate agency and MIBL.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The recent one being in terms of the new consultation paper on insurance. While it's early days, it can have a material impact if it is implemented suo moto as is."
+   },
+   {
+    "condition": "Drought in 3 states and 282 districts, linked to El Niño, threatens tractor collections and rural sentiment.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We are also very carefully watching how the drought-related scenarios in the 3 states and the 282 districts are playing out."
+   },
+   {
+    "condition": "Early festive-season demand is below last year's GST-boosted level, especially for tractors.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So, I will not give exact numbers, but I would say that it's a fall from last year, the underlying commerce as well as the underlying unit disbursements for the first 10 days."
+   },
+   {
+    "condition": "Rural and semi-urban vehicle registrations grew faster than urban in H1, which favours a rural lender.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "at least till first half, till September end, both rural and semi-urban are actually growing at a marginally higher clip than urban and metro."
+   }
+  ],
+  "summary": "This is a large vehicle-finance NBFC whose main new thrust is diversifying its loans. Non-wheels lending (SME, personal loans, leasing and mortgages) is already 20% of lending AUM, including trade advances. Its disbursals grew 52% in Q2 FY27, and management targets 30% of the book by FY30. Mortgages are being consolidated by merging the profitable, fast-growing housing subsidiary MRHFL into the parent, effective around June–July 2027; MRHFL's ₹346 crore Q2 income is about 6% of group revenue. Prime housing launched in August 2026 but is still tiny. Insurance distribution under the corporate agency licence has helped lift fee income to 1.6% of assets, but a draft commission rule threatens it. A planned Mahindra–Manulife life JV and bank co-lending are only at term-sheet and system-integration stage. These businesses could grow to 10–25% of revenue over time, but management expects mortgages to dilute ROA at first. Rising funding costs and drought-related rural stress are the near-term headwinds.",
+  "nothing_new_because": null
+ }
+}

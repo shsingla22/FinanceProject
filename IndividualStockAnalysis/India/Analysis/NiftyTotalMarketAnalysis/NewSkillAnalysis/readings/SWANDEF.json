@@ -1,0 +1,797 @@
+{
+ "symbol": "SWANDEF",
+ "stamp": "8e1a3ebdddd6407f8c4d5e9272935802",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:45:51",
+ "usage": {
+  "input": 100201,
+  "output": 11418,
+  "seconds": 88
+ },
+ "cost_usd": 0.629164,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 342.0,
+   "sales_prev_ttm_cr": 46.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 69.0,
+   "sales_growth_latest_quarter": 0.7250000000000001,
+   "opm_pct": -26.0,
+   "industry": "Ship Building & Allied Services",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 484
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"SDHI Signs Letter of Intent with European Ship Owner Rederiet Stenersen AS for Construction of Six 18,000 DWT Chemical Tankers\".",
+    "doc_id": "106435535",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Swan Defence and Heavy Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440010",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Issue of Securities — issue of Unsecured Non-Convertible Debentures",
+    "doc_id": "106440142",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Outcome of Board Meeting — Board Meeting held on December 17, 2025.",
+    "doc_id": "106470599",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Appointment — Appointment of Mrs Priti P. Dave as Company Secretary & Compliance Officer of the company w.e.f. December 17, 2025.",
+    "doc_id": "106470640",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Agreements — Agreements",
+    "doc_id": "106470646",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"SDHI Wins India s First Chemical Tanker Order; One of the Largest Commercial Shipbuilding Deals for the Nation\".",
+    "doc_id": "106505636",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Bagging/Receiving of orders/contracts — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Swan Defence and Heavy Industries Limited wins India s First Chemical Tanker Order worth USD 227 million.",
+    "doc_id": "106505955",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Swan Defence and Heavy Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106520403",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Board meeting held on February 04, 2026.",
+    "doc_id": "106520405",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Agreements — Agreements",
+    "doc_id": "106520413",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"SDHI Secures Prestigious Defence Export Order from the Government of Sultanate of Oman\".",
+    "doc_id": "106520787",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Resignation — Resignation of Mr Mr. Ashishkumar Bairagra as Non- Execut of the company w.e.f. February 20, 2026.",
+    "doc_id": "106541298",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Press Release — a press release dated February 24, 2026, titled \"SDHI to complete 5 offshore support vessels for San Maritime\".",
+    "doc_id": "106543183",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — 'Reconstitution of Risk Management Committee'.",
+    "doc_id": "106544536",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "General Updates — communication as received from Hazel Infra Limited, a promoter of the Company, expressing their intention to evaluate a proposal to sell approx. 5.01% of equity shares of the Company through the Offer for Sale (OFS) mechanism, specifically through the stock exchange mechanism in order to achieve Minimum Public Shareholding.",
+    "doc_id": "106552990",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — the Corporate Presentation pursuant to Regulation 30 read with Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106554621",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Offer for sale — an announcement with respect to offer for sale through Stock Exchange Mechanism for sale upto 26,38,747 Equity shares of face value of INR 10/- each of Swan Defence and Heavy Industries Limited. Date and time of the opening of the offer for Non-Retail Investors: March 18, 2026 at 9:15 a.m.; Date and time of the closing of the offer for Non-Retail Investors: March 18, 2026 at 3:30 p.m.; Date and ti",
+    "doc_id": "106559498",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — Notice of Offer for Sale dated 17th March, 2026 as received from Hazel Infra Limited, Promoters of the Company relating to the Offer for Sale through Stock Exchange Mechanism upto 26,38,747 equity shares of Swan Defence and Heavy Industries Limited (the Company) representing upto 5.01% of the total paid up share capital of the Company",
+    "doc_id": "106559502",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — receiving an application for pre-dealing approval along with necessary undertaking, in connection with the Offer for Sale of Shares through stock exchange mechanism by Hazel Infra Limited, Promoter of the Company for disposal of upto 26,38,747 nos. equity shares of the Company.",
+    "doc_id": "106559570",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — the pre-dealing application as submitted by Hazel Infra Limited, Promoter of the Company for disposal of upto 26,38,747 nos. equity shares of Swan Defence and Heavy Industries Limited has been approved.",
+    "doc_id": "106559589",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — Swan Defence and Heavy Industries Limited has informed the Exchange that the Company has achieved the requisite Minimum Public Shareholding through the recently concluded Offer for Sale on 19/03/2026 of 26,38,747 equity shares by the Promoters of the Company.",
+    "doc_id": "106563850",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — Swan Defence and Heavy Industries Limited has informed the Exchange that the Company, on 27\" March, 2026 has concluded making full and final repayment to all Committee of Creditors' members, in accordance with the Resolution plan pursuant to the NCLT Order dated 23.12.2022.",
+    "doc_id": "106572585",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Appointment — Appointment of Mr Jayaramakrishnan Kannan as Non- Executive Independent Director of the company w.e.f. March 31, 2026.",
+    "doc_id": "106576198",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Press Release — a press release dated April 07, 2026, titled \"SDHI Secures India s First Ammonia Dual-Fuel Bulk Carrier Order\".",
+    "doc_id": "106581339",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — 'General Business Updates'.",
+    "doc_id": "106582442",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — updates regarding Scheme of Amalgamantion / Merger.",
+    "doc_id": "106588759",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Amalgamation/Merger — Notice of the NCLT Court Convened Shareholders Meeting for the Amalgamation/Merger",
+    "doc_id": "106598500",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — Non-Applicability of Disclosure of Large Entity/Large Corporate for the Financial Year ended March 31, 2026.",
+    "doc_id": "106605489",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106630069",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Swan Defence and Heavy Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106644140",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 27, 2026.",
+    "doc_id": "106644149",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Resignation — Resignation of Mr Rajesh Bhardwaj as Chief Financial Officer of the company w.e.f. May 27, 2026.",
+    "doc_id": "106644404",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Appointment — Appointment of Mr Jignesh Shah as Chief Financial Officer of the company w.e.f. May 28, 2026.",
+    "doc_id": "106644406",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106644414",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Reconstitution of Risk Management Committee w.e.f. 28th May, 2026.",
+    "doc_id": "106644434",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Corporate Action - Fixes Book Closure Date for Annual General Meeting'.",
+    "doc_id": "106644453",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026 on the Consolidated and Standalone Audited Financial Results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106644475",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"SDHI Wins Order from Svitzer to Build four TRAnsverse 3200 Tugs\".",
+    "doc_id": "106727816",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106728020",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — intimation regarding sanction of the Scheme of Arrangement and Amalgamation between Triumph Offshore Private Limited and Swan Defence and Heavy Industries Limited and their respective shareholders and creditors by the Hon ble National Company Law Tribunal, Ahmedabad Bench.",
+    "doc_id": "106729665",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Swan Defence and Heavy Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737129",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Amalgamation/Merger — the receipt of the certified true copy of the Order obtained from the Hon ble National Company Law Tribunal, Ahmedabad Bench in the matter of Scheme of Arrangement and Amalgamation between Triumph Offshore Private Limited (\"Transferor Company\") and Swan Defence and Heavy Industries Limited (\"Transferee Company\") and their respective shareholders and creditors.",
+    "doc_id": "106757464",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Amalgamation/Merger — the effective date of the Scheme of Amalgamation Triumph Offshore Private Limited (\"Transferor Company\") and Swan Defence and Heavy Industries Limited (\"Transferee Company\") and their respective shareholders and creditors ( Scheme ) being 17th September, 2026.",
+    "doc_id": "106783369",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Appointment — Appointment of Mr Venu Avadhanula as Chief Operating Officer (Senior Management Personnel) of the company w.e.f. October 01, 2026.",
+    "doc_id": "106805001",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Outcome of Board Meeting — Swan Defence and Heavy Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106814762",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Press Release — press release and presentation on the Unaudited Financial Results for the Quarter and Half Year ended 30th September, 2026",
+    "doc_id": "106815054",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — Swan Defence and Heavy Industries Limited has submitted the Corporate Presentation on the Unaudited Financial Results for the quarter and half year ended September 30, 2026",
+    "doc_id": "106815057",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — Swan Defence and Heavy Industries Limited has submitted the Corporate Presentation of the Company.",
+    "doc_id": "106818743",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Appointment — Appointment of Mr. Hrishikesh Narasimhan, Cmde. Sanjiv Kapoor, Mr. Ram Mohan Baliga as Senior Management Personnel of the company w.e.f. October 29, 2026.",
+    "doc_id": "106835113",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Change in Management — change in designation of Senior Management Personnel",
+    "doc_id": "106847725",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — change in CIN.",
+    "doc_id": "106866344",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Cessation — Cessation of Mr Arvind Jayasing Morbale as Whole-Time Director of the company w.e.f. the close of business hours on December 13, 2026.",
+    "doc_id": "106885943",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Appointment — Appointment of Mr Anil Sinha as Executive Director (not being a Director in terms of the provisions of the Companies Act, 2013) in the category of a Senior Management Personnel of the company w.e.f. December 14, 2026.",
+    "doc_id": "106887656",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Swan Defence and Heavy Industries (formerly Reliance Naval and Engineering) runs the Pipavav shipyard in Gujarat. It does commercial and defence shipbuilding, ship repairs and refits, and heavy engineering and fabrication, and it reports this as a single segment. The Swan group took over the yard in January 2024 through insolvency proceedings and has been reviving it. Revenue rose from ₹7.03 crore in FY2024-25 to ₹282.14 crore in FY2025-26, but the company still lost ₹227.51 crore that year. Sales for the four quarters to September 2026 were ₹342 crore, against ₹46 crore a year earlier, and the latest quarter's operating margin was -26%.",
+  "new": [
+   {
+    "name": "Chemical tanker newbuild order from Rederiet Stenersen (Norway)",
+    "kind": "order",
+    "what": "The company won a USD 227 million contract to build six 18,000 DWT IMO Type II chemical tankers for the Norwegian owner Rederiet Stenersen AS. The contract carries an option for six more vessels. It is the yard's first newbuild order under the new management, and the company describes it as the first chemical tanker order placed with an Indian shipyard. The first vessel is due within 33 months of the January 2026 signing.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Letter of intent on 10 November 2025; contract announced on 23 January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1929.5,
+     "capex_cr": null,
+     "target": "First vessel scheduled for delivery within 33 months",
+     "market": null
+    },
+    "numbers_note": "USD 227 million converted at 85 ₹/US$, because the documents give no rate. The option for six more vessels is not included in this value.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The ₹1,929.5 crore order is about 5.6 times trailing sales of ₹342 crore. Even if it is billed over four to five years until the six vessels are delivered, the yearly billing would exceed 25% of current sales.",
+    "earnings_effect": "Not stated for this contract. The annual report warns that steel and equipment price swings can hurt margins on fixed-price contracts, and the company is currently loss-making.",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "the Company has received new order worth USD 227 million from European shipowner, Rederiet Stenersen AS."
+     },
+     {
+      "doc": "F007",
+      "quote": "First vessel scheduled for delivery within 33 months"
+     },
+     {
+      "doc": "R1",
+      "quote": "The agreement also includes an option for six additional vessels, further strengthening SDHI’s commercial shipbuilding pipeline."
+     }
+    ],
+    "watch": "The yard has no recent record of delivering a newbuild, and fixed-price execution at a loss-making, highly leveraged yard is unproven."
+   },
+   {
+    "name": "Ammonia dual-fuel bulk carriers for Energy ONE",
+    "kind": "technology",
+    "what": "The company won an order from Energy ONE Limited, an international entity, to build four 92,500 DWT dual-fuel ammonia bulk carriers. The company says these are the first ammonia dual-fuel ships to be built in India and among the largest commercial vessels ever built at an Indian yard. This gives it a foothold in green, next-generation vessels. The first delivery is expected in October 2029.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "7 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the first vessel is expected to be delivered in October 2029, with subsequent deliveries, as scheduled",
+     "market": null
+    },
+    "numbers_note": "The order is described only as 'Category 4'. No value is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No contract value is given, so it cannot be set against sales of ₹342 crore. First delivery is not until October 2029.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "Swan Defence and Heavy Industries Limited (SDHI) has secured a Category 4 order* from Energy ONE Limited for the construction of four (4) 92,500 DWT dual-fuel ammonia bulk carriers - marking a first for the country."
+     },
+     {
+      "doc": "F026",
+      "quote": "The execution timeline stipulates that the first vessel is expected to be delivered in October 2029, with subsequent deliveries, as scheduled."
+     }
+    ],
+    "watch": "The value is undisclosed, the technology is a first in India, and delivery is years away."
+   },
+   {
+    "name": "Defence export: training ship for the Royal Navy of Oman",
+    "kind": "customer_class",
+    "what": "The company won a defence export order from the Government of the Sultanate of Oman for a training ship for the Royal Navy of Oman. Delivery is expected within 18 months. This is the company's first foreign naval customer named in the documents.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "5 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expected to be delivered within 18 months",
+     "market": null
+    },
+    "numbers_note": "No value is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The order value is not disclosed.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "has secured a prestigious defence export order from the Government of Sultanate of Oman to supply a state-of-the-art training ship."
+     }
+    ],
+    "watch": "It is a single vessel of unknown value, and the 18-month delivery commitment must be met."
+   },
+   {
+    "name": "Harbour tugs for Svitzer (Denmark)",
+    "kind": "order",
+    "what": "The company won an order from Svitzer A/S, a Denmark-based towage operator, for four advanced TRAnsverse 3200 tugs. This adds a European customer and small-vessel work.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "6 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order is described only as 'Category 2'. No value is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F040",
+      "quote": "the Company has received a new order (Category 2*) from Svitzer A/S, Denmark-based towage operator for the construction of four (4) advanced TRAnsverse 3200 tugs."
+     }
+    ],
+    "watch": "The value and delivery timing are undisclosed."
+   },
+   {
+    "name": "Completion of five offshore support vessels for San Maritime",
+    "kind": "order",
+    "what": "The company will complete five offshore support vessels for San Maritime India. It uses hulls that it acquired along with the Pipavav shipyard. This turns legacy work-in-progress into revenue.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "24 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No value is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "Swan Defence and Heavy Industries Limited (SDHI), will complete five (5) Offshore Support Vessels (OSVs) for Kakinada based San Maritime India Pvt. Ltd."
+     },
+     {
+      "doc": "F014",
+      "quote": "The hulls were acquired by SDHI as a part of the acquisition of Pipavav Shipyard"
+     }
+    ],
+    "watch": "The revenue and margin from the legacy hulls are unknown."
+   },
+   {
+    "name": "Amalgamation of Triumph Offshore (FSRU vehicle) into the company",
+    "kind": "acquisition",
+    "what": "Triumph Offshore Private Limited, a Swan Corp subsidiary set up to acquire and operate a floating storage and regasification unit (FSRU) for a group LNG terminal, has been merged into the company. The scheme became effective on 17 September 2026, with an appointed date of 1 April 2024. TOPL shareholders receive 8% non-convertible redeemable preference shares, and the scheme also reduces and reorganises the company's capital. In FY2025-26 TOPL had total income of ₹59.64 crore, profit of ₹41.30 crore and net worth of ₹1,671.10 crore.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approved on 22 November 2024; effective 17 September 2026",
+    "numbers": {
+     "revenue_cr": 59.64,
+     "revenue_period": "FY2025-26, TOPL standalone total income",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "TOPL figures are converted from ₹ lakh. The income is described as 'Total Income', not operating revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "TOPL's ₹59.64 crore of FY26 total income equals about 17% of trailing sales of ₹342 crore. However, the documents do not say what operating business or revenue the merged FSRU vehicle will bring.",
+    "earnings_effect": "Not stated. TOPL earned ₹41.30 crore after tax in FY26, against which the merger adds 8% preference-share obligations.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "TOPL, being a wholly owned subsidiary of Swan Corp Limited (“SCL”), was originally incorporated as a Special Purpose Vehicle (“SPV”) for the purpose of acquiring and operating a Floating Storage and Regasification Unit (“FSRU”)"
+     },
+     {
+      "doc": "F044",
+      "quote": "Accordingly, the Scheme has become effective from 17th September, 2026, with the Appointed Date being 1st April, 2024."
+     }
+    ],
+    "watch": "This is a promoter-group related-party merger. Its operating purpose for the shipyard and its effect on shareholders are not explained in the documents."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-23",
+    "what": "Six 18,000 DWT IMO Type II chemical tankers, with an option for six more",
+    "customer": "Rederiet Stenersen AS (Norway)",
+    "value_cr": 1929.5,
+    "new_segment": true,
+    "doc": "F008",
+    "quote": "the Company has received new order worth USD 227 million from European shipowner, Rederiet Stenersen AS."
+   },
+   {
+    "date": "2026-04-07",
+    "what": "Four 92,500 DWT dual-fuel ammonia bulk carriers",
+    "customer": "Energy ONE Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F025",
+    "quote": "Swan Defence and Heavy Industries Limited (SDHI) has secured a Category 4 order* from Energy ONE Limited for the construction of four (4) 92,500 DWT dual-fuel ammonia bulk carriers - marking a first for the country."
+   },
+   {
+    "date": "2026-02-05",
+    "what": "Naval training ship (defence export)",
+    "customer": "Government of the Sultanate of Oman / Royal Navy of Oman",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F012",
+    "quote": "has secured a prestigious defence export order from the Government of Sultanate of Oman to supply a state-of-the-art training ship."
+   },
+   {
+    "date": "2026-08-06",
+    "what": "Four TRAnsverse 3200 tugs",
+    "customer": "Svitzer A/S (Denmark)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F040",
+    "quote": "the Company has received a new order (Category 2*) from Svitzer A/S, Denmark-based towage operator for the construction of four (4) advanced TRAnsverse 3200 tugs."
+   },
+   {
+    "date": "2026-02-24",
+    "what": "Completion of five offshore support vessels from acquired hulls",
+    "customer": "San Maritime India Pvt. Ltd.",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "Swan Defence and Heavy Industries Limited (SDHI), will complete five (5) Offshore Support Vessels (OSVs) for Kakinada based San Maritime India Pvt. Ltd."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Mazagon Dock Shipbuilders, Garden Reach Shipbuilders & Engineers, Royal IHC, Samsung Heavy Industries, Fincantieri",
+    "what": "Strategic collaborations and MoUs entered into during FY2025-26",
+    "opens": "Opportunities in defence shipbuilding, commercial vessels, offshore structures and advanced marine technologies, with support for design, technology and execution capabilities",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "These collaborations include partnerships with Mazagon Dock Shipbuilders Ltd., Garden Reach Shipbuilders & Engineers Ltd., Royal IHC, Samsung Heavy Industries, and Fincantieri for opportunities across defence shipbuilding, commercial vessels, offshore structures, and advanced marine technologies."
+   },
+   {
+    "date": "2026-09-17",
+    "kind": "acquisition",
+    "with": "Triumph Offshore Private Limited (Swan Corp subsidiary)",
+    "what": "Amalgamation of the FSRU special-purpose vehicle into the company, with consideration paid in 8% preference shares",
+    "opens": "Not stated beyond adding TOPL's assets and income to the company",
+    "value_cr": null,
+    "doc": "F044",
+    "quote": "Accordingly, the Scheme has become effective from 17th September, 2026, with the Appointed Date being 1st April, 2024."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Government shipbuilding package of ₹69,725 crore, covering SBFAS, the Maritime Development Fund and SbDS",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "In September 2025, the Government of India approved a shipbuilding package of ₹ 69,725 Crore, comprising the Shipbuilding Financial Assistance Scheme (SBFAS), the Maritime Development Fund (MDF), and the Shipbuilding Development Scheme (SbDS), to enhance India’s global competitiveness in the shipbuilding and maritime sectors."
+   },
+   {
+    "condition": "25% capital subsidy for brownfield shipyard expansion under SbDS",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Under the government’s Shipbuilding Development Scheme (SbDS), existing shipyards are eligible for a 25% capital subsidy for brownfield expansion and infrastructure modernisation."
+   },
+   {
+    "condition": "Government procurement programme for 437 vessels over the next decade",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Government procurement programme for 437 vessels is estimated at ` 2.2 lakh crore over the next decade."
+   },
+   {
+    "condition": "Global fleet replacement cycle driven by an ageing merchant fleet",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Over 40% of the global merchant fleet is now over 20 years of age, driving a multi-year replacement cycle"
+   },
+   {
+    "condition": "Volatile steel and marine equipment prices on fixed-price contracts",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Fluctuations in the prices of steel, specialty alloys, and marine equipment can adversely impact project margins, particularly for fixed-price contracts."
+   }
+  ],
+  "summary": "This is a revived shipyard, so almost everything it now builds is new. Since January 2026 it has won its first newbuild orders: six chemical tankers for Norway's Rederiet Stenersen worth USD 227 million (about ₹1,930 crore at 85 ₹/US$), four ammonia dual-fuel bulk carriers for Energy ONE, an Oman naval training ship, four tugs for Svitzer, and completion of five offshore vessels for San Maritime. The chemical tanker order alone is roughly 5.6 times trailing sales of ₹342 crore, so on paper it can dominate revenue for several years. The other orders carry no disclosed values, and the company states no total order book. It also merged in Triumph Offshore, a group FSRU vehicle with ₹59.64 crore of FY26 total income, in exchange for 8% preference shares. On earnings, the company lost ₹227.51 crore in FY26, its latest quarter's operating margin was -26%, and its debt-to-equity ratio was 42.33. It is lining up large borrowings from promoter-group entities, a ₹1,150 crore NaBFID loan and up to ₹4,000 crore of equity or debt raising, so execution and financing costs will decide whether these orders turn profitable. The yard's ability to deliver complex vessels on fixed prices, on time and at a profit is not yet proven.",
+  "nothing_new_because": null
+ }
+}

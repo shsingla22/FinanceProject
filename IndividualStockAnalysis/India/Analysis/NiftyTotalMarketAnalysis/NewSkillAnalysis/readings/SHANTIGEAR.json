@@ -1,0 +1,444 @@
+{
+ "symbol": "SHANTIGEAR",
+ "stamp": "f2f44752f0a06708b259f0a969666980",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:51:02",
+ "usage": {
+  "input": 90501,
+  "output": 6328,
+  "seconds": 49
+ },
+ "cost_usd": 0.488564,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 495.0,
+   "sales_prev_ttm_cr": 578.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 128.0,
+   "sales_growth_latest_quarter": -0.030303030303030276,
+   "opm_pct": 18.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 823
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "General Updates — Grant Of No-Objection from the Stock Exchanges for Re-Classification of Certain Members of Promoter Group",
+    "doc_id": "106458541",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (LODR), Regulations 2015",
+    "doc_id": "106458707",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — the Intimation Under Regulation 31(A)(8) Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106471348",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — Shanthi Gears Limited has informed the Exchange on Intimation of Change of Name of the Statutory Auditors",
+    "doc_id": "106499570",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Shanthi Gears Limited has submitted to the Exchange, the Unaudited Financial results for the Quarter and Nine Months ended 31st December 2025 and declaration of Interim Dividend",
+    "doc_id": "106504709",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "General Updates — Disclosure Pursuant To Regulation 30 And 31A Of SEBI (Listing Obligations And Disclosure Requirements) Regulations 2015",
+    "doc_id": "106504716",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Resignation — Resignation of Mr Ranjan as Chief Finan of the company w.e.f. March 19, 2026.",
+    "doc_id": "106504744",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — Intimation on Submission of Application for Promoter Reclassification under Regulation 31A(8)(C) Of SEBI (LODR) Regulations 2015",
+    "doc_id": "106506073",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — Resignation of Chief Financial Officer",
+    "doc_id": "106561570",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — Grant of No-Objection from the Stock Exchanges for Re-Classification of Promoter Group",
+    "doc_id": "106562481",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Shanthi Gears Limited has submitted to the Exchange, The Audited Financial Results for the Quarter and Year ended 31st March, 2026 and Issue of Dividend subject to Shareholders approval at the 53rd Annual General Meeting.",
+    "doc_id": "106609321",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Shanthi Gears Limited has informed the Exchange that Board of Directors at its meeting held on May 05, 2026, recommended Final Dividend of Rs. 2 per equity share.",
+    "doc_id": "106609370",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106609375",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Change in Management — Resignation of Head Technology of the Company",
+    "doc_id": "106609377",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Financials in Machine Readable Form",
+    "doc_id": "106614702",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106654971",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Change in Management — Effective date for appointment of Chief Financial Officer of the Company",
+    "doc_id": "106657593",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Change in Management — the Appointment of Interim Chief Financial Officer",
+    "doc_id": "106695259",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Shanthi Gears Limited has submitted to the Exchange, the Unaudited Financial results for the quarter ended 30th June, 2026.",
+    "doc_id": "106715007",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Resignation — Resignation of Mr. Malliraj S as Head - Strategic Sourcing of the company w.e.f. 15th September, 2026.",
+    "doc_id": "106715040",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Appointment — Appointment of Mr Sai Krishna Alluri as Chief Financial Officer of the company w.e.f. September 03, 2026.",
+    "doc_id": "106767900",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Appointment — Appointment of Ms Helena Susan as Head HR of the company w.e.f. September 03, 2026.",
+    "doc_id": "106767901",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — 'Stepping down of Head Strategy Sourcing'.",
+    "doc_id": "106780467",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Shanthi Gears Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106828485",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Shanthi Gears designs and manufactures industrial gears, gearboxes, geared motors and gear assemblies, and refurbishes and repairs gearboxes under its Shanthi Rebuild brand. It is a subsidiary of Tube Investments of India, which holds 70.46%. It sells business-to-business, mainly to equipment makers (OEMs), in steel, cement, power and wind, mining, railways, cranes and conveyors, extrusion, aerospace and defence. Gears & Gear Motors (GGM) is 48% of turnover and Gear Drives & Services (GDS) is 52%, and exports are 13% of turnover. Revenue fell 14% to ₹518.72 crore in FY2025-26 because order inflows dropped. Sales over the last four quarters were ₹495 crore against ₹578 crore in the four quarters before, and the latest quarter was ₹128 crore, down 3.0% on a year earlier, at an 18% operating margin.",
+  "new": [
+   {
+    "name": "Record investment in plant and machinery (capacity expansion and modernisation)",
+    "kind": "capacity",
+    "what": "In FY2025-26 the company made its highest-ever investment in plant and machinery to expand and modernise its manufacturing. Management says this will add capacity, raise productivity and quality, and position it for domestic and global opportunities. This is investment in the existing gear business. It does not open a new product line that the documents name.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Indian industrial gearbox demand 'Valued at over USD 1.4 Billion' growing at 'a notable CAGR of over 7%'"
+    },
+    "numbers_note": "No capex total is stated. The 10-year table shows gross fixed assets rising from ₹177.86 crore (FY25) to ₹216.54 crore (FY26) and capital work-in-progress rising from ₹4.90 crore to ₹25.79 crore. The market figure is in US$ as stated and was not converted.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity figure, utilisation level or revenue target for the new equipment. Sales to net fixed assets fell to 4.90x in FY26 from 7.65x in FY25, so the added assets are not yet earning in proportion.",
+    "earnings_effect": "Investment phase. Depreciation rose to ₹16.06 crore from ₹13.30 crore. ROCE fell to 24% from 35%. Free cash flow fell to ₹29.83 crore from ₹75.47 crore. No margin guidance is given for the new capacity.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "A significant milestone during the year was our highest ever investment in plant and machinery."
+     },
+     {
+      "doc": "R1",
+      "quote": "The expanded and modernized manufacturing infrastructure will enhance capacity, improve productivity, strengthen quality, and support the evolving requirements of our customers across industries."
+     }
+    ],
+    "watch": "Trailing sales are still falling (₹495 crore against ₹578 crore), so the new capacity may stay under-used unless the record Q4 order bookings turn into revenue."
+   },
+   {
+    "name": "Gearboxes for construction / off-highway machinery",
+    "kind": "product",
+    "what": "The R&D department lists construction machinery gearboxes for off-highway equipment as a new product development focus. The company also exhibited at Excon 2025, a construction equipment show. No sales or orders are reported for this product.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Listed as an R&D/NPD focus area in the FY2025-26 annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Total R&D spend was ₹6.44 crore in FY26 (1.25% of turnover). This is not split by project.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order, capacity or target figure for off-highway gearboxes.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Construction Machinery gearboxes for off highway equipments."
+     }
+    ],
+    "watch": "This is still an R&D line item, with no customer, approval or order disclosed."
+   },
+   {
+    "name": "Defence segment through import substitution",
+    "kind": "customer_class",
+    "what": "The company says it is building domestic capabilities (machines, technology, software) to serve the defence segment. Its industry review also points to defence demand for heavy-duty torque transmission equipment. No defence orders or revenue are disclosed.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Described as ongoing in the FY2025-26 annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no defence revenue, orders or targets.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Import Substitution: Actively driving \"Make in India\" initiatives by developing domestic Capabilities (Machine’s, Technology, Software) to cater defense Segment."
+     }
+    ],
+    "watch": "Defence qualification cycles are long, and nothing shows a customer has been won yet."
+   },
+   {
+    "name": "Condition-monitoring 'smart' gearbox systems (IIoT/CMS)",
+    "kind": "technology",
+    "what": "The company has developed low-cost condition-monitoring systems that track speed, vibration, temperature and oil level to extend gearbox life. Its industry review says Indian users increasingly want gearboxes with sensors for predictive maintenance. This makes the product an add-on to its existing gearboxes. Sales are not disclosed.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Reported as developed in FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given. It is likely to be sold as an accessory to existing gearboxes rather than as a stand-alone line.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Smart Solutions (IIoT & CMS): Developed affordable Condition Monitoring Systems (CMS) for real-time Speed,Vibration & Temperature, Oil level Monitoring diagnosis to enhance gearbox life."
+     }
+    ],
+    "watch": "It is unclear whether customers pay separately for monitoring, or whether it simply helps win gearbox orders."
+   },
+   {
+    "name": "Test rigs for large (up to 2MW) gearboxes",
+    "kind": "capacity",
+    "what": "The company is setting up specialised test rigs for accelerated life-cycle testing of gearboxes up to 2MW, across a wider torque range. This could support larger gearboxes, for example for wind power, which the industry review names as a demand area. It is a capability step, not a product launch.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "R&D capital expenditure was ₹3.71 crore in FY26 (₹4.85 crore in FY25). This is not split by project.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents tie no revenue or order figure to large-gearbox testing capability.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Advanced Testing: Establishing specialized test setups for accelerated life cycle testing of gearboxes with broader torque ranges and specialized rigs for gearboxes up to 2MW."
+     }
+    ],
+    "watch": "Being able to test 2MW gearboxes does not mean the company will win orders for them."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Weak order inflows in the first half of FY2025-26 cut revenue by 14%, though orders recovered to a record in Q4.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "In FY 25-26, Revenue from Operations at ₹ 518.72 crores, with a 14% de-growth over previous year. The degrowth was due to decrease in order inflows."
+   },
+   {
+    "condition": "Steel capacity expansion and rising steel demand in India drive demand for heavy industrial gearboxes.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "India's steel sector is experiencing unprecedented growth, with domestic demand projected to surge by 7.4% and consumption reaching around 164 million tonnes."
+   },
+   {
+    "condition": "Railway capex, including a large electric locomotive build programme, supports demand for railway gear components.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "In this transformation phase 7500 numbers of Electric Locomotives are planned in major production units of CLW, Dhankuni, BLW and PLW in the next five years."
+   },
+   {
+    "condition": "Cement volume growth and capacity additions support gearbox demand.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The Indian cement industry is poised for strong volume growth of 7–8% in FY26–27, driven by robust government infrastructure spending and rising rural housing demand."
+   },
+   {
+    "condition": "Competition from global gear makers and cheaper Chinese imports puts pressure on domestic players.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Domestic players face intense competition from established global giants and cheaper imports from countries like China creating a Global Market Pressure."
+   }
+  ],
+  "summary": "Little at Shanthi Gears is truly new. It remains a gear and gearbox maker for heavy industry, split roughly evenly between Gears & Gear Motors (48%) and Gear Drives & Services (52%). The largest change is its highest-ever investment in plant and machinery in FY2025-26. Gross fixed assets rose to ₹216.54 crore from ₹177.86 crore, and capital work-in-progress rose to ₹25.79 crore. This came while revenue fell 14% to ₹518.72 crore and ROCE fell to 24% from 35%. The newer directions are all still at the R&D or capability stage: construction and off-highway gearboxes, defence import substitution, condition-monitoring 'smart' systems, and test rigs for gearboxes up to 2MW. None has stated revenue, orders or targets, so none can be sized against the ₹495 crore trailing sales. Management reports record order bookings in Q4 FY26 but gives no order book figure. Trailing sales are still falling and the latest quarter was down 3%. The payoff from the new capacity and products is therefore unproven, and the investment is so far a drag on depreciation and returns.",
+  "nothing_new_because": null
+ }
+}

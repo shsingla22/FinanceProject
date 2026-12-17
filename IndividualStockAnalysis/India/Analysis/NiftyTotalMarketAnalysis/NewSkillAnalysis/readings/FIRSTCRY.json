@@ -1,0 +1,852 @@
+{
+ "symbol": "FIRSTCRY",
+ "stamp": "0b82f3237d8139244c5a4ed87fe9256a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:10:13",
+ "usage": {
+  "input": 159419,
+  "output": 14010,
+  "seconds": 110
+ },
+ "cost_usd": 0.917876,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 9089.0,
+   "sales_prev_ttm_cr": 8064.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2396.0,
+   "sales_growth_latest_quarter": 0.14149595045259655,
+   "opm_pct": 3.9,
+   "industry": "E-Retail/ E-Commerce",
+   "broad_industry": "Retailing",
+   "market_value_rank": 601
+  },
+  "left_out": [
+   "the end of P1 (it runs to 62,845 characters)",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106869370",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106751734",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652950",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106541406",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451237",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-17",
+    "title": "Investor presentation",
+    "doc_id": "106863272",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106742266",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Brainbees Solutions Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106444878",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Acquisition — acquisition of further stake in DF Pharmacy Limited by Globalbees Brands Private Limited, a material subsidiary of the Company.",
+    "doc_id": "106452213",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Rescission/termination(s) — termination of Agreement dated December 26, 2023 as referred in our Prospectus dated August 8, 2024.",
+    "doc_id": "106455495",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Acquisition — acquisition of further stake in HS Fitness Private Limited by Globalbees Brands Private Limited, material subsidiary of the Company",
+    "doc_id": "106459101",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Incorporation — incorporation of a new step-down subsidiary",
+    "doc_id": "106468705",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Acquisition — agreement to acquire K.A. Enterprises (Hygiene) Private Limited by Swara Baby Products Private Limited, a subsidiary of Brainbees Solutions Limited",
+    "doc_id": "106474713",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "Acquisition — the completion of acquisition of K.A. Enterprises (Hygiene) Private Limited by Swara Baby Products Private Limited, a Subsidiary of the Company",
+    "doc_id": "106477287",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 26, 2025.",
+    "doc_id": "106479066",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106479102",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106479109",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Resignation — Resignation of Ms Neha Surana as Company Secretary & Compliance Officer of the company w.e.f. closure of business hours of December 26, 2025.",
+    "doc_id": "106479275",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Appointment — Appointment of Mr Mandar Joshi as Company Secretary & Compliance Officer of the company w.e.f. December 27, 2025.",
+    "doc_id": "106479294",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Acquisition — the completion of process of acquisition of Solis Hygiene Private Limited by Swara Baby Products Private Limited, a Subsidiary of the Company",
+    "doc_id": "106492069",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Action(s) initiated or orders passed — the order passed by the Office of the Commissioner of Customs (Adjudication), Mumbai",
+    "doc_id": "106498234",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Action(s) initiated or orders passed — an Order and Notice of Demand issued by the office of the Assistant Commissioner of Income Tax, Central Circle 1(1), Pune (Income Tax Department).",
+    "doc_id": "106514755",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Brainbees Solutions Limited has submitted to the Exchange the Un-audited financial results (Standalone and Consolidated) for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106534321",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106534352",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Updates — Submission of Machine-readable and Searchable copy of the Announcement dated February 13, 2026 bearing reference no. FC/SE/2025-26/84 pursuant to the NSE e-mail communication dated February 27, 2026.",
+    "doc_id": "106548248",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Incorporation — the extension in the timeline for remittance of the initial subscription amount in Swara Corp., USA, a wholly owned subsidiary of Swara Baby Products Limited, Subsidiary of the Company.",
+    "doc_id": "106549772",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Press Release — a press release dated March 13, 2026, titled \"FirstCry Scales Qwik Offering Across Bengaluru, Pune and Hyderabad\".",
+    "doc_id": "106557263",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Action(s) initiated or orders passed — an intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Update on our earlier intimation dated January 31, 2026 bearing reference no. FC/SE/2025-26/80",
+    "doc_id": "106566462",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Acquisition — the acquisition of further stake in Candes Technology Private Limited by Globalbees Brands Private Limited, material subsidiary of the Company.",
+    "doc_id": "106576542",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Submission regarding non-classification of the Company as Large Corporate for the financial year 2025-26 as per Chapter XII (Fund raising by issuance of Debt Securities by Large Corporates) of SEBI Circular No. SEBI/HO/DDHS/P/CIR/2021/613 dated August 10, 2021.'.",
+    "doc_id": "106605736",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Acquisition — the extension in the timeline for remittance of the initial subscription amount in Swara Corp., USA, a wholly owned subsidiary of Swara Baby Products Limited, Subsidiary of the Company.",
+    "doc_id": "106607585",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Appointment — Appointment of Ms Saloni Jain Rana as Non- Executive Director of the company w.e.f. May 04, 2026, pursuant to an ordinary resolution passed by members of the Company by way of Postal Ballot.",
+    "doc_id": "106610245",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Brainbees Solutions Limited has submitted the outcome of Board Meeting held on May 26, 2026.",
+    "doc_id": "106641649",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Acquisition — acquisition in Firstcry Management DWC LLC.",
+    "doc_id": "106641764",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Acquisition — the extension in the timeline for remittance of the initial subscription amount in Swara Corp., USA, a wholly owned subsidiary of Swara Baby Products Limited, Subsidiary of the Company.",
+    "doc_id": "106681561",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Acquisition — the extension in the timeline of further investment in Firstcry Management DWC LLC, a wholly owned subsidiary of the Company.",
+    "doc_id": "106681598",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — an intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106683653",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — an intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Participation in Offer for Sale of Equity Shares by Brainbees Solutions Limited in the proposed Initial Public Offering of Swara Baby Products Limited, a Subsidiary of the Company.",
+    "doc_id": "106683749",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — filing of Draft Red Herring Prospectus by Swara Baby Products Limited, a Subsidiary of Brainbees Solutions Limited",
+    "doc_id": "106684478",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Brainbees Solutions Limited has submitted to the Exchange, outcome of Board Meeting held on August 13, 2026",
+    "doc_id": "106742030",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Updates — 'Business Responsibility & Sustainability Report for the FY 2025-26'.",
+    "doc_id": "106761721",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Sale or disposal — Execution of Memorandum of Understanding by GlobalBees Brands Private Limited (\"Globalbees\") , a Subsidiary of Brainbees Solutions Limited for sale of its entire stake in Mush Textile Private Limited, a Subsidiary of Globalbees",
+    "doc_id": "106810273",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Updates — disclosure pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106816358",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Sale or disposal — Update on our earlier intimation dated October 07, 2026, bearing reference number FC/SE/2026-27/48.",
+    "doc_id": "106820888",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Acquisition — acquisition of additional stake in JW Brands Private Limited by Globalbees Brands Private Limited, material subsidiary of the Company",
+    "doc_id": "106837421",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Acquisition — acquisition of additional stake in Better & Brighter Homecare Private Limited by Globalbees Brands Private Limited, material subsidiary of the Company.",
+    "doc_id": "106842498",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Acquisition — acquisition of additional stake in Dynamic IT Solution Private Limited by Globalbees Brands Private Limited, material subsidiary of the Company",
+    "doc_id": "106859901",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Brainbees Solutions Limited has submitted to the Exchange about outcome of the meeting of the Board of Directors of Brainbees Solutions Limited held on November 14, 2026",
+    "doc_id": "106860679",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Acquisition — completion of process of acquisition of Swara Corp.",
+    "doc_id": "106863990",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — filing of Red Herring Prospectus by Swara Baby Products Limited, a Subsidiary of Brainbees Solutions Limited.",
+    "doc_id": "106872084",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Sale or disposal — update on earlier intimation dated October 07, 2026 and October 16, 2026 bearing reference number FC/SE/2026-27/48 and FC/SE/2026-27/51, respectively",
+    "doc_id": "106874550",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-12-06",
+    "title": "General Updates — filing of Prospectus by Swara Baby Products Limited, a Subsidiary of Brainbees Solutions Limited.",
+    "doc_id": "106879721",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Sale or disposal — sale of stake by the Company through participation in the Offer for Sale in the Initial Public Offering of its subsidiary, Swara Baby Products Limited.",
+    "doc_id": "106881238",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106885664",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Brainbees Solutions (FirstCry) sells mother, baby and kids products in India, both online through the FirstCry app and website and offline through 1,188 FirstCry and BabyHug stores. Over 58% of its India GMV comes from its own home brands, and part of the range is made in-house through its manufacturing subsidiary Swara Baby. It reports four segments. India Multichannel had FY26 revenue of ₹5,753 crore, about two-thirds of consolidated revenue of ₹8,548 crore. International (online in UAE and KSA) had ₹947 crore, about 11%. Globalbees, a house of D2C brands sold mainly on third-party marketplaces, had ₹1,894 crore, about 22%. 'Others', the Intellitots franchised preschools, had ₹47 crore, under 1%. Segment figures sum to more than the total because of inter-company adjustments.",
+  "new": [
+   {
+    "name": "FirstCry Qwik (1–3 hour delivery)",
+    "kind": "product",
+    "what": "Qwik is a quick-delivery service that offers the full FirstCry range, not just consumables, within 1–3 hours in selected catchments. It is served from company-owned stores, warehouses, stockists and dark stores. The service started as a 3-city pilot in December 2025, reached 5 cities and about 60,000 shipments in March 2026, and reached 16 cities and about 250,000 shipments in September 2026. It is the company's answer to quick-commerce players and to parents' expectation of faster delivery.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Pilot started 1 December 2025 (T3)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 100,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "to reach around 10% of overall online volume to FC Qwik over a period of time; 20% of shipments in each catchment where it operates; coverage of about 50% of PAN India serviceability",
+     "market": null
+    },
+    "numbers_note": "Growth_pct is the stated roughly 2x rise in monthly shipments from June to September 2026, not revenue growth. No revenue is disclosed for Qwik.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The target is stated as about 10% of online shipments, and online is about 78% of India GMV. However, Qwik is a delivery mode for orders that may otherwise come through the normal channel, so its incremental revenue cannot be sized from the documents.",
+    "earnings_effect": "Logistics costs were front-loaded. In Q2 FY27 India direct cost was only 20 bps higher year on year despite Qwik, down from a 45 bps gap in Q1. No separate margin is given.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "From 5 cities / ~60,000 shipments in Mar-26 to 16 cities / ~250,000 shipments in Sep-26; 1–3 hour delivery in operating catchments."
+     },
+     {
+      "doc": "T1",
+      "quote": "With that we should be able to reach to around overall 10% of our overall online volume to FC Qwik over a period of time."
+     }
+    ],
+    "watch": "It is unproven whether Qwik brings incremental demand and holds unit economics against well-funded quick-commerce and single-city baby-focused rivals."
+   },
+   {
+    "name": "RocketBees in-house delivery network",
+    "kind": "capacity",
+    "what": "RocketBees is an asset-light last-mile network. FirstCry owns the technology and runs the first and mid mile, and dedicated regional partners deliver only FirstCry shipments. It was built because of poor third-party delivery. Coverage grew from 13 cities in Q2 FY26 to 102 cities in Q2 FY27, and the network now carries over 60% of online shipments. It has also started handling return pickups. The company links it to about 20% faster delivery, 50% fewer return-to-origin shipments and a 5%+ improvement in overall online purchase frequency.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Started around February–March 2025 (T4)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We will continue to improve the coverage of RocketBees. It will be very difficult to go to 100%.",
+     "market": null
+    },
+    "numbers_note": "RocketBees is a capability, not a revenue line. No revenue or capex figure is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It earns no revenue of its own. Its effect shows through India online growth (online net revenue up 10%+ in Q2 FY27) and through logistics cost.",
+    "earnings_effect": "Costs were front-loaded, with an impact of 40–60 bps for a few quarters, and are expected to normalise to third-party levels. India direct cost fell about 100 bps from Q1 to Q2 FY27, helped by reverse pickups costing about one-third of what third-party carriers charged.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Rocketbees is now in 102 cities; >60% of online shipments; ~20% improvement in delivery TAT, with better on-time delivery, lower RTOs and fewer customer grievances."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, the cost that we incur on the reverse pickups for Rocketbees is almost one-third of the cost that we used to pay to the third-party logistic players for the reverse pickup"
+     }
+    ],
+    "watch": "The growth benefit has a lag and is only beginning to show, with Q2 FY27 India online GMV up just 8%."
+   },
+   {
+    "name": "Swara Baby hygiene manufacturing: acquisitions, capacity build-out and separate listing",
+    "kind": "capacity",
+    "what": "Swara Baby, the subsidiary that makes hygiene products (the CFO calls it the largest OEM in the country), bought KA Hygiene and Solis Hygiene for shares in December 2025–January 2026. It set up a Delaware subsidiary, Swara Corp. It has spent about ₹250 crore of capex over two years and has a further ₹500 crore project under way. Swara listed through an IPO in December 2026 with a ₹450 crore fresh issue and a ₹181.69 crore offer for sale, partly by Brainbees. The company intends to expand Swara domestically and in exports while still consolidating it.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Acquisitions December 2025–January 2026; DRHP July 2026; IPO allotment December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": "Swara will continue to expand domestically as well as an export",
+     "market": null
+    },
+    "numbers_note": "₹500 crore is the project now under way, in addition to about ₹250 crore spent over the last two years. Management said it could not give FY27 manufacturing figures because of IPO restrictions. IPO: fresh issue ₹4,500 million = ₹450 crore; offer for sale ₹1,816.88 million ≈ ₹181.69 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue for Swara or for its share of India Multichannel revenue.",
+    "earnings_effect": "Manufacturing gross margins are under pressure from crude-linked raw material costs and rupee depreciation, with price pass-through lagging. Brainbees' stake shrinks through the acquisitions-for-shares and the offer for sale, but Swara stays consolidated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "One of our subsidiaries has gone into major expansion roughly 250 Crore rupees of capex done in last two years and another 500 Crore rupees of project that is basically being undertaking right now, that’s a company called Swara which is due for its listing now."
+     },
+     {
+      "doc": "T1",
+      "quote": "We will however continue to consolidate the Swara numbers in our financial statements."
+     },
+     {
+      "doc": "F045",
+      "quote": "a fresh issue aggregating to Rs. 4,500 million and an offer for sale aggregating to Rs. 1,816.88 million"
+     }
+    ],
+    "watch": "The economics of the new capacity and of export sales are undisclosed, and margins depend on crude prices and pricing pass-through."
+   },
+   {
+    "name": "Bonfino premium home brand expansion",
+    "kind": "product",
+    "what": "Bonfino is a premium home brand. The company widened it across children's fashion, gear, toys and school supplies in India this year, to capture families trading up. It is meant to raise the home-brand share of GMV, which is already above 58%.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Expanded in India in 2026 (P1 letter)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given for Bonfino.",
+    "earnings_effect": "The company says home brands earn better margins than third-party brands. No Bonfino-specific figure is given.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "This year, we expanded the Bonfino range in India across children’s fashion, gear, toys and school supplies."
+     },
+     {
+      "doc": "P1",
+      "quote": "Bonfino supports our premiumisation strategy and gives us room to further grow the home brand share of GMV."
+     }
+    ],
+    "watch": "Uptake of a premium brand is unmeasured in the documents."
+   },
+   {
+    "name": "FirstCry International Online Store (global brands)",
+    "kind": "product",
+    "what": "Launched in Q2 FY27, this online store on FirstCry groups global parenting brands such as Carter's, Joie, Dr. Brown's, Nuna and Silver Cross in clothing, feeding and baby gear, with nationwide delivery.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q2 FY27 (P1 letter)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "This quarter, we launched the International Online Store on FirstCry, giving parents across India one place to discover and shop for global parenting brands."
+     },
+     {
+      "doc": "P1",
+      "quote": "The store brings together names such as Carter’s, Joie, Dr. Brown’s, Nuna and Silver Cross across categories including clothing, feeding and baby gear."
+     }
+    ],
+    "watch": "These are third-party brands, likely at lower margins than home brands, and no scale is disclosed."
+   },
+   {
+    "name": "First offline store in the Middle East (Riyadh)",
+    "kind": "geography",
+    "what": "The International business had been online-only. It opened its first company-owned store, in a Riyadh mall, in August 2025, and calls the early results promising.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Third week of August 2025 (T5)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "KSA childcare products market ₹640–680 bn and UAE ₹240–280 bn in FY29 (RedSeer, cited in P1)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It is a single store. The whole International segment had H1 FY27 revenue of ₹481 crore against consolidated ₹4,502 crore, and no store expansion plan is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Very excited and happy to share that we've launched our first store in Riyadh, in Saudi Arabia. It's a company-owned and operated store, in a mall."
+     }
+    ],
+    "watch": "No further stores or store economics have been reported since, and the region faces geopolitical disruption."
+   },
+   {
+    "name": "Intellitots preschool network",
+    "kind": "business_line",
+    "what": "This is an asset-light, royalty-based franchise preschool chain under the FirstCry brand. It grew from 432 schools in September 2025 to 512 schools in 218 cities with 28,785 students in September 2026. Its adjusted EBITDA margin is high, at 40% in Q2 FY27. Management sees it mainly as a strategic feeder of loyal FirstCry shoppers.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Existing; the network more than doubled from 208 schools at end-FY24 (T3)",
+    "numbers": {
+     "revenue_cr": 32.5,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 0.7,
+     "growth_pct": 35,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we should not be looking for less than 1,000 preschools over the next couple of years",
+     "market": null
+    },
+    "numbers_note": "Revenue is ₹325 million = ₹32.5 crore. The share is calculated against H1 FY27 consolidated revenue of ₹4,502 crore. Growth is management's 'roughly around 35%' for H1.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Even doubling to 1,000 schools would put revenue near ₹130 crore a year against annual sales of about ₹9,089 crore, roughly 1.4%. The CFO says royalty revenue will never be significant.",
+    "earnings_effect": "Higher margin than the group, with Q2 FY27 adjusted EBITDA of ₹5.3 crore at 40.3% of revenue, but the amounts are tiny.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, as at end of September’26, we are at 512 schools in 218 cities and the number of student enrolment, it stands at 28,785."
+     },
+     {
+      "doc": "T2",
+      "quote": "we should not be looking for less than 1,000 preschools over the next couple of years."
+     }
+    ],
+    "watch": "It is too small to move group earnings, and its value rests on an unmeasured cross-sell to the retail business."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-25",
+    "kind": "acquisition",
+    "with": "K.A. Enterprises (Hygiene) Private Limited",
+    "what": "Swara Baby acquired 100% of KA Hygiene in exchange for Swara shares, diluting Brainbees' stake in Swara from 87.29% to 75.92%.",
+    "opens": "More hygiene manufacturing capacity within Swara.",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "Swara Baby has today acquired 100% stake in KA Hygiene from the existing shareholders of KA Hygiene by allotting 38,49,572 Equity Shares of Swara Baby."
+   },
+   {
+    "date": "2026-01-08",
+    "kind": "acquisition",
+    "with": "Solis Hygiene Private Limited",
+    "what": "An intra-group restructuring that moved Solis Hygiene under Swara Baby; Brainbees' stake in Swara rose to 76.59%.",
+    "opens": "Consolidates the group's hygiene manufacturing under Swara ahead of its IPO.",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "the Board of Directors of the Company has inter-alia approved the acquisition of additional 56,26,738 Equity Shares in Swara Baby in consideration of 52,890 Series A1 Equity Shares held by the Company in Solis Hygiene."
+   },
+   {
+    "date": "2025-12-15",
+    "kind": "acquisition",
+    "with": "Swara Corp. (Delaware, USA)",
+    "what": "A new wholly owned US subsidiary of Swara Baby; the initial subscription was completed in November 2026.",
+    "opens": "A US entity for Swara; the stated aim is export expansion.",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "has incorporated a new wholly owned subsidiary namely “Swara Corp.” in the State of Delaware, USA, on December 08, 2025"
+   },
+   {
+    "date": "2026-10-30",
+    "kind": "acquisition",
+    "with": "JW Brands Private Limited (Joker & Witch, Bewitched, Teejh)",
+    "what": "Globalbees raised its stake in an existing subsidiary with FY26 turnover of ₹105.53 crore.",
+    "opens": "A larger share of an existing core Globalbees brand.",
+    "value_cr": null,
+    "doc": "F038",
+    "quote": "has today acquired additional stake in JW Brands Private Limited, a step-down subsidiary of the Company."
+   },
+   {
+    "date": "2025-11-21",
+    "kind": "acquisition",
+    "with": "DF Pharmacy Limited",
+    "what": "Globalbees raised its stake in an existing nutraceutical subsidiary.",
+    "opens": "Nothing new; it consolidates ownership.",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "Globalbees Brands Private Limited (“Globalbees”), a material subsidiary of the Company, has today acquired further stake in DF Pharmacy Limited, step down subsidiary of the company."
+   },
+   {
+    "date": "2025-12-02",
+    "kind": "acquisition",
+    "with": "HS Fitness Private Limited (REACH)",
+    "what": "Globalbees raised its stake in a fitness equipment subsidiary.",
+    "opens": "Nothing new; it consolidates ownership.",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "has today acquired further stake in HS Fitness Private Limited, step down subsidiary of the Company."
+   },
+   {
+    "date": "2026-03-31",
+    "kind": "acquisition",
+    "with": "Candes Technology Private Limited",
+    "what": "Globalbees raised its stake in an electronics brand subsidiary.",
+    "opens": "Nothing new; it consolidates ownership.",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "has today acquired further stake in Candes Technology Private Limited, step-down subsidiary of the Company."
+   },
+   {
+    "date": "2026-11-03",
+    "kind": "acquisition",
+    "with": "Better & Brighter Homecare Private Limited (Absorbia)",
+    "what": "Globalbees raised its stake in a small moisture-absorber brand.",
+    "opens": "Nothing new; it consolidates ownership.",
+    "value_cr": null,
+    "doc": "F039",
+    "quote": "has today acquired additional stake in Better & Brighter Homecare Private Limited, a step-down subsidiary of the Company."
+   },
+   {
+    "date": "2026-11-13",
+    "kind": "acquisition",
+    "with": "Dynamic IT Solution Private Limited (Strauss)",
+    "what": "Globalbees raised its stake in a fitness and sports products subsidiary.",
+    "opens": "Nothing new; it consolidates ownership.",
+    "value_cr": null,
+    "doc": "F040",
+    "quote": "has today acquired additional stake in Dynamic IT Solution Private Limited, step-down subsidiary of the Company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Steep discounting on diapers by quick-commerce and horizontal e-commerce players cut India gross margin by 140 bps from Q3 FY26. Management says this has been moderating since Q2 FY27 as those players focus on profitability.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So, diapering intensity has moderated from Quarter 2 and we talked about in the last earnings call as well and the reason being is, there has been a lot of rationalization that has happened in the quick commerce space overall"
+   },
+   {
+    "condition": "Crude-linked raw material costs and rupee depreciation are squeezing manufacturing margins, and pass-through to customers keeps lagging. Crude roughly doubled year on year to October 2026 but has been falling since early November.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "(October 25 vs October 26 crude price per barrel – 63 USD vs 108.5 USD)"
+   },
+   {
+    "condition": "Geopolitical disruption in the Middle East has slowed International revenue growth to 6% in Q2 FY27.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Despite geopolitical disruptions, our Middle East business shows a 6% revenue growth with higher potential in a stable environment."
+   },
+   {
+    "condition": "GST 2.0 moved about a third of the portfolio to a 5% rate, which the company expects to lift demand.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "Almost one-third of our portfolio transitioned to 5% GST."
+   },
+   {
+    "condition": "Quick commerce has raised parents' expectations for fast, reliable delivery, forcing investment in RocketBees and Qwik.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "However, the quick commerce has led to an increase in consumer expectation when it comes to on-time delivery and faster delivery of goods being shipped online."
+   }
+  ],
+  "summary": "Little at FirstCry is new to the company. Most of what is new is adjacent capability and offerings around its core baby-and-kids retail business. The biggest changes are the RocketBees delivery network, now in 102 cities and carrying over 60% of online shipments, and the FirstCry Qwik 1–3 hour delivery service, at 16 cities and about 250,000 shipments a month and targeting about 10% of online volume. Neither has disclosed revenue; their payoff shows in India Multichannel revenue growth of 18.6% in Q2 FY27 and in falling logistics cost. The manufacturing subsidiary Swara Baby has bought two hygiene firms, has a ₹500 crore capex project under way, set up a US subsidiary and listed separately in December 2026, but its revenue and the scale of the new capacity are undisclosed. Smaller launches are the Bonfino premium brand expansion, an online store for global brands, the first Riyadh store and the growing preschool network, which earns about ₹32.5 crore per half-year (under 1% of sales). Earnings are still dominated by margin pressure from diaper discounting and crude-linked input costs: India adjusted EBITDA margin was 6.9% versus 9.1% a year earlier. Recovery depends on discounting easing further and crude prices falling, which management expects but which is unproven.",
+  "nothing_new_because": null
+ }
+}

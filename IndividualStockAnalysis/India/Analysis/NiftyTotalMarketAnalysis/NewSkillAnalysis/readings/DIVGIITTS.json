@@ -1,0 +1,789 @@
+{
+ "symbol": "DIVGIITTS",
+ "stamp": "1a3be8ba469f26fc1290abb9d5ca30ab",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:15:17",
+ "usage": {
+  "input": 141595,
+  "output": 17829,
+  "seconds": 141
+ },
+ "cost_usd": 0.92296,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 479.0,
+   "sales_prev_ttm_cr": 266.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 143.0,
+   "sales_growth_latest_quarter": 0.7228915662650603,
+   "opm_pct": 27.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 960
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854509",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748020",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652425",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106541115",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450912",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106843073",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106737543",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Divgi Torqtransfer Systems Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440063",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Attached herewith a Press Release issued by the Company.\".",
+    "doc_id": "106440348",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Attached herewith is the Press Release issued by the Company\".",
+    "doc_id": "106530459",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Divgi Torqtransfer Systems Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532303",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Attached herewith is the Statement of Deviation for the quarter ended December 31, 2025'.",
+    "doc_id": "106532458",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Resignation — Resignation of Mr Pulak Das as Other of the company w.e.f. March 25, 2026. as Chief Information officer and SMP of the Company",
+    "doc_id": "106565608",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 25, 2026.",
+    "doc_id": "106567214",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Divgi Torqtransfer Systems Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106639644",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — General Updates on declaration of unmodified opinion of Audit FY 2025-26",
+    "doc_id": "106639887",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Acquisition — Acquisition of \"To be incorporated company\"",
+    "doc_id": "106639957",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Appointment — Appointment of Mr. Kishor Hole as Chief Information Officer of the company.",
+    "doc_id": "106659962",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Press Release — a press release dated Jun 19, 2026, titled \"Press Release by Company for receipt of Exclusive order from key Indian OEM customer for All-Wheel Drive system business\".",
+    "doc_id": "106668359",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Acquisition — Divgi Torqtransfer Systems Limited has informed the Exchange in reference to disclosure dated May 25, 2026, it is being intimated that as per approval of State of Secretary of Delaware, USA, a proposed wholly-owned subsidiary under the name and style of Divgi Transmission Technologies and Systems Inc is incorporated on June 04, 2026",
+    "doc_id": "106675006",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Divgi Torqtransfer Systems Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737173",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — Business Responsibility and Sustainability Report for FY 2025-26",
+    "doc_id": "106758916",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 09, 2026.",
+    "doc_id": "106776306",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Resignation — Resignation of Aniket Arun Kokane as Company Secretary & Compliance Officer of the company w.e.f. September 19, 2026.",
+    "doc_id": "106776635",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Appointment — Appointment of Ms. Ishita Mangesh Kokare as Compliance Officer of the company w.e.f. September 20, 2026.",
+    "doc_id": "106776642",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Appointment — Appointment of M/s. P.G. Bhagwat LLP, Chartered Accountants as Internal Auditors of the company w.e.f. September 09, 2026.",
+    "doc_id": "106776648",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106776657",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 30, 2026.",
+    "doc_id": "106835914",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Appointment — Appointment of as Company Secretary & Compliance Officer of the company w.e.f. October 30, 2026.",
+    "doc_id": "106835993",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106836042",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Resignation — Resignation of IKokare as Other of the company w.e.f. October 30, 2026.",
+    "doc_id": "106837688",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Divgi Torqtransfer Systems Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106840386",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — 'Reattaching herewith the financialresults for quarter ended September 30, 2026 in Machine Readable Form / Legible copy as per email received from NSE'.",
+    "doc_id": "106868575",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Divgi TorqTransfer Systems designs and makes drivetrain systems for vehicle makers. Its products are 4x4 transfer cases, mainly for Mahindra and Tata Motors, electric-vehicle transmissions (its 'E-Gear Drive' segment, mainly for Tata Motors), synchronizers and manual-transmission parts, and precision components, largely exported to global Tier-1 suppliers such as BorgWarner and Magna. In Q2 FY27 transfer cases were 54% of total income, components 24%, EV transmissions 8% and other businesses the remainder. Exports were about 16% of revenue. Total income was ₹148.7 crore for the quarter and ₹290.5 crore for H1 FY27, at an EBITDA margin of about 29.5%. The company has almost no debt and about ₹297 crore of cash and bank balances.",
+  "new": [
+   {
+    "name": "Indonesia pickup 4x4 transfer case export programme (via Mahindra and Tata)",
+    "kind": "order",
+    "what": "Mahindra and Tata Motors each won Indonesian government orders for 35,000 pickup trucks, 70,000 in total. Divgi is the sole transfer-case supplier on both. It ramped up from early 2026 and by Q2 FY27 had supplied about 24,000 units for Mahindra and 13,000 for Tata. This is the main reason transfer-case revenue rose 88% to ₹80.4 crore in Q2 FY27 and margins reached about 29.5%.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Order confirmations announced February 2026; ramp-up from February to June 2026",
+    "numbers": {
+     "revenue_cr": 80.4,
+     "revenue_period": "Q2 FY27 (entire transfer-case segment, not Indonesia alone)",
+     "share_of_sales_pct": 54,
+     "growth_pct": 88,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Mahindra portion executed by around February 2027; Tata portion to spill over to June 2027",
+     "market": "70,000 transfer cases (35,000 each for Mahindra Scorpio Pik-Up and Tata Yodha)"
+    },
+    "numbers_note": "The documents do not give a rupee value for the Indonesia order or a separate revenue figure. The revenue and share shown are for the whole transfer-case segment in Q2 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The order runs out between February and June 2027. Management says more than 50% of the business could become recurring but gives no figure, so its share three years out cannot be sized.",
+    "earnings_effect": "Strongly positive now. EBITDA margin rose from 24.5% in Q4 FY26 to 29.4–29.5%, which management attributes to scale and better margins on 4x4 products. Management expects margins to settle back towards its 20%+ commitment afterwards.",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "As part of this programme, Divgi TorqTransfer Systems Limited will act as the sole supplier of 4x4 transfer case systems for the Scorpio Pik-Up platform for the Indonesian market."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think the Mahindra part of the order will get executed by around February. But certainly, yes, before end of the year. The Tata part of the order will spill over and go up to June."
+     },
+     {
+      "doc": "T2",
+      "quote": "More than 50% of the business has the potential to become recurring in nature."
+     }
+    ],
+    "watch": "This is a time-bound government order with no stated follow-on, so revenue and margins could fall in FY28 unless repeat or new global orders arrive."
+   },
+   {
+    "name": "Component exports to North American Tier-1s (BorgWarner, Magna)",
+    "kind": "geography",
+    "what": "Exports had fallen to about 1% of sales in FY24. They were rebuilt to ₹66.9 crore (18%) in FY26 and about ₹23 crore a quarter in FY27, mainly precision components for BorgWarner and Magna in the US and Mexico. Management says all key programmes have reached stable volumes. New RFQs (requests for quotation) and a Portugal programme are being added, and a US subsidiary was set up to deepen engagement.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Component business from BorgWarner awarded 2022; exports scaled from FY25–FY26",
+    "numbers": {
+     "revenue_cr": 23.4,
+     "revenue_period": "Q2 FY27 (exports)",
+     "share_of_sales_pct": 16,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 component exports targeted at ~Rs. 80 crore; long-term exports potential ~INR 200 Crores",
+     "market": null
+    },
+    "numbers_note": "The ₹23.4 crore quarterly export figure is read from the Q2 FY27 presentation chart. Management describes the run rate as ₹20+ crore a quarter.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "An annualised run rate of about ₹92 crore, against ₹479 crore of trailing sales, is about 19%. The stated long-term potential of ₹200 crore would be a similar or larger share of a bigger company.",
+    "earnings_effect": "Management says exports carry high margins but need more working capital, because shipments are on delivered-duty-paid terms with inventory held in the pipeline.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Exports expected to remain a key growth engine, with FY27 component exports targeted at ~Rs. 80 crore"
+     },
+     {
+      "doc": "P1",
+      "quote": "Export business sustained its growth momentum, achieving another quarter of revenue of ~ Rs. 23 Crs."
+     },
+     {
+      "doc": "T5",
+      "quote": "So while exports do give extraordinary margins, the downside of it is that we have to have a greater working capital deployment."
+     }
+    ],
+    "watch": "Exports have been flat at about ₹23 crore a quarter, are concentrated in a few US Tier-1 customers, and are exposed to US tariff changes."
+   },
+   {
+    "name": "Mahindra global pickup transfer cases (India and South Africa)",
+    "kind": "order",
+    "what": "Divgi supplies transfer cases for Mahindra's new global pickup truck. Mahindra has also asked it to support the pickup's South African facility. Management confirmed a cumulative lifecycle figure of more than ₹800 crore over about seven years. Shipments to South Africa are expected between April 2028 and March 2029.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Announced about a year before the August 2026 call; launch expected next year",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 800,
+     "capex_cr": null,
+     "target": "from April 28 to March of 29, we are expecting shipments to start to South Africa",
+     "market": null
+    },
+    "numbers_note": "The ₹800 crore lifecycle figure was put by an analyst and confirmed by the Managing Director as the cumulative lifecycle volume the company had published. It is spread over about seven years.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹800 crore over seven years is roughly ₹114 crore a year, about 24% of current trailing sales of ₹479 crore. That would be a smaller share of a larger future revenue base.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Yes. So I think we had put out -- that was the cumulative life cycle volume we had put out for the global pickup truck that is being launched by Mahindra next year."
+     },
+     {
+      "doc": "T2",
+      "quote": "Directionally, I can tell you, sometime next year, which means from April 28 to March of 29, we are expecting shipments to start to South Africa."
+     },
+     {
+      "doc": "T1",
+      "quote": "And it's not in FY28, but in FY29, if they end up hitting the right buttons, we could see Indonesia type volumes globally."
+     }
+    ],
+    "watch": "Volumes depend entirely on Mahindra's global launch, and the timing has already moved out to FY29."
+   },
+   {
+    "name": "Transfer case for a Japanese OEM's global pickup (via Toyota Tsusho)",
+    "kind": "customer_class",
+    "what": "Divgi won its first nomination from a Japanese OEM, which management describes as a global pickup market leader. The order is for its own proprietary transfer case, placed through Toyota Tsusho India. Prototypes and a proof of concept have been built and vehicle testing has started. It is the company's first entry into the Japanese OEM ecosystem.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Order announced November 12, 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 62,
+     "capex_cr": null,
+     "target": "executed over a period of 6 years commencing from H1FY28 after product validation and approval",
+     "market": "Global volumes of the platform and its models exceed 1 million (per management)"
+    },
+    "numbers_note": "₹62 crore is lifecycle revenue over six years.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹62 crore over six years is about ₹10 crore a year, roughly 2% of today's ₹479 crore of sales and less of a larger future base.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "The multi-year contract is valued at approximately Rs. 62 crores of lifecycle revenue. This order is to be executed over a period of 6 years commencing from H1FY28 after product validation and approval."
+     },
+     {
+      "doc": "T4",
+      "quote": "While the initial commercial contribution to our top line will be modest, entry into the Japanese OEM ecosystem is strategically very, very significant."
+     }
+    ],
+    "watch": "The order is small in itself; its value depends on whether it leads to larger Japanese or global platforms, which has not happened yet."
+   },
+   {
+    "name": "Front-wheel-drive-based All-Wheel Drive system (ITM, ECU, PTU)",
+    "kind": "product",
+    "what": "Divgi won an exclusive order from an existing leading Indian OEM to supply Interactive Torque Management assemblies, electronic control units and power-transfer units. These are for AWD variants of the OEM's mid-size and full-size SUVs. This moves the company from rear-wheel-drive transfer cases into front-wheel-drive-based AWD and electronics.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Order announced June 19, 2026; start of production expected Q1 FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "annual supply of approximately 6,000 units ... for a period of five years, with Start of Production expected from Q1 FY28",
+     "market": null
+    },
+    "numbers_note": "No rupee value is given. In August 2026 management cited content 'upwards of 30,000 per vehicle' for an FWD-based AWD application, presumably rupees. 6,000 units × ₹30,000 would be about ₹18 crore a year, but the documents do not state this figure.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "If the ₹30,000-per-vehicle content applies, 6,000 units a year is about ₹18 crore, roughly 4% of ₹479 crore of trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "The program entails annual supply of approximately 6,000 units of ITM Assemblies, ECUs and PTU Assemblies, for a period of five years, with Start of Production expected from Q1 FY28."
+     },
+     {
+      "doc": "T2",
+      "quote": "One is a front wheel drive based all wheel drive application, where the content is upwards of 30,000 per vehicle."
+     }
+    ],
+    "watch": "Volumes are modest and depend on the OEM's AWD variants selling."
+   },
+   {
+    "name": "EV transmission scale-up: Sigma platform at Tata and new EV customers",
+    "kind": "product",
+    "what": "Divgi's in-house 90–120 kW EV transmission ('Sigma') has production approval from Tata. It is to go on the Nexon, Curvv, Harrier, Safari and Sierra, making Divgi sole gearbox supplier on Tata EVs except the Punch, where it will supply components through a Chinese-linked Tier-1. EV revenue roughly doubled to ₹11.4 crore in Q2 FY27 on existing models, but Sigma volumes are still held up by Tata's vehicle testing. A prototype order from an India-China JV OEM is a first step towards a new customer.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "EV transmissions launched 2023; Sigma production approval received in 2026, series production expected H2 FY27",
+    "numbers": {
+     "revenue_cr": 11.4,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 8,
+     "growth_pct": 87,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our forecasts now are in the region of 10 to 12 [crore a quarter]; long-term annual revenue potential ~INR 250 Crores",
+     "market": "Capacity of 100,000 units lined up; utilization 25–30%"
+    },
+    "numbers_note": "H1 FY27 EV revenue was ₹17.2 crore per the presentation and growth officer. The CFO's spoken ₹70.2 crore figure appears to be an error.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A run rate of ₹10–12 crore a quarter is ₹40–48 crore a year, about 8–10% of ₹479 crore of sales. The ₹250 crore long-term potential would be larger but has no timeline.",
+    "earnings_effect": "Plant utilization is only 25–30%. Management says higher utilization would bring much better financial efficiency.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we hope that the testing will conclude now after Diwali by middle of December or so."
+     },
+     {
+      "doc": "T2",
+      "quote": "We were averaging 6.5, let's say, 7 to 8 crores a quarter on the EV products. Our forecasts now are in the region of 10 to 12."
+     },
+     {
+      "doc": "P1",
+      "quote": "Prototype order secured for EV Transmission from a India-China JV OEM manufacturing in India."
+     }
+    ],
+    "watch": "Sigma's start of production has slipped repeatedly (April 2026, then Q2 FY27, now H2 FY27), and the business depends heavily on Tata."
+   },
+   {
+    "name": "Automatic transmissions (dual-clutch for small cars; rear-wheel-drive 6/8-speed for SUVs and LCVs)",
+    "kind": "technology",
+    "what": "Divgi is working to localize a globally proven automatic transmission in India and is in talks on a technology transfer with a global OEM. It has submitted commercial quotations to Indian OEMs and is running a proof of concept on a customer vehicle. Management calls this the main lever to reach ₹1,000 crore of revenue. It expects an announcement in December 2026 or early 2027 and a possible launch in late FY28 or early FY29.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Work under way since at least FY26; quotes submitted, proof of concept in progress",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "automatic transmission programs at a minimum will deliver INR 300 crores to INR 400 crores; long-term potential ~INR 1,000 Crores",
+     "market": "Automatics used in India are largely imported, with negligible local content (per management)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "₹300–400 crore would be over 60% of today's ₹479 crore of sales. However, there is no contract yet, and any launch would be late FY28 or early FY29 'in small numbers', so the share three years out cannot be sized.",
+    "earnings_effect": "Management says new products can start at slightly lower margins, improving over about three years. Scale would also help absorb fixed costs and depreciation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And if we execute that successfully, we may end up actually moving up the launch of an automatic late FY28 or very early FY29."
+     },
+     {
+      "doc": "T2",
+      "quote": "We think that automatic transmission programs at a minimum will deliver INR 300 crores to INR 400 crores."
+     },
+     {
+      "doc": "T4",
+      "quote": "Directionally, we hope to conclude a contract by July 2026, which would give us approximately a launch date of sometime in calendar 2028, which would be FY '29."
+     }
+    ],
+    "watch": "The contract targeted for July 2026 has not materialised, the timeline keeps slipping, and the company faces entrenched foreign incumbents."
+   },
+   {
+    "name": "Full manual transmissions for commercial trucks and off-highway synchronizers",
+    "kind": "product",
+    "what": "Beyond supplying synchronizers and manual-transmission parts, Divgi has bid to supply a complete five-speed manual transmission for an Indian OEM's commercial truck. It has also proposed synchronizer systems for an off-highway application. Management calls the first truck contract a modest 'beachhead' that could open ₹100–150 crore of business in India, but as of November 2026 the proposal was still awaiting award.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "RFQ received by FY26; proposal submitted",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "beachhead contract ... will start earning revenue next year; long-term potential ~INR 300 Crores for manual transmission and synchronizers",
+     "market": "Business opportunities in India of INR 100–150 crores and above (per management)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is no award yet, and the first contract is described as modest. The ₹100–150 crore India opportunity and ₹300 crore long-term potential have no timeline.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have already submitted our proposal for a five-speed manual transmission for a commercial truck application and also submitted proposal for synchronizer systems for an off-highway challenging application."
+     },
+     {
+      "doc": "T2",
+      "quote": "And this is highly, this particular contract is a little modest, but it is the beachhead to go after business opportunities in India, which we believe will be anywhere from INR 100 crores to INR 150 crores and above."
+     }
+    ],
+    "watch": "The award is still pending and depends on the OEM's outsourcing decision."
+   },
+   {
+    "name": "US subsidiary and possible US plant (Project Mayflower)",
+    "kind": "geography",
+    "what": "Divgi incorporated a wholly owned US subsidiary in June 2026 and opened an office at Clemson University's CU-ICAR (its International Center for Automotive Research) in Greenville, South Carolina. It has onboarded initial staff and is exhibiting at US shows. It has quoted on business that must be made in the US, for a Tier-1 supplying Ford, Chrysler and Toyota. If that is won, it plans a small first-phase plant costing about $5 million, earliest in the second half of calendar 2028.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Subsidiary incorporated June 4, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3,
+     "target": "plant in the second half of Calendar '28, the earliest",
+     "market": null
+    },
+    "numbers_note": "₹3 crore is the approved investment in the subsidiary. The first-phase plant was indicated at about US$5 million, roughly ₹42.5 crore at 85 per US$ (the document gives no rate).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No US revenue, order value or capacity figure is stated. The first US-made contract decision was expected within 1–1.5 months of the November 2026 call.",
+    "earnings_effect": "Management believes price realization overseas, especially for EV products, can be much better than in India. It says any plant investment will be tied to customer commitments.",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "we wish to inform you that the said wholly owned subsidiary has been incorporated in the State of Delaware, United States of America on June 04, 2026 with the name and style Divgi Transmission Technologies And Systems Inc."
+     },
+     {
+      "doc": "T2",
+      "quote": "But the figure that we are looking at is about $5 million in the first phase."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have also quoted on some business that cannot be done out of India. It has to be done out of the U.S."
+     }
+    ],
+    "watch": "No US award has been won yet, and a greenfield plant would bring execution and cost risk."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-02-13",
+    "what": "Mahindra Global pickup transfer cases, lifecycle value confirmed by management",
+    "customer": "Mahindra & Mahindra",
+    "value_cr": 800,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Yes. So I think we had put out -- that was the cumulative life cycle volume we had put out for the global pickup truck that is being launched by Mahindra next year."
+   },
+   {
+    "date": "2026-05-27",
+    "what": "Newly secured export component programmes, nearly ₹100 crore annual revenue",
+    "customer": null,
+    "value_cr": 100,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "In addition, the newly secured component programs are expected to contribute annual revenues nearing INR100 crores with volumes exceeding 1 million parts annually."
+   },
+   {
+    "date": "2026-02-11",
+    "what": "Sole supplier of 4x4 transfer cases for 35,000 Scorpio Pik-Up units for Indonesia",
+    "customer": "Mahindra & Mahindra",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F003",
+    "quote": "As part of this programme, Divgi TorqTransfer Systems Limited will act as the sole supplier of 4x4 transfer case systems for the Scorpio Pik-Up platform for the Indonesian market."
+   },
+   {
+    "date": "2026-02-13",
+    "what": "Sole supplier of transfer cases for 35,000 Yodha pickups for Indonesia",
+    "customer": "Tata Motors",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Under these programs, Mahindra & Mahindra and Tata will be each exporting 35,000 units of their pickup trucks, which is the Scorpio pickup for Mahindra and the Yodha from Tata Motors."
+   },
+   {
+    "date": "2025-11-12",
+    "what": "Transfer case for a Japanese OEM's pickup truck, six-year lifecycle from H1 FY28",
+    "customer": "Toyota Tsusho India (for a Japanese OEM)",
+    "value_cr": 62,
+    "new_segment": true,
+    "doc": "F002",
+    "quote": "The multi-year contract is valued at approximately Rs. 62 crores of lifecycle revenue. This order is to be executed over a period of 6 years commencing from H1FY28 after product validation and approval."
+   },
+   {
+    "date": "2026-06-19",
+    "what": "FWD-based AWD system (ITM, ECU, PTU), ~6,000 units a year for five years from Q1 FY28",
+    "customer": "Existing leading Indian OEM (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F012",
+    "quote": "The program entails annual supply of approximately 6,000 units of ITM Assemblies, ECUs and PTU Assemblies, for a period of five years, with Start of Production expected from Q1 FY28."
+   },
+   {
+    "date": "2026-05-27",
+    "what": "New 4-wheel-drive contract on the Tata Sierra",
+    "customer": "Tata Motors",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "First is we have won a new 4-wheel drive contract on the Tata Sierra at Tata."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Toyota Tsusho India (Toyota Group)",
+    "what": "Exclusive distribution and marketing agreement for selling Divgi products to Japanese OEMs worldwide",
+    "opens": "Access to Japanese OEMs; led to the Japanese pickup transfer-case nomination and talks in Thailand, China and Korea",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Additionally, to further strengthen this relationship, we have an exclusive distribution agreement with Toyota Tsusho India Private Limited, a member of the Toyota Tsusho Group, which in turn is a member of the 17 companies that make up the Toyota Group globally."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "A leading global OEM (unnamed)",
+    "what": "Advanced discussions for technology transfer of a proven automatic transmission, with due diligence under way",
+    "opens": "Entry into automatic transmission manufacturing in India",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "So our team is in advanced discussions for a technology transfer agreement with a leading global OEM."
+   },
+   {
+    "date": "2026-06-04",
+    "kind": "acquisition",
+    "with": "Divgi Transmission Technologies and Systems Inc. (new wholly owned US subsidiary)",
+    "what": "Incorporation of a US subsidiary, with investment approved up to ₹3 crore",
+    "opens": "Customer engagement in North America and a base for possible US manufacturing",
+    "value_cr": 3,
+    "doc": "F010",
+    "quote": "the Committee of the Board of Directors of the Company has approved to invest in the Foreign WOS up to an aggregate amount not exceeding Rs 3.00 crores"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "JV between a large Indian group and Inovance of China",
+    "what": "Developing a component kit for EV transmissions for the Tata Punch",
+    "opens": "Return to the Tata Punch EV through component supply",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "And through the component kit business, we are developing that for another -- it's a joint venture between a big Indian group and Inovance of China."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Indian OEMs are expanding abroad (e.g. Indonesia, South Africa), pulling their suppliers into export programmes",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Indian vehicle manufacturers are increasingly evaluating opportunities beyond the domestic market."
+   },
+   {
+    "condition": "EV penetration in Indian passenger vehicles has risen sharply, helped by high crude oil prices",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "EV passenger vehicle penetration increased from mid-single digits to double digits, reflecting accelerating industry adoption."
+   },
+   {
+    "condition": "High US duties on Chinese components make Indian precision components more competitive",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "And China faces today a duty of almost 60% on equivalent components, which is why I said that we have an overwhelming decisive advantage against China."
+   },
+   {
+    "condition": "Indian OEMs want localized automatic transmissions to cut import, currency and supply-chain risk",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Indian OEMs continue to demand local solutions to mitigate risk of rupee depreciation, supply chain disruptions, geopolitical risks and such kinds of problems."
+   },
+   {
+    "condition": "Rising power, commodity and other variable costs",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "while there are challenges in the current environment we live in on operating variable costs, cost of power, cost of commodity is going up"
+   }
+  ],
+  "summary": "The biggest new driver is the Indonesia pickup programme. Divgi is the sole transfer-case supplier for 70,000 trucks built by Mahindra and Tata, and this lifted transfer-case revenue 88% to ₹80.4 crore in Q2 FY27 and EBITDA margin to about 29.5%. It is time-bound: the Mahindra part ends around February 2027 and the Tata part by June 2027. Behind it are smaller but real wins. Component exports to North American Tier-1s now run at about ₹23 crore a quarter, close to a fifth of sales. Mahindra's global pickup carries a lifecycle value of more than ₹800 crore over about seven years, starting in FY29. There is also a ₹62 crore Japanese OEM transfer-case order from FY28 and a ~6,000-unit-a-year AWD order from Q1 FY28. EV transmissions doubled to ₹11.4 crore in the quarter, but the Sigma platform at Tata is still waiting on vehicle testing; its start of production has slipped from April 2026 to H2 FY27. The large swing factors are automatic transmissions (management cites ₹300–400 crore a year) and a possible US plant. Neither has a contract yet: the automatic-transmission deal once targeted for July 2026 is now hoped for by December 2026 or early 2027, with a launch in late FY28 or FY29. Management guides FY27 sales of 'well over' ₹500 crore and 15–20% baseline growth thereafter, while committing to margins above 20% rather than today's peak.",
+  "nothing_new_because": null
+ }
+}

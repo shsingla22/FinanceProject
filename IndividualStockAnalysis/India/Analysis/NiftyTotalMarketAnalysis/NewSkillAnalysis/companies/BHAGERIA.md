@@ -134,6 +134,8 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “Demand from Southeast Asian and European buyers kept our plants operating at 95-97% utilisation through much of FY 2025-26”
 - *filing of 3 Mar 2026* — “issuing Voluntary Closure Direction of the Sulphonation section of H Acid Product manufacturing unit situated at Plot No. D-17, MIDC Tarapur Boisar Industrial Area Boisar, Palghar – 401506.”
 
+**Across the industry** (Dyes And Pigments): of the 3 other companies read, 67% have a condition working for them that is at least moderate.
+
 ## Management
 
 *This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*

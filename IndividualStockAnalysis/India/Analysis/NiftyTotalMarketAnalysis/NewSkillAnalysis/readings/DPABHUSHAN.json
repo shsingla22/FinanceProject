@@ -1,0 +1,617 @@
+{
+ "symbol": "DPABHUSHAN",
+ "stamp": "604c2526d27b91fa01900e486a3d1c80",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:07:52",
+ "usage": {
+  "input": 117527,
+  "output": 9516,
+  "seconds": 76
+ },
+ "cost_usd": 0.660428,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4169.0,
+   "sales_prev_ttm_cr": 3309.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 760.0,
+   "sales_growth_latest_quarter": -0.2148760330578512,
+   "opm_pct": 8.0,
+   "industry": "Gems, Jewellery And Watches",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 990
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106863516",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106714032",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641904",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106509804",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106439408",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-12",
+    "title": "Investor presentation",
+    "doc_id": "106856522",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-21",
+    "title": "Investor presentation",
+    "doc_id": "106705045",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — D. P. Abhushan Limited hereby inform you that the Board of Directors of the Company, in their Board Meeting held today, i.e. on January 23, 2026, at the Corporate Office of the Company which was commenced at 1:00 P.M. and concluded at 1:30 P.M. have apart from other businesses, considered and approved the unaudited financial results of the Company as per Indian Accounting Standards (\"INDAS\") for t",
+    "doc_id": "106506081",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"D. P. Abhushan Delivers Strong Operating Performance in Q3FY26, with EBITDA Rising 89% YoY and Net Profit Nearly Doubling to &#8377;73.4 Crore\".",
+    "doc_id": "106506411",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106573415",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Press Release — a press release dated March 31, 2026, titled \"D. P. Abhushan Limited hereby submit Press Release titled \"D. P. Abhushan Limited Inaugurates a New Showroom in Dhar, Madhya Pradesh, Further Strengthening its Central India Footprint.\"\".",
+    "doc_id": "106575773",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — Launch Of D.P. Jewellers' E-Commerce Website On May 10, 2026",
+    "doc_id": "106613459",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — D. P. Abhushan Limited has submitted to the Exchange, the financial results for the quarter and financial year ended March 31, 2026",
+    "doc_id": "106633504",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"D. P. Abhushan s FY26 performance demonstrates strong operational strength, delivering 88% PAT growth and 77% EBITDA expansion\".",
+    "doc_id": "106633845",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11) regarding spurt in volume of shares.",
+    "doc_id": "106691911",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — D. P. Abhushan Limited has submitted to the Exchange, the financial results for the quarter ended Jun 30, 2026 along with announcements made to consider and approve the proposal for opening a Company-owned retail showroom at Dahod, Gujarat and opening a Franchise Owned Company Operated showroom at Jabalpur, Madhya Pradesh.",
+    "doc_id": "106703252",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — ''Opening of Company owned Showroom in Dahod, Gujarat\"",
+    "doc_id": "106703280",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — 'Opening of Jewellery Showroom at Jabalpur, Madhya Pradesh under Franchisee Owned Company Operated (FOCO) Model'.",
+    "doc_id": "106703285",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Press Release — a press release dated July 20, 2026, titled \"D. P. Abhushan Limited Commences FY27 with Strong Financial Momentum, Delivering Revenue Growth of 58% and PAT Growth of 77% in Q1FY27\".",
+    "doc_id": "106703531",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 05, 2026 to change the address at which the books of account are to be maintained",
+    "doc_id": "106726908",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — D. P. Abhushan Limited announces a new showroom under its brand name \"D.P. Jewellers\" at Jodhpur, Rajasthan under the COCO Model.",
+    "doc_id": "106746817",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 22, 2026 to consider and approve Re-appointment of Mr. Santosh Kataria as MD and Anil Kataria as WTD; to alter Articles of Association; Draft Director''s Report for the FY 2025-26; Appoint NSDL as remote e-voting agency and Appointment of M/s. ALAP & Co. LLP as scrutinizer for remote e-voting process.",
+    "doc_id": "106753498",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Inauguration of D. P. Jewellers' new showroom at Dahod (Gujarat) on September 24, 2026.",
+    "doc_id": "106768953",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — Newspaper Publication w.r.t Notice of 9th Annual General Meeting of the Company.",
+    "doc_id": "106772719",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Participation in Anand Rathi Annual Flagship Conference G-200 Summit 2026",
+    "doc_id": "106783840",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Press Release — a press release dated September 24, 2026, titled \"D. P. Abhushan Expands into Gujarat with the Inauguration of its First Showroom in Dahod\".",
+    "doc_id": "106790813",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — Change in Name of Secretarial Auditor M/s. ALAP & Co. LLP to \"M/s Prasad and Partners LLP\"",
+    "doc_id": "106792475",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 05, 2026 with respect to approval of Preferential Issue of Equity Shares and Warrants.",
+    "doc_id": "106807589",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Issue of Securities — issue of Equity Shares and Warrants on Preferential Basis.",
+    "doc_id": "106807591",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 23, 2026 - Substitution of Proposed Allottees and Issuance of Corrigendum to the Notice of Extra Ordinary General Meeting No. 01/2026 27 of D. P. Abhushan Limited",
+    "doc_id": "106826764",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \" D. P. Abhushan Limited Inaugurates its First FOCO Showroom in Jabalpur, Madhya Pradesh. \".",
+    "doc_id": "106836330",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — D. P. Abhushan Limited has submitted to the Exchange, the financial results for the quarter ended September 30, 2026.",
+    "doc_id": "106850815",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled Achieve 19% PAT Growth in H1-FY27 \".",
+    "doc_id": "106851838",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 11, 2026 for appointment of new statutory auditor.",
+    "doc_id": "106854937",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Press Release — a press release dated November 11, 2026, titled \"D.P. Abhushan Reports Strong Festive Season Performance\".",
+    "doc_id": "106854946",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Press Release — a press release dated December 03, 2026, titled \"D.P. Abhushan Strengthens its Presence in Rajasthan with the Inauguration of Its Jodhpur Showroom\".",
+    "doc_id": "106877868",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Outcome of Board Meeting — D. P. Abhushan Limited has informed the Exchange that Nomination and Remuneration Committee ( NRC ) has , on December 8 , approved allotment of 15,775 (Fifteen Thousand Seven Hundred and Seventy-Five) Equity Shares up, to the eligible employees of the Company pursuant to the exercise of vested stock options under the ESOP Sch eme 2024.",
+    "doc_id": "106881774",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Updates — 'Machine Readable Form/ Legible copy of financial results for the period ended 30-Sep-2026 '.",
+    "doc_id": "106882256",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "D. P. Abhushan sells gold, silver and diamond jewellery under the D.P. Jewellers brand through company-run showrooms in Tier-2 and Tier-3 cities of Madhya Pradesh, Rajasthan and, since September 2026, Gujarat. The network reached 15 showrooms with the Jodhpur opening on 3 December 2026. Of these, 14 are company-owned (COCO) and one, Jabalpur, is franchisee-owned but company-operated (FOCO). Gold dominates sales: ₹1,482 crore of ₹1,615 crore total income in H1 FY27, against ₹79 crore for silver, while diamonds are about 4–5% of sales. By occasion, wedding jewellery was 62% of FY26 sales, festive and lightweight jewellery 18%, and other items including gifting 20%.",
+  "new": [
+   {
+    "name": "Franchisee-owned, company-operated (FOCO) showroom model",
+    "kind": "business_line",
+    "what": "The company opened its first FOCO showroom in Jabalpur on 30 October 2026, with about 3,750 sq ft of retail area. Under this model the franchise partner funds the store capex and the inventory, D.P. runs the store, and revenue is shared with the franchisee at rates that vary by jewellery category. It matters because it lets the company expand without tying up its own inventory capital, which is the main constraint in this business.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Board approved the proposal on 20 July 2026; the store opened on 30 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Of the 51-store vision for FY30, 'Almost five to seven will be FOCO and remaining will be COCO only'. The pilot is to run 'for next four-five years', looking at 'two to three franchisee' per year.",
+     "market": null
+    },
+    "numbers_note": "The documents do not say how FOCO revenue is recorded, gross or net of the franchisee's share.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or revenue-share terms are disclosed. The documents set a count (5–7 FOCO stores out of 51 by FY30) but give no figure to size the stores' contribution to reported sales.",
+    "earnings_effect": "Capital-light for the company, since the franchisee bears capex and inventory. However, part of the revenue and the gold gain go to the franchisee, and the company bears the operating expenses. No margin figure is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Under this structure, the franchise partner funds the showroom capital expenditure and inventory, while the day-today operations are handled by D.P. Abhushan under our established systems and operating framework."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, depending on the jewellery category, a certain portion of the revenue is shared with the franchisee."
+     },
+     {
+      "doc": "T2",
+      "quote": "Almost five to seven will be FOCO and remaining will be COCO only."
+     }
+    ],
+    "watch": "This is a single pilot store with undisclosed economics, so it is unproven whether franchisees earn enough to make the model repeatable."
+   },
+   {
+    "name": "Entry into Gujarat (Dahod showroom)",
+    "kind": "geography",
+    "what": "The company opened its first showroom outside Madhya Pradesh and Rajasthan at Dahod, Gujarat, on 24 September 2026. The store is a COCO format with about 3,200 sq ft of retail area, located near the Madhya Pradesh–Gujarat border, where the brand already has customers. Management describes it as the entry point for a wider Gujarat rollout and has mentioned Baroda and Ahmedabad as possible later locations.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "24 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'we plan to gradually expand into other locations across the state'",
+     "market": null
+    },
+    "numbers_note": "The only operating figure given is 288 walk-ins at an 84% conversion rate in H1 FY27, which covers about one week of trading.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management says smaller stores reach ₹150–200 crore of turnover after three to four years. One such store would be roughly 4–5% of trailing sales of ₹4,169 crore. Further Gujarat stores are only stated as intent.",
+    "earnings_effect": "Not stated specifically for Gujarat. Management says new stores break even on capex within 6–9 months, but each needs a large inventory build.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This was followed by our entry into Gujarat through the opening of our Dahod showroom in September 2026."
+     },
+     {
+      "doc": "F019",
+      "quote": "the inauguration of its first showroom in the state of Gujarat at Dahod on September 24, 2026, marking a significant milestone in the Company's growth journey and geographical expansion strategy."
+     }
+    ],
+    "watch": "The company's brand strength is in Central India, and it has no track record yet in Gujarat beyond one border town."
+   },
+   {
+    "name": "E-commerce website, mobile app and online marketplaces",
+    "kind": "product",
+    "what": "The company launched its own e-commerce website on 10 May 2026 and a mobile app on the Play Store and App Store in FY27. It is also expanding onto third-party marketplaces, including Amazon. Until now it has been a purely store-based regional jeweller.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Website launched 10 May 2026; app launched during Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'in the next three to five years, we are targeting around 3% to 5% of our topline revenue to come from this segment', with 'an incremental INR25 to INR30 crores in profit annually'",
+     "market": null
+    },
+    "numbers_note": "No online sales figures have been disclosed yet.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The band rests on management's stated target of 3–5% of topline in three to five years. Against ₹4,169 crore of trailing sales, that would be about ₹125–210 crore.",
+    "earnings_effect": "Management expects ₹25–30 crore of incremental annual profit from the channel, as stated in the Q4 FY26 call.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, over the long term, in the next three to five years, we are targeting around 3% to 5% of our topline revenue to come from this segment."
+     },
+     {
+      "doc": "T3",
+      "quote": "In terms of profitability, we expect this segment to contribute an incremental INR25 to INR30 crores in profit annually."
+     },
+     {
+      "doc": "F005",
+      "quote": "Launch of the Company’s official E-commerce platform to enable online sales of jewellery products directly to customers across India."
+     }
+    ],
+    "watch": "Management itself says Tier-2 and Tier-3 customers still prefer to buy in store, so the 3–5% target has no sales data behind it yet."
+   },
+   {
+    "name": "D.P. Swarn Plus gold accumulation scheme",
+    "kind": "product",
+    "what": "In April 2026 the company launched a 10-month monthly instalment plan, with a minimum of ₹5,000 a month. Each payment is converted into gold grams at that day's rate, and the balance must be redeemed into jewellery. The scheme offers up to 40% off making charges on gold and 50% off on diamond jewellery. It builds a forward-booked sales pipeline and was a response to the import-duty rise and government calls to cut lump-sum gold buying.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "April 2026",
+    "numbers": {
+     "revenue_cr": 50,
+     "revenue_period": "Customer contributions collected in about 5 months to November 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹50 crore is money collected from customers into the scheme, not recognised revenue. Redemptions into sales were expected from around January–February 2027.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The ₹50 crore collected in about five months is roughly 1.2% of trailing sales of ₹4,169 crore. No target is given, and much of this demand may substitute for purchases that would have happened anyway.",
+    "earnings_effect": "Discounts on making charges of up to 40% (gold) and 50% (diamond) imply lower margins on redeemed sales. The scheme also brings in customer advances ahead of purchase. No margin effect is quantified.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, this Swarn Plus scheme is basically introduced in April only."
+     },
+     {
+      "doc": "T1",
+      "quote": "around from this particular Gold Swarn Plus, around INR50 crores we have already got contribution in last almost 5 months."
+     }
+    ],
+    "watch": "The first redemptions only fall due from early 2027, and the making-charge discounts could dilute margins."
+   },
+   {
+    "name": "Silver jewellery becoming a fast-growing category",
+    "kind": "product",
+    "what": "Silver is an existing category that has only recently become meaningful. Sales grew from ₹68 crore in FY25 to ₹183 crore in FY26, and to ₹79 crore in H1 FY27 against ₹47 crore a year earlier. During the 2026 festive period, silver sales rose about 29% to around ₹51 crore. Management says silver earns higher margins than gold.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Growth accelerated through FY26 and FY27",
+    "numbers": {
+     "revenue_cr": 183,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 4.5,
+     "growth_pct": 168,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Silver is 5% of the gems and jewellery market by material type (IMARC/CareEdge, as cited in the presentation)"
+    },
+    "numbers_note": "The 4.5% share is ₹183 crore divided by FY26 revenue of ₹4,070 crore. H1 FY27 silver was ₹79 crore, about 4.9% of ₹1,615 crore, up 68% year on year.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Silver is already about 4.5–4.9% of sales and grew 68% in H1 FY27, while gold grew 8%. If that gap persists even partly, silver would pass 5% of sales. No target is stated.",
+    "earnings_effect": "Management says margins on silver (and diamond) are 'somewhat higher' than on gold, so a larger silver share helps the blended margin.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The silver segment emerged as a key growth area, increasing significantly from INR68 crores to INR183 crores, delivering a strong ~168% YoY growth"
+     },
+     {
+      "doc": "T1",
+      "quote": "we have achieved around 8% growth in the value of gold sales and approximately 68% growth in the value of silver sales."
+     },
+     {
+      "doc": "T4",
+      "quote": "Yes, margins on silver and diamond are somewhat higher than those on gold."
+     }
+    ],
+    "watch": "Much of the growth is tied to high silver prices, and the documents do not separate price from volume."
+   },
+   {
+    "name": "Amoura lightweight daily-wear brand",
+    "kind": "product",
+    "what": "Amoura is a sub-brand of lightweight studded jewellery for daily and office wear, introduced about two years ago. It is sold at dedicated counters in all showrooms, and management intends to develop it as a separate segment.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "About two years before July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'going forward, we definitely plan to expand it separately as a distinct segment'",
+     "market": null
+    },
+    "numbers_note": "Management declined to give Amoura sales figures in the Q3 FY26 call.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales figure or target is given for the brand.",
+    "earnings_effect": "Management says lighter, lower-karat jewellery carries slightly better margins. This was not quantified for Amoura.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we have a smaller brand called Amoura, which we introduced around two years ago, and we have received a very good response also."
+     }
+    ],
+    "watch": "Its size is undisclosed, and management says its markets still prefer 22-karat investment jewellery."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-30",
+    "kind": "partnership",
+    "with": "Unnamed franchise partner at Jabalpur",
+    "what": "A FOCO arrangement in which the partner funds inventory and capex, D.P. operates the store, and revenue is shared by jewellery category.",
+    "opens": "Capital-light expansion and the company's first store in Jabalpur.",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "The showroom marks the Company’s first operational outlet under the Franchisee Owned Company Operated (FOCO) model, representing an important milestone in its retail expansion strategy"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The gold import duty rose from about 6% to 15% in May 2026.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "While the recent government announcement and increase in gold import duty from 6% to 15% in May 2026 has introduced near-term cost and demand sensitivity"
+   },
+   {
+    "condition": "The Prime Minister urged people to reduce gold purchases, which made the company temporarily slow its store expansion.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "That said, some expansion may be deferred by one or two quarters due to the recent initiatives announced by the Honourable Prime Minister."
+   },
+   {
+    "condition": "Customers are increasingly trading in old gold for new jewellery. This reduces the company's need to buy fresh gold. Exchange was about 25% of sales in Q1 FY27 and is now 28–30%.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "currently, around 28% to 30% of our business comes through gold exchange."
+   },
+   {
+    "condition": "High gold prices are holding down volumes. Volume fell about 20% in FY26 and rose only 1–2% in Q1 FY27. At the same time, higher prices raise making-charge income and inventory gains.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "When we compare Q1 FY27 with Q1 FY26, we have delivered volume growth of approximately 1% to 2%."
+   },
+   {
+    "condition": "The festive calendar shifted: Navratri moved fully into October 2026, pushing demand from Q2 into Q3. Q2 revenue fell 21.5%, while sales in the 29-day festive period rose 13.8% to ₹815 crore.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "This year, the entire Navratri period moved into October."
+   }
+  ],
+  "summary": "What is new at D. P. Abhushan is a set of adjacent initiatives around its core business of selling gold jewellery from showrooms in Central India. These are a first franchisee-funded FOCO store in Jabalpur, a first store in Gujarat at Dahod, an e-commerce website and app, the Swarn Plus gold savings scheme, and a fast-growing silver category. Today only silver is visible in the numbers: ₹183 crore in FY26, about 4.5% of sales, and up 68% in H1 FY27 against 8% for gold, with higher margins than gold. Swarn Plus has collected about ₹50 crore in five months, and the FOCO, Gujarat and online efforts have no disclosed revenue yet. Management targets 3–5% of topline and ₹25–30 crore of annual profit from online within three to five years. It also plans 5–7 FOCO stores within a 51-store goal for FY30, and a proposed preferential issue of about ₹558 crore is meant largely to fund stores and inventory. None of these initiatives looks likely to change the company's character on its own within three years. Growth will still come mainly from more stores of the same kind and from gold prices. Guidance has also become less specific. In May 2026 management gave an FY27 revenue target of ₹4,800 crore. In November, after Q2 revenue fell 21.5%, it only said it remained confident of 'the growth that we had anticipated'. That rests on the festive and wedding demand shifting into Q3, which is not yet proven in reported results.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,891 @@
+{
+ "symbol": "MRPL",
+ "stamp": "18a1853d712a24bf1a8633f02d291535",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:03:45",
+ "usage": {
+  "input": 49545,
+  "output": 12553,
+  "seconds": 99
+ },
+ "cost_usd": 0.44924,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 119432.0,
+   "sales_prev_ttm_cr": 86472.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 32516.0,
+   "sales_growth_latest_quarter": 0.4356483729966003,
+   "opm_pct": 10.0,
+   "industry": "Refineries & Marketing",
+   "broad_industry": "Petroleum Products",
+   "market_value_rank": 294
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853945",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-01-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106506363",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "General Updates — Disclosure under Regulation 30 for notice of fine received from NSE and BSE for noncompliance of regulation 17(1) for the quarter ended September 30, 2025.",
+    "doc_id": "106457458",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Rumour Verification - Regulation 30(11) — Clarification on Spurt in Volume of MRPL Shares - Regulation 30(11)",
+    "doc_id": "106484992",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Rumour Verification - Regulation 30(11) — Clarification on Spurt in Volume of MRPL Shares - Regulation 30(11)",
+    "doc_id": "106485172",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting - Regulation 30 and 51 of the SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015. for the financial results for the Q3 and Nine Months ended December 31, 2025.",
+    "doc_id": "106497262",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Press Release — a press release dated January 14, 2026, titled \"Press Release of Board Meeting for the Quarter and nine months ended December 31, 2025.\".",
+    "doc_id": "106497338",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — Update on Re-lodgement of Transfer Requests for Physical Shares for the Folio No - 0088482.",
+    "doc_id": "106511251",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — Update on Re-lodgement of Transfer Requests for Physical Shares for the Folio No - 00998272.",
+    "doc_id": "106511259",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — Disclosure under Regulation 30 for notice of fine received from NSE and BSE for noncompliance of regulation 17(1) for the quarter ended December 31, 2025.",
+    "doc_id": "106548027",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "General Updates — Appointment of Secretarial Auditor for F.Y. 2026-27 to 2030-31 has been recommended by the Board for approval of Shareholders in the ensuing Annual General Meeting.",
+    "doc_id": "106549056",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "News Verification — The Exchange has sought clarification from Mangalore Refinery and Petrochemicals Limited with respect to recent news item captioned MRPL halts fuel exports as Iran conflict disrupts crude flows in West Asia: Report. The response from the Company is awaited.",
+    "doc_id": "106550178",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "News Verification — The Exchange has sought clarification from Mangalore Refinery and Petrochemicals Limited with respect to recent news item captioned MRPL halts fuel exports as Iran conflict disrupts crude flows in West Asia: Report. The response from the Company is attached.",
+    "doc_id": "106550619",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Rumour Verification - Regulation 30(11) — We hereby clarify that the MRPL has not declared any FORCE MAJEURE and is unaware about the mentioned news item and its source. Further, the above mentioned news item published in https://www.cnbctv18.com dated 05th March, 2026 is factually incorrect.",
+    "doc_id": "106550621",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification/ denial of article posted on twitter - Regulation 30(11).",
+    "doc_id": "106552117",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Cessation — Completion of tenure of Independent Directors. as Independent Director of the company on March 27, 2026.",
+    "doc_id": "106571926",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Disclosure of event or information under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106575405",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — The Interim dividend declared by the Board of Directors on March 03, 2026 at the rate of Rs. 4/- for the Financial year 2025-26 has been disbursed to the eligible shareholders on March 24, 2026.",
+    "doc_id": "106575815",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting - Regulation 30 and 51 of the SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015 for Standalone and Consolidated Audited Financial Results for the Quarter and Year ended Merch 31, 2026.",
+    "doc_id": "106599841",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting - Regulation 30 and 51 of the SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015 for Standalone and Consolidated Audited Financial Results for the Quarter and Year ended Merch 31, 2026.",
+    "doc_id": "106599854",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Press Release — a press release dated April 24, 2026, titled \"Press Release of Board Meeting for the Quarter and Year ended March 31, 2026.\".",
+    "doc_id": "106599930",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Formation of Integrated Petrochemicals Marketing & Trading Joint Venture Company in partnership with ONGC and OPaL.",
+    "doc_id": "106600993",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure of event or information under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106622154",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106630158",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Intimation for Second 100 Days Campaign Saksham Niveshak of IEPF'. April 01, 2026 to July 09, 2026.",
+    "doc_id": "106643082",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Notice of fine received from NSE and BSE for the Quarter Ended March 31, 2026.",
+    "doc_id": "106645525",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106651249",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106656055",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Cessation — Cessation of Shri. Pankaj Kumar as Non- Executive Nominee Director of the company w.e.f. July 01, 2026.",
+    "doc_id": "106683021",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Appointment — Intimation regarding Appointment of Shri Satyan Kumar as Non- Executive Director of the company w.e.f. July 02, 2026.",
+    "doc_id": "106685840",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Cessation — Intimation regarding Cessation of Shri Dheeraj Kumar Ojha, as Non- Executive Government Nominee Director, on account of his posting from Ministry of Petroleum and Natural Gas (MoPNG) to another Ministry.",
+    "doc_id": "106694174",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Outcome of Board Meeting — Mangalore Refinery and Petrochemicals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106699196",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Outcome of Board Meeting — change of Internal Auditor.",
+    "doc_id": "106699202",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Outcome of Board Meeting — appointment of Cost Auditor.",
+    "doc_id": "106699211",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Outcome of Board Meeting — The MRPL Board has recommended the proposal for seeking approval of shareholders in the ensuing Annual General Meeting for amendment in object clause and adoption of Memorandum of Association and Articles of Association of the Company in line with Companies Act, 2013.",
+    "doc_id": "106699219",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Press Release — a press release dated July 15, 2026, titled \"Press release for the Financial Results for the Q1 FY 2026-27\".",
+    "doc_id": "106699222",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Intimation of 38th Annual General Meeting (AGM), Cut-off date for Remote e-voting for AGM for FY 2025-26.",
+    "doc_id": "106705014",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Submission of BRSR for FY 2025-26'.",
+    "doc_id": "106708473",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Intimation of Appointment of Non-official Directors Shri Lakhan Chandra Mardi on the Board of MRPL.",
+    "doc_id": "106741626",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Intimation of Appointment of Non-official Directors Shri Sharwan Singh Karawasra on the Board of MRPL.",
+    "doc_id": "106741643",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Intimation of Appointment of Non-official Directors Shri Vipin Malviya on the Board of MRPL.",
+    "doc_id": "106741658",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Disclosure under Regulation 30 - Notice of Penalty received from NSE and BSE for the quarter ender 30th June 2026.",
+    "doc_id": "106757504",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Appointment — Appointment of Ram Raj & Co and A Raghavendra Rao & Associates as Statutory Auditor of the company w.e.f. September 07, 2026.",
+    "doc_id": "106776603",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Press Release — a press release dated September 30, 2026, titled \"Press Release - MRPL CHT Unit Fire Incident\".",
+    "doc_id": "106802249",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Appointment — Appointment of Shri Mohit Kumar Aggarwal as a Govt. Nominee Director of the company w.e.f. September 29, 2026.",
+    "doc_id": "106802300",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Press Release — a press release dated September 30, 2026, titled \"MRPL Fire Incident 30.09.2026 Further Update\".",
+    "doc_id": "106803284",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "News Verification — The Exchange has sought clarification from Mangalore Refinery and Petrochemicals Limited with respect to recent news item captioned Mangalore Refinery Petrochem cancels fuel export tenders after fire at site. The response from the Company is awaited.",
+    "doc_id": "106804677",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "News Verification — The Exchange has sought clarification from Mangalore Refinery and Petrochemicals Limited with respect to recent news item captioned Mangalore Refinery Petrochem cancels fuel export tenders after fire at site. The response from the Company is attached.",
+    "doc_id": "106804952",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Press Release — a press release dated October 01, 2026, titled \"Press Release CHTU Fire Incident: MRPL further updates 01-10-2026\".",
+    "doc_id": "106805030",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — regarding disclosure of event or information under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 court order CESTAT.",
+    "doc_id": "106805200",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Appointment — Intimation of Appointment of Non-official Director Smt Seema on the Board of MRPL.",
+    "doc_id": "106808288",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Incorporation of Integrated Petrochemicals Marketing & Trading Joint Venture Company in partnership with ONGC and OPaL",
+    "doc_id": "106811080",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Outcome of Board Meeting — Standalone and Consolidated Un-Audited Financial Results for the Quarter and Half year ended September 30, 2026.",
+    "doc_id": "106817822",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Press Release — a press release dated October 14, 2026, titled \"Press Release of Board Meeting for the Quarter and Half year ended September 30, 2026.\".",
+    "doc_id": "106817831",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Action(s) taken or orders passed — Disclosure of event or information under Regulation 30 regarding order of Additional Commissioner of Customs (Import), Mumbai.",
+    "doc_id": "106852568",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Press Release - PM to Dedicate MRPL s Rs.330-Crore Marketing Terminal to the Nation\".",
+    "doc_id": "106856886",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — Disclosure Under Regulation 30 - Notice Of Penalty Received From NSE And BSE For The Quarter Ended 30 September 2026.",
+    "doc_id": "106873923",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Cessation — Cessation of Shri Arun Kumar Singh as Chairman of the company w.e.f. December 07, 2026.",
+    "doc_id": "106880241",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Appointment — Appointment of Shri Sunil Kumar as Chairman/ Non Executive Director on the Board of the company w.e.f. December 08, 2026.",
+    "doc_id": "106881516",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "MRPL is a single-site, ONGC-controlled refinery at Mangaluru. In FY 2025-26 it processed about 17 MMT, and in Q2 FY27 it processed 4.18 MMT. It sells diesel, petrol, ATF, other fuels and petrochemicals such as polypropylene to public-sector oil marketing companies, to direct institutional buyers, to export markets and through a small network of its own fuel stations. By volume, diesel plus ATF are about 50% of output, petrol about 15% and other products about 35%. Its own retail outlets were about 1.5-2% of total volumes and revenue as of January 2026. Exports were about 40% of products 'on a running basis' in January 2026, but only 15% by quantity in H1 FY27 because product was redirected to the domestic market. Sales for the four quarters to September 2026 were ₹119,432 crore.",
+  "new": [
+   {
+    "name": "Own fuel retail network in southern states",
+    "kind": "business_line",
+    "what": "MRPL has been building its own petrol and diesel outlets. It had 200 outlets in January 2026 and 257 by November 2026, across Karnataka, Kerala, Tamil Nadu and, recently, Andhra Pradesh. The targets are about 500 outlets by end-FY2028 and about 1,000 in five years. Management calls retail a 'big game changer' that would move the company from a pure refinery toward a refining-and-marketing business. Q2 FY27 retail sales rose almost 50%, helped by private retailers cutting back.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Already under way before January 2026, when the 200-outlet mark was announced. Andhra Pradesh was added 'lately' (T1, November 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 2,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "about 500 retail outlets by the end of FY 2028; about 1,000 in 5 years' time",
+     "market": null
+    },
+    "numbers_note": "The share is management's 'approximately 2%, 1.5%' of volumes and revenues at about 200 outlets (January 2026). Growth is the 'almost 50%' year-on-year rise in Q2 retail sales cited on the November 2026 call. The January call put throughput at about 120 KL per outlet per month and new-outlet cost at about ₹2 crore on average. Capex is not separately stated: total marketing infrastructure is guided at 'approximately 500 plus minus', and growth capex at ₹400-450 crore within ₹1,500 crore of annual capex.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About 200 outlets gave roughly 1.5-2% of volumes and revenue. Reaching the stated 500 outlets by FY2028 is about 2.5 times that base, which points to roughly 4-5% of sales if throughput per outlet holds.",
+    "earnings_effect": "The January 2026 call said retail margins are superior to refinery-transfer prices and steadier than exports. The November 2026 call said the half-yearly retail margin 'continued to be marginally negative', so it is currently diluting earnings.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Moving on, our retail network has 257 retail outlets across Karnataka, Kerala, Tamil Nadu and, lately, Andhra Pradesh."
+     },
+     {
+      "doc": "T1",
+      "quote": "The half-yearly retail margin continued to be marginally negative."
+     },
+     {
+      "doc": "T2",
+      "quote": "It is approximately 2%, 1.5% I believe."
+     }
+    ],
+    "watch": "Retail margins are currently negative and part of the Q2 surge came from private retailers temporarily withdrawing, so durable profitable scale is unproven."
+   },
+   {
+    "name": "Marketing terminals and depots in new locations",
+    "kind": "capacity",
+    "what": "MRPL is building secondary logistics to support its own marketing. Product loading has started at the Aegis Terminal in Mangaluru and at a Hindupur depot in Andhra Pradesh. A ₹330-crore marketing terminal was to be dedicated by the Prime Minister in November 2026. Management has also named Mumbai and Vizag as target depot locations.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Loading commencement reported in the Q1 FY27 press release (July 2026); the terminal dedication was announced in November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 330,
+     "target": "depots 'in the range of 50 to 100 crores annually'; Mumbai and Vizag named as major planned locations",
+     "market": null
+    },
+    "numbers_note": "The ₹330 crore is the value of the terminal given in the press-release title.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is supporting infrastructure for retail and direct sales. No separate revenue is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F034",
+      "quote": "Product loading commenced at Aegis Terminal in Mangaluru, Hindupur depot in Andhra Pradesh"
+     },
+     {
+      "doc": "F054",
+      "quote": "PM to Dedicate MRPL s Rs.330-Crore Marketing Terminal to the Nation"
+     }
+    ],
+    "watch": "Returns depend on retail and direct-sales volumes growing enough to use the new terminal capacity."
+   },
+   {
+    "name": "Solvents business (xylol, MTO, toluene)",
+    "kind": "product",
+    "what": "MRPL says it has 'strongly entered' the solvents business, mainly xylol, MTO (mineral turpentine oil) and toluene. Volumes have nearly doubled year on year and are approaching 10 thousand tonnes a month.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Growth reported against last year on the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 100,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Growth is 'nearly 100%' year on year in volume; the volume is about 10 TMT per month. No revenue figure is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About 10 TMT a month against quarterly throughput of 4.18 MMT (about 1,390 TMT a month) is under 1% of volume.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have also strongly entered the solvents business, primarily xylol, MTO and toluene, and we are quite strong there."
+     },
+     {
+      "doc": "T1",
+      "quote": "Compared to last year, we have grown significantly, by nearly 100% in this space, and we are touching 10 TMT per month in the solvents segment."
+     }
+    ],
+    "watch": "It is small against refinery volumes, and no margin data is given."
+   },
+   {
+    "name": "Direct (institutional) marketing gains from private OMC withdrawal",
+    "kind": "customer_class",
+    "what": "MRPL has kept supplying direct-marketing customers whom private and some public-sector marketers stopped serving. Direct diesel sales rose to almost 40 TMT in Q2 from 20 TMT in Q1. Direct marketing of petroleum products grew 30-40% year on year. Management treats this as a market-building exercise.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Q2 FY 2026-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 35,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Growth is the midpoint of the stated 30% to 40% year-on-year growth.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or share figure is given. Management itself says the shift is not structural.",
+    "earnings_effect": "Management says there 'is an impact on the margins' but expects market-building now to help it retain customers later.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are seeing total sales of almost 40 TMT, as opposed to 20 TMT in quarter one."
+     },
+     {
+      "doc": "T1",
+      "quote": "we see a year-on-year growth of almost 30% to 40% in direct marketing of petroleum products."
+     },
+     {
+      "doc": "T1",
+      "quote": "While this is not a structural change"
+     }
+    ],
+    "watch": "These volumes may reverse when private marketers return."
+   },
+   {
+    "name": "Bio-ATF plant (CORSIA-compliant sustainable aviation fuel)",
+    "kind": "technology",
+    "what": "In January 2026 MRPL said it was building India's first refinery Bio-ATF plant at ₹364 crore. The plant is meant to meet CORSIA international aviation norms, with supply of 1% blended ATF from 2027. The November 2026 call did not update on it.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced as under construction on the January 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 364,
+     "target": "supply blended ATF across the globe, starting from 2027 (1% blended ATF)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or volume is stated. The stated blend is only 1% of ATF.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are also the first Indian refinery that is establishing a Bio-ATF plant at a cost of Rs. 364 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "And we'll be able to supply blended ATF across the globe, starting from 2027."
+     }
+    ],
+    "watch": "Commissioning timing and economics are not updated in the latest call."
+   },
+   {
+    "name": "Isobutyl Benzene (IBB) pilot plant",
+    "kind": "technology",
+    "what": "MRPL is building a pilot plant for isobutyl benzene, a pharmaceutical base chemical developed by its innovation team. Management said commercialisation is 3-4 years away after technical and quality gates, and it is too early to give an IRR.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Pilot expected to run from FY 2026-27, per the January 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It is a pilot that management describes as 3-4 years from licences. Even then, a specialty chemical would be tiny against ₹119,432 crore of sales.",
+    "earnings_effect": "Management said it is too early to comment on IRR.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "IBB is for Isobutyl Benzene, it is a base for pharmaceutical."
+     },
+     {
+      "doc": "T2",
+      "quote": "After that to get the licenses we still see about 3-4 years down the line."
+     }
+    ],
+    "watch": "It must pass technical and quality gates and licensing before any commercial decision."
+   },
+   {
+    "name": "ONGC Petrochemicals Marketing Ltd (OPML) joint venture",
+    "kind": "partnership",
+    "what": "OPML was incorporated on 7 October 2026 as a 50:25:25 joint venture of ONGC, MRPL and OPaL. It will market and trade the group's petrochemicals jointly. MRPL invests ₹12.5 crore. The JV is expected to improve pricing, logistics, grade optimisation and third-party sales.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Approved April 2026; incorporated 7 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 12.5,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹12.5 crore is MRPL's equity contribution.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is a marketing vehicle for existing petrochemical output. No revenue or margin uplift is quantified.",
+    "earnings_effect": "Expected to 'reduce cost and increase revenue' through better pricing and logistics; not quantified.",
+    "evidence": [
+     {
+      "doc": "F020",
+      "quote": "The Company shall contribute Rs. 12.5 crore towards equity share capital in the said Joint Venture Company"
+     },
+     {
+      "doc": "F050",
+      "quote": "which shall undertake the business of integrated marketing and trading of petrochemicals, chemicals and kindred products."
+     }
+    ],
+    "watch": "The newly formed company has no operating history, and the benefit to MRPL is unquantified."
+   },
+   {
+    "name": "ATF pipeline to Bengaluru airport",
+    "kind": "capacity",
+    "what": "The regulator PNGRB has authorised MRPL to lay and operate an ATF pipeline from its Devanagonthi terminal to Kempegowda International Airport in Bengaluru. It would give MRPL direct supply to a major airport fuel farm. Management calls it 'a major project'.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "PNGRB authorisation disclosed 19 May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "completion by the year 2029-30",
+     "market": null
+    },
+    "numbers_note": "Cost is stated as ₹200 crore 'plus'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volume or revenue is stated for airport supply.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "has granted authorization to Mangalore Refinery and Petrochemicals. Limited for laying, building, operating or expanding petroleum and petroleum product (ATF) pipeline from Devangonthi"
+     },
+     {
+      "doc": "T1",
+      "quote": "This is expected to be completed by the year 2029-30 at a cost of ¥200 crore plus."
+     }
+    ],
+    "watch": "Completion is four years out, and the volumes MRPL will supply are not disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-05-19",
+    "what": "Regulatory authorisation to lay, build and operate an ATF pipeline from Devangonthi to the Kempegowda International Airport fuel farms",
+    "customer": "Petroleum and Natural Gas Regulatory Board (PNGRB)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F022",
+    "quote": "has granted authorization to Mangalore Refinery and Petrochemicals. Limited for laying, building, operating or expanding petroleum and petroleum product (ATF) pipeline from Devangonthi"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-07",
+    "kind": "joint_venture",
+    "with": "ONGC and ONGC Petro additions Ltd (OPaL)",
+    "what": "ONGC Petrochemicals Marketing Ltd, a 50:25:25 joint venture for integrated marketing and trading of petrochemicals",
+    "opens": "Pooled group petrochemical marketing, logistics and grade optimisation, plus third-party sales",
+    "value_cr": 12.5,
+    "doc": "F020",
+    "quote": "The Company shall contribute Rs. 12.5 crore towards equity share capital in the said Joint Venture Company"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Shell affiliate",
+    "what": "Tie-up supporting MRPL's ATF business",
+    "opens": "Growth in ATF sales, including CORSIA-compliant fuel",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "based on our tie-up with Shell, affiliate company, we expect this particular business to keep growing"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "TOTSA and ADNOC",
+    "what": "One-to-one crude sourcing arrangements and MOUs",
+    "opens": "Diversified crude supply beyond term contracts",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "those arrangements or MOUs are in place in some of the cases like with TOTSA or ADNOC"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "BPCL",
+    "what": "Term contract for LNG supply",
+    "opens": "Competitively priced gas for refinery fuel",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "we already have a term contract with BPCL and it is at a significantly competitive price"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia conflict and Strait of Hormuz disruption have curtailed Middle East term crude supply and raised freight to $7-9 a barrel, against $3-4 a barrel earlier according to an analyst on the call.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "This has resulted in a squeezing of assured supplies from the Middle East, longer voyage times and a steep increase in freight and insurance costs."
+   },
+   {
+    "condition": "Product cracks are very strong. Management cites net cracks of about $20 a barrel above average landed crude cost, and an implied MRPL GRM near $15 a barrel. Q2 standalone profit was nearly three times the year-earlier level.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "the net cracks available are more or less around $20 above the average landed cost."
+   },
+   {
+    "condition": "Private oil marketers have cut retail and direct sales because of low margins, and MRPL is picking up their customers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Q2 has seen very high sales of retail products, primarily because of the curtailment of retail operations by the private OMCs."
+   },
+   {
+    "condition": "Government intervention through special additional excise duty (SAED) on exports and sales at RTP levels, plus a reported informal cap of $15 a barrel on GRMs, limits how much of the crack spike refiners keep. Management did not deny the range.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But yes, you are right that the range is more or less around that."
+   },
+   {
+    "condition": "Supply constraints and high spot prices for LNG have led MRPL to cut RLNG use in its units.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Currently, the market is stressed, mainly due to supply constraints, and price levels are also significantly higher."
+   }
+  ],
+  "summary": "MRPL remains essentially a single-site refinery whose earnings swing with product cracks, and the biggest change in 2026 is an industry condition rather than a new business. The West Asia conflict has pushed cracks to about $20 a barrel above landed cost, and Q2 FY27 profit roughly tripled year on year. Against that, freight costs have risen sharply, government levies such as SAED and a possible GRM ceiling cap the upside, and a September fire at the Coker Hydrotreater cost an ₹119 crore provisional write-off and constrains the product mix until mid-December. Crude sourcing has also shifted: the January call said no Russian crude was being imported, while Q2 had about 32% Russian barrels. The genuinely new operating thread is the build-out from refining into marketing: 257 own retail outlets heading to about 500 by FY2028 and 1,000 in five years, new terminals including a ₹330-crore marketing terminal, a growing solvents line, more direct institutional sales and a Bengaluru airport ATF pipeline due in 2029-30. Retail was only about 1.5-2% of volumes at 200 outlets and could reach roughly 4-5% of sales at 500 outlets, but its margin is currently marginally negative. Smaller developing items are the ₹364-crore Bio-ATF plant, the isobutyl benzene pilot and the OPML petrochemical marketing JV. None is sized, and none will move group sales materially within three years.",
+  "nothing_new_because": null
+ }
+}

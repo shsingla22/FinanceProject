@@ -1,0 +1,535 @@
+{
+ "symbol": "UNIVCABLES",
+ "stamp": "eb278a0dff42e7b3dd0ffaf42af184c7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:43:00",
+ "usage": {
+  "input": 89425,
+  "output": 9488,
+  "seconds": 76
+ },
+ "cost_usd": 0.5474600000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3572.0,
+   "sales_prev_ttm_cr": 2696.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1019.0,
+   "sales_growth_latest_quarter": 0.25184275184275173,
+   "opm_pct": 8.0,
+   "industry": "Cables - Electricals",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 856
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Universal Cables Limited has submitted to the Exchange, the Unaudited Standalone and Consolidated Financial Results of the Company for the Quarter and Half -Year ended 30th September, 2025.",
+    "doc_id": "106440471",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 12, 2025.",
+    "doc_id": "106440478",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Change in Management — appointment of Shri Gopal Agarwal as the Chief Financial Officer (CFO), a Whole Time Key Managerial Personnel (KMP) of the Company with effect from 12th November, 2025.",
+    "doc_id": "106440499",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — authorisation of Key Managerial Personnel to determine materiality of an event or information and its disclosure.",
+    "doc_id": "106440507",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Resignation — Resignation of Mr. Hemant Shravan Talele as Vice-President Capacitor Production (Senior Management Personnel) of the company w.e.f. November 29, 2025.",
+    "doc_id": "106457658",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106495018",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Agreements — Universal Cables Limited has informed the Exchange that the Board of Directors of the Company has accorded its approval for the execution of the Manufacturing Agreement by and between the Company and TS Conductor Corp, USA.",
+    "doc_id": "106497562",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106501014",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Universal Cables Limited has submitted to the Exchange, Unaudited Standalone and Consolidated Financial Results of the Company for the Quarter and Nine-Months ended 31st December, 2025.",
+    "doc_id": "106524511",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Unaudited Standalone and Consolidated Financial Results of the Company for the Quarter and Nine-Months ended 31st December, 2025.",
+    "doc_id": "106524518",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — status update on Capacity Addition.",
+    "doc_id": "106524543",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106606364",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Outcome of Board Meeting — Universal Cables Limited has submitted to the Exchange Audited Standalone and Consolidated Financial Results of the Company for the quarter and year ended 31st March, 2026.",
+    "doc_id": "106638266",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 23, 2026. The Board of Directors of the Company at its Meeting held today i.e. 23rd May, 2026 has, interalia, considered and approved Audited Standalone and Consolidated Financial Results of the Company for the quarter and year ended 31st March, 2026 and Recommended Dividend of Rs. 4.50 per share (i.e. 45%) for the financial year 2025-26, subject to approval of",
+    "doc_id": "106638267",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Change in Management — Appointment of Shri Ajay Kumar Sharma as the Company Secretary and Chief Compliance Officer, a Whole Time Key Managerial Personnel (KMP) of the Company with effect from 23rd May, 2026",
+    "doc_id": "106638293",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-24",
+    "title": "Cessation — Cessation of Shri Bachh Raj Nahar as Non- Executive Independent Director of the company. The Board of Directors of the Company at its Meeting held on 23rd May, 2026 has inter alia, considered and taken note that present term of Shri Bachh Raj Nahar (DIN:00049895) Non-Executive Independent Director shall stand curtailed and he shall cease to be a Director of the Company at the close of business hou",
+    "doc_id": "106638295",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-24",
+    "title": "General Updates — Authorisation of Key Managerial Personnel to determine materiality of an event or information and its disclosure.",
+    "doc_id": "106638296",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-24",
+    "title": "Press Release — a press release dated May 23, 2026, titled \"Press Release Dated 23rd May, 2026\".",
+    "doc_id": "106638297",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-24",
+    "title": "Updates — 'Capacity Addition'.",
+    "doc_id": "106638298",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — 'Letter to Shareholders for Web-link of Annual Report 2025-26.'.",
+    "doc_id": "106694124",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — The Board of Directors of the Company at its Meeting held today i.e. 07-08-2026 has, interalia, considered and approved Unaudited Standalone and Consolidated Financial Results of the Company for the quarter ended 30th June, 2026.",
+    "doc_id": "106732532",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — The Board of Directors of the Company at its Meeting held today i.e. 07-08-2026 has, interalia, considered and approved Unaudited Standalone and Consolidated Financial Results of the Company for the quarter ended 30th June, 2026.",
+    "doc_id": "106732536",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Capacity Expansion.",
+    "doc_id": "106732570",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Change in Management — change in Management i.e. Appointment of Shri Nishant Premkuar Saigal as the Chief Financial Officer (CFO), a Whole Time Key Managerial Personnel (KMP) of the Company with effect from 21st October, 2026, and resignation of Shri Gopal Agarwal, Chief Financial Officer (CFO) of the Company effective from the close of the business hours on 30th September, 2026.",
+    "doc_id": "106732622",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Press Release\".",
+    "doc_id": "106732771",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — The Board of Directors of the Company at its Meeting held today i.e. 4th November, 2026 has, interalia, considered and approved Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and half year ended 30th September, 2026.",
+    "doc_id": "106845859",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — The Board of Directors of the Company at its Meeting held today i.e. 4th November, 2026 has, interalia, considered and approved Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and half year ended 30th September, 2026.",
+    "doc_id": "106845863",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Cessation — Cessation of Shri Kishore Kumar Mehrotra as Non- Executive Independent Director of the company w.e.f. November 10, 2026.",
+    "doc_id": "106845906",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106845921",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Press Release issued by the Company after the conclusion of the Board Meeting dated 04-11-2026'.",
+    "doc_id": "106845929",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Change in Management — Completion of tenure of Shri Kishore Kumar Mehrotra as a Non-Executive Independent Director of the Company with effect from the close of business hours on 10th November, 2026 and Appointment of Shri Sutirtha Bhattacharya as an Additional Director in the category of Non-Executive Independent Director, commencing from 4th November, 2026.",
+    "doc_id": "106846123",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI LODR Regulations, 2015 ESG Rating",
+    "doc_id": "106882657",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Universal Cables makes and sells power cables from 1.1 kV up to 400 kV (extra high voltage, high and medium voltage, low voltage), light-duty wires and flexible cables, rubber specialty cables, conductors, and 'Quality Power Solutions' equipment such as capacitors, capacitor banks and harmonic filters. It also executes turnkey projects for these products. Its customers are utilities, infrastructure and EPC players, industry and OEMs, in India and abroad. For 2025-26 revenue from operations was ₹3,022.67 crore, up 25.5%. Within that, direct exports were ₹169.04 crore (about 5.59%) and Quality Power Solutions was ₹179.17 crore (about 5.9%); the documents give no share of sales for the cable segments. Sales over the last four quarters to September 2026 were ₹3,572 crore, and the latest quarter was ₹1,019 crore (+25.2% year on year).",
+  "new": [
+   {
+    "name": "HTLS conductors with TS Conductor Corp core",
+    "kind": "product",
+    "what": "The company is moving into High Temperature Low Sag (HTLS) conductors. These use a carbon composite core with trapezoidal aluminium strands and raise power transfer on existing transmission lines without structural upgrades. In January 2026 the board approved a Manufacturing Agreement with TS Conductor Corp, USA. Under it the company will make and sell HTLS conductors using the TS aluminium-encapsulated composite core, which TS or a party it authorises will supply, and TS will also supply jointing accessories and installation guidance. The company says it is investing in infrastructure to make these conductors, which extends its existing conventional conductor business into a higher-technology product.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approved the TS Conductor Corp agreement on 14 January 2026; infrastructure being set up during 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue, capex, capacity or order figure for HTLS conductors.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give nothing to size it by. There is no capacity, target or order figure, only a statement that the company 'envisages volume growth in Conductors business with expanded portfolio'.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "In addition to capacity augmentation in cables, the Company is also investing in setting-up infrastructure for manufacturing and sale of HTLS (High Temperature Low Sag) Conductors with TS® Aluminium Encapsulated Composite Core."
+     },
+     {
+      "doc": "F007",
+      "quote": "the Board of Directors of the Company vide Circular Resolution passed on 14th January 2026, has accorded its approval for the execution of the Manufacturing Agreement by and between the Company and TS Conductor Corp, USA."
+     }
+    ],
+    "watch": "There are no stated orders, capacity or revenue yet, and the product depends on a core sourced from TS Conductor Corp or its authorised party."
+   },
+   {
+    "name": "EHV HVDC cables",
+    "kind": "technology",
+    "what": "High Voltage Direct Current (HVDC) cables are used for long-distance, high-capacity power transmission, and the company says these cables are currently imported into India. It states that its EHV plant, which uses VCV technology, is equipped to make HVDC cables. It is developing additional capabilities and exploring a technical tie-up to manufacture and supply them. This would be a new technology for a company that today makes AC cables up to 400 kV.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Stated in the 2025-26 annual report (board report dated 23 May 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Multiple HVDC projects lined up by the government; the CEA transmission plan implies new HVDC capacity within ₹7.30 trillion of T&D capex between FY2027 and FY2036"
+    },
+    "numbers_note": "No revenue, capex or order figure is given for HVDC cables. The ₹7.30 trillion is total transmission and distribution capex, not HVDC cable demand.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, target, tie-up partner or order is stated, so the documents give nothing to size it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company is currently developing additional capabilities and simultaneously exploring technical tie-up to manufacture and supply EHV HVDC cables, anticipating fast emerging demand in the domestic market in the near future."
+     },
+     {
+      "doc": "R1",
+      "quote": "Currently, these specialised cables are imported, but with multiple HVDC projects lined up by the government in the coming years, the Company’s plan of in-house production will put it ahead of the curve in supporting India’s infrastructure growth."
+     }
+    ],
+    "watch": "The technical tie-up is only being explored, and no product qualification, order or timeline has been disclosed."
+   },
+   {
+    "name": "Capacity expansion across MV, HV/EHV, LV and flexible cables",
+    "kind": "capacity",
+    "what": "The company is running a phased capacity expansion. A flexible wire and multicore flexible cable facility at Verna (Goa) began operating at the end of October 2025, and a new low-voltage power cable facility at Satna began at the end of March 2026. The MV and EHV capacity project was partially commissioned in the third quarter of 2025-26 and was expected to be fully operational by August/September 2026, after civil construction delays. In August 2026 the board raised the project outlay from ₹550 crore to about ₹617 crore to add MV and HV debottlenecking. Separately, a ₹73 crore technological upgradation of the Satna EHV plant is planned.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Project begun in 2024-25; phases commissioned from October 2025 to 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 617,
+     "target": "likely to be fully operational in phased manner by end of August/September, 2026",
+     "market": null
+    },
+    "numbers_note": "₹617 crore is the total project outlay approved on 7 August 2026, raised from ₹550 crore. The separate EHV modernisation outlay is ₹7,300 lakh (₹73 crore). FY26 additions to property, plant and equipment were ₹208.76 crore, and capital work-in-progress was ₹137.29 crore at 31 March 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This expands the existing business rather than adding a separate revenue line. The documents give no added capacity in tonnes or kilometres, and no revenue potential for it.",
+    "earnings_effect": "The debt-equity ratio rose to 1.28 from 1.00 'mainly due to additional borrowings availed to support growth in business and financing capital expenditure', and finance costs rose to ₹114.90 crore. No margin effect of the new capacity is stated.",
+    "evidence": [
+     {
+      "doc": "F023",
+      "quote": "Accorded approval for further increase in the total outlay for ongoing capacity expansion project from Rs.550 crores to approximately Rs.617 crores by enlarging the scope of capacity augmentation of Medium Voltage and High Voltage power cable businesses through debottlenecking."
+     },
+     {
+      "doc": "R1",
+      "quote": "The MV and EHV cables capacity augmentation project is progressing satisfactorily which stood partially commissioned for commercial operations during third quarter of the year under review and is likely to be fully operational in phased manner by end of August/September, 2026."
+     },
+     {
+      "doc": "R1",
+      "quote": "the Company has successfully commissioned capacity expansion project of flexible wire and Multicore Flexible Cables facility at Verna (Goa) and new Low Voltage power cable facility at Satna (M.P.) which have become operational at the end of October, 2025 and March, 2026 respectively."
+     }
+    ],
+    "watch": "The project has already slipped on civil works and its cost has risen. It is debt-funded and the debt service coverage ratio has fallen, so returns depend on filling the new capacity."
+   },
+   {
+    "name": "Quality Power Solutions (capacitors, capacitor banks, harmonic filters)",
+    "kind": "business_line",
+    "what": "The capacitor and power-quality business is not new, but it is now growing fast. Its turnover passed ₹179.17 crore for the first time in 2025-26, up about 78%. The company has added in-house manufacturing of MV automatic power factor control panels so it qualifies for public tenders. It supplies 33 kV harmonic filters and power factor control systems to renewable energy projects, and it has repositioned itself as a concept-to-commissioning solution provider.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Existing division; the fast growth and the MV panel set-up are stated for 2025-26",
+    "numbers": {
+     "revenue_cr": 179.17,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 5.9,
+     "growth_pct": 78,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The Indian power quality products market is expected to grow at a CAGR of 9% from 2023 to 2028, from USD 798 million to USD 1.22 billion"
+    },
+    "numbers_note": "Share of sales is computed as 179.17 / 3,022.67 = about 5.9%. The market figures are in US$ as stated; at 85 per US$ the 2028 market is about ₹10,370 crore (assumed rate, not in the document).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The business is already about 5.9% of FY26 sales after growing 78%. With a market the company says grows about 9% a year, staying in the 5-10% band of a growing total is the reading the figures support.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Quality Power Solutions business of the Company achieved a significant milestone by surpassing the turnover of ‘ 179.17 crores for the first time, registering a growth of around 78% during the year under review compared to the previous financial year."
+     }
+    ],
+    "watch": "A 78% jump may reflect lumpy utility and renewable project orders, and no order book or margin for the division is disclosed."
+   },
+   {
+    "name": "Exports of EHV and MV cables to new geographies",
+    "kind": "geography",
+    "what": "The company exports both directly through international tenders and through its overseas technical collaborator. It says it has expanded into the Middle East, Europe, Latin America and Australia, and has completed export orders for EHV cables up to 400 kV. It developed MV and EHV cables with aluminium conductors specifically for export markets. Direct exports were ₹169.04 crore in 2025-26.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Ongoing; the expansion to the regions named is stated for 2025-26",
+    "numbers": {
+     "revenue_cr": 169.04,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 5.59,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the Company expects sustained growth in its export turnover",
+     "market": null
+    },
+    "numbers_note": "Foreign exchange inflows were ₹324.85 crore, but these are not the same measure as direct export revenue.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Direct exports were 5.59% of FY26 sales. Management cites a 'robust pipeline of pending and anticipated orders' but gives no figure, so the band assumes only modest share gains.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company has successfully expanded its presence in key international markets across Middle East, Europe, Latin America and Australia along with few neighbouring countries."
+     },
+     {
+      "doc": "R1",
+      "quote": "During the year under review, revenue from direct exports stood at ` 169.04 crores."
+     }
+    ],
+    "watch": "The company itself flags trade barriers and protectionism abroad, and it discloses no export order book."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-14",
+    "kind": "licence",
+    "with": "TS Conductor Corp, USA",
+    "what": "A Manufacturing Agreement under which the company will make and sell HTLS conductors using the TS® aluminium-encapsulated composite core sourced from TS or its authorised party, with TS supplying jointing accessories and installation guidance.",
+    "opens": "Entry into HTLS (high temperature low sag) transmission conductors.",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "the Board of Directors of the Company vide Circular Resolution passed on 14th January 2026, has accorded its approval for the execution of the Manufacturing Agreement by and between the Company and TS Conductor Corp, USA."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A multi-year rise in transmission and distribution spending, including 400/765 kV lines and new HVDC capacity.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "The CEA’s National Electricity Plan (Transmission) and subsequent analysis imply ` 7.30 trillion of T&D capex between FY 2027 to FY 2036, alongside large additions of 400kV/765kV AC, new HVDC capacity, and inter-regional transfer capability."
+   },
+   {
+    "condition": "Fast growth in the domestic EHV cable market, where the company says it is the market leader.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "The domestic EHV cable market, currently at ` 30 billion is projected to grow at a 19% CAGR."
+   },
+   {
+    "condition": "Volatile and rising copper and aluminium prices, while some customer contracts are at fixed prices.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Copper and aluminium prices remained particularly volatile during the financial year 2025–26, with expectations of further increases in FY 2026–27 due to growing global protectionism, geo-political tensions and conflicts leading to supply chain disruptions and the recalibration of international alliances."
+   },
+   {
+    "condition": "Growth in domestic power cable consumption is expected to slow to 9-11% a year, from 27%.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Further, the domestic consumption is expected to grow at CAGR of 9-11% between financial year 2026-27 to financial year 2028-29, continued on the back of 27% CAGR seen in financial year 2021-22 to financial year 2024-25."
+   },
+   {
+    "condition": "A structural boom in optical fibre demand, which benefits the company's joint venture Birla Furukawa Fibre Optics and therefore its consolidated profit.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The global optical fibre market has firmly exited its historical cyclicality and entered a long structural super cycle driven by an unprecedented convergence of AI hyperscale buildouts, robust government broadband stimulus, and massive usage of optical fibre in defence procurement."
+   }
+  ],
+  "summary": "Universal Cables is mainly growing more of what it already does: power cables up to 400 kV, with EHV cable revenue up about 33% and total sales up 25.5% to ₹3,022.67 crore in FY26. Sales reached ₹3,572 crore over the four quarters to September 2026, helped by a ₹617 crore, debt-funded capacity expansion that is now largely commissioned. Two things are genuinely new but still early. The first is HTLS transmission conductors under a January 2026 manufacturing agreement with TS Conductor Corp, USA, for which infrastructure is being set up. The second is HVDC cables, for which the company is still developing capability and exploring a technical tie-up. Neither has any revenue, order or capacity figure, so their size cannot be judged. The capacitor and power-quality business is the visibly scaling adjacent line: it reached ₹179.17 crore (about 6% of sales, up 78%), and direct exports were ₹169.04 crore (about 5.6%). The documents state no margin effect for any of these, and no order book. The pack contains no call transcripts or presentations, only the annual report's opening part and exchange filings, and no orders or order book are disclosed. The documents also show borrowing rising faster than earnings, with debt-equity at 1.28 and finance costs of ₹114.90 crore.",
+  "nothing_new_because": null
+ }
+}

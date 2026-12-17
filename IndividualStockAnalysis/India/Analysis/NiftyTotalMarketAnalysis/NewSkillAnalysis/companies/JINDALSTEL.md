@@ -193,15 +193,15 @@ From the documents:
 - *call of 30 Oct 2026* — “We have seen in last 3 months' time, very topsy-turvy situation, where we found that there was a shortage of natural gas in the country and there was a shortage of propane.”
 - *call of 6 May 2026* — “It is important to note that the safeguard duty on flat steel imports stepped down from 12% to 11.5% effective April 21, 2026.”
 
-**Across the industry** (Iron & Steel): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Iron & Steel): of the 10 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 20 Feb 2026 | ownership: same owner different vehicle | Promoter-group company Gagan Infraenergy Limited transferred its entire 4.87% holding in Jindal Steel off-market to its wholly owned subsidiary Skyhigh Sustainable Limited on 20 February 2026. Aggregate promoter holding was unchanged at 62.69%. Other promoter entities made small open-market purchases. | not counted |
+| 13 Feb 2026 | ownership: same owner different vehicle | Gagan Infraenergy, a promoter-group entity, moved its entire 4.87% stake to Skyhigh Sustainable, its wholly owned subsidiary, in an off-market inter-se transfer to bring the holding into one entity. The promoter group's total holding did not change. Other promoter entities made small open-market purchases. | not counted |
 | 24 Jul 2026 | MD: effective | Vidya Rattan Sharma takes over (external); Additional Director and Managing Director. | 100 |
 | 24 Jul 2026 | CFO: effective | Sandeep Modi takes over from Sunil Agrawal (external); Chief Financial Officer (Key Managerial Personnel). interim holder replaced | 25 |
 

@@ -1,0 +1,674 @@
+{
+ "symbol": "CHEMPLASTS",
+ "stamp": "3ad4925b9e7d405a593d73623c04b3f8",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:04:44",
+ "usage": {
+  "input": 118867,
+  "output": 11079,
+  "seconds": 90
+ },
+ "cost_usd": 0.697048,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4538.56,
+   "sales_prev_ttm_cr": 4341.530000000001,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1323.21,
+   "sales_growth_latest_quarter": 0.28069105691056917,
+   "opm_pct": 8.41,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 1005
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-12-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106887258",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857304",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106745249",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652210",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537139",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-07",
+    "title": "Investor presentation",
+    "doc_id": "106880385",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845868",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Chemplast Sanmar Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442247",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Q2 & H1 FY 26 Consolidated Financial Highlights\".",
+    "doc_id": "106442859",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 10, 2026.",
+    "doc_id": "106493717",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Appointment — Appointment of Ramkumar Shankar as Managing Director of the company w.e.f. February 01, 2026.",
+    "doc_id": "106493722",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Appointment — Appointment of S Ganeshkumar as Managing Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106493723",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Appointment — Appointment of Aditya Jain as Non- Executive Independent Director of the company w.e.f. April 26, 2026.",
+    "doc_id": "106493724",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Appointment — Appointment of Sanjay Vijay Bhandarkar as Non- Executive Independent Director of the company w.e.f. April 26, 2026.",
+    "doc_id": "106493725",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Appointment — Appointment of Prasad Raghava Menon as Non- Executive Independent Director of the company w.e.f. April 26, 2026.",
+    "doc_id": "106493726",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Appointment — Appointment of Lakshmi Vijayakumar as Non- Executive Independent Director of the company w.e.f. April 26, 2026.",
+    "doc_id": "106493727",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — Chemplast Sanmar Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106524956",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 20, 2026.",
+    "doc_id": "106562536",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Cessation — Cessation of N Muralidharan as Chief Financial Officer of the company w.e.f. March 31, 2026.",
+    "doc_id": "106562565",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Cessation — Cessation of M Raman as Company Secretary & Compliance Officer of the company w.e.f. March 31, 2026.",
+    "doc_id": "106562570",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Appointment — Appointment of A R Balaji as Chief Financial Officer of the company w.e.f. April 01, 2026.",
+    "doc_id": "106562577",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Appointment — Appointment of P Srinivasan as Company Secretary & Compliance Officer of the company w.e.f. April 01, 2026.",
+    "doc_id": "106562583",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — Authorization of Key Managerial Personnel of the Company under Regulation 30 (5) of SEBI Listing Regulations.",
+    "doc_id": "106562585",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Resignation — Resignation of Sumit Maheshwari as Non- Executive Director of the company w.e.f. April 09, 2026.",
+    "doc_id": "106585420",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106628203",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Chemplast Sanmar Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106639992",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — Chemplast Sanmar Limited has informed the Exchange that The Board of Directors has not recommended any dividend on Equity Shares for the financial year 2025-26.",
+    "doc_id": "106640141",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — - Constitution of Committee of Independent Directors",
+    "doc_id": "106640153",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — Chemplast Sanmar Limited has informed the Exchange that the Forty Second Annual General Meeting of the Company is scheduled on Friday, the 7th August, 2026",
+    "doc_id": "106640160",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106640170",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106645708",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — General Updates regarding Letter Under Reg.36(1)(B) Of SEBI Listing Regulations.",
+    "doc_id": "106697610",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Disruption of Operations — Disruption of Operations",
+    "doc_id": "106702401",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106703358",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106707463",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Chemplast Sanmar Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106728876",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Rumour Verification - Regulation 30(11) — The Company has denied the news item with regard to definitive agreement to acquire Symed Labs Limited.",
+    "doc_id": "106754564",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Central Government Approval - Appointment of Managing Director Regarding'.",
+    "doc_id": "106759233",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Resignation — Resignation of V S Radhakrishnan as Non- Executive Director of the company w.e.f. September 15, 2026.",
+    "doc_id": "106781644",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106781670",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Disruption of Operations — the Recommencement of Operations",
+    "doc_id": "106795204",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 09, 2026.",
+    "doc_id": "106812908",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Appointment — Appointment of Mr Prashanth Vasu as Non-Executive and Non-Independent Director of the company w.e.f. October 09, 2026.",
+    "doc_id": "106812921",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "Agreements — Agreements",
+    "doc_id": "106813480",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'Change in Corporate office address of KFin Technologies Limited, Registrar and Share Transfer Agent (RTA) of the Company'.",
+    "doc_id": "106842382",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Chemplast Sanmar Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844465",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 07, 2026 -Slump Sale.",
+    "doc_id": "106880310",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 07, 2026 - Acquisition",
+    "doc_id": "106880374",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Press Release — a press release dated December 07, 2026, titled \"Chemplast Sanmar Limited announces proposed strategic reorganization to create a focused specialty chemicals platform \".",
+    "doc_id": "106880379",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "General Updates — Update - Investment In/Acquisition Of Equity Shares Of Yesaryes Energy Private Limited To Source Green Energy - Solar Power",
+    "doc_id": "106885611",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Chemplast Sanmar makes PVC resins and chlorine-based chemicals in Tamil Nadu and Puducherry. Its customers are footwear, auto-upholstery and artificial-leather makers (paste PVC), global agrochemical and pharma innovators (custom manufacturing), pipe makers (suspension PVC) and industrial buyers of caustic soda, chloromethanes and hydrogen peroxide. In Q2 FY27, consolidated revenue was ₹1,323 crore. Specialty chemicals (paste PVC, custom manufactured chemicals and R-32 refrigerant gas) made up 37% of sales, value-added chemicals 9%, and suspension PVC, made by subsidiary CCVL, the remaining 54%. On 7 December 2026 the Board approved selling the value-added chemicals business and CCVL and buying 50% of Cabot Sanmar (fumed silica). After the deal closes, the company would be a specialty-only business with revenue of about ₹1,890 crore on an FY26 pro forma basis.",
+  "new": [
+   {
+    "name": "Acquisition of 50% of Cabot Sanmar (fumed silica), paired with exit from commodity chemicals",
+    "kind": "acquisition",
+    "what": "The company will buy Sanmar Group's 50% stake and management control of Cabot Sanmar, India's only fumed silica manufacturer, for ₹800 crore cash. Cabot Corporation, USA keeps the other 50%. At the same time it will sell its value-added chemicals business and its CCVL suspension PVC subsidiary to Sanmar Group International for ₹800 crore, so the swap involves no net cash outflow. Management says about ₹1,700 crore of debt leaves the company and pro forma FY26 EBITDA rises from ₹198 crore to ₹326 crore. Cabot Sanmar has more than 50% domestic market share, runs at 100% utilisation, and is nearly doubling capacity from 4,250 to 8,450 mtpa.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval on 7 December 2026; closing is estimated by Q4 FY27, subject to shareholder and other approvals.",
+    "numbers": {
+     "revenue_cr": 225,
+     "revenue_period": "FY26 (H1 FY27: ₹122 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 800,
+     "capex_cr": 280,
+     "target": "With this expansion, Cabot Sanmar is targeting a domestic market share of approximately 70%.",
+     "market": "Indian fumed silica demand growing at around 9% CAGR; Cabot Sanmar holds over 50% (54% cited) market share"
+    },
+    "numbers_note": "Cabot Sanmar revenue was ₹195 crore in FY24, ₹218 crore in FY25 and ₹225 crore in FY26. EBITDA was ₹94 crore in FY26 and EBITDA margins were 36–42% over FY24–FY26. The business will be consolidated line by line at 100%, with 50% shown as minority interest (₹34.6 crore of FY26 PAT). By our arithmetic, FY26 revenue of ₹225 crore is about 5% of the company's current trailing sales of ₹4,539 crore and about 12% of pro forma post-reorganisation FY26 sales of about ₹1,890 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Today's ₹225 crore is about 5% of trailing sales of ₹4,539 crore. Capacity is roughly doubling to 8,450 mtpa, with the brownfield ramp taking 2–3 years after commissioning in FY28. After the commodity businesses leave, the remaining company had about ₹1,890 crore of FY26 pro forma revenue, so fumed silica would be well over 10% of the smaller total.",
+    "earnings_effect": "Strongly margin-accretive: 36–42% EBITDA margins against 4.7% for the current company in FY26. Pro forma FY26 PAT moves from a ₹280 crore loss to a ₹128 crore profit, though half of Cabot Sanmar's profit goes to minority interest.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Under the proposed reorganization, CSL will divest its value-added chemicals business and its investment in Chemplast Cuddalore Vinyls Limited, while acquiring Sanmar Group's 50% equity interest in Cabot Sanmar Limited."
+     },
+     {
+      "doc": "T1",
+      "quote": "So together with these two investments, we would be increasing our capacity significantly from 4,250 metric ton per annum to 8,450 metric ton per annum, which should allow us to continue to increase market share and participate in the growth of this product and demand in India."
+     },
+     {
+      "doc": "T1",
+      "quote": "For FY26, CSL EBITDA would increase from approximately INR198 crores to INR326 crores on a pro forma basis, with EBITDA margins improving from 4.7% to 17.2%."
+     }
+    ],
+    "watch": "The deal still needs shareholder and other approvals. It is a related-party transaction within the Sanmar Group, and the doubled capacity must be sold in a domestic market growing about 9% a year against imports from Evonik and Wacker."
+   },
+   {
+    "name": "R-32 refrigerant gas",
+    "kind": "product",
+    "what": "The company has converted its old R-22 plant at Mettur into a 2 kt swing plant. Commercial R-32 production began there in May 2026. It is building new plants so that total capacity reaches about 20 kt by end-FY27, up from the earlier 14 kt plan, within the same ₹250 crore capex. About 150 tons had been sold with positive customer feedback by November 2026, and it plans to sell in both the domestic and export markets.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial production from the swing plant commenced in May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 250,
+     "target": "The first full year, we should have around INR550 crores -- INR600 crores, roughly around INR600 crores.",
+     "market": null
+    },
+    "numbers_note": "The ₹600 crore first-full-year revenue was stated in February 2026 for the earlier 14 kt plan, with about 11,000 tons in the first full year. Capacity has since been taken to 20 kt within the same capex. R-32 was quoted at about US$7.5 per kg at that time.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's stated first-full-year revenue of about ₹600 crore is about 13% of trailing sales of ₹4,539 crore. It would be a larger share of the smaller post-reorganisation company.",
+    "earnings_effect": "Management sees 'a healthy margin contribution' and calls it one of the profitable segments. It earlier said breakeven would not extend beyond a couple of years.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "On the sales side, go-to-market initiatives have already started. We have supplied close to 150 tons in the market with positive feedback over the last four months."
+     },
+     {
+      "doc": "T2",
+      "quote": "The R32 project has allocated capex of about INR250 crores, and that is what it is."
+     },
+     {
+      "doc": "T5",
+      "quote": "The first full year, we should have around INR550 crores -- INR600 crores, roughly around INR600 crores."
+     }
+    ],
+    "watch": "The government's production quota allocation was not yet settled. Hydrofluoric acid (HF) feedstock sourcing, export partnerships and competing domestic capacity are unproven."
+   },
+   {
+    "name": "Custom manufactured chemicals scale-up (new multipurpose blocks)",
+    "kind": "capacity",
+    "what": "The custom manufacturing division makes intermediates and active ingredients for global innovators, mainly agrochemical companies. Capacity has grown from 1,068 mtpa in 2021 to 5,410 mtpa, after about ₹850 crore of capex; Phase III of Multi-Purpose Block III began commercial production in May 2026. It has 14 commercial molecules and a pipeline of about 50, and management says the order book nearly fully covers this year's sales. The ₹1,000 crore revenue target is about 12 months behind its original timeline.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Expansion phases were commissioned in September 2023, December 2024 and May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 850,
+     "target": "So from a revenue target standpoint, we continue to be focused on that number that we had indicated for next year.",
+     "market": "~ USD 2 billion addressable market (management estimate)"
+    },
+    "numbers_note": "The division's revenue is not disclosed separately; it sits inside the specialty segment (₹488 crore in Q2 FY27). The ₹850 crore is cumulative capex since the IPO. The commercial-molecule count was given as 17 in February and May 2026 and as 14 from August 2026.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The ₹1,000 crore target for FY28 is about 22% of trailing sales of ₹4,539 crore. It would be well above 25% of the smaller post-reorganisation company.",
+    "earnings_effect": "Margins are lower in the initial years while new products are on the learning curve. Management intends to reach about 20% EBITDA at scale and expects operating leverage.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "On the pipeline today, we have 14 commercial products in manufacturing."
+     },
+     {
+      "doc": "T2",
+      "quote": "So from a revenue target standpoint, we continue to be focused on that number that we had indicated for next year."
+     },
+     {
+      "doc": "T2",
+      "quote": "That is our intent. Yes, absolutely. Yes."
+     }
+    ],
+    "watch": "The target has already slipped by about a year because of the agrochemical slowdown, and revenue remains concentrated in agrochemicals."
+   },
+   {
+    "name": "Custom manufacturing diversification into pharma and other specialty chemicals",
+    "kind": "customer_class",
+    "what": "The company has placed senior business development staff in Europe and Japan to win pharma and other non-agrochemical projects. Management says traction is significant in non-agrochemical areas, and some pharma projects could turn commercial in late FY27 or early FY28. The ₹1,000 crore target does not include this work.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Business development hires in Europe and Japan were made around May–August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or target figure for the non-agrochemical work.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The traction is both in AgChem, but significantly in non-AgChem. Some of it is in pharma and some of it is in other specialty materials."
+     },
+     {
+      "doc": "T3",
+      "quote": "So the INR1,000 crores would continue to be pretty much agchem."
+     },
+     {
+      "doc": "T3",
+      "quote": "Most of them are in the pipeline at a development stage, and we would see some of them becoming commercial either later this year or by early part of next financial year."
+     }
+    ],
+    "watch": "No pharma molecule has yet been reported as commercial."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-07",
+    "kind": "acquisition",
+    "with": "Sanmar Consolidations Private Limited (seller); Cabot Corporation, USA remains the 50% JV partner",
+    "what": "Purchase of a 50% stake and management control of Cabot Sanmar Limited for ₹800 crore cash, funded by the ₹800 crore sale of the commodity business to Sanmar Group International.",
+    "opens": "Fumed silica, a new high-margin specialty business, plus access to Cabot's technology and new products.",
+    "value_cr": 800,
+    "doc": "P1",
+    "quote": "Acquisition of 50% stake in Cabot Sanmar Limited along with management control"
+   },
+   {
+    "date": "2026-10-10",
+    "kind": "acquisition",
+    "with": "Yesaryes Energy Private Limited / Veebee Yarnntex Private Limited",
+    "what": "A minority equity stake (9%, rising to 16.5%) in a 37.5 MW Tamil Nadu solar plant, together with a power purchase agreement under the group captive scheme.",
+    "opens": "Captive green solar power supply.",
+    "value_cr": 0.825,
+    "doc": "F043",
+    "quote": "We would like to inform you that the Company completed the first tranche of investment of an aggregate amount of Rs.45,00,000 in the Power Producer (“Tranche I”)."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "JSW",
+    "what": "A renewable power contract that mainly benefits the power-intensive caustic soda business.",
+    "opens": "Lower power cost for value-added chemicals, a business now being divested.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "On the JSW power contract and its impact on the Suspension PVC spread, as you appreciate, the Suspension PVC is not power intensive."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Chinese overcapacity and dumping of suspension PVC, with limited regulatory protection.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P2",
+    "quote": "Domestic demand stayed soft because of the seasonal monsoon slowdown. Chinese dumping remains unabated affecting margins."
+   },
+   {
+    "condition": "A Madras High Court order puts paste PVC imports from the EU and Japan under provisional assessment against bonds, pending a possible anti-dumping duty.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "On the regulatory front, the Madras High Court single bench had directed provisional assessment of paste PVC imports from the European Union and Japan, which has been in effect since midSeptember 2026, and the imports are being released on furnishing PD bonds."
+   },
+   {
+    "condition": "Tight domestic supply and constrained imports of paste PVC supported prices in Q2 FY27.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The limited availability of domestic material, coupled with constrained imports, supported the market prices."
+   },
+   {
+    "condition": "Global fumed silica makers Evonik and Wacker are not adding capacity, which limits import supply to India.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Globally, they have not been adding capacity."
+   },
+   {
+    "condition": "Customs duty on suspension PVC has been reinstated and a minimum import price imposed.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "See, now that the customs duty is back, the MIP is imposed for the next 6 months."
+   }
+  ],
+  "summary": "The biggest change is the reorganisation announced on 7 December 2026. The company will sell its loss-making commodity businesses (value-added chemicals and CCVL's suspension PVC, about 63% of Q2 FY27 sales) for ₹800 crore and use the money to buy 50% and management control of Cabot Sanmar, India's only fumed silica maker, for ₹800 crore. Cabot Sanmar had ₹225 crore of revenue in FY26 at 36–42% EBITDA margins and is roughly doubling capacity. The deal would shrink revenue to about ₹1,890 crore on an FY26 pro forma basis but lift EBITDA to ₹326 crore and cut debt by about ₹1,700 crore. R-32 refrigerant gas is newly launched, with about 150 tons sold so far. It is heading to 20 kt of capacity by end-FY27 on ₹250 crore of capex, and management indicated about ₹600 crore of revenue in its first full year (stated for the earlier 14 kt plan). Custom manufacturing is scaling toward a ₹1,000 crore target, now pushed to FY28, at an intended margin of about 20%, and is starting to diversify into pharma. Together these could make the company a much smaller but higher-margin specialty business. Still unproven: shareholder and other approvals for a related-party deal, the R-32 quota and export sales, the timing of the custom manufacturing ramp-up, and whether doubled fumed silica capacity can be filled.",
+  "nothing_new_because": null
+ }
+}

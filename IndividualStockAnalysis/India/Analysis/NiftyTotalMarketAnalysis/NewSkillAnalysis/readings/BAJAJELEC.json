@@ -1,0 +1,1023 @@
+{
+ "symbol": "BAJAJELEC",
+ "stamp": "7530f482bd0e176106ee79d372957b70",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:19:19",
+ "usage": {
+  "input": 83689,
+  "output": 10253,
+  "seconds": 82
+ },
+ "cost_usd": 0.539816,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4503.0,
+   "sales_prev_ttm_cr": 4727.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1123.0,
+   "sales_growth_latest_quarter": 0.014453477868112019,
+   "opm_pct": 6.0,
+   "industry": "Household Appliances",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 945
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106839791",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106739530",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641175",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106534205",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "General Updates — Disclosures under Regulation 30 of Securities And Exchange Board of India (Listing Obligations And Disclosures Requirements) Regulations, 2015, As Amended",
+    "doc_id": "106453620",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Adoption of new line(s) of business — Adoption of new line(s) of business",
+    "doc_id": "106470430",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "General Updates — Revision of relieving date of Mr. E C Prasad, Chief Financial Officer, from his earlier relieving date of January 26, 2026, to December 31, 2025",
+    "doc_id": "106473030",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — Disclosures under Regulation 30 of Securities And Exchange Board of India (Listing Obligations And Disclosures Requirements) Regulations, 2015, As Amended",
+    "doc_id": "106479242",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — Disclosure Under Regulation 30 Of Securities And Exchange Board Of India (Listing Obligations And Disclosures Requirements) Regulations, 2015, As Amended",
+    "doc_id": "106482337",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — Disclosure Under Regulation 30 Of Securities And Exchange Board Of India (Listing Obligations And Disclosures Requirements) Regulations, 2015, As Amended",
+    "doc_id": "106484651",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — Disclosure Under Regulation 30 Of Securities And Exchange Board Of India (Listing Obligations And Disclosures Requirements) Regulations, 2015, As Amended",
+    "doc_id": "106495042",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — \"Introduction/Adoption of new product/business line under its Lighting Solutions segment\"",
+    "doc_id": "106501617",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — \"Introduction/Adoption of new product/business line under its Lighting Solutions segment\"",
+    "doc_id": "106501798",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Product launch — the launch of Wires , as a new range of products under the Company s Lighting Solutions segment",
+    "doc_id": "106517525",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — Disclosure Under Regulation 30 Of Securities And Exchange Board Of India (Listing Obligations And Disclosures Requirements) Regulations, 2015, As Amended",
+    "doc_id": "106518090",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — grant of 2,228 stock options under Bajaj Electricals Limited - Performance Stock Option Plan 2023",
+    "doc_id": "106525776",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held today i.e. Monday, February 9, 2026",
+    "doc_id": "106526108",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Bajaj Electricals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526143",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106526156",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — \"Presentation on the Unaudited Financial Results for the third quarter and nine months period ended December 31, 2025\"",
+    "doc_id": "106526180",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "General Updates — Disclosure Under Regulation 30 Of Securities And Exchange Board Of India (Listing Obligations And Disclosures Requirements) Regulations, 2015, As Amended",
+    "doc_id": "106540210",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Appointment — Appointment of Mr Rahul Pundir as Chief Supply Chain Officer / Senior Management Personnel of the company w.e.f. March 02, 2026.",
+    "doc_id": "106543813",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended",
+    "doc_id": "106557561",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-15",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended",
+    "doc_id": "106557838",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — the grant of 18,894 stock options under Bajaj Electricals Limited- Performance Stock Option Plan 2023",
+    "doc_id": "106557926",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 16, 2026.",
+    "doc_id": "106558164",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106558168",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Agreements — Execution of Definitive Agreement for the acquisition of the Morphy Richards Brand",
+    "doc_id": "106558522",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosures Requirements) Regulations, 2015, as amended",
+    "doc_id": "106560683",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosures Requirements) Regulations, 2015, as amended",
+    "doc_id": "106563083",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — Disclosure Under Regulation 30 Of Securities And Exchange Board Of India (Listing Obligations And Disclosures Requirements) Regulations, 2015, As Amended",
+    "doc_id": "106569004",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Disclosure Under Regulation 30 Of Securities And Exchange Board Of India (Listing Obligations And Disclosures Requirements) Regulations, 2015, As Amended",
+    "doc_id": "106575459",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Disclosure Under Regulation 30 Of Securities And Exchange Board Of India (Listing Obligations And Disclosures Requirements) Regulations, 2015, As Amended",
+    "doc_id": "106575475",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — Disclosure Under Regulation 30 Of Securities And Exchange Board Of India (Listing Obligations And Disclosures Requirements) Regulations, 2015, As Amended",
+    "doc_id": "106576890",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "General Updates — Disclosure Under Regulation 30 Of Securities And Exchange Board Of India (Listing Obligations And Disclosures Requirements) Regulations, 2015, As Amended",
+    "doc_id": "106582073",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — Disclosure under Regulation 30 Of Securities and Exchange Board of India (Listing Obligations and Disclosures Requirements) Regulations, 2015, as Amended",
+    "doc_id": "106592608",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosures Requirements) Regulations, 2015, as amended",
+    "doc_id": "106597859",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosures Requirements) Regulations, 2015, as amended",
+    "doc_id": "106615749",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106616360",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosures Requirements) Regulations, 2015, as amended",
+    "doc_id": "106617308",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — the grant Of 11,725 Stock Options Under 'Bajaj Electricals Limited- Performance Stock Option Plan 2023'",
+    "doc_id": "106624049",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Bajaj Electricals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106624959",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106625064",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — 'The 87th AGM of the Company will be held on Thursday, August 6, 2026'",
+    "doc_id": "106625092",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"Ashween Anand Appointed as Chief Financial Officer at Bajaj Electricals Limited\".",
+    "doc_id": "106625690",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Cancellation of Q4FY26 Earnings Call",
+    "doc_id": "106625740",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "General Updates — disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosures Requirements) Regulations, 2015, as amended",
+    "doc_id": "106626117",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — presentation on the Financial Results for the fourth quarter and financial year ended March 31, 2026",
+    "doc_id": "106627253",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106634109",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosures Requirements) Regulations, 2015, as amended",
+    "doc_id": "106650695",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — 'Entry into a new category/ business line under its Lighting Solutions segment'.",
+    "doc_id": "106655653",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106658800",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Action(s) taken or orders passed — disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosures Requirements) Regulations, 2015, as amended",
+    "doc_id": "106658825",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosures Requirements) Regulations, 2015, as amended",
+    "doc_id": "106660819",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — Newspaper Advertisements: Information regarding 87th Annual General Meeting ( AGM ) to be held through Video Conferencing ( VC )/ Other Audio-Visual Means ( OAVM )",
+    "doc_id": "106677056",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — communication on Tax Deduction at Source (TDS) on Dividends",
+    "doc_id": "106677379",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106681271",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Press Release — a press release dated July 02, 2026, titled \"Bajaj Electricals Appoints Tiny Sengupta as Chief Marketing Officer\".",
+    "doc_id": "106684973",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — the Business Responsibility and Sustainability Report for FY2025-26",
+    "doc_id": "106693580",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106693619",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — \"Grant and vesting of stock options under Bajaj Electricals Limited- Performance Stock Option Plan 2023'.\"",
+    "doc_id": "106727918",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Bajaj Electricals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106728338",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Appointment — \"Appointment of Mr Krishnan Sundaram as Chief Growth & New Business Officer of the company w.e.f. August 11, 2026\"",
+    "doc_id": "106728371",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — the Presentation on the Unaudited Financial Results for the first quarter ended June 30, 2026",
+    "doc_id": "106728701",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Krishnan Sundaram Appointed as Chief Growth & New Business Officer at Bajaj Electricals Limited\".",
+    "doc_id": "106737770",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosures Requirements) Regulations, 2015, as amended",
+    "doc_id": "106805847",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "General Updates — disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosures Requirements) Regulations, 2015, as amended",
+    "doc_id": "106805856",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "General Updates — the 'Disclosure Under Regulation 30 Of Securities And Exchange Board Of India (Listing Obligations And Disclosures Requirements) Regulations, 2015, As Amended'",
+    "doc_id": "106815914",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — \"Revised Intimation regarding the Technical Issue with the Link for the Q2FY27 Earnings Call \"",
+    "doc_id": "106829828",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — \"Grant of stock options under Bajaj Electricals Limited- Performance Stock Option Plan 2023 \"",
+    "doc_id": "106831502",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Bajaj Electricals Limited has submitted to the Exchange \"Outcome of the Board Meeting of Bajaj Electricals Limited held today i.e. Wednesday, October 28, 2026\"",
+    "doc_id": "106832021",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Resignation — \"Cessation of Mr. Shekhar Bajaj (DIN: 00089358) as Executive Chairman and his continuation as Non-Executive Non-Independent Director, and confer upon him the title of Chairman Emeritus \"",
+    "doc_id": "106832037",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Appointment — Appointment of Mr. Sanjay Sachdeva as Managing Director & CEO of the company w.e.f. April 01, 2027.",
+    "doc_id": "106832063",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106832085",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106832238",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — the \"Press Release titled Bajaj Electricals Announces Evolution Of Board Leadership .\"",
+    "doc_id": "106833272",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosures Requirements) Regulations, 2015, as amended",
+    "doc_id": "106834032",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Action(s) taken or orders passed — disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosures Requirements) Regulations, 2015, as amended",
+    "doc_id": "106837916",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Resignation — Resignation of Mr Krishnan Sundaram as Chief Growth & New Business Officer of the company w.e.f. December 31, 2026.",
+    "doc_id": "106887298",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106887355",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bajaj Electricals sells consumer electrical goods in India through two verticals. Consumer Products covers fans, kitchen and domestic appliances (mixers, induction cooktops, water heaters, irons) and coolers, sold under the Bajaj, Morphy Richards and Nirlep brands. Lighting Solutions covers consumer lighting, professional (project) lighting and newer categories such as switchgear, wires and solar. The documents do not state each segment's share of sales. Management said e-commerce is about 15–18% of Consumer Products sales and alternate channels about 45%. Sales for the four quarters to September 2026 were ₹4,503 crore, down from ₹4,727 crore in the prior four quarters.",
+  "new": [
+   {
+    "name": "Wires (Lighting Solutions)",
+    "kind": "business_line",
+    "what": "The company announced entry into wires in January 2026 and launched the product in February 2026 under Lighting Solutions. It is selling through its existing distribution plus a new consumer structure, focused on four states where its brand is strong. Management says progress is better than expected but the business is still small.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Entry announced 2026-01-20; launched February 2026 (F010)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our ambition is to accelerate further (no figure given; management declined to disclose wire revenue)",
+     "market": null
+    },
+    "numbers_note": "In the Q2 FY27 call, management said new businesses are 'almost 20%, 25% of the total'. This appears to mean consumer lighting, not company sales, and covers wires and switchgear together. Consumer lighting's own size is not stated, so no company-level share can be derived.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or capacity figure is given for wires. The only figure is a combined 20–25% contribution of new categories to an unsized base, which cannot be set against ₹4,503 crore of company sales.",
+    "earnings_effect": "Management says the category 'will require a continuous investments' in distribution and sales capability, so it is an investment phase. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "we wish to announce the launch of ‘Wires’, as a new range of products under the Company’s ‘Lighting Solutions’ segment."
+     },
+     {
+      "doc": "T2",
+      "quote": "All that I can say that in wires, our progress is better than what we were expecting."
+     },
+     {
+      "doc": "T1",
+      "quote": "Also, given size of the wire business, it is still small. Our ambition is to accelerate further."
+     }
+    ],
+    "watch": "Wires is a crowded market with large incumbents, and the company has disclosed no revenue, so the scale it can reach is unproven."
+   },
+   {
+    "name": "Switchgear (Lighting Solutions)",
+    "kind": "product",
+    "what": "The company entered switchgear in Q2 of FY26 and began secondary sales in early 2026. In Q2 FY27, switchgear grew 28% on a small base. Together with wires, it drove double-digit growth in consumer lighting while the core lighting category was soft.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Entered in Q2 FY26 (T4)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 28,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 28% growth is year-on-year for Q2 FY27 'on a small base'. The combined wires and switchgear contribution of about 20–25% refers to an unsized base, apparently consumer lighting.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is stated. Management said it 'will not be able to reveal numbers' until a three-year plan is finalised with the Board.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "we initially entered the Switchgear segment in Q2, followed by the announcement of our foray into solar solutions in Q3 and, more recently, the launch of wires this month."
+     },
+     {
+      "doc": "T1",
+      "quote": "Switchgear has grown by 28%, although on a smaller -- on a small base."
+     },
+     {
+      "doc": "T1",
+      "quote": "So it's about almost 20%, 25% of the total is coming from the new business."
+     }
+    ],
+    "watch": "Growth is off a small undisclosed base, and its contribution to company sales has not been shown."
+   },
+   {
+    "name": "Solar Solutions",
+    "kind": "business_line",
+    "what": "In December 2025 the company told the exchange it would enter solar solutions as a new line under Lighting Solutions. The later calls mention solar only in passing. No product, sales or investment figure is given.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "2025-12-17 (F002)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order, capacity or target for solar.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "we hereby inform that the management of the Company has decided to enter into the ‘Solar Solutions’ as a new/additional line of business under the Company’s ‘Lighting Solutions’ segment."
+     },
+     {
+      "doc": "T2",
+      "quote": "And it is in the public domain like solar, or wires we got into and then cables, which we are seriously looking at."
+     }
+    ],
+    "watch": "No sales or concrete steps have been reported since the announcement, and the newly hired Chief Growth & New Business Officer is resigning effective 31 December 2026 (F075)."
+   },
+   {
+    "name": "Cables",
+    "kind": "business_line",
+    "what": "In June 2026 the company announced entry into cables under Lighting Solutions, citing growing industry demand, and said operations would start shortly. It said investment would be decided later based on market opportunity and scale.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "2026-06-05 (F047)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity, investment or target is stated.",
+    "earnings_effect": "Not stated. The quantum of investment is still to be evaluated.",
+    "evidence": [
+     {
+      "doc": "F047",
+      "quote": "the Company has decided to enter into ‘Cables’ category/ business line under its Lighting Solutions segment, in view of growing demand in the Cables industry."
+     },
+     {
+      "doc": "F047",
+      "quote": "The Company plans to commence operations in this product category shortly."
+     }
+    ],
+    "watch": "There is no evidence yet of cable sales, and the Q2 FY27 call did not mention cables."
+   },
+   {
+    "name": "BLDC (energy-efficient) fans and new BLDC capacity",
+    "kind": "capacity",
+    "what": "Bajaj has lost fan market share because it was late to BLDC fans, the growing segment of the market. BLDC fans grew 56% in Q2 FY27 and are now about 17% of its fan portfolio. It launched an entry BLDC fan at ₹1,999 in selected markets. It is building BLDC manufacturing capacity 'multifold', expected in 3–6 months, which management says should turn fan growth around.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Gap acknowledged in the May 2026 call; ₹1,999 BLDC fan launched in Q1 FY27; capacity build under way as of October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 56,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "fans should start building rapidly in terms of turnover and growth (once capacity is in place in 3 to 6 months)",
+     "market": "Industry BLDC share of fans estimated at 30% to 35% (T2)"
+    },
+    "numbers_note": "The 56% is year-on-year growth for Q2 FY27; year-to-date growth is 26%. The 17% is of the fan portfolio, not company sales. The average BLDC price is about ₹2,500–3,000. Fans' share of total sales is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "BLDC is about 17% of fans, but the documents never give fans' share of the ₹4,503 crore total, so its company-level share cannot be computed.",
+    "earnings_effect": "Management links premiumisation, including BLDC, to improving Consumer Products margins. No BLDC-specific margin is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In fact, BLDC fans for us have grown more than 56% and is now close to 17% of our portfolio."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are building capacities now multifold versus where we are right now."
+     },
+     {
+      "doc": "T3",
+      "quote": "The segment which is growing is BLDC and this is where we have gaps."
+     }
+    ],
+    "watch": "The fan turnaround depends on capacity arriving on time and winning share from earlier entrants. The May 2026 call promised improvement within 12 months, yet fans still declined by double digits in Q2 FY27."
+   },
+   {
+    "name": "Morphy Richards brand ownership",
+    "kind": "acquisition",
+    "what": "In March 2026 the company signed definitive agreements to buy the Morphy Richards brand and related intellectual property for India and nearby South Asian countries from Glen Electric (Glen Dimplex Group). Morphy Richards is its premium brand next to the mass-market Bajaj brand. It grew double-digit in the quarter after the acquisition.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "2026-03-16 (F024)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No deal value or brand revenue is given in the documents. Growth was described only as 'double-digit'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Neither brand revenue nor acquisition value is stated, so it cannot be sized against company sales.",
+    "earnings_effect": "Not stated for margins. The CFO said Q1 FY27 operating cash flow was negative mainly because of TDS and GST compliance payments on the Morphy acquisition.",
+    "evidence": [
+     {
+      "doc": "F024",
+      "quote": "acquisition of the ‘Morphy Richards’ brand and related intellectual property rights (“Business Intellectual Property”) in the territories of India, Nepal, Bhutan, Bangladesh, the Maldives, and Sri Lanka"
+     },
+     {
+      "doc": "T2",
+      "quote": "Moreover, Morphy Richards also grew double-digit post our acquisition in the last quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "Morphy Richards at premium end, Bajaj at middle of the market masthead."
+     }
+    ],
+    "watch": "The brand's size and the price paid are undisclosed, so the earnings benefit of owning it is unproven."
+   },
+   {
+    "name": "Quick commerce channel",
+    "kind": "customer_class",
+    "what": "Within e-commerce, quick commerce is growing rapidly but is still early. It is about 8–10% of the company's e-commerce business.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Described in the Q1 FY27 call (T2)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The share figures are of e-commerce. E-commerce is stated as 15–18% of Consumer Products sales.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Quick commerce at 8–10% of an e-commerce channel that is 15–18% of Consumer Products implies roughly 1.2–1.8% of that vertical, and less of company sales.",
+    "earnings_effect": "Management says it targets transaction contribution above general trade. No figure is given.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Within that, the quick commerce space within e-commerce is growing rapidly and is approximately 8% to 10% of the total e-commerce business."
+     }
+    ],
+    "watch": "Management calls it early days, and channel economics are not disclosed."
+   },
+   {
+    "name": "Exports",
+    "kind": "geography",
+    "what": "Management says exports almost doubled in Q1 FY27 and grew very strongly again in Q2 FY27. No export revenue or destination markets are given.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Noted in the Q1 FY27 call (T2)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "'Almost doubled' is qualitative, with no base disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No export revenue or share is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "E-commerce has grown in double digits and we have also almost doubled our exports."
+     },
+     {
+      "doc": "T1",
+      "quote": "focus on exports are also yielding results with growth -- with very strong growth."
+     }
+    ],
+    "watch": "The base is undisclosed and likely small, so high growth rates may not matter to company sales."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-16",
+    "kind": "acquisition",
+    "with": "Glen Electric Limited (part of the Glen Dimplex Group, Ireland)",
+    "what": "Acquisition of the Morphy Richards brand, trademarks, goodwill, domain names and related intellectual property",
+    "opens": "Ownership of its premium appliance brand in India, Nepal, Bhutan, Bangladesh, the Maldives and Sri Lanka",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "the Company has, on March 16, 2026 (the \"Transfer Date\"), executed the following definitive agreements:"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Commodity (metal and plastic) cost inflation, which the company must offset through savings and price increases",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "During the quarter, commodity costs remained elevated."
+   },
+   {
+    "condition": "Industry price increases: the company raised lighting prices in October 2026 and is evaluating a Consumer Products increase",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So to answer your question, we have taken one round of price increase in lighting in October."
+   },
+   {
+    "condition": "Fan demand shifting to BLDC fans, where Bajaj is under-indexed, while its strength in entry-level induction fans is in a non-growing segment",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "The segment which is growing is BLDC and this is where we have gaps."
+   },
+   {
+    "condition": "War-related shortages of gas and PCBs that limited fan supply; gas has since been restored",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "So, that was more induced due to external factors like war and we had challenges both in terms of gas shortages and to some extent PCBs."
+   },
+   {
+    "condition": "Falling price per light point across the lighting industry, which suppresses lighting revenue",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Now you may not see numbers in some of the lighting parts because the lighting overall, the price per light is coming down over a period of time."
+   }
+  ],
+  "summary": "What is new at Bajaj Electricals is a set of adjacent electrical categories under Lighting Solutions: switchgear (entered FY26), wires (launched February 2026), and solar and cables, which are announced only. It also bought ownership of the premium Morphy Richards brand (March 2026) and is building BLDC fan capacity to fix its weakest category. None of these is sized in the documents. Management gives only growth rates (switchgear +28%, BLDC fans +56%) and a combined statement that new categories are 'almost 20%, 25%' of an unstated base, apparently consumer lighting. None can therefore be set against the ₹4,503 crore of trailing sales. Company sales are still falling year on year: the latest quarter grew only 1.4%, well short of the 8–10% growth management spoke of in August 2026. Earnings gains so far have come from cost control rather than new products. The new categories are described as requiring continuous investment, and Lighting EBIT fell to 3.1% in Q2 FY27, against management's double-digit aspiration stated in August. What remains unproven is whether wires, switchgear and BLDC capacity can lift growth at the company level. The Chief Growth & New Business Officer hired in August 2026 is leaving at the end of December 2026.",
+  "nothing_new_because": null
+ }
+}

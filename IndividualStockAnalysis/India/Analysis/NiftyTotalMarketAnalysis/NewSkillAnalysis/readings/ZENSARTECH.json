@@ -1,0 +1,521 @@
+{
+ "symbol": "ZENSARTECH",
+ "stamp": "a6636139f41ba3e0360097b31405514f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:06:08",
+ "usage": {
+  "input": 64621,
+  "output": 8001,
+  "seconds": 65
+ },
+ "cost_usd": 0.418504,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5974.0,
+   "sales_prev_ttm_cr": 5491.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1585.0,
+   "sales_growth_latest_quarter": 0.11541168191414486,
+   "opm_pct": 16.0,
+   "industry": "Computers - Software & Consulting",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 585
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106845326",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106727487",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106608185",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106515152",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106435128",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106833306",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106716159",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — Newspaper advertisement(s) regarding Special Window for Re-lodgement of Transfer Requests for Physical Shares",
+    "doc_id": "106472477",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — the issuance of Newspaper advertisement pursuant to the Investor Education and Protection Fund Authority (Accounting, Audit, Transfer and Refund) Rules, 2016.",
+    "doc_id": "106472512",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Zensar Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106505348",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Zensar registered 2.2% YoY revenue growth in reported currency for Q3FY26\".",
+    "doc_id": "106505364",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "News Verification — The Exchange has sought clarification from Zensar Technologies Limited with respect to recent news item captioned Zensar emerges frontrunner to buy Mastek in $900mn deal. The response from the Company is awaited.",
+    "doc_id": "106517273",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "News Verification — The Exchange has sought clarification from Zensar Technologies Limited with respect to recent news item captioned Zensar emerges frontrunner to buy Mastek in $900mn deal. The response from the Company is attached.",
+    "doc_id": "106517518",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"New order win\".",
+    "doc_id": "106533072",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Retirement — Retirement",
+    "doc_id": "106578712",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — the In-principle approval for the setting of a new entity/branch in Zambia",
+    "doc_id": "106578719",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — In-Principle approval for setting up of a new entity/branch in Qatar",
+    "doc_id": "106578724",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — Zensar Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106599418",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 24, 2026.",
+    "doc_id": "106599438",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Press Release — a press release dated April 24, 2026, titled \"Zensar registered 3.1% YoY revenue growth in reported currency for full year FY26\".",
+    "doc_id": "106599448",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — revision/change in the Code framed under the SEBI (Prohibition of Insider Trading) Regulations, 2015:",
+    "doc_id": "106599460",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Zensar Technologies Limited has informed the Exchange regarding communication to shareholders intimation on dividend taxation provisions'.",
+    "doc_id": "106646783",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — Intimation to shareholders holding shares in physical form for furnishing KYC details.",
+    "doc_id": "106656045",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — the appointment of Senior Management Personnel",
+    "doc_id": "106663758",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — Zensar Technologies Limited has informed the Exchange that in compliance with Regulation 36(1)(b) of the SEBI Listing Regulations, a letter providing weblink of Company s website where the Integrated Annual Report for FY 2025-26 has been uploaded and the same can be accessed by the Shareholders.",
+    "doc_id": "106690645",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Zensar Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106716137",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Press Release dated 29th July,2026\".",
+    "doc_id": "106716155",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — in-principle approval for Merger of the following US-based step-down subsidiary(ies) of the Company.",
+    "doc_id": "106716160",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — the update on merger of US Subsidiary",
+    "doc_id": "106719036",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — the merger of M3BI LLC with Zensar Technologies Inc.",
+    "doc_id": "106743931",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Zensar Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106833286",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106833301",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Zensar registered 4.1% sequential constant currency revenue growth for Q2FY27\".",
+    "doc_id": "106833305",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-15",
+    "title": "General Updates — Cessation of Senior Management Personnel",
+    "doc_id": "106861569",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106861582",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Updates — intimation regarding change in the Corporate Office address of the Company's Registrar and Share Transfer Agent, i.e. KFin Technologies Limited",
+    "doc_id": "106869676",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Zensar Technologies is a Pune-based IT services company that designs, builds and runs digital products and applications for about 181 active clients worldwide. In Q2FY27 (quarter to September 2026) it reported revenue of $166.2M, or ₹1,585 crore. By industry, that revenue came from Banking & Financial Services (50.3%), Manufacturing & Consumer Services (24.6%), Telecommunication, Media and Technology (15.2%) and Healthcare & Life Sciences (9.8%). By geography, the US gave 66.4%, Europe 20.9% and Africa 12.8%. By service line, Digital Application Services made up 78.5% of revenue, which includes Products & Platforms with CMO services at 28.2%, and Cloud Infrastructure and Security made up 21.5%.",
+  "new": [
+   {
+    "name": "ZenseAI platform and AI-influenced deals",
+    "kind": "platform",
+    "what": "ZenseAI is the company's agentic AI platform, launched in Q2FY26. It includes industry-specific agents and agents for legacy modernization, and it is the lead offering in a growing share of new deals. The share of bookings the company calls 'AI-influenced' rose from 21% to 28% in Q2FY26 and reached 36% of the Q2FY27 order book. Management says clients are moving from proof of value to production-scale use. All six significant wins listed for Q2FY27 were AI projects, including a ZenseAI.Guidewire deployment for an insurer.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launch announced on the Q2FY26 call on October 31, 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The company gives no revenue for ZenseAI. The 36% figure is a share of the quarterly order book, not of revenue. 'AI-influenced' means only that the company led with an AI-infused solution, so these deals overlap the existing services business.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "36% of the Q2FY27 order book of $151.5M works out to roughly $55M of quarterly bookings, about a third of quarterly revenue of $166.2M. However, these deals are existing service work led with AI, not separate revenue, so the documents give no way to size the incremental contribution.",
+    "earnings_effect": "Management said AI productivity benefits were too early to call out and that they are being shared with clients as a competitive lever rather than kept as margin. No separate margin is stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "We are proud to announce the launch of ZenseAI, our next generation platform designed to elevate how we deliver on our core value proposition of Experience, Engineering, and Engagement."
+     },
+     {
+      "doc": "P1",
+      "quote": "AI-influenced deals now represent 36% of our order book for Q2FY27, demonstrating growing client confidence in our AI-led capabilities."
+     },
+     {
+      "doc": "T5",
+      "quote": "Regarding the benefits of AI, productivity benefits of AI, it's too early to call it out."
+     }
+    ],
+    "watch": "The 'AI-influenced' label may describe repackaged existing work rather than new revenue. The executive who led Digital Engineering, Consulting, Martech, AI and Creative Studios resigned on November 15, 2026 (F027)."
+   },
+   {
+    "name": "Large deal ramp-up (FY27)",
+    "kind": "order",
+    "what": "The company won a large deal, and its transition and early execution weighed on Q1FY27 profitability. The Q1FY27 EBITDA walk shows a 2.0 percentage-point 'Large Deal Impact'. The CFO said the win opens access to high-value strategic programs. The customer, value and vertical are not stated, although Banking & Financial Services grew 8.3% and 7.1% QoQ in constant currency in Q1 and Q2FY27.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Ramp-up visible in Q1FY27 (quarter to June 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No value, customer or tenure is disclosed. The Q1FY27 order book is shown as $149.2M with '62.9% QoQ', and the documents do not make clear whether that change is up or down.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no contract value or revenue run-rate for the deal, so it cannot be sized against annual sales of ₹5,974 crore.",
+    "earnings_effect": "Dilutive during transition: a 2.0 percentage-point EBITDA hit in Q1FY27, when EBITDA was 14.6%. EBITDA recovered to 15.8% in Q2FY27 on volume and utilization.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Profitability was largely impacted due to transition & early-stage execution for the large deal."
+     },
+     {
+      "doc": "P2",
+      "quote": "In this tough environment, our large deal win has strengthened our positioning, opening access to high-value, strategic programs and enabling us to compete more effectively in complex enterprise engagements."
+     }
+    ],
+    "watch": "Without a disclosed value, it is unproven whether the deal lifts margins back to the company's mid-teens range or stays dilutive."
+   },
+   {
+    "name": "New entities in Zambia and Qatar",
+    "kind": "geography",
+    "what": "On April 2, 2026 the Board gave in-principle approval to set up a new entity or branch in Zambia and another in Qatar. Zambia extends the existing Africa business, which is 12.8% of revenue. Qatar would be a Middle East location not otherwise mentioned in the documents. No revenue, clients or investment are disclosed.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board in-principle approval on April 2, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the in-principle approvals are stated, with no revenue, client or investment figures to size them.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "has accorded in-principle approval for the setting up of a new entity/branch in Zambia either directly by the Company or by the subsidiary(ies) of the Company."
+     },
+     {
+      "doc": "F010",
+      "quote": "has accorded in-principle approval for the setting up of a new entity/branch in Qatar either directly by the Company or by the subsidiary(ies) of the Company."
+     }
+    ],
+    "watch": "These are approvals only, and no business in either country has been reported."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-02-12",
+    "what": "New order win announced by press release; details are not given in the filing text",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "We are pleased to enclose a copy of the press release with respect to new order win secured by the Company."
+   },
+   {
+    "date": null,
+    "what": "Large deal whose transition and early-stage execution affected Q1FY27 margins; this may or may not be the same as the February 2026 order, and the documents do not say",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Profitability was largely impacted due to transition & early-stage execution for the large deal."
+   },
+   {
+    "date": null,
+    "what": "Q2FY27 win: deployment of proprietary ZenseAI.Guidewire to automate release impact analysis and CI/CD workflows",
+    "customer": "A leading insurance provider (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Deployment of proprietary ZenseAI.Guidewire to automate release impact analysis and CI/CD workflows, improving delivery efficiency for a leading insurance provider."
+   },
+   {
+    "date": null,
+    "what": "Q2FY27 win: AI-led procurement and supply chain transformation",
+    "customer": "A leading global mining company (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "AI-led procurement and supply chain transformation, deploying intelligent automation to improve efficiency and decision-making for a leading global mining company."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1451,
+   "as_of": "2026-09-30 (Q2FY27)",
+   "doc": "P1",
+   "quote": "$151.5M"
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Technology clients are shifting spending from IT services (operating expenses) to GPUs and data centres (capital expenditure), which management calls a secular trend. TMT revenue fell 21.6% YoY in constant currency in Q2FY27 and is now 15.2% of revenue.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T5",
+    "quote": "So, we are seeing that a lot of OpEx is being rationalized in the TMT space to spend it on CapEx-related things."
+   },
+   {
+    "condition": "Client demand is being supported by investment in AI and digital modernization.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "The demand environment today is largely supported by continued investments in AI & digital modernization."
+   },
+   {
+    "condition": "Decision cycles are longer, projects are mobilizing more slowly, and discretionary technology spending remains restrained.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Industry is facing prolonged decision cycles, slower project mobilization, and continued restraint in discretionary technology investments."
+   },
+   {
+    "condition": "New US H-1B visa rules; the company says its exposure is limited.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T5",
+    "quote": "we hardly have less than 3% of our people using H1Bs of the overall workforce, less than 3%."
+   },
+   {
+    "condition": "India's new Labour Codes produced a statutory exceptional charge in FY26.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "*Statutory impact of new Labour Codes"
+   }
+  ],
+  "summary": "Zensar is an established mid-sized IT services company, and little about it is genuinely new. The main new element is its ZenseAI agentic AI platform, launched in October 2025. AI-influenced deals grew from 21% to 28% of bookings in FY26 and to 36% of the $151.5M (about ₹1,451 crore) Q2FY27 order book. These AI-influenced deals are existing service work led with AI rather than a separately reported revenue line, so their incremental size against ₹5,974 crore of annual sales cannot be measured. A large deal won around the start of FY27 cost about 2 percentage points of EBITDA in Q1FY27 during transition. Margins then recovered to 15.8% in Q2FY27, when revenue grew 4.1% QoQ in constant currency, led by Banking & Financial Services, which is now half of revenue. The Board has also approved new entities in Zambia and Qatar, but no business there is reported. Against these positives, TMT clients keep cutting services spend in favour of AI hardware, and the head of AI and digital engineering resigned in November 2026. The exchange also sought clarification on a February 2026 news report that Zensar was a frontrunner to buy Mastek; the company's response is not included in the documents. The two FY27 call filings (T1, T2) contain only cover letters, so the latest management commentary comes from the October 2025 call and the FY27 press releases.",
+  "nothing_new_because": null
+ }
+}

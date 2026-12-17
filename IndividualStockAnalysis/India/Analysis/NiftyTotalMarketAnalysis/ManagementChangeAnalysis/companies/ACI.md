@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## ACI — Archean Chemical Industries Ltd.
 
@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | **Managing Director** | P Ranjit (moved to another role in the company or group) | Rampraveen Swaminathan (external; from 2026-01-22) | effective | 2026-01-19 |
 
-- **Why P Ranjit is leaving, in the filing's words:** “To strengthen the leadership framework of the Company in view of future operational expansion, professionalization and growth trajectory.” Stays on as: Executive Vice Chairman (Whole-time Director).
+- **Why P Ranjit is leaving, in the filing's words:** “To strengthen the leadership framework of the Company in view of future operational expansion, professionalization and growth trajectory.” Stays on as: Executive Vice Chairman (Whole-time Director), for a term from January 22, 2026 to January 21, 2031.
 - In the documents: “The Board has approved the appointment of Mr. Rampraveen Swaminathan (DIN: 01300682) as an Additional Director, designated as Managing Director of the Company, for a term of five (5) consecutive years commencing from January 22, 2026 to January 21, 2031, on such terms and conditions as recommended by the Nomination and Remuneration Committee, subject to approval of the shareholders by way of postal ballot.” — [2026-05-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/ARCHEAN_12052026003006_BoardMeetingOutcome.pdf) · [2026-02-04 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/ARCHEAN_04022026195940_BM_Outcome_04022026.pdf) · [2026-01-19 Change in Management](https://nsearchives.nseindia.com/corporate/ARCHEAN_19012026185801_Intimation_Sd.pdf)
 
 *All 4 filing(s) read for the seats:* [2026-11-24 General Updates](https://nsearchives.nseindia.in/corporate/ARCHEAN_24112026215549_Intimation_CEO_Appointment_SicSem.pdf) · [2026-05-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/ARCHEAN_12052026003006_BoardMeetingOutcome.pdf) · [2026-02-04 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/ARCHEAN_04022026195940_BM_Outcome_04022026.pdf) · [2026-01-19 Change in Management](https://nsearchives.nseindia.com/corporate/ARCHEAN_19012026185801_Intimation_Sd.pdf)
@@ -30,14 +30,12 @@
 | Cash from operations (₹ cr) | 176 | 140 | — |
 | Free cash flow (₹ cr) | -81.0 | -242 | — |
 | ROCE (%) | 7.0 | — | — |
-| ROE (%) | 17.1 | 8.4 | — |
-| Borrowings (₹ cr) | 235 | 466 | — |
-| Debt / equity (x) | 0.1 | 0.2 | — |
+| ROE (%) | 18.7 | 8.7 | 5.4 |
+| Borrowings (₹ cr) | 98.0 | 235 | 466 |
+| Debt / equity (x) | 0.1 | 0.1 | 0.2 |
 | Working-capital days | 84.0 | 11.0 | — |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/ACI.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹546.30 on 2026-01-16 (the close before) → ₹431.10 on 2026-11-26: **-21.1%**; Nifty 500 +2.6% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -52,12 +50,12 @@ When they took the seat is not in the documents or annual reports on file, so no
 | PAT (₹ cr) | -36.0 | 162 | loss to profit |
 | Operating profit margin (%) | 24.3 | 30.3 | +6.0 pts |
 | ROCE (%) | 45.0 | — | — |
-| ROE (%) | -13.7 | 8.4 | +22.1 pts |
-| Borrowings (₹ cr) | 897 | 466 | -431 |
+| ROE (%) | — | 8.7 | — |
+| Borrowings (₹ cr) | — | 235 | — |
 
 ### 4. Track record — the incoming management
 
-**Rampraveen Swaminathan** — Managing Director. from: external; age 51; experience: over 28 years; qualifications: bachelor's degree in commerce, a PGDM in Finance & Strategy, and has completed Executive Education at Harvard Business School.
+**Rampraveen Swaminathan** — Managing Director. from: external; age 51; experience: over 28 years; qualifications: a bachelor's degree in commerce, a PGDM in Finance & Strategy, and has completed Executive Education at Harvard Business School.
 
 The filing's own profile: “Mr. Rampraveen Swaminathan, 51 years, has over 28 years of experience in business leadership, operations, and strategic transformation across industrials, energy, and manufacturing sectors. He has led large-scale growth, technology-enabled transformations, and operational turnarounds across multiple geographies. He previously served as MD & CEO of Mahindra Logistics Limited (2019–2025), where he repositioned the company as an integrated, technology-driven logistics provider and significantly scaled its revenues.”
 

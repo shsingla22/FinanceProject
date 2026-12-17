@@ -1,0 +1,769 @@
+{
+ "symbol": "SANSERA",
+ "stamp": "ecdead6568656f560552ff36c8673cff",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:03:44",
+ "usage": {
+  "input": 138434,
+  "output": 16272,
+  "seconds": 128
+ },
+ "cost_usd": 0.879176,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4019.0,
+   "sales_prev_ttm_cr": 3101.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1091.0,
+   "sales_growth_latest_quarter": 0.3224242424242425,
+   "opm_pct": 19.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 292
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106858286",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106750682",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106645200",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537793",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450535",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848886",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106740532",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Outcome of the Board meeting with results and additional investment approval .",
+    "doc_id": "106440218",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 12, 2025 regarding additional investment in MMRFIC Technology Private Limited",
+    "doc_id": "106440226",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Q1 & H1FY26 consolidated results\".",
+    "doc_id": "106440605",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Sansera announces strategic JV with Nichidai to manufacture advanced automotive components\".",
+    "doc_id": "106510909",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Agreements — Agreements",
+    "doc_id": "106510920",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Disclosure of material issue — Sansera Engineering Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106510929",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Disclosure of material issue — Sansera Engineering Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106510936",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Board meeting held on February 09, 2026 approving the results of Q3FY26",
+    "doc_id": "106526723",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Sansera Engineering Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526739",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Q3 & 9M FY26\".",
+    "doc_id": "106527117",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — General Updates on incorporation of JV Company",
+    "doc_id": "106544904",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106546737",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106584175",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Sansera Engineering Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106632837",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106632839",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Q4 & FY26 results\".",
+    "doc_id": "106632843",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106700325",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — General Updates on earlier intimation dated January 29, 2026 and February 25, 2026",
+    "doc_id": "106708141",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106712347",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — 'Updates on our earlier communication dated 16th July 2026'.",
+    "doc_id": "106713671",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106719177",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Sansera Engineering Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106740122",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106740147",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Earnings Release on Q1FY27 Consolidated Results\".",
+    "doc_id": "106740529",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 24, 2026.",
+    "doc_id": "106754183",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'Copy of BRSR for FY 2026'.",
+    "doc_id": "106765628",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Intimation about weblink / exact path of Integrated Annual Report 2025-26",
+    "doc_id": "106765632",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Sansera Engineering Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847894",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Q2 & H1FY27 Consolidated Results\".",
+    "doc_id": "106848877",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sansera Engineering makes precision forged and machined components. Its core products are connecting rods, rocker arms and crankshaft assemblies for two-wheeler, passenger-vehicle and commercial-vehicle makers in India and abroad, and it also machines parts for aerospace, defence and semiconductor-equipment customers. In Q2 FY27 (quarter to September 2026), Auto ICE (engine) parts were 65.7% of sales, Auto tech-agnostic and xEV parts 13.4%, and Non-Auto 20.9%. Within Non-Auto, the Aerospace, Defence and Semiconductor (ADS) business alone was 14.9%. International sales were 35.5% of the quarter's revenue. Revenue for the last four quarters was ₹4,019 crore, and the Q2 FY27 EBITDA margin was 19.4%.",
+  "new": [
+   {
+    "name": "Semiconductor-equipment components",
+    "kind": "business_line",
+    "what": "Sansera machines ultra-high-precision parts for a semiconductor fab-equipment maker. It ships these from a Class 1,000 clean room, mainly to Malaysia. The business went into mass production around Q2–Q3 FY26 and is the largest single driver of ADS growth. In mid-2026 it won a large multi-year order that the company says lifts its annual business with this customer to about US$75 million. It is still working with only one customer, and hopes to add a second in Q3 FY27.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Semicon supplies began in 2025 per the company timeline; mass production started towards the end of Q2 FY26 going into Q3 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1250,
+     "capex_cr": null,
+     "target": "this would propel us to almost close to $75 million worth of annual business from this customer; significant revenues from calendar 2027, peaking calendar 2029",
+     "market": null
+    },
+    "numbers_note": "The ₹1,250 crore order value is management's five-year figure (one answer in the same call said INR1,200 crore). US$75 million a year is about ₹638 crore at 85 per US$, a rate the document does not give. Semiconductor revenue is not disclosed separately from ADS.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management says annual business with this one customer is heading to about US$75 million (about ₹638 crore at 85/US$), peaking in calendar 2029. That is roughly 16% of the latest four-quarter sales of ₹4,019 crore, and a smaller share of a larger future sales base.",
+    "earnings_effect": "Management says margins are very high: ADS runs at 25–30% EBITDA versus the group's 19.4%. However, ADS working capital runs at about 170–180 days, roughly twice the automotive business's ~80 days.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "this is also quite a significant milestone for us because this would propel us to almost close to $75 million worth of annual business from this customer."
+     },
+     {
+      "doc": "T2",
+      "quote": "Taking that into account, we would start seeing revenues in this new order, significant revenues, calendar year 2027, and it will peak calendar year 2029."
+     },
+     {
+      "doc": "T1",
+      "quote": "Well, in the ADS segment, Sid, we have added a couple of new customers in the aerospace business, but in the semicon business, we still are with our only customer while we are making good progress towards adding the customer number two."
+     }
+    ],
+    "watch": "The business depends on a single customer that will not make Sansera a sole source, on machine-delivery lead times, and on how long the AI-driven equipment boom lasts."
+   },
+   {
+    "name": "ADS capacity build-out (new hangar, special-process facility, further plant)",
+    "kind": "capacity",
+    "what": "Sansera is enlarging its aerospace and semiconductor capacity in three steps. First, an 80,000 sq ft hangar inside the existing campus, which is filling with machines for the current order book. Second, an in-house surface-treatment (special process) facility awaiting NADCAP approval. Third, a build-to-suit facility of roughly 100,000–120,000 sq ft nearby, due around end of calendar 2027. Management says these would let ADS support about ₹3,500 crore of annual revenue by FY31, and about half of the raised FY27 capex of ₹800 crore goes to ADS.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Hangar approved November 2025; the special-process facility was inaugurated before the August 2026 call.",
+    "numbers": {
+     "revenue_cr": 309.7,
+     "revenue_period": "H1 FY27 (ADS segment, ₹3,097 million)",
+     "share_of_sales_pct": 14.9,
+     "growth_pct": 206.5,
+     "order_book_cr": 5869.7,
+     "order_value_cr": null,
+     "capex_cr": 400,
+     "target": "FY27 ADS revenue guidance INR 5,500–6,000 Mn; ADS to be around 35%-40% of revenue towards the end of this decade",
+     "market": null
+    },
+    "numbers_note": "Share and growth figures are for Q2 FY27. The ₹5,869.7 crore backlog (₹58,697 million) is executable over about five years. Capex is about ₹400 crore of FY27's planned ₹800 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "FY27 ADS guidance of ₹550–600 crore against full-year company guidance of ₹4,250–4,300 crore is about 13–14% of sales. The ₹5,870 crore backlog averages about ₹1,170 crore a year, and management targets 35–40% of revenue by FY31.",
+    "earnings_effect": "Management states ADS earns 25–30% EBITDA margins, against a company average of about 18–19%, so a rising mix lifts margins. The cost is heavy working capital and capex, which pushed net debt from ₹60 crore to ₹261 crore in H1 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Moving to our non-automotive business, ADS continued to be a key growth driver within the segment. Revenue for Q2 FY 2027 stood at INR1,643 million, taking half-yearly revenue to INR3,097 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "Going forward, I think towards the end of this decade, maybe around 35%-40% is something that we would like to achieve."
+     },
+     {
+      "doc": "T2",
+      "quote": "Last time also, during our commentary, we said that we are targeting or we are operating between 25% to 30% EBITDA margins in both these sectors."
+     }
+    ],
+    "watch": "Revenue depends on customer validations (FAIs) and machine deliveries, and a missed ordering cycle can delay a program by six months to a year."
+   },
+   {
+    "name": "Aerospace engine parts (blisk development, first Safran business)",
+    "kind": "product",
+    "what": "Sansera has supplied aerospace parts since 2013. It is now moving into aero-engine rotating parts: it was awarded machining of a full engine blisk for a large engine maker and expects to finish development in Q3 FY27. Separately, it won its first business from Safran in Q2 FY27; these are engine parts, but not the blisk. Management says a successful blisk would open the door to many more precision engine components.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "The engine-maker engagement began around early 2026; the first Safran business was won in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue, order value or capex is given. Management says the size of the opportunity is not yet known.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management states the opportunity size is still unknown, and no capex has been budgeted until business is confirmed.",
+    "earnings_effect": "Not stated specifically. It sits within ADS, which management says runs at 25–30% EBITDA.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the Safran, yes, Safran, everybody is reading that they are becoming super aggressive, and I am happy to say we have already won in this quarter our first business from Safran."
+     },
+     {
+      "doc": "T1",
+      "quote": "I would say more than satisfactory progress is happening, leading potentially to a conclusion on this development, as I said earlier, in Q3."
+     },
+     {
+      "doc": "T1",
+      "quote": "Most importantly, your point, the capex what we have factored in does not include the potential business from the engine manufacturer because we only do it only when we have a confirmed business."
+     }
+    ],
+    "watch": "Blisk validation has not been received, and the size of any follow-on business is unknown."
+   },
+   {
+    "name": "Dedicated defence plant and sheet-metal capability",
+    "kind": "capacity",
+    "what": "Sansera is moving its small existing defence machining business, which supplies ISRO, HAL and Israeli customers, into a dedicated 45,000 sq ft facility. The facility is due to start around the end of Q3 FY27. The company is also contemplating entering sheet-metal forming under this vertical, which it says would let it bid for larger aerospace packages. Management says a couple of large defence wins are in final stages.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Relocation was announced in August 2026; the plant is to begin operations around the end of Q3 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 20,
+     "target": "defense facility should also give us an opportunity to look at another INR400, INR500 crores",
+     "market": null
+    },
+    "numbers_note": "Capex is stated as ₹15–20 crore if the pending orders materialise; the upper figure is shown. The ₹400–500 crore is revenue capacity, not orders.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only figure is ₹400–500 crore of revenue capacity over about five years, roughly 10–12% of current sales. Defence is described as small today and no orders are quantified, so the band cannot be sized.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In defense, our dedicated facility is expected to begin operations towards the end of Q3 FY 2027, further strengthening our ability to capture emerging opportunities."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, the sheet metal division is something which we are contemplating will come under our defense vertical."
+     }
+    ],
+    "watch": "The large defence orders are only 'in final stages', and sheet metal is still being contemplated."
+   },
+   {
+    "name": "Nichidai Sansera JV (cold and warm forged driveline and steering parts)",
+    "kind": "partnership",
+    "what": "Sansera holds 60% of a joint venture with Japan's Nichidai Corporation. The JV will make precision cold and warm forged aluminium and steel parts for differentials, compressors, driveline and steering — product types Sansera does not make today. About three forging press lines are being commissioned, and sample or commercial production is expected towards the end of H2 FY27. Customers include possible humanoid-robot makers.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "JV agreement signed 29 January 2026; company incorporated 25 February 2026; Nichidai's shares allotted 23 July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 50,
+     "target": "This opportunity can be as big as our current automotive business.",
+     "market": null
+    },
+    "numbers_note": "₹50 crore is Sansera's planned investment (INR 500 Mn over about two years); ₹30 crore was invested in H1 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is no revenue, order or capacity figure, only an aspirational statement that it could match the automotive business, and conversions await sample production.",
+    "earnings_effect": "Management expects a better margin than the current business; it is in an investment phase until production starts.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Adding to our growth pipeline, commercial production at the Sansera-Nichidai JV is expected to commence towards the end of H2 FY 2027."
+     },
+     {
+      "doc": "T4",
+      "quote": "So we also really, really expect, and we are very confident the margin profile of the products what we are targeting in the JV will be better, will be better than what we currently have as a margin profile."
+     },
+     {
+      "doc": "F018",
+      "quote": "Consequent to the aforesaid allotment, the shareholding of Nichidai Sansera Private Limited stands reconstituted in accordance with the terms of the Joint Venture Agreement, with the Company holding 60% and Nichidai Corporation holding 40% of the issued and paid-up equity share capital of Nichidai Sansera Private Limited."
+     }
+    ],
+    "watch": "No orders have been won yet; customers want to see the facility running before they commit."
+   },
+   {
+    "name": "Energy-storage components for a North American EV maker",
+    "kind": "customer_class",
+    "what": "Sansera won its first order in the energy-storage segment from the largest North American EV producer, its existing EV customer. It commenced deliveries by August 2026, with sustained revenue expected from Q3 FY27. Management says it is working on other programmes for the same segment.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Order disclosed February 2026; deliveries commenced by August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 100,
+     "capex_cr": null,
+     "target": "anywhere between INR80 crores to INR100 crores is the annual revenue that we expect out of this program",
+     "market": null
+    },
+    "numbers_note": "Annual revenue estimate of ₹80–100 crore (May 2026). This was ₹70 crore per annum in February 2026. The upper figure is shown.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹80–100 crore a year against ₹4,019 crore of sales is about 2–2.5%.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Currently, for this program, it is anywhere between INR80 crores to INR100 crores is the annual revenue that we expect out of this program that has come to us."
+     },
+     {
+      "doc": "T2",
+      "quote": "So we have also commenced our deliveries into the energy segment to one of the key customers in North America."
+     }
+    ],
+    "watch": "This customer's EV offtake to Sansera has previously been down 50% year-on-year, showing how concentrated and volatile this one customer can be."
+   },
+   {
+    "name": "Humanoid-robot components",
+    "kind": "customer_class",
+    "what": "Sansera is developing intricate aluminium forged and machined components for a North American humanoid-robot maker that is already one of its customers. The work covers both Sansera itself and the Nichidai JV. No order or revenue is stated.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Mentioned as a target in August 2026; development under way by November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given; the work is at the component-development stage.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As we speak, we are engaged very actively on development of some very intricate components for them, and we feel that it would be definitely, in times to come, we would be engaged with the customer on few more components as well."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, I think currently we are engaged with the North American customer."
+     }
+    ],
+    "watch": "This is development only, with no orders."
+   },
+   {
+    "name": "Two-wheeler crankshaft outsourcing via new Pantnagar plant",
+    "kind": "capacity",
+    "what": "A second Pantnagar plant was commissioned in early 2026. It is built for highly automated two-wheeler crankshaft assemblies and staffed largely by women. The aim is to win work that Indian two-wheeler makers currently do in-house, and Sansera says more than 60% of the industry still makes crankshaft assemblies in-house. A pilot order from one OEM has been won.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Plant inaugurated around February 2026; pilot order disclosed November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "if it is fully occupied, this can actually generate close to about INR500 crores per annum",
+     "market": "more than 60% of Indian automotive 2-wheeler industry still manufactures these crankshaft assemblies in-house"
+    },
+    "numbers_note": "₹500 crore is the plant's capacity at full occupancy and includes consolidation of existing operations, not only new outsourcing work.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A fully used plant at about ₹500 crore a year would be about 12% of today's ₹4,019 crore of sales, less against a larger future base. Part of it is existing work moved in.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "potentially, the kind of square foot that we have put, if it is fully occupied, this can actually generate close to about INR500 crores per annum."
+     },
+     {
+      "doc": "T1",
+      "quote": "Well, we have been able to make a breakthrough with a pilot order with one of the OEMs."
+     }
+    ],
+    "watch": "Only a pilot order exists so far; wider outsourcing depends on demonstrating execution."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-13",
+    "what": "Large multi-year semiconductor-equipment order, about ₹1,250 crore over five years, lifting ADS backlog",
+    "customer": "Existing semiconductor-equipment customer (unnamed)",
+    "value_cr": 1250,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "So on a five-year basis, this would approximately translate to about INR1,250 crores."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "ADS backlog rose to ₹5,870 crore from ₹4,440 crore in June, including the large semiconductor order",
+    "customer": null,
+    "value_cr": 1430,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Our ADS backlog rose from INR58.7 billion from INR44.4 billion in June, including a large multi-year semiconductor order."
+   },
+   {
+    "date": "2026-02-10",
+    "what": "First energy-storage order, about ₹70 crore per year, from the largest North American EV producer",
+    "customer": "Largest EV producer of North America (unnamed)",
+    "value_cr": 70,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "we have got a very good first big order from them amounting to about INR70 crores per annum, which we will be executing it starting from next financial year itself."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Non-ADS order book (peak annual revenue) rose to ₹2,241 crore from ₹1,850 crore, including engine programmes a North American customer will build in India",
+    "customer": "North American export customer (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Separately, our non-ADS business order book measured at peak annual sales rose to INR22.4 billion from INR18.5 billion."
+   },
+   {
+    "date": "2026-05-21",
+    "what": "Award to machine a full aero-engine blisk",
+    "customer": "Large engine manufacturer (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "And now the opportunity is already been awarded as far as machining of the full blisk is concerned."
+   },
+   {
+    "date": "2025-11-12",
+    "what": "Complex aerospace parts package of 7.7 million a year (currency not stated)",
+    "customer": "One of its aerospace OEMs (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "In fact, yesterday, we were awarded a 7.7 million annual package from one of our OEMs and these are very complex parts."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "First business from Safran (engine parts)",
+    "customer": "Safran",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "On the Safran, yes, Safran, everybody is reading that they are becoming super aggressive, and I am happy to say we have already won in this quarter our first business from Safran."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Pilot order for two-wheeler crankshaft outsourcing",
+    "customer": "A two-wheeler OEM (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Well, we have been able to make a breakthrough with a pilot order with one of the OEMs."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "New customer in the tractor segment",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Second thing is we have also added a new customer in tractor segment."
+   }
+  ],
+  "order_book": {
+   "value_cr": 5869.7,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "At quarter end, our cumulative unexecuted lifetime order book backlog for ADS business executable over next five years stood at INR58.7 billion, giving us strong revenue visibility."
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-29",
+    "kind": "joint_venture",
+    "with": "Nichidai Corporation, Japan",
+    "what": "60:40 JV, Nichidai Sansera Private Limited, to make precision forged and machined aluminium and steel parts for differentials, compressors and driveline",
+    "opens": "Cold and warm forging and driveline and steering parts not made by Sansera today, plus Japanese and East Asian customers",
+    "value_cr": 50,
+    "doc": "F018",
+    "quote": "Consequent to the aforesaid allotment, the shareholding of Nichidai Sansera Private Limited stands reconstituted in accordance with the terms of the Joint Venture Agreement, with the Company holding 60% and Nichidai Corporation holding 40% of the issued and paid-up equity share capital of Nichidai Sansera Private Limited."
+   },
+   {
+    "date": "2025-11-12",
+    "kind": "acquisition",
+    "with": "MMRFIC Technology Private Limited",
+    "what": "Additional investment in a radar and RF defence-technology associate, taking the stake to about 47% after full CCPS conversion, with a right to go to 51%",
+    "opens": "Defence and space radar electronics; it is not consolidated and is excluded from Sansera's guidance",
+    "value_cr": 30,
+    "doc": "T1",
+    "quote": "It is just an associate company because our shareholding post the full CCPS conversion would be about 47%."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Karnataka minimum-wage revision (about 30% higher base wages for affected workers) is raising employee costs; Sansera booked a ₹16.7 crore provision in Q2 FY27 and says the cost is recurring",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Employee costs rose 25% to INR1,469 million, slower than the revenue, and include a provision of INR167 million for the Karnataka minimum wage revision."
+   },
+   {
+    "condition": "West Asia conflict has pushed up costs of cutting tools, freight and logistics; recovery from customers has not yet been obtained",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The renewed conflict in West Asia led to an increase in cost across several categories, including cutting tools, freight, and logistics."
+   },
+   {
+    "condition": "Record domestic vehicle demand, with lean dealer inventories and order backlogs",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "October marked a milestone for the industry, with domestic passenger vehicle wholesale crossing 5 lakh units in a single month for the very first time."
+   },
+   {
+    "condition": "Global OEMs diversifying supply chains towards Indian suppliers in auto and aerospace",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Export demand remains strong as global customers continue to diversify their supply chain."
+   },
+   {
+    "condition": "AI- and data-centre-driven boom in semiconductor-equipment demand, which customers expect to exceed supply until about FY29–FY30",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "In the semicon industry, as everybody is well aware, the current boom is largely significantly driven by the AI demand."
+   }
+  ],
+  "summary": "The main new thing at Sansera is its move beyond engine parts into precision machining for aerospace, defence and especially semiconductor equipment. ADS was 14.9% of Q2 FY27 sales, growing about 3x year on year, with FY27 guidance of ₹550–600 crore against company guidance of ₹4,250–4,300 crore. ADS also carries a five-year backlog of ₹5,870 crore, boosted by a roughly ₹1,250 crore semiconductor order. Management targets ADS at 35–40% of revenue by FY31 and says ADS earns 25–30% EBITDA margins against the group's 19.4%. That mix shift is already lifting group margins, but it is consuming working capital and capex: FY27 capex was raised to ₹800 crore and net debt rose to ₹261 crore. Smaller new legs are the Nichidai JV in cold and warm forged driveline and steering parts (production due end-FY27, no orders yet), an energy-storage order worth ₹80–100 crore a year, humanoid-robot component development, a new defence plant, and a Pantnagar plant aimed at two-wheeler crankshaft outsourcing (pilot order only). The non-ADS order book stands at ₹2,241 crore of peak annual revenue. What remains unproven: semiconductor revenue rests on a single customer, aero-engine blisk validation is pending, the JV and humanoid work have no orders, and rising wage and input costs have not yet been recovered from customers.",
+  "nothing_new_because": null
+ }
+}

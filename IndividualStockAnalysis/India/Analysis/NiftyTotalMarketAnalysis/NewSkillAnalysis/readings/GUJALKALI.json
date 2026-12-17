@@ -1,0 +1,853 @@
+{
+ "symbol": "GUJALKALI",
+ "stamp": "5aec2f5cf25ffb61c70e01e68fad8e9d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:39:06",
+ "usage": {
+  "input": 40021,
+  "output": 14288,
+  "seconds": 109
+ },
+ "cost_usd": 0.445844,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4772.0,
+   "sales_prev_ttm_cr": 4292.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1358.0,
+   "sales_growth_latest_quarter": 0.25392428439519854,
+   "opm_pct": 13.0,
+   "industry": "Commodity Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 871
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106864169",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-07",
+    "title": "Investor presentation",
+    "doc_id": "106852751",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Disclosure Of Information Under Regulation 30(2) Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015.'. This is further to our letter dated 18.10.2025 and 05.11.2025 pursuant to Regulation 30 of SEBI (LODR) Regulations,2015, the Company has paid total consideration of Rs. 19,42,08,200/- towards acquisition of 26% Shares of Cleanmax Sphere Energy Private Limited today i",
+    "doc_id": "106444251",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — General Updates: We have uploaded an updated Investors Presentation at Company''s website for the benefit of Investors/Shareholders at large. For more details kindly refer attached file.",
+    "doc_id": "106456763",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "General Updates — General Updates. Intimation Of ESG Rating By SES ESG Research Private Limited.",
+    "doc_id": "106473104",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106484230",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Appointment — Appointment of Mr Sanjay Joshi as Independent Director of the company w.e.f. January 01, 2026. For more details kindly refer attached file.",
+    "doc_id": "106484248",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Resignation — Resignation of Mr S J Haider, IAS as Non- Executive Director of the company w.e.f. December 31, 2025. For more details kindly refer attached file.",
+    "doc_id": "106485311",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Appointment — Appointment of Maulik Gandhi as General Manager (IT & Digital Transformation) of the company w.e.f. January 02, 2026.",
+    "doc_id": "106486203",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Change in Management — change in Management: Intimation of Resignation of Senior Management Personnel of the Company. For more details kindly refer attached file.",
+    "doc_id": "106502330",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — ' Intimation Of Upgraded ESG Rating Issued By SES ESG Research Private Limited. For more details Kindly refer attached file.",
+    "doc_id": "106517879",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Gujarat Alkalies and Chemicals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106524139",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Line of Credit Facility From Gujarat State Financial Services Ltd (GSFS) For An Amount Of Rs. 250 Crore. For more details kindly refer attached file.",
+    "doc_id": "106524211",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Installation Of Two Bio Fuel/Coal Fired Boilers Each (Total 4 Boilers) At Vadodara And Dahej Complex. For more details kindly refer attached file.",
+    "doc_id": "106524245",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Installation Of 33870 TPA (85% H3PO4) Food Grade Phosphoric Acid Plant. For more details kindly refer attached file.",
+    "doc_id": "106524264",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Internal Relocation Of Electrolysers Of Caustic Soda (NaOH) And Caustic Potash (KOH) At Vadodara Complex Together With Enhancement Of Capacity Of KOH Production From 120 TPD To 200 TPD'. For more details kindly refer attached file.",
+    "doc_id": "106524285",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'Inauguration of Hydrogen Supply Pipeline to NOCIL Limited (NOCIL) at Dahej.'.We are please to inform you that today, the Company has inaugurated the Hydrogen supply pipeline to NOCIL Limited(NOCIL) at Dahej. For more information kindly refer attached file.",
+    "doc_id": "106534954",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106543572",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — 'Disclosure Under Regulation 7(2) Of SEBI (Prohibition Of Insider Trading) Regulations, 2015.'. Pursuant to Regulation 7(2) of SEBI (PIT) Regulations,2015, please find enclosed herewith the disclosure in Form ''C'' as received from GNFC, one of the Promoters of the Company. For more details kindly refer attached file.",
+    "doc_id": "106561388",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Updates — 'Disclosure Under Regulation 7(2) Of SEBI (Prohibition Of Insider Trading) Regulations, 2015.'. Pursuant to Regulation 7(2) of SEBI (PIT) Regulations, 2015, please find enclosed herewith the Disclosure in Form ''C'' as received from GNFC. For more details kindly refer attached file.",
+    "doc_id": "106562263",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Updates — ' Disclosure Under Regulation 7(2) Of SEBI (Prohibition Of Insider Trading) Regulations, 2015.'.",
+    "doc_id": "106563008",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Updates — ' Disclosure Under Regulation 7(2) Of SEBI (Prohibition Of Insider Trading) Regulations, 2015.'. please find enclosed herewith the disclosure in Form ''C'' as received from GNFC, one of the Promoter of the Company. For more details kindly refer attached file.",
+    "doc_id": "106572951",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Cessation — Cessation of Shri Pankaj Pujara, Advisor to Managing Director of the Company has been relieved from the service of the company on 31st March, 2026 after office hours due to completion of his term.",
+    "doc_id": "106576345",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Updates — 'Intimation regarding Second 100 days Campaign - Saksham Niveshak\" ' for KYC and related updations and Shareholders engagement to prevent transfer of unpaid / unclaimed dividend to IEPF. For more details kindly refer attached file.",
+    "doc_id": "106639566",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Gujarat Alkalies and Chemicals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106646873",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — General Updates Putting up 5000 TPA (100%) High Purity Grade Hydrogen Peroxide Plant at Dahej. For more details kindly refer attached file.",
+    "doc_id": "106646912",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — Press Note to be published in media regarding setting up 75.9 MW Renewable Hybrid Power Project. For more details kindly refer attached file.",
+    "doc_id": "106653228",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — General Updates: The Company has paid total consideration of Rs.32,32,97,915/- towards further acquisition, to maintain 26% Shareholding in Cleanmax Sphere Energy Private Limited today i.e. on 11.06.2026. For more details kindly refer attached file.",
+    "doc_id": "106661029",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — Letter To Shareholders For Claiming Unclaimed Dividends.In terms of Section 124(6) of the Companies Act, 2013 read with the Investor Education and Protection Fund Authority Rules, 2016 the Company has sent letters to the Shareholders. For more details kindly refer attached file.",
+    "doc_id": "106677385",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — Communication To The Shareholders Holding Shares In Physical Form For Registration Of PAN, KYC Details And Nomination.",
+    "doc_id": "106685782",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106690333",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Gujarat Alkalies and Chemicals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106708601",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — Disclosure Of Information Under Regulation 30(3) Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 - In Principle Approval For Putting Up One More HCL Synthesis Unit At Dahej.",
+    "doc_id": "106708615",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"Press Note on Financial Results as on 30.06.2026. For more details kindly refer attached file.\".",
+    "doc_id": "106708774",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — ' Gujarat Alkalies and Chemicals Limited has informed the Exchange regarding 53rd Annual General Meeting of the Shareholders of the Company will be held on Friday, the 25th September, 2026. through Video Conference / Other Audio Visual Means and intimation for Record date and date of Payment of Dividend. For more details, kindly refer attached file.''.'.",
+    "doc_id": "106715373",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — ' Gujarat Alkalies and Chemicals Limited has informed the Exchange regarding Cut-Off Date For E-Voting For 53rd AGM Of The Company. For more details kindly refer attached file for Cut-off Date for e-Voting for 53rd AGM of the Company scheduled to be held on Friday 25th September, 2026.'.",
+    "doc_id": "106715408",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — ' Gujarat Alkalies and Chemicals Limited has informed the Exchange regarding the Date of payment of dividend, for more details kindly refer attached file. ''.'.",
+    "doc_id": "106715445",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Investor Presentation'. We have uploaded an updated Investors Presentation on Company's website for the benefit of Investors/Shareholders at large. For more details kindly refer attached file.",
+    "doc_id": "106731131",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — 'Intimation Of Change In Email ID Of Company's Registrar And Share Transfer Agent.'. For more details kindly refer attached file.",
+    "doc_id": "106744374",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — 'Communication To Shareholders'.",
+    "doc_id": "106744450",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Business Responsibility and Sustainability Reporting (BRSR) for the FY 2025-26.",
+    "doc_id": "106758839",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "General Updates — General Updates regarding ESG Rating by Crisil ESG Ratings & Analytics Limited.",
+    "doc_id": "106815927",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — General Updates: Ground-Breaking ceremony of 33,870 TPA Food Grade Phosphoric Acid plant PPA-II facility at Dahej. For more information kindly refer attached file",
+    "doc_id": "106824745",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — General Updates. We would like to inform that out of total capacity of 75.9 MW (Phase-1: 16.5 MW and Phase-2: 59.4 MW) of Clean Max Renewable Hybrid Power Project, 6.6 MW Hybrid Power installation (Out of Phase-1: 16.5 MW) has been made operative today. For more details kindly refer attached file.",
+    "doc_id": "106835208",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Gujarat Alkalies and Chemicals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846614",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Press release dated 05.11.2026, titled \"Press Note on Financial Results as on 30.09.2026. For more details kindly refer attached file.\".",
+    "doc_id": "106846824",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Appointment — Appointment of Shri Brijesh Patel as General Manager (Research & Development) with effect from 6th November, 2026. For more details kindly refer attached file.",
+    "doc_id": "106850623",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — General Updates. We would like to inform you that the Company has executed Share Purchase Agreement and Shareholders' Agreement among Gujarat Alkalies and Chemicals Limited (GACL), Fourth Partner Energy Private Limited and Special Purpose Vehicle (SPV) Company i.e. FPEL Bhanu Private Limited for setting up of a captive Wind-Solar Hybrid power project ( Project ) having a wind capacity of 19.8 MW &",
+    "doc_id": "106857585",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — General Updates. we would like to inform you that the Company has paid consideration of Rs. 26,000/- towards acquisition of 26% equity share capital (i.e. 2,600 equity shares of Rs. 10 each) of FPEL Bhanu Private Limited (\"SPV Company\") today i.e. on 13.11.2026.",
+    "doc_id": "106858972",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Resignation — Resignation of Shri Sekar Balasubramanian as General Manager (Materials Management) of the company w.e.f. November 16, 2026. For more details kindly refer attached file.",
+    "doc_id": "106862346",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — General Updates: Execution of Share Purchase Agreement with Clean Max Enviro Energy Solutions Limited for setting up of a captive Wind-Solar Hybrid power project ( Project ) having a wind capacity of 65 MW & solar capacity of approximately 73.92 MWp (52.80 MW (AC)) in Gujarat.",
+    "doc_id": "106874402",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — General Updates: The Company has paid consideration of Rs. 26000/- towards acquisition of 26% equity share capital (i.e. 2600 equity shares of Rs. 10 each) of Clean Max Gangotri Private Limited (''SPV Company'') today i.e. on 01.12.2026. For more details kindly refer attached file.",
+    "doc_id": "106875828",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Appointment — Appointment of Dr. M Lakshmi Kantam as Non- Executive Independent Director of the company w.e.f. May 12, 2027.",
+    "doc_id": "106881532",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Gujarat Alkalies and Chemicals (GACL) is a Gujarat government-promoted chlor-alkali maker with plants at Vadodara and Dahej. It sells caustic soda (liquid, prills and flakes) and chlorine, plus chlorine- and hydrogen-based derivatives: chlorotoluene and benzaldehyde, chloromethanes such as methylene dichloride, phosphoric acid, hydrogen peroxide, anhydrous aluminium chloride, caustic potash (KOH) and hydrazine hydrate. It sells to industrial customers in India and abroad; in Q2 FY27 domestic sales rose 29% and exports 14%. Q2 FY27 standalone revenue was about ₹1,358 crore, which management called the highest quarterly sales in two decades. The company does not state segment shares in these documents; an analyst on the call put products other than caustic soda at about 61% of Q2 sales.",
+  "new": [
+   {
+    "name": "Chlorotoluene plant ramp-up and new exports of chlorotoluene and benzaldehyde",
+    "kind": "product",
+    "what": "The chlorotoluene plant was inaugurated last year and its utilisation has ramped up to about 90%. Chlorotoluene-group prices rose almost 100% on the same quarter a year earlier, and management named it the main profitable product of the quarter. Chlorotoluene sales to the US, UK and Europe were strengthened, benzaldehyde exports to the US began, and downstream Phase 1 units are due by March 2027.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Plant inaugurated last year (FY26), per the November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "chlorotoluene downstream Phase 1 units which are going to be commissioned by March '27",
+     "market": null
+    },
+    "numbers_note": "The 'almost 100%' figure is a price uplift for the chlorotoluene group, not revenue growth. No revenue figure is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or capacity figure for chlorotoluene or benzaldehyde, so its share of the ₹4,772 crore annual sales cannot be sized.",
+    "earnings_effect": "Management named the chlorotoluene group as the leading margin contributor in Q2, with prices up almost 100% year on year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "if you would analyze the Chlorotoluene plant, the utilization has ramped up to approximately 90% since last year, same time, same period, which was the plant which was inaugurated last year"
+     },
+     {
+      "doc": "T1",
+      "quote": "Mostly it was chlorotoluene, as well as the chlorotoluene group was able to command a strong pricing uplift as compared to the previous year, same quarter, almost 100%, then Phosphoric acid about 44%"
+     },
+     {
+      "doc": "T1",
+      "quote": "We expanded the export footprint for phosphoric acid, caustic soda prills, and methylene dichloride, and strengthened Chlorotoluene sales in the U.S., U.K., and Europe, and commenced exports of Benzaldehyde to the United States."
+     }
+    ],
+    "watch": "A near-doubling of price may not last through the chemical cycle, and the size of this business against total sales is not disclosed."
+   },
+   {
+    "name": "High-purity (electronic-grade) hydrogen peroxide for semiconductors and solar cells",
+    "kind": "product",
+    "what": "In May 2026 the board approved a 5,000 TPA high-purity hydrogen peroxide plant at Dahej costing about ₹67 crore. It targets semiconductor fabrication, solar cell manufacturing and other electronics applications, end-markets the company does not now serve. It is expected to add about ₹42 crore of annual sales, with commissioning planned around January 2028.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval on 29 May 2026",
+    "numbers": {
+     "revenue_cr": 42,
+     "revenue_period": "annual, once implemented",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 67,
+     "target": "planning our electronic-grade hydrogen peroxide plant to be commissioned around January of '28",
+     "market": "niche applications in semiconductor fabrication, Solar cell manufacturing, and other advanced electronics applications"
+    },
+    "numbers_note": "₹42 crore is the company's stated expected annual revenue at full implementation.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹42 crore of stated annual revenue against ₹4,772 crore of trailing sales is about 0.9%.",
+    "earnings_effect": "Not stated. Funding is to come from internal accruals, with borrowings only for any gap.",
+    "evidence": [
+     {
+      "doc": "F024",
+      "quote": "has approved putting up 5000 TPA (100%) High Purity Grade Hydrogen Peroxide Plant at Dahej, Gujarat at an estimated investment of Rs. 67 Crores."
+     },
+     {
+      "doc": "F024",
+      "quote": "Plant when implemented would contribute to the annual sales revenue by approx. Rs. 42 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "The next financial year '28, we are planning our electronic-grade hydrogen peroxide plant to be commissioned around January of '28."
+     }
+    ],
+    "watch": "It is small, and it depends on Indian semiconductor and solar plants actually coming up and qualifying GACL's product."
+   },
+   {
+    "name": "Hydrazine hydrate (only Indian producer, indigenous technology)",
+    "kind": "product",
+    "what": "GACL says it is India's sole producer of hydrazine hydrate and that the technology was developed indigenously. The plant is in ramp-up, and the company is working on market development and better utilisation.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity, revenue or yield figure for hydrazine hydrate.",
+    "earnings_effect": "Not stated. Management asks that the business be judged over a longer horizon while it ramps up.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As you all know, hydrazine hydrate is strategically important for GACL because GACL is India's sole producer, and the technology has been developed indigenously."
+     },
+     {
+      "doc": "T1",
+      "quote": "The ramp-up will take time, and therefore, we would prefer to evaluate the business over a longer operating horizon rather than on the basis of one or two quarters."
+     }
+    ],
+    "watch": "Management did not answer a question on yields, and the ramp-up is described as slow."
+   },
+   {
+    "name": "Chlorine integration through HCl synthesis units (45% to about 75%)",
+    "kind": "capacity",
+    "what": "About 45% of the company's chlorine is used internally; the rest goes to merchant and pipeline customers. A 120 TPD HCl synthesis unit is targeted around January 2027, and the board gave in-principle approval in July 2026 for a second HCl unit, whose HCl will feed the planned phosphoric acid plant. Management expects integration to reach about 75% in two to three years, which would make caustic soda output less dependent on selling chlorine.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Second HCl unit approved in principle on 23 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 55,
+     "capex_cr": null,
+     "target": "Our aim is to reach the 75% in the next two to three years.",
+     "market": null
+    },
+    "numbers_note": "The text of filing F031 is garbled. It appears to state an approximate project cost of Rs. 55 crore for the second HCl unit, but this cannot be read cleanly, so the figure is placed in order_value_cr only as an indication and is not a confirmed capex figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These units mainly convert existing chlorine into higher-value use. No revenue figure is given.",
+    "earnings_effect": "Management declined to give an EBITDA-per-tonne effect. Higher integration is meant to protect caustic soda utilisation and realisations when chlorine prices are negative.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "A 120 TPD HCl synthesis unit targeted around January 2027, and Chlorotoluene downstream projects."
+     },
+     {
+      "doc": "T1",
+      "quote": "This percentage is likely to go up to almost 75% once our entire capex pipeline, which involves the chlorine integration plants, would be commissioned."
+     }
+    ],
+    "watch": "The benefit depends on timely commissioning and on downstream demand for the chlorine-based products."
+   },
+   {
+    "name": "Second food-grade phosphoric acid plant (PPA-II, 33,870 TPA)",
+    "kind": "capacity",
+    "what": "The board approved a 33,870 TPA food-grade phosphoric acid plant at Dahej in February 2026, and ground was broken in October 2026; commissioning is planned in FY29. Phosphoric acid prices rose about 44% year on year in Q2, and exports of the product were expanded. The plant will also take HCl from the new HCl unit.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval February 2026; ground-breaking 22 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "food-grade phosphoric acid second plant at Dahej in FY29",
+     "market": null
+    },
+    "numbers_note": "Neither the project cost nor the expected revenue is stated in the text provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity is stated (33,870 TPA) but no revenue or price figure, so its share of sales cannot be sized.",
+    "earnings_effect": "Not stated for the new plant. Phosphoric acid was among the products with strong price gains in Q2.",
+    "evidence": [
+     {
+      "doc": "F041",
+      "quote": "the Company has conducted Ground-Breaking ceremony of 33,870 TPA Phosphoric Acid plant PPA-11 facility at Dahej."
+     },
+     {
+      "doc": "T1",
+      "quote": "In FY29, we have planned our boilers as well as our KOH expansion at Vadodara, food-grade phosphoric acid second plant at Dahej."
+     }
+    ],
+    "watch": "It will not produce before FY29, by which time phosphoric acid prices may have moved."
+   },
+   {
+    "name": "Caustic potash (KOH) expansion from 120 TPD to 200 TPD",
+    "kind": "capacity",
+    "what": "The board approved moving electrolysers internally at Vadodara and raising KOH capacity from 120 TPD to 200 TPD, about two-thirds more. Management plans it for FY29.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "KOH expansion at Vadodara in FY29",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity rises by 80 TPD, but no revenue figure is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "Internal Relocation Of Electrolysers Of Caustic Soda (NaOH) And Caustic Potash (KOH) At Vadodara Complex Together With Enhancement Of Capacity Of KOH Production From 120 TPD To 200 TPD"
+     }
+    ],
+    "watch": "The project is about three years from completion."
+   },
+   {
+    "name": "Caustic soda flaking and export push into Europe",
+    "kind": "geography",
+    "what": "A 200 TPD caustic soda flaking facility at Dahej is targeted for December 2026. Management sees Europe becoming import-dependent as European capacity closes and names it a key export target for both liquid and solid caustic. It now exports about 5 KT a month of liquid caustic and 10,000 to 12,000 tonnes a month of solid caustic.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "not stated; flaker targeted for December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 14,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Europe is one of our key target to capture those markets",
+     "market": "European market is being now the import dependent largely from the Asia and US industry"
+    },
+    "numbers_note": "The 14% is the growth of total company exports in Q2, not caustic exports alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Export volumes are given in tonnes, but no prices or revenue, so the share of sales cannot be computed.",
+    "earnings_effect": "Not stated. Management says it is long-term arrangements and market diversification are meant to support realisations.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Several projects are under implementation, including cell element replacement and the 200 TPD caustic soda flaking facility at Dahej, targeted for December this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "and Europe is one of our key target to capture those markets."
+     }
+    ],
+    "watch": "Large new Indian caustic capacity could make exports necessary at lower prices rather than an extra opportunity."
+   },
+   {
+    "name": "Captive renewable power through 26%-owned SPVs (CleanMax, Fourth Partner, ABRen)",
+    "kind": "partnership",
+    "what": "GACL is taking 26% stakes in special-purpose companies that build captive wind-solar hybrid plants supplying its own factories. The first is CleanMax Sphere (75.9 MW), of which 6.6 MW began supplying power on 29 October 2026. The second is FPEL Bhanu with Fourth Partner (19.8 MW wind plus about 25 MWp solar), and the third is Clean Max Gangotri (65 MW wind plus about 73.92 MWp solar). Renewables rose to about 55% of power use in Q2 from 38%, and management aims to bring power cost down from about ₹6.95 per unit to ₹6.18 by March 2027 and below ₹6 by FY30. Power is the largest cost in chlor-alkali, so this is a cost lever rather than a sales line.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "CleanMax Sphere stake November 2025; first power on 29 October 2026; FPEL Bhanu and Clean Max Gangotri agreements November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the long-term planning by FY30 is to increase the share of RE to 80% and reduce the power cost to less than INR6",
+     "market": null
+    },
+    "numbers_note": "Equity paid into CleanMax Sphere was ₹19.42 crore (November 2025) and ₹32.33 crore (June 2026); the initial payments into FPEL Bhanu and Clean Max Gangotri were ₹26,000 each. The call put the CleanMax project at 62.7 MW against 75.9 MW in the filings. The call also gave different renewable shares: 55% in Q2, 57% in H1 and 49% 'currently'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost-saving project and produces no sales.",
+    "earnings_effect": "Lowers power cost. The average H1 power rate fell to ₹7.09 per unit from ₹7.60, and management targets ₹6.18 per unit by March 2027 and below ₹6 by FY30.",
+    "evidence": [
+     {
+      "doc": "F042",
+      "quote": "out of total capacity of 75.9 MW (Phase-1: 16.5MW and Phase-2: 59.4MW) of Clean Max Renewable Hybrid Power Project, 6.6 MW hybrid power installation (out of Phase-1: 16.5MW) has been made operative today."
+     },
+     {
+      "doc": "T1",
+      "quote": "The power cost is likely to reduce to INR6.18 per kWH."
+     },
+     {
+      "doc": "T1",
+      "quote": "And the long-term planning by FY30 is to increase the share of RE to 80% and reduce the power cost to less than INR6."
+     }
+    ],
+    "watch": "The ABRen project is already delayed, and the savings depend on the remaining capacity being commissioned on time."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-02-13",
+    "what": "A five-year contract to supply about 20,000 Nm³ a day of hydrogen by a newly built pipeline at Dahej",
+    "customer": "NOCIL Limited",
+    "value_cr": 9,
+    "new_segment": false,
+    "doc": "F015",
+    "quote": "This will contribute annual revenue of about Rs. 9 Crores, marking another milestone in the Company’s growth journey."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-11",
+    "kind": "acquisition",
+    "with": "Cleanmax Sphere Energy Private Limited (Clean Max Enviro Energy Solutions)",
+    "what": "Further equity contribution to keep a 26% stake in the SPV building a 75.9 MW renewable hybrid power project",
+    "opens": "Captive renewable power at lower cost",
+    "value_cr": 32.33,
+    "doc": "F026",
+    "quote": "The Company has paid total consideration of Rs. 32,32,97,915/- towards further acquisition, to maintain 26% Shareholding in Cleanmax Sphere Energy Private Limited today"
+   },
+   {
+    "date": "2026-11-12",
+    "kind": "acquisition",
+    "with": "Fourth Partner Energy Private Limited (SPV: FPEL Bhanu Private Limited)",
+    "what": "A 26% stake in the SPV for a captive 19.8 MW wind and about 25 MWp solar hybrid project",
+    "opens": "More captive renewable power",
+    "value_cr": null,
+    "doc": "F046",
+    "quote": "As per the Share Purchase Agreement, GACL will acquire 26% (twenty-six percent) shareholding of FPEL Bhanu Private Limited, a subsidiary Company of Fourth Partner Energy Private Limited."
+   },
+   {
+    "date": "2026-11-30",
+    "kind": "acquisition",
+    "with": "Clean Max Enviro Energy Solutions Limited (SPV: Clean Max Gangotri Private Limited)",
+    "what": "A 26% stake in the SPV for a captive 65 MW wind and about 73.92 MWp solar hybrid project",
+    "opens": "The largest step so far towards the 80% renewables target",
+    "value_cr": null,
+    "doc": "F049",
+    "quote": "GACL will acquire 26% shareholding of Clean Max Gangotri Private Limited, a subsidiary Company of Clean Max Enviro Energy Solutions Limited."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "ABRen",
+    "what": "A long-term renewable power supply arrangement whose commissioning has been delayed",
+    "opens": "Renewable power for the company's plants",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "there was a delay in commissioning of our long-term RE of ABRen."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Kearney",
+    "what": "The consultant preparing the company's growth and diversification strategy under Project Ahvaan",
+    "opens": "New products to be identified for diversification",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "we have our partners, Kearney, which is preparing our growth strategy."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Chlorine prices have moved up from deeply negative levels, which supports the combined caustic-chlorine realisation (ECU)",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The chlorine prices has been substantially negative, which has improved significantly during the quarter to maintain the ECU levels."
+   },
+   {
+    "condition": "Caustic soda prices after September were better than in Q2",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Current market realizations are better than Q2, especially if you are talking about the caustic soda."
+   },
+   {
+    "condition": "European chlor-alkali capacity is closing, making Europe reliant on imports",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "quite a few capacities are phasing out and European market is being now the import dependent largely from the Asia and US industry."
+   },
+   {
+    "condition": "Large new caustic soda capacity is coming up in India",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The large capacities which are coming, while as GACL, we are focusing on our cost and market penetrations and improve efficiencies."
+   },
+   {
+    "condition": "Grid (DISCOM) power tariffs have risen, offsetting part of the renewable savings",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "this particular quarter there were certain contributing factors like rise in the DISCOM power rates by about INR0.45."
+   }
+  ],
+  "summary": "GACL is a commodity chlor-alkali producer whose results have improved sharply. Q2 FY27 sales rose about 25%, and standalone EBITDA rose to ₹222 crore from ₹133 crore, mostly on better prices for chlorotoluene, phosphoric acid, hydrogen peroxide and caustic soda, and chlorine prices turning less negative. The most visible new contributor is the chlorotoluene plant inaugurated last year: it now runs at about 90% utilisation, its prices have nearly doubled, and exports of chlorotoluene and benzaldehyde have begun, though its revenue is not disclosed. The project pipeline is mostly more of the same or adjacent: HCl units to lift chlorine integration from 45% to about 75%, a second food-grade phosphoric acid plant, KOH expansion, a caustic flaker, and a ₹67 crore electronic-grade hydrogen peroxide plant expected to add about ₹42 crore a year (under 1% of sales) from 2028. The largest earnings lever is a cost one: captive renewable power through 26%-owned SPVs, with power cost targeted to fall from about ₹6.95 per unit to ₹6.18 by March 2027 and below ₹6 by FY30. Management's aim of ₹10,000 crore-plus revenue at over 20% EBITDA margin by FY2031 is explicitly called an aspiration, not guidance, and no capex figure is given for it. Still unproven: how lasting the price gains are, the ramp-up of hydrazine hydrate, timely renewable commissioning (ABRen is already late), and the effect of large new Indian caustic capacity.",
+  "nothing_new_because": null
+ }
+}

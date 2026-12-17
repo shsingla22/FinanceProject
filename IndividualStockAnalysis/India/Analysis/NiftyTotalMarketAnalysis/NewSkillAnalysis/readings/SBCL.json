@@ -1,0 +1,741 @@
+{
+ "symbol": "SBCL",
+ "stamp": "c8e7bc978487b2d86c3b5079fc4dc412",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:16:51",
+ "usage": {
+  "input": 148984,
+  "output": 12496,
+  "seconds": 105
+ },
+ "cost_usd": 0.845856,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 677.0,
+   "sales_prev_ttm_cr": 529.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 198.0,
+   "sales_growth_latest_quarter": 0.44525547445255476,
+   "opm_pct": 25.0,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 729
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856190",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106741205",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106640920",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106533070",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450363",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106730937",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-05-20",
+    "title": "Investor presentation",
+    "doc_id": "106631277",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on November 12, 2025.",
+    "doc_id": "106439265",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Shivalik Bimetal Controls Limited has submitted to the Exchange, the Unaudited standalone & Consolidated financial results for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106439289",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a Press Release dated November 12, 2025",
+    "doc_id": "106439800",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — 'Transcript of Extra Ordinary General Meeting held on today i.e 18th November, 2025 '.",
+    "doc_id": "106448969",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "General Updates — General Updates - Disclosure under Regulation 31 A(3)(vii) of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106448976",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106510958",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Minor fire incident at main plant; no casualties and no damage to equipment\".",
+    "doc_id": "106510995",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Shivalik Bimetal Controls Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521829",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Capacity addition — process of setting up the new manufacturing facility at Pune, Maharashtra to produce the Automotive Busbar/connectors and /or their subsequent assemblies.",
+    "doc_id": "106521925",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press Release dated February 5, 2026\".",
+    "doc_id": "106521936",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Press Release — a press release dated March 31, 2026, titled \"Shivalik Bimetal Controls Limited (SBCL) announces open market acquisition of shares by Promoter & Promoter Group\".",
+    "doc_id": "106575525",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'Intimation regarding request received from M/s Solan Developers Private Limited for Reclassification from \"Promoter and Promoter Group\" Category to \"Public\" Category pursuant to Regulation 30 & 31A of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106617182",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Shivalik Bimetal Controls Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106627710",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — Board of Directors at its meeting held today i.e 18th May, 2026, recommended a final dividend of Rs. 2/- per equity shares.",
+    "doc_id": "106627999",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026",
+    "doc_id": "106628023",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — General Updates on Pune Plant",
+    "doc_id": "106628073",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — General Updates - Approval of Board to file application for NOC w.r.t request received for Reclassification under Regulation 31A of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106628121",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — General Updates - Annual Secretarial Compliance Report for the year ended March 31, 2026",
+    "doc_id": "106628147",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Disclosure Under Regulation 31A Of SEBI (LODR) Regulations, 2015 - Promoter Reclassification",
+    "doc_id": "106636325",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — Annual Secretarial Compliance Report for the year ended March 31, 2026",
+    "doc_id": "106639279",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106685471",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — General Updates - Intimation of Consent to operate for Pune Facility (Phase-I) from Maharashtra Pollution Control Board.",
+    "doc_id": "106699908",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Press Release — a press release dated July 16, 2026, titled \"Shivalik Bimetal Controls Limited receives Consent to Operate (CTO) for Pune facility (Phase-I)\".",
+    "doc_id": "106700057",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Shivalik Bimetal Controls Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106728759",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Announcement Under Regulation 30 (LODR) - Resignation Of Statutory Auditors Of Wholly Owned Subsidiaries",
+    "doc_id": "106729247",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Resignation — Resignation of as Chief Financial Officer of the company w.e.f. October 31, 2026.",
+    "doc_id": "106729372",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Press Release dated 06th August, 2026\".",
+    "doc_id": "106729540",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106729596",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — Business Responsibility and Sustainability Reporting for the FY 2025-26",
+    "doc_id": "106736309",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Dispatch of letter to Shareholders having link and QR code to access the Notice of 42nd AGM and Annual Report for the FY 2025-26",
+    "doc_id": "106738870",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Agreements — Agreements for granting of loan to its Wholly Owned Subsidiary.",
+    "doc_id": "106752677",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Update on Pune Facility (Phase-II)",
+    "doc_id": "106754447",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Shivalik Bimetal Controls Limited has informed under Regulation 31A w.r.t Receipt of NOC from Stock Exchange s on Promoter Reclassification application",
+    "doc_id": "106763158",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — violation of Code of Conduct under SEBI (PIT) Regulations, 2015'.",
+    "doc_id": "106764688",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Change in Management — 1) appointment of statutory auditors and 2) Retire by rotation of Mr. Kabir Ghumman",
+    "doc_id": "106766199",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106772795",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Shivalik Bimetal Controls Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844030",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Bonus — Shivalik Bimetal Controls Limited has informed the Exchange that the Board of Directors at its meeting held on November 04, 2026, have considered and approved bonus at the ratio of 2 : 1, i.e 2 Equity Shares for every 1 Equity Shares held.",
+    "doc_id": "106844114",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Updates — 'reporting to stock exchange regarding violations under SEBI (PIT) Regulations, 2015'.",
+    "doc_id": "106866450",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Appointment — Appointment of Ms. Pooja Sachdeva as Company Secretary & Compliance Officer of the company w.e.f. December 08, 2026.",
+    "doc_id": "106880155",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106881307",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Shivalik Bimetal Controls makes precision metal components that sense current, switch circuits and protect against overheating. It sells to more than 300 OEM and Tier-1 customers in 38 countries, mainly switchgear, automotive and EV, smart meter and appliance makers. It has three segments: shunt resistors (made by electron-beam welding), thermostatic bimetals and electrical contacts (silver contacts, made through the wholly owned subsidiary SEPPL). In FY26 consolidated revenue of ₹570.86 crore split shunts 40.27%, bimetals 40.37% and contacts 19.37%; in Q1 FY27 the split was 37%, 35% and 28%. Exports were about 54–57% of sales.",
+  "new": [
+   {
+    "name": "Busbar, cell-connecting-system (CCS) and PCBA assemblies from the new Pune plant",
+    "kind": "business_line",
+    "what": "Shivalik is moving forward from supplying welded strip and shunts to making complete EB-welded busbar, CCS and PCB assemblies, first for EV two-wheeler battery packs. Four-wheeler and battery-storage (BESS) designs are at early stages. It leased a plant in Pune and received Consent to Operate for Phase I in July 2026, and is seeking approvals for Phase II. It supplies one two-wheeler program in mass production, and two or three more programs are at advanced prototyping or testing. This matters because each assembly is worth far more than the components alone (₹2,000–3,000 per two-wheeler pack, per management), so it could add a large new block of revenue.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Business opportunities worked on from around mid-2025. The board approved the Pune plant in February 2026. Launch was deferred from April 2026 pending approvals. Phase I Consent to Operate came on 15 July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 20,
+     "target": "₹100–200 crore of assembly business by FY28 if opportunities convert; even ₹200–250 crore would be about 15–18% of total revenue by end-FY28 (T1)",
+     "market": "Assembly value of about ₹2,000–3,000 per two-wheeler, of which 60–65% is material; more than ₹5,000 in some four-wheeler applications (T4)"
+    },
+    "numbers_note": "Capex is stated as '200 million rupee' (₹20 crore) in T4 and as ₹20–25 crore in T2. In T1 management said assembly revenue in the standalone business in Q2 FY27 was 'very minimal', 'maybe somewhere around 5 to 7' crore, and was hedged. The targets have changed over time. In February 2026 (T4) management said ₹70–80 crore in FY27, ₹150–200 crore in FY28 and ₹250–300 crore in FY29. In August 2026 (T2) it said 10–15% of a ₹300–400 crore potential in year 1. The latest call (T1) frames ₹100–200 crore for FY28 as an opportunity, not a certainty.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management says ₹100–200 crore is reachable by FY28, and that even ₹200–250 crore would be about 15–18% of total revenue then. Against trailing sales of ₹677 crore, ₹100–200 crore is roughly 15–30%.",
+    "earnings_effect": "The margin is lower than the core business: EBITDA of about 15–16% versus 26–27% for legacy products. Management expects blended EBITDA margin to fall by about 1.5–2.5 points as assemblies scale, while absolute profit rises. Capex is small because the costly welding capacity already exists at Solan.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we can anywhere between 100 to 200 crores, somewhere in between that number can be looked at for from just that assembly business."
+     },
+     {
+      "doc": "T1",
+      "quote": "comes with a expected lower EBITDA margin of maybe 15-16% as opposed to, you know, maybe 26-27% or on those lines."
+     },
+     {
+      "doc": "T2",
+      "quote": "you know, somewhere in the range of 300 to 400 crores, and to in about 3 years' time, out of which we see maybe about 10-15% revenue coming in year 1."
+     }
+    ],
+    "watch": "Revenue is still minor, the plant start slipped, and qualification cycles and EV demand at a few customers decide timing; management itself has cut the FY27 framing over the year."
+   },
+   {
+    "name": "Shift from shunt strip to finished, high value-add shunt resistor components",
+    "kind": "product",
+    "what": "Shivalik used to sell large volumes of welded strip, which customers such as its large US customer cut into resistors themselves. It now makes the finished resistor components and often ships them directly to the customer's end users, mostly in Asia. Strip sales fell to about one-third of the prior year's level by Q1 FY27. Shunt volumes are falling in kilograms while revenue and margins rise. New component business with Japanese customers, including Denso, has also begun.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Component capability was built from 2019–2020. Conversion accelerated in late 2025 and 2026, partly because of US tariffs.",
+    "numbers": {
+     "revenue_cr": 68.21,
+     "revenue_period": "Q1 FY27 (standalone shunt segment)",
+     "share_of_sales_pct": 37,
+     "growth_pct": 18.72,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Baseline shunt growth of '13-14 to a 18-19%' was guided in February 2026 (T4); in T1 management expects 'at least a few more quarters' of value-added growth",
+     "market": "EV shunt market of $2.98B (2024) rising to $4.09B (2029), per the presentation"
+    },
+    "numbers_note": "The share figure is the Q1 FY27 consolidated segment mix from P1. Part of the revenue growth comes from higher copper prices; management says growth would be 25–26% at constant commodity prices.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Shunts are already 37% of consolidated sales (₹68.21 crore in Q1 FY27), and management says most old strip business has already converted.",
+    "earnings_effect": "Higher margin. Management attributes most of the EBITDA margin expansion to this shift, and standalone EBITDA margin reached 27.52% in Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we are sending less of material and more of value-add."
+     },
+     {
+      "doc": "T2",
+      "quote": "our strip sales in shunts has come down to nearly one-third of what it was last year, that same quarter."
+     },
+     {
+      "doc": "P1",
+      "quote": "Shunt Resistors: Revenue increased 18.7% to ₹68.2 crore, led by India, Europe and the Americas."
+     }
+    ],
+    "watch": "Volumes in kilograms are falling, and growth depends on a few large customers' program forecasts holding."
+   },
+   {
+    "name": "New electrical-contacts plant (SEPPL, Waknaghat) and capacity-led contacts growth",
+    "kind": "capacity",
+    "what": "The wholly owned contacts subsidiary moved into a new, more automated plant, which became fully functional around July 2026. The plant received Consent to Operate in July 2026. Customers that had deferred orders while capacity was constrained are now giving Shivalik more of their business. Contacts revenue roughly doubled year on year, about half of that from higher silver prices.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "The new plant was partially ready from 2025 and fully functional around June–July 2026. Consent to Operate was received on 3 July 2026.",
+    "numbers": {
+     "revenue_cr": 50.63,
+     "revenue_period": "Q1 FY27",
+     "share_of_sales_pct": 28,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 55% capacity utilisation by end of this year on a plant with about ₹400 crore revenue potential at current silver prices (T1); contacts expected at 30–35% of consolidated revenue (T2)",
+     "market": null
+    },
+    "numbers_note": "The share is from the Q1 FY27 segment mix in P1. Revenue is inflated by silver prices: management says 40–50 points of the roughly 100% growth came from materials.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Contacts were 28% of Q1 FY27 sales, and management guides 30–35% of consolidated revenue. The plant can reach about ₹400 crore of revenue at current silver prices.",
+    "earnings_effect": "The margin is lower than the core business because of precious-metal input, which pulls consolidated gross margin down. Management says silver moves have minimal effect on margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We had originally, at this capex set up this plant at approximately a 300-350 crore revenue potential, but that was calculated at half the silver value."
+     },
+     {
+      "doc": "T1",
+      "quote": "So if we see that our contacts business has grown nearly, you know, more than, I think, 100% or so, out of which 40-50% is only because of materials"
+     },
+     {
+      "doc": "F021",
+      "quote": "Engineered Products Private Limited, Wholly Owned Subsidiary of the Company is in receipt of"
+     }
+    ],
+    "watch": "Reported growth is heavily inflated by silver, so a silver price fall would cut revenue sharply even if volumes hold."
+   },
+   {
+    "name": "Specialised metallurgical materials for electronics (planned new vertical)",
+    "kind": "business_line",
+    "what": "Management is evaluating entry into a specialised metal material used widely in electronic applications and made by very few companies worldwide. It is talking to a technology partner, possibly through a JV. It has gone 'quite deep' into the development, but has not named the product, partner or investment.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Discussed from late 2025 (T5); partner talks described in August 2026 (T2); 'very, very soon' in November 2026 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capex or market size is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we are very interested in expanding into certain types of special materials, metals that go into electronic applications."
+     },
+     {
+      "doc": "T1",
+      "quote": "We've gone down quite deep into this development, and something will be happening in this area very, very soon."
+     },
+     {
+      "doc": "T2",
+      "quote": "there are two areas where we are working with potential you know, technology partner or a JV kind of a setup."
+     }
+    ],
+    "watch": "No deal has been announced, and a 'next call' disclosure promised in August had still not happened by November."
+   },
+   {
+    "name": "EB-welded automotive fuses",
+    "kind": "product",
+    "what": "Shivalik is working on special-purpose automotive fuses, such as those used in power-window and tailgate assemblies, that could use its EB welding. It is in talks with fuse makers about a technology partnership or a small acquisition. The latest call (T1) did not mention this project.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Discussed from February 2026 (T4) and August 2026 (T2).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Similarly, there's another project which is related to automotive fuses."
+     },
+     {
+      "doc": "T4",
+      "quote": "So we are looking at um you know there are certain types of automotive fuses that we are working on"
+     }
+    ],
+    "watch": "The project was absent from the latest call, so it may have been deprioritised."
+   },
+   {
+    "name": "Local sourcing of nickel-alloy raw materials",
+    "kind": "technology",
+    "what": "Shivalik is developing Indian suppliers for alloys it now imports. The aims are to cut inventory days, which are around 200, and to reduce reliance on imports. Management expected about 20–25% of raw material to be sourced locally first, rising toward 50% later.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Discussed from November 2025; described as 'second stage of development' in May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Local sourcing of 20–25% of raw material first, about 50% later; about 30 days lower working capital at 50% (T5)",
+     "market": null
+    },
+    "numbers_note": "This is a cost and working-capital initiative, not a source of sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It adds no revenue. The benefit is stated as about 30 fewer working-capital days.",
+    "earnings_effect": "There is no initial cost saving. The benefits are lower inventory and lower interest costs over time.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "about 20–25% of our total raw material consumption we should be able to source locally"
+     }
+    ],
+    "watch": "Inventory days stayed at 203 in Q1 FY27, so the benefit has not yet shown."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Orders for EV cell-connecting-system and busbar assemblies, with supply starting March–April 2026; steady production for one two-wheeler OEM program through its battery-pack supplier",
+    "customer": "Unnamed major two-wheeler EV OEM (through its battery-pack supplier, under NDA)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "we have orders in hand which we have to supply from before in fact starting in March"
+   },
+   {
+    "date": null,
+    "what": "Component orders from its large US resistor customer for new high-accuracy designs used by global EV makers",
+    "customer": "Vishay",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "that business we are already getting now it's part of our uh revenue at this point"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Vishay",
+    "what": "A white-label agreement to supply finished resistor components directly to Vishay's customers, mostly outside the US",
+    "opens": "Direct supply of finished components in place of strip, avoiding US tariffs and adding value per unit",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "now with Vishay we also have a white label agreement to supply directly to some of its customers."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Unnamed technology partner (under NDA)",
+    "what": "Talks on a technology partnership or JV for a specialised metallurgical material used in electronics",
+    "opens": "A new electronics-materials vertical",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "there are two areas where we are working with potential you know, technology partner or a JV kind of a setup."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Unnamed fuse manufacturers",
+    "what": "Talks on a technology partnership or small acquisition for EB-welded automotive fuses",
+    "opens": "The automotive fuse market",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So, we are also, again, with some fuse manufacturers, we are in talks as to which one we could materialize."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "India is localising EV battery packs and BMS supply chains in place of Chinese imports, creating local demand for Shivalik's components and assemblies",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "India in general is undergoing a shift where reliance on China for complete battery packs is, you know, exponentially decreasing"
+   },
+   {
+    "condition": "Domestic relay manufacturing for smart meters is growing, so smart-meter-related revenue doubled in FY26",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "doubled our revenue coming from smart meter applications."
+   },
+   {
+    "condition": "US tariffs, including 50% Section 232 duties on copper and steel strip, made strip exports unviable and pushed customers to buy finished components",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "So in a way other than this temporary hiccup of a quarter or so we have actually seen that the tariffs have worked in our favor."
+   },
+   {
+    "condition": "Copper and silver prices have risen sharply; these costs are largely passed through, so they inflate revenue but barely affect margins",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "some part of the growth is contributed by material value going up."
+   },
+   {
+    "condition": "Indian switchgear demand is recovering after a period of customer destocking, lifting domestic bimetal volumes",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the outlook generally in India now for the next two or three quarters for medium and low voltage,"
+   }
+  ],
+  "summary": "The main new business is EV busbar, cell-connecting-system and PCBA assemblies, made from a new Pune plant that received Phase I approval in July 2026. One two-wheeler program is in mass production and two or three more are near conversion, but assembly revenue in Q2 FY27 was still minor (about ₹5–7 crore in the standalone business). Management now frames ₹100–200 crore of assembly revenue by FY28, about 15–18% of total sales, at EBITDA margins of 15–16% against 26–27% for the core. If that happens, absolute profit rises while the blended margin falls by about 1.5–2.5 points. The stronger near-term driver is an adjacent shift: shunts are moving from strip to finished high-margin components, which drove the 44.5% sales growth in the latest quarter and the margin expansion. The new contacts plant also matters, though part of its growth comes from silver prices. Further out, management is working toward a specialised electronics-materials vertical and EB-welded automotive fuses through partners, but no deal or figures have been disclosed. The open questions are the timing of assembly qualifications, how far reported growth depends on copper and silver prices, and whether the electronics-materials plan becomes a real business.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,961 @@
+{
+ "symbol": "SMLMAH",
+ "stamp": "d8195ca5cd95cf9dbcf8191ce001dfa0",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:06:37",
+ "usage": {
+  "input": 41300,
+  "output": 10234,
+  "seconds": 83
+ },
+ "cost_usd": 0.36988,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3065.0,
+   "sales_prev_ttm_cr": 2504.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 670.0,
+   "sales_growth_latest_quarter": 0.2072072072072073,
+   "opm_pct": 4.3,
+   "industry": "Commercial Vehicles",
+   "broad_industry": "Agricultural, Commercial & Construction Vehicles",
+   "market_value_rank": 586
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-04-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106600022",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106716473",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-04-20",
+    "title": "Investor presentation",
+    "doc_id": "106594380",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "Action(s) initiated or orders passed — Directions from The Dispute Resolution Panel-1 of Income Tax",
+    "doc_id": "106452526",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2025",
+    "doc_id": "106457797",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106458205",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — Report For The Month Of November 2025",
+    "doc_id": "106463030",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106465337",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106470349",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Monthly Business Updates — Monthly Business Updates- sales fig for the month of December 2025",
+    "doc_id": "106484820",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106491792",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — Board meeting held on January 16, 2026- Un-audited Financial Results for the third quarter and nine months ended on 31st December, 2025 along with Limited Review Report issued by the Statutory Auditors of the Company.",
+    "doc_id": "106499323",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — SML Mahindra Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025- Un-audited Financial Results for the third quarter and nine months ended on 31st December, 2025 along with Limited Review Report issued by the Statutory Auditors of the Company.",
+    "doc_id": "106499331",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Monthly Business Updates — Monthly Business Updates - sales for the month of January 2026",
+    "doc_id": "106514985",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-08",
+    "title": "Monthly Business Updates — Report for the month of January 2026",
+    "doc_id": "106525501",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "General Updates — General Updates Response- Clarification on Price movement",
+    "doc_id": "106535414",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "General Updates — Change in Corporate Office Address of the Company",
+    "doc_id": "106542776",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106545380",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Monthly Business Updates — Sales Figure for the month of February 2026",
+    "doc_id": "106547588",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-08",
+    "title": "Monthly Business Updates — Report for the month of February 2026",
+    "doc_id": "106552359",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Cessation — Cessation of Mr. Anuj Kumar Sethi as AVP Corporate Planning, IT and Special Application Cell and Senior Management Personnel of the company w.e.f. March 31, 2026.",
+    "doc_id": "106576509",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Monthly Business Updates — Monthly Business Updates- Sales Fig for the month of March 2026",
+    "doc_id": "106576635",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Monthly Business Updates — Report for the month of March 2026",
+    "doc_id": "106583412",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Outcome of Board Meeting — SML Mahindra Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106594369",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Outcome of Board Meeting — SML Mahindra Limited has submitted to the Exchange, the Outcome of Board Meeting held on 20th April 2026",
+    "doc_id": "106594370",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — the 42nd Annual General Meeting of the Members of the Company will be held on 21st July, 2026 (Tuesday).",
+    "doc_id": "106594418",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Monthly Business Updates — Monthly Business Updates - Sales Fig for the month of April 2026",
+    "doc_id": "106606724",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Monthly Business Updates — Report for the month of April 2026",
+    "doc_id": "106614236",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "General Updates — Notice to Shareholders Related to Transfer of Unclaimed Dividend to Investor Education and Protection Fund (IEPF) Account",
+    "doc_id": "106637702",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Notice To Shareholders Related To Transfer Of Equity Shares Of The Company To Investor Education And Protection Fund (IEPF) Account",
+    "doc_id": "106648413",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Monthly Business Updates — Monthly Business Updates-Sales for the month of May 2026",
+    "doc_id": "106650442",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Monthly Business Updates — Monthly Business Updates - Report for the month of May 2026",
+    "doc_id": "106657493",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting - Intimation under Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )",
+    "doc_id": "106660235",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Outcome of Board Meeting — Cessation of Dr. Venkataraman Srinivas (DIN: 11163042) as Executive Director & Chief Executive Officer of the Company with effect from the close of 30th June, 2026 on account of his transition to a newrole within the Mahindra Group. Consequently, he will cease to be a Director and Key ManagerialPersonnel of the Company under the Companies Act, 2013 and the SEBI Listing Regulations with effect from",
+    "doc_id": "106660245",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106660257",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106660258",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Cessation — Cessation of Dr. Venkataraman Srinivas (DIN: 11163042) as Executive Director & Chief Executive Officer of the Company with effect from the close of 30th June, 2026 on account of his transition to a new role within the Mahindra Group. Consequently, he will cease to be a Director and Key Managerial Personnel of the Company under the Companies Act, 2013 and the SEBI Listing Regulations with effect fr",
+    "doc_id": "106660259",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Cessation — Cessation of Dr. Venkataraman Srinivas (DIN: 11163042) as Executive Director & Chief Executive Officer of the Company with effect from the close of 30th June, 2026 on account of his transition to a new role within the Mahindra Group. Consequently, he will cease to be a Director and Key Managerial Personnel of the Company under the Companies Act, 2013 and the SEBI Listing Regulations with effect fr",
+    "doc_id": "106660260",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106662851",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "General Updates — Letter to shareholders - Providing the weblink to access the Notice of the 42nd Annual General Meeting and the Annual Report for FY 2025-26.",
+    "doc_id": "106678574",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 30, 2026.",
+    "doc_id": "106680797",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Intimation under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )",
+    "doc_id": "106681997",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Monthly Business Updates — Monthly Business Updates-Sales Fig for the month of June 2026",
+    "doc_id": "106682615",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Monthly Business Updates — Monthly Business Updates- Report for the month of June 2026",
+    "doc_id": "106690779",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — SML Mahindra Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106703805",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 20, 2026.",
+    "doc_id": "106703806",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Chairman's Presentation at the 42nd Annual General Meeting",
+    "doc_id": "106704632",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — revised PDF file of Chairman's Presentation at the 42nd Annual General Meeting",
+    "doc_id": "106705384",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Acquisition of Mahindra & Mahindra s Truck and Bus Division by the Company on a Slump Sale basis under Business Transfer Agreement",
+    "doc_id": "106715153",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Acquisition of Mahindra & Mahindra s Truck and Bus Division by the Company on a Slump Sale basis under Business Transfer Agreement",
+    "doc_id": "106715173",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106719727",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Monthly Business Updates — Monthly Business Updates - Sales Fig for the month of July 2026",
+    "doc_id": "106720469",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of July 2026",
+    "doc_id": "106733043",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — General Updates regarding Additional information to the shareholders - Dissemination of Business Valuation Report and Fairness Opinion referred to in the Postal Ballot Notice dated 7th August 2026",
+    "doc_id": "106756592",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of August 2026",
+    "doc_id": "106763494",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of August 2026",
+    "doc_id": "106774642",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of September 2026",
+    "doc_id": "106804173",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Monthly Business Updates — monthly Business Updates",
+    "doc_id": "106811320",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 12, 2026.",
+    "doc_id": "106814537",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Cessation — Cessation of Mr. Pushkar Patwardhan as the Chief Financial Officer and Key Managerial Personnel of the Company with effect from close of 19th October, 2026.",
+    "doc_id": "106814577",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Appointment — Appointment of Ms. Manaswini Goel as the Chief Financial Officer and Key Managerial Personnel of the Company, designated as Interim Chief Financial Officer, for a period from 20th October, 2026 to 31st December, 2026.",
+    "doc_id": "106814578",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Appointment — Appointment of Mr. Surender Kalra as the Chief Financial Officer and Key Managerial Personnel of the Company with effect from 1st January, 2027.",
+    "doc_id": "106814579",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Appointment — Appointment of Mr. Ashudeep Saddi as Chief Human Resources Officer (CHRO) and Senior Management Personnel of the Company effective 19th October, 2026",
+    "doc_id": "106814580",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Updates — Intimation under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )'.",
+    "doc_id": "106814606",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106815012",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Outcome of Board Meeting — SML Mahindra Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106822033",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 19, 2026 for unaudited Financial results for the quarter and half year ended on September 30, 2026",
+    "doc_id": "106822040",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Updates — Amendment to the Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information'.",
+    "doc_id": "106822294",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of October 2026",
+    "doc_id": "106838742",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 06, 2026 has inter-alia, considered and approved raising of funds through the issuance of fully paid-up equity shares of the Company of the face value of Rs. 10/- each by way of a rights issue (the \"Rights Issue\") for an amount not exceeding Rs. 1450 Crore (Rupees One Thousand Four Hundred and Fifty Crore) to the eligible equity shareholders of the Company",
+    "doc_id": "106849707",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Rights Issue — SML Mahindra Limited has informed the Exchange that Board of Directors at its meeting held on November 06, 2026, has decided to issue equity shares on rights basis. The Board of Directors of the Company in its meeting held today i.e. 6th November, 2026 has inter-alia, considered and approved raising of funds through the issuance of fully paid-up equity shares of the Company of the face value of Rs",
+    "doc_id": "106849712",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of October 2026",
+    "doc_id": "106853328",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Rights Issue — SML Mahindra Limited has informed the Exchange that Board of Directors at its meeting held on November 16, 2026, has decided to issue equity shares on rights basis in the ratio of 2 : 7, i.e 2 Equity Shares for every 7 Equity Shares held. Rights Issue Price is Rs. 3506 per share.",
+    "doc_id": "106862871",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 16, 2026.",
+    "doc_id": "106862874",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release — a press release dated November 16, 2026, titled \"SML Mahindra to raise upto Rs. 1450 crore through Rights Issue \".",
+    "doc_id": "106862881",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Outcome of Board Meeting — Intimation under Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) Appointment of Senior Management Personnel of the Company",
+    "doc_id": "106862890",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Rights Issue — Pursuant to the above and the in-principle approval received from National Stock Exchange of India Limited ( NSE ) and BSE Limited ( BSE , and together with NSE, the Stock Exchanges ) vide their letters, dated 16th November, 2026 and 16th November, 2026, respectively, for the proposed Rights Issue of the Company, we inform you that the Board of Directors of the Company has, at its meeting held tod",
+    "doc_id": "106862896",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Appointment — Appointment of Mr. Ashish Kundra as the Head - Marketing, Trucks & Buses and Senior Management Personnel of the Company with effect from 1st April, 2027",
+    "doc_id": "106862900",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — Letter Of Offer For Rights Issue Of Equity Shares.",
+    "doc_id": "106864142",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2026",
+    "doc_id": "106874929",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2026",
+    "doc_id": "106881764",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Intimation on closure of the Issue Period of the Rights Issue'.",
+    "doc_id": "106881935",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Updates — Update on the Newspaper Publication of advertisement pertaining to the basis of allotment of 41,34,756 fully paid-up Rights Equity Shares of the Company made on 12th December 2026",
+    "doc_id": "106886611",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "SML Mahindra (formerly SML Isuzu) makes intermediate and light commercial vehicles (ILCV) in India. These are cargo trucks and passenger buses, with school, staff and institutional buses its stronghold. Mahindra & Mahindra took a 58.96% controlling stake on 1 August 2025. In FY26 the company sold 5,412 cargo vehicles, with a 3.6% share of ILCV trucks, and 11,220 passenger vehicles, with a 16.0% share of ILCV buses, where it is the #3 player. FY26 revenue was ₹2,838 crore and PAT ₹160 crore. The documents do not split revenue by segment, but by units buses were about two-thirds of FY26 volume. Sales for the four quarters to September 2026 were ₹3,065 crore, against ₹2,504 crore a year earlier. The latest quarter's operating margin was 4%.",
+  "new": [
+   {
+    "name": "Acquisition of Mahindra & Mahindra's Truck and Bus Division (MTBD)",
+    "kind": "acquisition",
+    "what": "On 29 July 2026 the board approved buying its parent M&M's Truck and Bus Division as a going concern on a slump-sale basis for ₹525 crore. The deal includes employees, assets, intellectual property and contracts, and needs shareholder approval; a postal ballot notice was issued on 7 August 2026. This would put both truck-and-bus brands of the Mahindra group inside the listed company. Management's combined aspirations are top-3 in ILCV trucks and buses, a 10-12% market share by FY31 (now about 6%), and about ₹15,000 crore of revenue around FY31. In April the chairman had declined to discuss a merger ('give us some more time'); the July filing is that step.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval 29 July 2026; BTA to be executed on or before 7 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 525,
+     "capex_cr": null,
+     "target": "around FY31, we are talking targeting 15,000 crores; market share aspiration of 10 to 12% with both brands combined presence, which right now is at 6",
+     "market": "In the 3.5 tonne plus segment the industry revenue pool last year was ₹1,25,000 crore, of which the combined Mahindra truck and bus business holds 6 to 7%"
+    },
+    "numbers_note": "₹525 crore is the consideration paid, subject to working-capital adjustments; it is not revenue. The documents give no revenue or profit for MTBD. The ₹15,000 crore FY31 figure is a combined group aspiration, not a forecast for the listed company. A ₹1,449.65 crore rights issue was approved in November 2026 and allotted in December 2026; the documents shown do not state its use of proceeds. The filings also do not show completion of the MTBD transfer.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue for MTBD, so its share of the enlarged company cannot be worked out. The only sizing is the combined aspiration of about ₹15,000 crore around FY31, against ₹3,065 crore of SML trailing sales, which implies the combined business would be several times today's SML.",
+    "earnings_effect": "Management says combined profitability will improve through sourcing, aggregate, manufacturing and engineering synergies. It does not quantify the effect or give MTBD's margins.",
+    "evidence": [
+     {
+      "doc": "F047",
+      "quote": "for a consideration of Rs. 525 crore, subject to working capital adjustments as set out in BTA."
+     },
+     {
+      "doc": "T1",
+      "quote": "See, in the Global Investor Day, we did mention that around FY31, we are talking targeting 15,000 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "So clearly, profitability will improve on a combined basis because of everything that Vinod mentioned."
+     }
+    ],
+    "watch": "The documents give no MTBD revenue or profit, and the deal is a related-party transfer from the parent awaiting shareholder approval, so its value to minority holders is unproven."
+   },
+   {
+    "name": "Entry into segments previously closed to SML, and cross-badging with Mahindra",
+    "kind": "business_line",
+    "what": "Under its earlier partnership SML took part in only part of the ICV segment. Management says it will now take SML beyond that across LCV and ICV trucks and buses. It also plans to cross-badge Mahindra products that SML lacks, and the reverse. A shared integrated product roadmap has been completed and work has started. No launches into the new segments are reported yet.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Integration began after the 1 August 2025 takeover; described in the April 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no product list, timing, or revenue or volume target for the new segments.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For example, ICV segment, there is a part of segment in which SML participates because of its partnering limitation."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we are going to take them beyond that so that they have a larger participation."
+     },
+     {
+      "doc": "T1",
+      "quote": "we are working towards the strategy of Cross-badging the products which SML does not have, which Mahindra has"
+     }
+    ],
+    "watch": "Nothing has been launched in the new segments yet. Cargo volumes fell 12% year on year in April-July 2026, so growth outside SML's core is still to be shown."
+   },
+   {
+    "name": "First electric bus",
+    "kind": "product",
+    "what": "SML has an electric bus under development and says it will launch its first EV bus in FY27, entering a segment it is not in today. Management is cautious about spending more capex. It notes that, apart from state transport undertaking (STU) purchases, private buyers are not yet buying electric buses, and that EVs are under 1% of its segments.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Under development; launch stated for FY27 (call of 20 April 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "in this financial year itself, we are going to launch our first EV bus",
+     "market": "currently the industry share is less than 1% of the segment which we are talking about"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management puts EV penetration at under 1% of its segments and says private school and staff buyers, its core customers, are not buying e-buses. That makes a large share within three years unlikely on the company's own statements.",
+    "earnings_effect": "Not stated. Management says it will add capex only as the market develops.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "to repeat towards the in this financial year itself, we are going to launch our first EV bus and we will enter into this segment."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, as I said, barring STU purchasing buses, we are not seeing any private sector player, whether it is for employee transport or school transport, buying electric buses."
+     }
+    ],
+    "watch": "No launch is reported in the filings up to December 2026, and demand outside state tenders is described as absent."
+   },
+   {
+    "name": "New 3.8-litre 4-valve diesel and CNG engine, built with Mahindra engineering",
+    "kind": "technology",
+    "what": "Before the takeover SML had started developing a new 3.8-litre 4-valve engine in diesel and CNG. Mahindra's engineering centres (MRV) are now helping to speed it up. SML teams also draw on Mahindra for ADAS and powertrain work.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Started under previous management; Mahindra support since the August 2025 takeover",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an aggregate for existing vehicles, not a separate revenue line, and no timing or figure is given.",
+    "earnings_effect": "Not stated for the engine. Management says group engineering lets SML develop faster and more cheaply than it could alone.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "SML previous management had already started the process of developing a new engine, 4 valve engine in diesel as well as CNG for a 3.8 litre engine."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are opening that to SML and SML teams are now closely working with Mahindra engineers on truck and bus also on PTD side of MRV."
+     }
+    ],
+    "watch": "No launch date or cost is given."
+   },
+   {
+    "name": "New vehicle launches: advanced life support ambulance and new bus models",
+    "kind": "product",
+    "what": "In the eight months to April 2026 SML launched three products. These are an advanced life support ambulance, a new 15-18 seat AC bus for Tamil Nadu maxi-cab use, and a front-overhang AC bus. They are mostly extensions of its bus range; the ambulance is the most distinct application.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Within the eight months before April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volumes or revenue are given for these models.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "One was advanced life care support ambulance, which is doing quite well."
+     },
+     {
+      "doc": "T1",
+      "quote": "There is a front overhang AC bus of Heroi brand which has been introduced and that's gaining ground every day."
+     }
+    ],
+    "watch": "These are variants within the existing bus business, and traction is described only qualitatively."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-29",
+    "kind": "acquisition",
+    "with": "Mahindra & Mahindra Limited (holding company)",
+    "what": "Purchase of M&M's Truck and Bus Division as a going concern on a slump-sale basis under a Business Transfer Agreement",
+    "opens": "Brings Mahindra's truck and bus brand, products, employees and IP into SML, aimed at a combined top-3 position in ILCV and a focused play in HCVs",
+    "value_cr": 525,
+    "doc": "F047",
+    "quote": "for a consideration of Rs. 525 crore, subject to working capital adjustments as set out in BTA."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Mahindra & Mahindra (MRV and Mahindra Auto engineering)",
+    "what": "SML engineering teams work with Mahindra engineers on ADAS, engines and powertrain",
+    "opens": "Engineering depth SML lacked in engine development and ADAS",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We are opening that to SML and SML teams are now closely working with Mahindra engineers on truck and bus also on PTD side of MRV."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Mahindra & Mahindra",
+    "what": "A joint ADAS project and common sourcing, with SML's supplier pricing aligned to Mahindra's commodity indexing system",
+    "opens": "Lower component prices and lower development cost for regulatory compliance",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "That itself is a combined project which has been taken by both the companies put together, which has led to significant saving both in the piece price"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Demand rebound after GST reform: the CV industry was flat in H1 FY26 and grew about 22% in H2, with pent-up replacement demand in cargo",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Post-GST reform, you saw the industry which was flat just catapult into 22 percent growth."
+   },
+   {
+    "condition": "Commodity inflation in steel, aluminium, copper and polymers: about 1.3% cost increase in Q4 FY26, partly offset by 2-3% price rises from 15 April 2026",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So yes, there is a significant cost increase which has happened."
+   },
+   {
+    "condition": "Supply disruption from the West Asia war, including gas, aluminium and polymer availability; no production lost through Q4 FY26",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Gases are not available and many times it trades at a premium in the market."
+   },
+   {
+    "condition": "A possible diesel price increase linked to the geopolitical situation could hold back CV demand",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "CVs are very, very sensitive to diesel price increase."
+   },
+   {
+    "condition": "A new ADAS regulation that CVs must meet within about 18 months, adding development and component cost",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "there is a ADAS regulation which has been announced which CV industry has to get ready with and within the next 1 1/2 years."
+   }
+  ],
+  "summary": "The genuinely new development is structural. Mahindra took control in August 2025, and on 29 July 2026 the board approved buying Mahindra's own Truck and Bus Division for ₹525 crore. That would combine both group brands in the listed company, aiming for a top-3 ILCV position, a 10-12% market share by FY31 (about 6% now) and about ₹15,000 crore of combined revenue. The documents give no revenue or profit for the division, so its share of the enlarged company cannot be sized; against SML's ₹3,065 crore of trailing sales, the stated aspiration is several times larger. In November-December 2026 the company also raised about ₹1,450 crore through a rights issue; these documents do not state the use of proceeds. Other new items are smaller or early: an electric bus due in FY27 in a market under 1% electric, a 3.8-litre diesel/CNG engine being developed with Mahindra engineering, entry into ICV/LCV segments its old partnership barred, and three new bus and ambulance variants. Management promises sourcing and engineering synergies and better combined profitability, but gives no numbers. Meanwhile the latest quarter's margin was only 4%, with commodity inflation and the ADAS rules weighing on costs. What remains unproven is the shareholder vote and completion of the MTBD deal, the economics of the acquired division, and whether cargo volumes recover (down 12% in April-July 2026 before improving to +8% for April-November).",
+  "nothing_new_because": null
+ }
+}

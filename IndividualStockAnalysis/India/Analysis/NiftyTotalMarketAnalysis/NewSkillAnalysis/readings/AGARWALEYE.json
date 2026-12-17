@@ -1,0 +1,587 @@
+{
+ "symbol": "AGARWALEYE",
+ "stamp": "90607657c9b0654214c017a629e12228",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:33:55",
+ "usage": {
+  "input": 118522,
+  "output": 12433,
+  "seconds": 98
+ },
+ "cost_usd": 0.722748,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2363.0,
+   "sales_prev_ttm_cr": 1877.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 655.0,
+   "sales_growth_latest_quarter": 0.3126252505010021,
+   "opm_pct": 27.0,
+   "industry": "Hospital",
+   "broad_industry": "Healthcare Services",
+   "market_value_rank": 432
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855114",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106732001",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643184",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528037",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848117",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106723772",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Dr. Agarwal's Health Care Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106518337",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Amalgamation/Merger — Receipt of Observation Letter with no adverse observations / no objection from the Stock Exchanges in relation to the Scheme of amalgamation between Dr. Agarwal s Eye Hospital Limited and Dr. Agarwal s Health Care Limited and their respective shareholders and creditors",
+    "doc_id": "106537869",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Cessation of Idearx Services Private Limited as an Associate Company is submitted",
+    "doc_id": "106574263",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — the Receipt of Order passed by the Hon ble NCLT, Chennai Bench, in relation to the Scheme of amalgamation between Dr. Agarwal s Eye Hospital Limited and Dr. Agarwal s Health Care Limited",
+    "doc_id": "106617138",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Receipt of Show Cause Notice from GST Authorities",
+    "doc_id": "106624126",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106632393",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Dr. Agarwal's Health Care Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106634229",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Acquisition — Update on Investment in Orbit Health Care ETH PLC by Orbit Healthcare Services (Mauritius) Limited",
+    "doc_id": "106642183",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Amalgamation/Merger — the Notice Convening Meeting Of The Secured Creditors Of The Company Pursuant To The Order Of Hon'ble NCLT, Chennai Bench",
+    "doc_id": "106650800",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Amalgamation/Merger — the Notice Convening Meeting Of The Unsecured Creditors Of The Company Pursuant To The Order Of Hon'ble NCLT, Chennai Bench",
+    "doc_id": "106650806",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — the Letter to shareholders and creditors - Notice of Meeting of the Equity Shareholders, and Unsecured Creditors",
+    "doc_id": "106651381",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Summary of the Proceedings of the NCLT convened Meeting of the Secured Creditors of Dr. Agarwal's Health Care Limited held on July 02, 2026",
+    "doc_id": "106685018",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Voting results and the Consolidated Scrutinizer's Report on the NCLT convened meeting of the Secured Creditors of Dr. Agarwal's Health Care Limited held on July 02, 2026.",
+    "doc_id": "106685021",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Summary of the Proceedings of the Hon'ble NCLT convened Meeting of the Unsecured Creditors of Dr. Agarwal's Health Care Limited held on July 02, 2026",
+    "doc_id": "106685023",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Voting results and the Consolidated Scrutinizer's Report on the NCLT convened meeting of the Unsecured Creditors of Dr. Agarwal's Health Care Limited held on July 02, 2026.",
+    "doc_id": "106685029",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Board Meeting Outcome for Consolidated And Standalone Unaudited Financial Results For The Quarter Ended June 30, 2026 And Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106723734",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Press Release — a press release dated August 27, 2026, titled \"Launch of World s First Pinhole Pupilloplasty (PPP) Centre by Dr. Agarwal's Eye Hospital Limited, a subsidiary of the Company.\".",
+    "doc_id": "106758911",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Cessation — Cessation of Mr. Sanjay Anand as Non- Executive Independent Director of the company w.e.f. September 29, 2026.",
+    "doc_id": "106800327",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — Update on step-down wholly owned subsidiary in Nigeria by Orbit Healthcare Services (Mauritius) Limited, a direct wholly owned subsidiary of the Company.",
+    "doc_id": "106800356",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Amalgamation/Merger — the receipt of Sanction from the Hon'ble NCLT, Chennai Bench towards the Scheme of Amalgamation between Dr. Agarwal s Eye Hospital Limited and Dr. Agarwal s Health Care Limited and their respective shareholders and creditors.",
+    "doc_id": "106807600",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "Outcome of Board Meeting — Material Update on the Scheme of Amalgamation between Dr. Agarwal's Eye Hospital Limited and Dr. Agarwal's Health Care Limited and their respective shareholders and creditors",
+    "doc_id": "106822815",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Board Meeting Outcome for Consolidated And Standalone Unaudited Financial Results For The Quarter and Half Year Ended September 30, 2026 And Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106848036",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Change in Management — Appointment and Re-designation of Dr. Amar Agarwal, Chairman and Non-Executive Director of the Company, as the Executive Chairman (Whole-Time Director) of the Company",
+    "doc_id": "106848152",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Corrigendum to the Outcome of Board Meeting held on November 05, 2026, is submitted",
+    "doc_id": "106848604",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Agreements — Execution of Media Agreement by the Company with GoodEdge Advisory Private Limited",
+    "doc_id": "106862815",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Amalgamation/Merger — Allotment of 1,51,90,373 Equity Shares of Dr. Agarwal s Health Care Limited pursuant to the Scheme of Amalgamation between Dr. Agarwal s Eye Hospital Limited and Dr. Agarwal s Health Care Limited and their respective shareholders and creditors ( Scheme )",
+    "doc_id": "106866595",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — Intimation regarding Change in the Corporate Office Address of Registrar and Share Transfer Agent (RTA) of the Company M/s. KFIN Technologies Limited, is submitted",
+    "doc_id": "106872912",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Amalgamation/Merger — Receipt of Listing and Trading Approval for 1,51,90,373 fully paid-up Equity Shares of Dr. Agarwal s Health Care Limited allotted pursuant to the Scheme of Amalgamation between Dr. Agarwal s Eye Hospital Limited and Dr. Agarwal s Health Care Limited",
+    "doc_id": "106877960",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Material Update Receipt of Assessment Order for FY 2022-23 from the State Tax Officer, Nungambakkam Assessment Circle, Chennai",
+    "doc_id": "106882950",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Dr. Agarwal's Health Care runs India's largest eye-care chain. It has 324 facilities: 305 in India across 14 states and 5 union territories, and 19 in nine African countries. It treats paying patients, insured patients and government-scheme patients. In H1 FY27, surgeries (mainly cataract, which is about 73% of surgeries, plus refractive, retina and cornea) made up 66% of group revenue, diagnosis and consultations 12%, and opticals and pharmacy 22%. The South gives about 62% of revenue and Africa about 10.4%. Revenue from operations was ₹1,269 crore for H1 FY27, up 28.7%, with an Ind AS EBITDA margin of 28.2%.",
+  "new": [
+   {
+    "name": "Delhi NCR market entry",
+    "kind": "geography",
+    "what": "The company entered Delhi NCR in May 2025 with a flagship in South Ex. It has since built 15 facilities in about 15 months, including a two-centre acquisition in Q2 FY27, and plans 8 to 12 more within a year. This is the main reason the North region grew about 60% in H1 FY27, against 24.6% for the South. It is a large new metro cluster for a chain historically centred on the South.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "End of May 2025 (first facility in South Ex); 15 facilities by Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we're looking at adding another 8 centers to 12 centers over the next 9 months to 12 months",
+     "market": null
+    },
+    "numbers_note": "Delhi revenue is not disclosed separately. The whole North region made ₹115 crore in H1 FY27 (9% of group revenue, up 59.9%), and Delhi is part of that. FY26 greenfield losses were about ₹30 crore, with 'significant' losses from Delhi.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management says a surgical centre averages ₹75–80 lakh a month, or about ₹9 crore a year. At 23–27 Delhi centres after the planned additions, that would be roughly ₹210–260 crore at maturity, about 9–11% of the current ₹2,363 crore annual sales. Centres take about three years to mature and group sales will grow in the meantime, so 5–10% is the realistic band.",
+    "earnings_effect": "This is in an investment phase. New Delhi centres, including a first large tertiary facility, drove a large part of the ₹30 crore FY26 greenfield losses, and newer markets take 15–18 months to break even. Management expects loss per branch to fall from FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And since commencing operations in Q1 FY26, we now have a strong facility network of 15 centers in just 15 months, underscoring the speed and disciplined execution of our expansion strategy."
+     },
+     {
+      "doc": "T1",
+      "quote": "And given the kind of response we are seeing in the Delhi market, we're looking at adding another 8 centers to 12 centers over the next 9 months to 12 months."
+     },
+     {
+      "doc": "T3",
+      "quote": "Of course, there's been significant losses in the INR 30 crores from Delhi."
+     }
+    ],
+    "watch": "Delhi is described as competitive and 'a long way' from South-level maturity, so the losses and the time to break even could last longer than planned."
+   },
+   {
+    "name": "Femto (robotic) cataract and lenticular (SMILE) premium procedures",
+    "kind": "technology",
+    "what": "The company has been installing femtosecond 'robotic' cataract systems and lenticular SMILE refractive machines across its hubs. In H1 FY27 it did 3,284 Femto cataracts (+25.5%) and 3,785 lenticular procedures (+41.9%). High-end procedures rose from about 18% of cataracts in FY24 to about 30%. Management says premiumization added about 8 points of the 17.7% same-store growth in H1 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built up over FY24–FY27; Femto volumes grew 87% in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 25.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "It will stabilize at that 30%, 35% at least for the next few years (high-end share of cataract volumes)",
+     "market": null
+    },
+    "numbers_note": "The 25.5% growth is Femto cataract volume in H1 FY27. Femto growth slowed from 87% in FY26. Revenue from these procedures is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for premium procedures. The documents state only volumes, the high-end share of cataracts (about 30%, expected to stay at 30–35%), and that premiumization adds about 8% to same-store growth.",
+    "earnings_effect": "This raises rupee gross margin. A Femto cataract carries about ₹35,000 of extra charge against a licence click fee of about ₹10,500–11,000.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Within the high-end surgeries, robotic cataract surgeries, what we call the Femto cataract grew by 25.5% year-on-year, crossing 3,284 procedures for the period."
+     },
+     {
+      "doc": "T2",
+      "quote": "Rupee gross margin will definitely go up because for a Femto cataract procedure, in terms of additional charge, it will be close to about INR35,000, whereas the click fee which you will be paying for the license, that comes to around INR10,500, INR11,000."
+     },
+     {
+      "doc": "T1",
+      "quote": "It will stabilize at that 30%, 35% at least for the next few years."
+     }
+    ],
+    "watch": "Management expects the premium mix to plateau at 30–35% because of affordability, and Femto growth has already slowed from 87% to 25.5%."
+   },
+   {
+    "name": "Pinhole Pupilloplasty (PPP) procedure and dedicated centre",
+    "kind": "product",
+    "what": "PPP is a procedure developed by Chairman Dr. Amar Agarwal that the company presents as an alternative to corneal transplants. It needs no donor cornea. The company opened what it calls the world's first PPP centre at its Chennai flagship in August 2026. It did over 540 PPP surgeries in H1 FY27, against about 500 in all of FY26, and plans to take PPP across its network and globally.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Technique listed among 2019–2024 innovations; dedicated centre opened 27 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We intend to take PPP not only across our network, but also globally",
+     "market": null
+    },
+    "numbers_note": "No revenue or price per procedure is stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About 540 PPP surgeries in H1 FY27 is about 0.3% of the 186,923 surgeries performed in the period. No revenue is given that would suggest a larger share.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In FY27 alone, which is the last 6 months, we performed over 540 PPP surgeries, surpassing our full year of FY26 volume of 500 surgeries."
+     },
+     {
+      "doc": "F017",
+      "quote": "has launched the World's First Pinhole Pupilloplasty (PPP) Centre at its flagship facility situated at T.T.K. Road, Alwarpet, Chennai."
+     },
+     {
+      "doc": "T2",
+      "quote": "By offering an effective alternative to corneal transplantation, it has the potential of becoming a sight-saving innovation that can be scaled globally."
+     }
+    ],
+    "watch": "PPP is clinically notable but tiny in volume, and its pricing and global rollout are not quantified."
+   },
+   {
+    "name": "New African countries: Ethiopia, Nigeria and Zambia",
+    "kind": "geography",
+    "what": "Through its Mauritius-based Africa arm Orbit, the company incorporated an Ethiopian subsidiary and invested USD 200,000 in it. It also made a Nigerian entity a step-down wholly owned subsidiary, and plans a facility in Zambia. Management says the Ethiopia entry is funded by the Orbit entity with no cash from India. The Africa business already gives about 10.4% of group revenue from 19 facilities.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Ethiopia subsidiary investment completed 26 May 2026; Nigeria subsidiary 29 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1.7,
+     "target": "we plan to add a facility in Zambia and enter Ethiopia, further strengthening our presence in Africa",
+     "market": null
+    },
+    "numbers_note": "USD 200,000 is converted at 85 per US$ (the document states no rate), giving about ₹1.7 crore. This is the share subscription only, not total project capex, which management has not yet estimated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The whole Africa business of 19 facilities is about 10.4% of revenue, so one or two new-country facilities would be well under 2% of the ₹2,363 crore annual sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "they have completed an investment of USD 2,00,000 (as per the prevailing currency rates) towards the subscription of shares in the newly incorporated Orbit Health Care ETH PLC."
+     },
+     {
+      "doc": "P1",
+      "quote": "Alongside our expansion in India, we plan to add a facility in Zambia and enter Ethiopia, further strengthening our presence in Africa"
+     },
+     {
+      "doc": "F019",
+      "quote": "confirming that Orbit Healthcare Services Nigeria Ltd. has become a wholly owned subsidiary of Orbit Mauritius."
+     }
+    ],
+    "watch": "No facility, capex estimate or revenue plan is yet stated for Ethiopia or Nigeria."
+   },
+   {
+    "name": "New large Chennai hospital (Cathedral Road / CMS facility)",
+    "kind": "capacity",
+    "what": "The former subsidiary AEHL has been building a large new Chennai hospital. About ₹35 crore of ₹70 crore committed had been spent by February 2026, and launch was targeted for about 1 October 2026, subject to approvals. Management hopes the new facility will raise both volumes and realization, and plans to run it alongside the existing flagship. The November 2026 call does not give a launch update.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Under construction through FY26; target opening October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 70,
+     "target": "we are targeting a launch of -- hopefully, by October 1, 2026",
+     "market": null
+    },
+    "numbers_note": "₹70 crore is the committed spend stated in February 2026. Whether it has opened is not stated in the latest documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gave no revenue guidance. It said the business would need 12 to 18 months to stabilise.",
+    "earnings_effect": "Management hopes for 'a sizable improvement in both revenue and profitability' but gives no figures.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "And on the spends in the subsidiary for the Cathedral Road facility, we have done close to about Rs.35 crores out of Rs.70 crores which were committed, Binay."
+     },
+     {
+      "doc": "T3",
+      "quote": "But we're hoping to see a significant increase in both volumes and realization once we move into the new facility."
+     }
+    ],
+    "watch": "Approvals have already delayed the project, and running two Chennai flagships side by side is described as uncertain."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Dr. Anchal Gupta's practice (Greater Kailash, Delhi and Loni, Ghaziabad)",
+    "what": "The company acquired two tertiary eye centres through a business transfer for ₹55 crore. About ₹33 crore is paid upfront and the rest over 4 years, linked to milestones.",
+    "opens": "It deepens presence in competitive South Delhi. The business had last-twelve-month revenue of about ₹13.5 crore and business EBITDA of about ₹7.16 crore, about 0.6% of group sales.",
+    "value_cr": 55,
+    "doc": "T1",
+    "quote": "And roughly, the last 12 months performance of revenue was about INR 13.5 crores, and that center has delivered about INR 7.16 crores of business EBITDA."
+   },
+   {
+    "date": "2026-11-01",
+    "kind": "acquisition",
+    "with": "Dr. Agarwal's Eye Hospital Ltd (listed subsidiary, 72.7% owned)",
+    "what": "The NCLT-sanctioned amalgamation of AEHL into the company became effective 1 November 2026. 1,51,90,373 new shares were allotted to AEHL shareholders.",
+    "opens": "The company now owns all of AEHL's earnings instead of 72.7%. AEHL earned ₹23 crore PAT in Q1 FY27.",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "providing for the amalgamation of AEHL with and into AHCL."
+   },
+   {
+    "date": "2026-11-16",
+    "kind": "partnership",
+    "with": "GoodEdge Advisory Private Limited",
+    "what": "The company signed a binding media agreement.",
+    "opens": "not stated",
+    "value_cr": null,
+    "doc": "F025",
+    "quote": "entered into a binding Media Agreement with The Good Edge."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Patients are shifting from traditional LASIK to lenticular (SMILE) refractive surgery.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the market per se is moving from the older traditional LASIK surgeries towards lenticular procedures or what we call a SMILE surgeries"
+   },
+   {
+    "condition": "Rising insurance cover and disposable income are pushing patients to premium lenses and procedures.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "as patients also with more insurance and their disposable income going up, with them wanting better lenses, so slowly over a period of time, they also keep going up on that."
+   },
+   {
+    "condition": "Crisil, as cited by the company, projects 12–14% annual growth in the Indian eye-care services market through FY30.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "12-14% FY26E - FY30P CAGR"
+   },
+   {
+    "condition": "Court and government moves on hospital drug markups could extend to devices such as intraocular lenses. Management calls it premature to judge.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So in recent weeks, there's been a lot of debate and court interventions around markup of -- for drugs in hospitals."
+   },
+   {
+    "condition": "Local clinical licensing and compliant real estate limit how fast new centres can open.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "And getting that compliance in most of the cities is a bit of a challenge."
+   }
+  ],
+  "summary": "Most of the growth at Dr. Agarwal's comes from more of the same eye-care facilities, but three things are genuinely new. First, the push into Delhi NCR has reached 15 centres in about 15 months, with 8–12 more planned. Delhi revenue is not disclosed, but at the stated average of ₹75–80 lakh a month per surgical centre it could reach about 5–10% of sales once mature. Second, premium technology (Femto robotic cataracts and SMILE lenticular surgery) is already scaling. Premiumization added about 8 points of the 17.7% same-store growth, and management says it raises rupee gross margin, though it expects the premium mix to plateau at 30–35%. Smaller items are the Pinhole Pupilloplasty procedure (about 540 cases in H1, under 1% of surgeries), early steps into Ethiopia, Nigeria and Zambia, a ₹55 crore Delhi bolt-on acquisition, and the merger of the listed AEHL subsidiary, which gives shareholders all of its profit. On earnings, new greenfield centres cost about ₹42 crore of losses in H1 FY27, yet group EBITDA margin held at about 28%. Still unproven: how quickly Delhi centres break even, whether premium growth keeps going after slowing from 87% to 25.5%, the opening of the new Chennai hospital, and possible price controls on lenses or devices.",
+  "nothing_new_because": null
+ }
+}

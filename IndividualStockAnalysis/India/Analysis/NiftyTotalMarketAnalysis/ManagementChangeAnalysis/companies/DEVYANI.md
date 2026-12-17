@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## DEVYANI — Devyani International Ltd.
 
@@ -10,10 +10,10 @@
 |---|---|---|---|---|
 | **Whole-time Director (President & CEO)** | Virag Joshi (retirement; last day 2026-03-31) | Manish Dawar (internal; from 2026-04-01) | effective | 2026-02-04 |
 
-- **Why Virag Joshi is leaving, in the filing's words:** “Mr. Virag Joshi , Whole -time Director (President & CEO ) of the Company has expressed his desire to superannuate  from the whole -time services of the Company” Stays on as: Non-Executive Director of the Company, providing strategic advisory services as and when required.
-- In the documents: “Accordingly, Mr. Joshi shall superannuate as Whole -time Director (President & CEO) w.e.f. close of business hours of March 31, 2026 and thereafter shall continue as a Non -Executive Director of the Company .” — [2026-02-04 Change in Management](https://nsearchives.nseindia.com/corporate/DEVYANI_04022026123828_DIL_SMP_04022026_sd.pdf) · [2026-02-04 Press Release](https://nsearchives.nseindia.com/corporate/DEVYANI_04022026125243_PressReleasefinalsd.pdf) · [2026-02-04 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/DEVYANI_04022026120617_DIL_Results_sd.pdf) · +1 more
+- **Why Virag Joshi is leaving, in the filing's words:** “After a long and a very successful tenure with the Company, Mr. Virag Joshi, Whole-time Director (President & CEO) of the Company has expressed his desire to superannuate from the whole-time services of the Company.” Stays on as: Non-Executive Director.
+- In the documents: “Mr Manish Dawar, Whole-time Director & CFO shall be elevated as Whole-time Director (President & CEO) of the Company w.e.f. April 1, 2026.” — [2026-02-04 Change in Management](https://nsearchives.nseindia.com/corporate/DEVYANI_04022026123828_DIL_SMP_04022026_sd.pdf) · [2026-02-04 Press Release](https://nsearchives.nseindia.com/corporate/DEVYANI_04022026125243_PressReleasefinalsd.pdf) · [2026-02-04 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/DEVYANI_04022026120617_DIL_Results_sd.pdf) · +1 more
 
-*All 14 filing(s) read for the seats:* [2026-08-31 Change in Management](https://nsearchives.nseindia.com/corporate/DEVYANI_31082026191229_SE_Intimation_Rohan_Kichlu_resignation_DSC.pdf) · [2026-08-31 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/DEVYANI_ROID_97519_KMP_Doc.zip) · [2026-08-14 Shareholders meeting](https://nsearchives.nseindia.com/corporate/DEVYANI_14082026180220_DILAGMOutcome14082026_sd.pdf) · [2026-05-15 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/DEVYANI_15052026123413_Outcome_15052026Reg30sd.pdf) · [2026-05-15 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/DEVYANI_15052026123654_Outcome_15052026Reg30sd.pdf) · [2026-03-05 Change in Management](https://nsearchives.nseindia.com/corporate/DEVYANI_05032026185334_Intimation_-_Resignation_of_SMP_DSC.pdf) · +8 more
+*All 15 filing(s) read for the seats:* [2026-11-27 Change in Management](https://nsearchives.nseindia.in/corporate/DEVYANI_27112026210405_SE_Intimation_merged_DSC.pdf) · [2026-11-27 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.in/corporate/DEVYANI_ROID_105310_KMP_Doc.zip) · [2026-08-31 Change in Management](https://nsearchives.nseindia.com/corporate/DEVYANI_31082026191229_SE_Intimation_Rohan_Kichlu_resignation_DSC.pdf) · [2026-08-31 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/DEVYANI_ROID_97519_KMP_Doc.zip) · [2026-08-14 Shareholders meeting](https://nsearchives.nseindia.com/corporate/DEVYANI_14082026180220_DILAGMOutcome14082026_sd.pdf) · [2026-05-15 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/DEVYANI_15052026123413_Outcome_15052026Reg30sd.pdf) · +9 more
 
 ### 2. Financials — the last three years
 
@@ -36,8 +36,6 @@
 | Working-capital days | -65.0 | -60.0 | -85.0 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/DEVYANI.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹116.04 on 2026-02-03 (the close before) → ₹124.88 on 2026-11-26: **+7.6%**; Nifty 500 +2.7% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -64,11 +62,11 @@ The filing's own profile: “Mr. Manish Dawar holds a bachelor's degree in comme
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Whole-time Director & CFO | Devyani International Limited (DEVYANI) | — | 2026 |
-| — | Vodafone India | — | — |
-| — | Vedanta (VEDL) | — | — |
-| — | Reckitt Benckiser | — | — |
-| — | Reebok India | — | — |
 | — | Hindustan Unilever Limited (HINDUNILVR) | — | — |
+| — | Reebok India | — | — |
+| — | Reckitt Benckiser | — | — |
+| — | Vedanta (VEDL) | — | — |
+| — | Vodafone India | — | — |
 
 ### 5. On the calls
 

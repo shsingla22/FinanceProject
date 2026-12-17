@@ -1,0 +1,914 @@
+{
+ "symbol": "PTCIL",
+ "stamp": "1386b93d31ed4c600cbc37c055d77e15",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:57:52",
+ "usage": {
+  "input": 25803,
+  "output": 14634,
+  "seconds": 109
+ },
+ "cost_usd": 0.395892,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 797.0,
+   "sales_prev_ttm_cr": 411.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 224.0,
+   "sales_growth_latest_quarter": 0.792,
+   "opm_pct": 25.0,
+   "industry": "Castings & Forgings",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 266
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2025-11-15",
+    "title": "Investor presentation",
+    "doc_id": "106446560",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106443055",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Ptc Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106443063",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Press Release — a press release dated November 15, 2025, titled \"PTC Industries Delivers Strong H1 FY26 Performance with 83% YoY Growth in Total Income\".",
+    "doc_id": "106446552",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Press Release — a press release dated November 17, 2025, titled \"PTC Industries Announces Major Expansion at its Gujarat Facility to Capture Global Supply Chain Opportunities\".",
+    "doc_id": "106447593",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Press Release — a press release dated December 05, 2025, titled \"Aerolloy Technologies Signs Long-Term Agreement with Honeywell Aerospace Technologies for Titanium & Superalloy Castings\".",
+    "doc_id": "106461713",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Press Release — a press release dated January 07, 2026, titled \"PTC Industries Receives Order from VSSC (ISRO) for Supply of Double VAR Melted Aerospace-Grade Titanium Ingots\".",
+    "doc_id": "106490027",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106490031",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Press Release — a press release dated January 08, 2026, titled \"Aerolloy Technologies Completes Installation of Plasma Arc Melting Furnace at Lucknow Facility\".",
+    "doc_id": "106491507",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Press Release — a press release dated January 09, 2026, titled \"Aerolloy Technologies Wins Development and Supply Order from Blue Origin for Large Superalloy Investment Castings for New Glenn s BE-4 Engines\".",
+    "doc_id": "106492771",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106493354",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Aerolloy Technologies Signs MoUs with Ministry of Steel under PLI Scheme 1.2 for Titanium Alloys and Super Alloys\".",
+    "doc_id": "106527895",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — Ptc Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106535830",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Press Release — a press release dated February 18, 2026, titled \"PTC Industries Reports Strong Q3 & 9M FY26 Results\".",
+    "doc_id": "106539351",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106539354",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — 'Machine Readable Form / Legible copy'.",
+    "doc_id": "106546431",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Press Release — a press release dated March 10, 2026, titled \"Trac Precision Solutions Enters Five-Year Strategic Collaboration with Coolbrook to Support RotoDynamic Electrification Technology Development\".",
+    "doc_id": "106553443",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Press Release — a press release dated March 31, 2026, titled \"Aerolloy Technologies Completes Installation and Successful Trials of Advanced 4500/5100 TonneIntelligent Open Die Forging System for Aerospace-Grade Materials\".",
+    "doc_id": "106575865",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Ptc Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106649987",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Press Release — a press release dated Jun 03, 2026, titled \"PTC Industries Reports StrongFY26 Performance; Q4 Marks Forging Milestone at Lucknow Strategic Materials Complex\".",
+    "doc_id": "106653821",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — Investor Presentation.",
+    "doc_id": "106653829",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Press Release — a press release dated Jun 25, 2026, titled \"PTC Industries Recognised Among India s 500 Most Valuable Companies in the 2025 Burgundy Private Hurun India 500\".",
+    "doc_id": "106673693",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 27, 2026.",
+    "doc_id": "106678674",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Press Release — a press release dated July 17, 2026, titled \"PTC Industries Secures Landmark Order from BrahMos Aerospace for a Strategic & Major Metallic Airframe System and its Integration. Marks PTC s Strategic Entry into Systems and Sub-systems for Advanced Defence Platforms\".",
+    "doc_id": "106701252",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106701254",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"PTC Industries Secures Landmark Order from PTC Industries Receives Design and Development Order from ARDE, DRDO for Titanium Cradle for Indian Light Weight Tank\".",
+    "doc_id": "106707635",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106707637",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"PTC Industries Receives Development Order from Gun Factory Kanpur for Major Artillery Gun Components\".",
+    "doc_id": "106709321",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106709322",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Aerolloy Technologies Signs Landmark Agreement with Airbus for Titanium Castings for A320neo, A330neo and A350 Programmes \".",
+    "doc_id": "106728023",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — PTC Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106745585",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Press Release — a press release dated August 17, 2026, titled \"PTC Industries Reports Strong Q1FY27 Performance; Strengthens Global Aerospace and Strategic Defence Manufacturing Platform\".",
+    "doc_id": "106746673",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — copy of the Investor Presentation",
+    "doc_id": "106746677",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 05, 2026.",
+    "doc_id": "106771357",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — Business Sustainability & Responsibility Report FY 2025-26",
+    "doc_id": "106775543",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — Submission of Special Purpose Condensed Interim Consolidated Financial Information",
+    "doc_id": "106807729",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement",
+    "doc_id": "106808959",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement",
+    "doc_id": "106813218",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Press Release — a press release dated October 13, 2026, titled \"PTC Industries Raises &#8377;1,800 Crore Through Qualified Institutions Placement\".",
+    "doc_id": "106815803",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Press Release — a press release dated October 14, 2026, titled \"Aerolloy Technologies Selected by Safran Aircraft Engines for Critical Titanium Castings for the LEAP Engine Programmes\".",
+    "doc_id": "106817077",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106817083",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Resignation — Resignation of Mr Rakesh Shukla as Non- Executive Independent Director of the company w.e.f. November 12, 2026.",
+    "doc_id": "106857845",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106857870",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Ptc Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106861132",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release — a press release dated November 16, 2026, titled \"PTC Industries Reports Strong H1FY27 Performance;Profit After Tax Rises 168% over H1FY26\".",
+    "doc_id": "106861887",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "General Updates — Investor Presentation .",
+    "doc_id": "106861934",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Press Release — a press release dated November 23, 2026, titled \"PTC Industries Secures Major Indian Defence Order for 400 Tonnes of Titanium Products, Strengthening India's Defence Self-Reliance\".",
+    "doc_id": "106868769",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106868773",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Press Release — a press release dated December 10, 2026, titled \"PTC Industries Secures Project Sanction Order (PSO) from Indian Air Force for Design and Development of Complete 1,000 kg Aerial Bomb\".",
+    "doc_id": "106883694",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106883699",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Press Release — a press release dated December 10, 2026, titled \"PTC Industries Completes Installation of 5,000 TPA EBCHR Furnace, Establishing Globally Rare Titanium Recycling and Refining Capability in India\".",
+    "doc_id": "106883725",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Clarification on Promoter Group Share Sales on 08 December 2026 Actual Sale of 40,000 Shares, Not 80,000 Shares",
+    "doc_id": "106884672",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "PTC Industries makes precision metal components and materials, mainly titanium and superalloy castings, for aerospace and defence customers in India and abroad. Its products cover civil aviation, air, land and naval defence, space, aero-engines and strategic systems. It works through two main units: Aerolloy Technologies Limited (ATL), a wholly owned subsidiary in Lucknow that handles advanced titanium and superalloy work, and Trac Precision Solutions in the UK, which machines turbine blade and vane components. The documents give no full segment split. In H1 FY26, ATL's total income was ₹42.1 crore, about 17.5% of consolidated total income of ₹240.5 crore. Consolidated sales roughly doubled from ₹411 crore to ₹797 crore over the last four quarters, and the latest quarter's operating margin was 25%.",
+  "new": [
+   {
+    "name": "Titanium and superalloy strategic materials (melting, ingots, bars, forging, recycling)",
+    "kind": "business_line",
+    "what": "The company has built a Titanium & Superalloys Materials Plant at a Strategic Materials Technology Complex in Lucknow. This moves it upstream from castings into making the alloy material itself. It has commissioned VAR 400 and VIM furnaces, installed a plasma arc melting furnace, a 4500/5100 tonne open die forging system, and a 5,000 TPA EBCHR furnace for titanium recycling and refining. First material orders have followed: titanium ingots for VSSC (ISRO) and about 400 tonnes of titanium ingots, bars and rods for the Indian defence sector.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Plant inaugurated (Lokarpan) before November 2025; furnaces and forging press added between Q2 FY26 and December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue, order value or capex is stated for the materials business. EBCHR capacity is stated as 5,000 TPA and the defence order as about 400 tonnes, but no rupee values are given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give tonnage (a 5,000 TPA EBCHR furnace and a roughly 400-tonne defence order) but no prices, revenue or targets. The business cannot be sized against the ₹797 crore of trailing sales.",
+    "earnings_effect": "The chairman says downstream titanium and superalloy processing 'will drive margin recovery and operational efficiency'. No margin figures are given for the materials business.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "PTC Industries Limited held the Lokarpan Ceremony of its Titanium & Superalloys Materials Plant at the Strategic Materials Technology Complex in the Uttar Pradesh Defence Industrial Corridor"
+     },
+     {
+      "doc": "F046",
+      "quote": "has secured a contract from the Indian Defence Sector for the supply of approximately 400 tonnes of Titanium ingots, bars and rods."
+     },
+     {
+      "doc": "F050",
+      "quote": "PTC Industries Completes Installation of 5,000 TPA EBCHR Furnace, Establishing Globally Rare Titanium Recycling and Refining Capability in India"
+     }
+    ],
+    "watch": "Several of the furnaces and the forging press were only recently installed or trialled, and no revenue or utilisation from the materials plant has been disclosed."
+   },
+   {
+    "name": "Large titanium and superalloy investment castings (VAR 400 / VIM capability)",
+    "kind": "capacity",
+    "what": "ATL has commissioned a VIM facility for superalloys and large investment castings, and a VAR 400 furnace for titanium castings. The company says this makes it one of only two companies worldwide that can make large investment castings in both titanium alloys and superalloys. This capability sits behind the BrahMos titanium castings order and the Blue Origin superalloy castings order.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Commissioned in Q2 FY26 (quarter to September 2025).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 110,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹110 crore figure is the BrahMos titanium castings order, to be executed over 24 months. It is not the total revenue of this capability.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The BrahMos order alone is ₹110 crore over 24 months, about ₹55 crore a year, or roughly 7% of trailing sales of ₹797 crore. Other orders on this capability have no stated values.",
+    "earnings_effect": "Not stated for these castings specifically. ATL as a whole earned a 51.3% EBITDA margin in H1 FY26, well above the consolidated 22.1%.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "making it one of only two companies worldwide with the ability to manufacture large investment castings in both titanium alloys and superalloys."
+     },
+     {
+      "doc": "P1",
+      "quote": "Aerolloy Technologies Limited delivered an Total Income growth of 47.6% YoY at Rs. 42.1 crores; EBITDA growth of 68.3% YoY along with strong EBITDA margin of 51.3% during H1FY26."
+     }
+    ],
+    "watch": "The company itself notes that customer approvals are still concluding, and how much of the new capacity is used has not been disclosed."
+   },
+   {
+    "name": "Global aerospace OEM agreements (Honeywell, Airbus, Safran LEAP, Blue Origin)",
+    "kind": "customer_class",
+    "what": "Over the past year ATL has signed long-term agreements or won orders with major global aerospace manufacturers. These are a long-term agreement with Honeywell for titanium and superalloy castings, an agreement with Airbus for titanium castings on the A320neo, A330neo and A350, a Safran development order and production framework for the LEAP engine, and a Blue Origin development and supply order for BE-4 engine castings. Together they move ATL from approved-supplier status towards program-level supply in global civil aviation and space.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "December 2025 (Honeywell) through October 2026 (Safran).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "None of these agreements carries a stated value in the documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No contract values, volumes or revenue guidance are given for any of these OEM agreements.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F029",
+      "quote": "Aerolloy Technologies Signs Landmark Agreement with Airbus for Titanium Castings for A320neo, A330neo and A350 Programmes"
+     },
+     {
+      "doc": "F039",
+      "quote": "Aerolloy Technologies Limited, a wholly owned subsidiary of PTC Industries Limited, has received a development order for critical Titanium cast part numbers, fully machined, ready-to-fit supply for the LEAP engine programme."
+     },
+     {
+      "doc": "F005",
+      "quote": "Aerolloy Technologies Signs Long-Term Agreement with Honeywell Aerospace Technologies for Titanium & Superalloy Castings"
+     }
+    ],
+    "watch": "Several of these are development orders or framework agreements, and conversion to serial production volumes is not yet shown."
+   },
+   {
+    "name": "Defence systems and sub-systems (airframe systems, aerial bomb, propulsion JV)",
+    "kind": "business_line",
+    "what": "The company is moving beyond components into complete defence systems. It won a BrahMos order for a metallic airframe system and its integration, which it calls its strategic entry into systems and sub-systems. It also received an Indian Air Force Project Sanction Order to design and develop a complete 1,000 kg aerial bomb under Make-II. Separately, it signed an MoU with Bharat Dynamics for a joint venture on propulsion systems, guided bombs and missile/UAV aero-engines.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "BDL MoU before November 2025; BrahMos airframe order July 2026; IAF PSO December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No values are stated for the BrahMos airframe order or the IAF PSO. The BDL joint venture is subject to regulatory approvals.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order values or revenue targets are given for systems work. The IAF award is a design and development sanction, not a production order.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F023",
+      "quote": "PTC Industries Secures Landmark Order from BrahMos Aerospace for a Strategic & Major Metallic Airframe System and its Integration"
+     },
+     {
+      "doc": "F048",
+      "quote": "PTC Industries has received a Project Sanction Order (PSO) for the design and development of a complete 1,000 kg Aerial Bomb under the Ministry of Defence's Make-II initiative."
+     },
+     {
+      "doc": "P1",
+      "quote": "Signed a MoU with Bharat Dynamics Limited (BDL) to establish a Joint Venture for the design, development, and manufacture of complete propulsion systems, guided bombs, and aero-engines for missiles, UAVs and loitering munitions, subject to requisite regulatory approvals."
+     }
+    ],
+    "watch": "Systems integration is a new skill for the company, the IAF work is development-stage, and the BDL joint venture is only an MoU awaiting approvals."
+   },
+   {
+    "name": "Trac Precision Solutions (UK) and clean-tech supply to Coolbrook",
+    "kind": "acquisition",
+    "what": "PTC now consolidates Trac Precision Solutions, a UK machining business for turbine blades and vanes. Consolidating Trac diluted group margins. Trac made an EBITDA loss in H1 FY26 because of supply-chain problems, and is investing in EDM, deep-hole drilling and automated storage. Trac has also signed a multi-million-pound program, later a five-year collaboration, with Coolbrook to supply components for RotoDynamic heater technology. This is a new clean-tech end-market for the group.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Consolidated by FY26; Coolbrook partnership before November 2025, extended to a five-year collaboration in March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The H1 FY26 EBITDA loss was GBP 0.137 mn, stated as ₹1.4 crore. Trac's revenue and the Coolbrook program's value (stated only as 'multi-million-pound') are not given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Trac's revenue is not disclosed, and the Coolbrook program is described only as 'multi-million-pound'.",
+    "earnings_effect": "Negative so far. Consolidated EBITDA margin fell to 25.5% in Q2 FY26 from 36.7% a year earlier, which management attributes to Trac's consolidation and calls a short-term effect.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Trac Precision Solutions reported an EBITDA loss of GBP 0.137 mn (₹1.4 crores) in H1 FY26"
+     },
+     {
+      "doc": "P1",
+      "quote": "While EBITDA margins were temporarily impacted by the consolidation of Trac Precision Solutions, we see this as a short-term effect."
+     },
+     {
+      "doc": "P1",
+      "quote": "This multi-million-pound program represents a significant diversification into clean technology and is expected to generate substantial long-term revenue as global deployment scales."
+     }
+    ],
+    "watch": "Trac was loss-making with supply-chain problems, and its turnaround and the Coolbrook revenue depend on corrective actions and on global deployment of an unproven technology."
+   },
+   {
+    "name": "Single crystal ready-to-fit turbine blades (GTRE, DRDO)",
+    "kind": "technology",
+    "what": "PTC received a GTRE (DRDO) purchase order for post-cast operations to make single crystal 'Ready-to-Fit' turbine blades. The company says this is the first time an Indian company has been entrusted with these components. It gives PTC a foothold in high-end aero-engine hot-section parts.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Order received before November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value or volume is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "This marks a historic milestone as the first time any Indian company has been entrusted with these highly complex components, a capability possessed by only a handful of organisations globally."
+     }
+    ],
+    "watch": "It is a single research-establishment order with no stated value or path to production volumes."
+   },
+   {
+    "name": "Gujarat facility expansion",
+    "kind": "capacity",
+    "what": "In November 2025 the company announced a major expansion at its Gujarat facility, aimed at global supply-chain opportunities. The documents give only the press release title, with no scale, product or cost.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only the title of the announcement is available.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, capex or revenue figures are given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "PTC Industries Announces Major Expansion at its Gujarat Facility to Capture Global Supply Chain Opportunities"
+     }
+    ],
+    "watch": "Nothing about the expansion's size or timing is disclosed in the documents provided."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Purchase order for critical titanium castings, to be executed over 24 months",
+    "customer": "BrahMos Aerospace Private Limited",
+    "value_cr": 110,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "110 crore order will be executed over 24 months and highlights PTC’s advanced manufacturing capabilities for strategic defence applications"
+   },
+   {
+    "date": "2026-11-23",
+    "what": "Supply of about 400 tonnes of titanium ingots, bars and rods",
+    "customer": "Indian Defence Sector",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F046",
+    "quote": "has secured a contract from the Indian Defence Sector for the supply of approximately 400 tonnes of Titanium ingots, bars and rods."
+   },
+   {
+    "date": "2026-07-17",
+    "what": "Order for a strategic metallic airframe system and its integration",
+    "customer": "BrahMos Aerospace",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F023",
+    "quote": "PTC Industries Secures Landmark Order from BrahMos Aerospace for a Strategic & Major Metallic Airframe System and its Integration"
+   },
+   {
+    "date": "2026-12-10",
+    "what": "Project Sanction Order to design and develop a complete 1,000 kg aerial bomb under Make-II",
+    "customer": "Indian Air Force",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F048",
+    "quote": "PTC Industries has received a Project Sanction Order (PSO) for the design and development of a complete 1,000 kg Aerial Bomb under the Ministry of Defence's Make-II initiative."
+   },
+   {
+    "date": "2026-01-09",
+    "what": "Development and supply order for large superalloy investment castings for BE-4 engines",
+    "customer": "Blue Origin",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F010",
+    "quote": "The order is a development and supply contract awarded to Aerolloy Technologies Limited for the manufacture and supply of large, highintegrity Superalloy investment castings for the New Glenn’s BE-4 engines, Blue Origin’s heavylift orbital launch vehicle."
+   },
+   {
+    "date": "2026-10-14",
+    "what": "Development order for fully machined, ready-to-fit titanium castings for the LEAP engine",
+    "customer": "Safran Aircraft Engines",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F039",
+    "quote": "Aerolloy Technologies Limited, a wholly owned subsidiary of PTC Industries Limited, has received a development order for critical Titanium cast part numbers, fully machined, ready-to-fit supply for the LEAP engine programme."
+   },
+   {
+    "date": "2026-01-07",
+    "what": "Supply of double VAR melted aerospace-grade titanium ingots",
+    "customer": "Vikram Sarabhai Space Centre (ISRO)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F006",
+    "quote": "PTC Industries Receives Order from VSSC (ISRO) for Supply of Double VAR Melted Aerospace-Grade Titanium Ingots"
+   },
+   {
+    "date": null,
+    "what": "Post-cast operations for single crystal ready-to-fit turbine blades",
+    "customer": "Gas Turbine Research Establishment (GTRE), DRDO",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "Received a Purchase Order from Gas Turbine Research Establishment (GTRE), DRDO for Post-Cast Operations to manufacture Single Crystal ‘Ready-to-Fit’ Turbine Blades."
+   },
+   {
+    "date": "2026-07-23",
+    "what": "Design and development order for a titanium cradle for the Indian Light Weight Tank",
+    "customer": "ARDE, DRDO",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F025",
+    "quote": "Design and Development Order from ARDE, DRDO for Titanium Cradle for Indian Light Weight Tank"
+   },
+   {
+    "date": "2026-07-24",
+    "what": "Development order for major artillery gun components",
+    "customer": "Gun Factory Kanpur",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F027",
+    "quote": "PTC Industries Receives Development Order from Gun Factory Kanpur for Major Artillery Gun Components"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-05",
+    "kind": "partnership",
+    "with": "Honeywell Aerospace Technologies",
+    "what": "Long-term agreement for titanium and superalloy castings",
+    "opens": "Long-term supply to a global aerospace OEM",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "Aerolloy Technologies Signs Long-Term Agreement with Honeywell Aerospace Technologies for Titanium & Superalloy Castings"
+   },
+   {
+    "date": "2026-08-06",
+    "kind": "partnership",
+    "with": "Airbus",
+    "what": "Agreement for titanium castings on the A320neo, A330neo and A350 programmes",
+    "opens": "Commercial aircraft programmes at a global airframer",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "Aerolloy Technologies Signs Landmark Agreement with Airbus for Titanium Castings for A320neo, A330neo and A350 Programmes"
+   },
+   {
+    "date": "2026-10-14",
+    "kind": "partnership",
+    "with": "Safran Aircraft Engines",
+    "what": "Long-term production framework alongside a development order for LEAP engine titanium castings",
+    "opens": "Serial supply into a high-volume commercial aero-engine",
+    "value_cr": null,
+    "doc": "F039",
+    "quote": "Long-term production framework established."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Bharat Dynamics Limited",
+    "what": "MoU to form a joint venture for propulsion systems, guided bombs and aero-engines for missiles, UAVs and loitering munitions",
+    "opens": "Complete defence systems and propulsion",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Signed a MoU with Bharat Dynamics Limited (BDL) to establish a Joint Venture for the design, development, and manufacture of complete propulsion systems, guided bombs, and aero-engines for missiles, UAVs and loitering munitions, subject to requisite regulatory approvals."
+   },
+   {
+    "date": "2026-03-10",
+    "kind": "partnership",
+    "with": "Coolbrook",
+    "what": "Five-year strategic collaboration for Trac to supply components for RotoDynamic electrification technology",
+    "opens": "A clean-technology end-market",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "Trac Precision Solutions Enters Five-Year Strategic Collaboration with Coolbrook to Support RotoDynamic Electrification Technology Development"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Kineco Aerospace & Defence",
+    "what": "MoU to jointly develop hybrid aero structures, localise flight-critical components and bid for global RFQs",
+    "opens": "Hybrid aero structures",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Signed a MoU with Kineco Aerospace & Defence to jointly develop hybrid aero structures, localise flight-critical components, and participate in global RFQs"
+   },
+   {
+    "date": "2026-02-10",
+    "kind": "mou",
+    "with": "Ministry of Steel",
+    "what": "MoUs under PLI Scheme 1.2 for titanium alloys and superalloys",
+    "opens": "Production-linked incentives for specialty alloys",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "Aerolloy Technologies Signs MoUs with Ministry of Steel under PLI Scheme 1.2 for Titanium Alloys and Super Alloys"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Trac Precision Solutions (UK)",
+    "what": "UK precision machining business for turbine blades and vanes, now consolidated",
+    "opens": "A UK base and aero-engine and gas-turbine machining",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "While EBITDA margins were temporarily impacted by the consolidation of Trac Precision Solutions, we see this as a short-term effect."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Indian government push for defence self-reliance (Aatmanirbhar Bharat) is driving strategic defence orders to domestic makers",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "highlights PTC’s advanced manufacturing capabilities for strategic defence applications under the Government of India’s Aatmanirbhar Bharat initiative."
+   },
+   {
+    "condition": "Production-linked incentive scheme for titanium alloys and superalloys",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F011",
+    "quote": "Aerolloy Technologies Signs MoUs with Ministry of Steel under PLI Scheme 1.2 for Titanium Alloys and Super Alloys"
+   },
+   {
+    "condition": "Ministry of Defence Make-II route lets private firms develop complete defence systems",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F048",
+    "quote": "PTC Industries has received a Project Sanction Order (PSO) for the design and development of a complete 1,000 kg Aerial Bomb under the Ministry of Defence's Make-II initiative."
+   },
+   {
+    "condition": "Supply-chain problems in sourcing castings and subcontracted processes at the UK subsidiary",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "largely stemming from some supply chain challenges highlighted in the previous quarter, particularly in the sourcing of castings and subcontracted processes."
+   }
+  ],
+  "summary": "Most of what is new at PTC Industries is upstream and downstream of its core castings business. Upstream, it has built a titanium and superalloy materials complex (VAR, VIM, plasma arc and EBCHR furnaces, and a large forging press) and is already shipping ingots and bars, including a roughly 400-tonne defence order. Downstream, it has won its first systems-level defence work: a BrahMos airframe system, an IAF 1,000 kg bomb development sanction and a proposed propulsion JV with BDL. It has also signed long-term or development agreements with Honeywell, Airbus, Safran and Blue Origin, and owns the loss-making UK machining unit Trac. The only new item with a stated value is the ₹110 crore BrahMos titanium castings order over 24 months, about 7% of trailing sales of ₹797 crore a year; most other wins carry no disclosed value, and no order book is stated. Sales have nearly doubled from ₹411 crore, and H1 FY27 profit after tax rose 168% (only the press release title is available). Margin effects are mixed: ATL earns about 51% EBITDA margins, but Trac's consolidation pulled the group's Q2 FY26 EBITDA margin down from 36.7% to 25.5%. A ₹1,800 crore QIP raised in October 2026 funds further build-out. Still unproven: utilisation of the new materials capacity, conversion of development orders into production volumes, and the Trac turnaround. No call transcript (T1) was provided, and the later investor presentations are present only as filing notices.",
+  "nothing_new_because": null
+ }
+}

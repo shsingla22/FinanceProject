@@ -190,11 +190,11 @@ From the documents:
 - *call of 28 Jul 2026* — “But I would say like there is no change as such in the competitive environment. It has stayed high and we will always expect it to stay high.”
 - *call of 28 Jul 2026* — “I think the Karnataka Gig Worker law is something that we are kind of currently seeking clarifications on and we have kind of also asked those in conjunction with many other players who are in the consumer internet space.”
 
-**Across the industry** (E-Retail/ E-Commerce): of the 3 other companies read, 67% have a condition working for them that is at least moderate.
+**Across the industry** (E-Retail/ E-Commerce): of the 9 other companies read, 78% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

@@ -1,0 +1,1070 @@
+{
+ "symbol": "MPHASIS",
+ "stamp": "c6ff8db2ea12a86c93a44d50a8961f4d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:49:46",
+ "usage": {
+  "input": 113399,
+  "output": 19739,
+  "seconds": 157
+ },
+ "cost_usd": 0.848376,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 17211.0,
+   "sales_prev_ttm_cr": 14905.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4581.0,
+   "sales_growth_latest_quarter": 0.17401332649923118,
+   "opm_pct": 18.0,
+   "industry": "Computers - Software & Consulting",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 226
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853379",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106713424",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106608568",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106508434",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106849170",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-24",
+    "title": "Investor presentation",
+    "doc_id": "106709020",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "News Verification — The Exchange has sought clarification from MphasiS Limited with respect to recent news item captioned Blackstone to trim stake in Mphasis via large block deal soon: sources. The response from the Company is awaited.",
+    "doc_id": "106447624",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106448243",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "News Verification — The Exchange has sought clarification from MphasiS Limited with respect to recent news item captioned Blackstone to trim stake in Mphasis via large block deal soon: sources. The response from the Company is attached.",
+    "doc_id": "106448244",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Rumour Verification - Regulation 30(11) — Update regarding earlier intimation dated 18 November 2025 regarding news article",
+    "doc_id": "106448276",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "General Updates — Intimation of S&P Global, Corporate Sustainability Assessment Scorecard for 2025",
+    "doc_id": "106453410",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Press Release — a press release dated December 03, 2025, titled \"Mphasis Sparkle Innovation Program joins forces with Startups to accelerate next-gen innovation for clients\".",
+    "doc_id": "106460164",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106465215",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — 'Allotment of 37834 shares against exercise of ESOPs and RSUs'.",
+    "doc_id": "106465908",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106477537",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Press Release — a press release dated January 09, 2026, titled \"Girish Srikrishna Paranjpe appointed as Chairperson of Mphasis\".",
+    "doc_id": "106492342",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Updates — 'Submisson of Reconciliation of Share Capital Audit Report for quarter ended 31 Dec 2025'.",
+    "doc_id": "106494897",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "General Updates — Mphasis Consulting Limited, UK, a wholly owned subsidiary of the Company, has acquired 49% shareholding in Mrlad Limited, UK, from its joint venture partner Ardonagh Services Limited. Following this acquisition, Mrald Limited would become a wholly owned subsidiary of Mphasis Consulting Limited and a step-down wholly owned subsidiary of the Company.",
+    "doc_id": "106499886",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Updates — 'Grant of Stock Options'.",
+    "doc_id": "106501238",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — MphasiS Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106504842",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Mphasis Revenue Grew 2.6% QoQ and 12.4% YoY in Q3 FY26\".",
+    "doc_id": "106504849",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Resignation — Resignation of Mr Elango R as President Enterprise 5, North America, of the company w.e.f. January 31, 2026.",
+    "doc_id": "106515225",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106539007",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Resignation — Resignation of Ms. Courtney Karlan Della Cava (DIN: 09380419) as Non- Executive, Non-Independent Director of the company w.e.f. February 27, 2026.",
+    "doc_id": "106547002",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106556687",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106570291",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106572754",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Press Release — a press release dated March 30, 2026, titled \"Mphasis and Flagstar Bank Mark Major Milestone by Completing First Phase of Modernizing the Bank s Technology Infrastructure\".",
+    "doc_id": "106574962",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106575028",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Submission of Reconciliation of Share Capital Audit Report for the quarter ended31 March 2026'.",
+    "doc_id": "106583873",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Acquisition'.",
+    "doc_id": "106596054",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Appointment — Appointment of Ms Rogayeh Tabrizi as Other of the company w.e.f. April 21, 2026.",
+    "doc_id": "106596059",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Appointment — Appointment of Richard Miller as Executive Vice President and Global Head of Insurance Business of the company w.e.f. April 27, 2026.",
+    "doc_id": "106602040",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — MphasiS Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106604841",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Change in Management — re-appointment of Directors",
+    "doc_id": "106604852",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 29, 2026, titled \"Press Release\".",
+    "doc_id": "106604901",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106610946",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Mphasis partners with Indian School of Business (ISB) to establish an AI Hub \".",
+    "doc_id": "106634826",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"Mphasis Launches Mphasis TriaTM, a First-of-its-Kind Enterprise AgencyPlatform; Governed Front2BackTM, Accelerates Mphasis Evolution into a Platform-Led AI Enterprise\".",
+    "doc_id": "106643255",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Press Release — a press release dated Jun 29, 2026, titled \"Mphasis joins the Microsoft Intelligent Security Association\".",
+    "doc_id": "106679203",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the financial year ended 31 March 2026'.",
+    "doc_id": "106683774",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Communication to the shareholders on weblink of Notice of 35th Annual General Meeting and Annual Report for the financial year 2025-26'.",
+    "doc_id": "106683792",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the financial year 2025-26'.",
+    "doc_id": "106684490",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Chairperson s speech at the 35th Annual General Meeting of the Company'.",
+    "doc_id": "106707630",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — MphasiS Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106708987",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"Mphasis Revenue grew 3.3% QoQ and 17.5% YoY in Q1 FY27\".",
+    "doc_id": "106708989",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Board Comments on Fine Levied by the Exchange'.",
+    "doc_id": "106709216",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Intimation of EcoVadis Sustainability Scorecard for FY2026'.",
+    "doc_id": "106719702",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Intimation of ESG rating by Crisil ESG Ratings & Analytics Limited",
+    "doc_id": "106728684",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Intimation of ESG rating by SES ESG Research Private Limited",
+    "doc_id": "106745729",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Press Release — a press release dated September 02, 2026, titled \"Mphasis and TechnoPro Holdings Sign Strategic agreement to Accelerate AI-led Enterprise Transformation in Japan",
+    "doc_id": "106765433",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Intimation of ESG rating by NSE Sustainability Ratings and Analytics Limited",
+    "doc_id": "106767731",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Press Release — a press release dated September 11, 2026, titled \"SGBS Unnati Foundation and Mphasis join hands for a greener Bengaluru\".",
+    "doc_id": "106778428",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Press Release — a press release dated September 15, 2026, titled \"Mphasis and Plaksha University Build Future-Ready Talent through SecondEdition of TrackShift Innovation Challenge \".",
+    "doc_id": "106780582",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Press Release — a press release dated September 22, 2026, titled \"Mphasis and Copa Airlines Host Global Quantum Computing Challenge toAccelerate Innovation in Airline Operations\".",
+    "doc_id": "106787188",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Press Release — a press release dated October 06, 2026, titled \"Mphasis Strengthens Partnership with Social Security Scotland to Support Core Benefits Platform\".",
+    "doc_id": "106808383",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106817591",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Mphasis Near-Term and Net-Zero Emissions Reduction Targets Receive Validation from Science Based Targets initiative (SBTi) Services\".",
+    "doc_id": "106824496",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106849167",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Outcome of Board Meeting\".",
+    "doc_id": "106849169",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — Intimation under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106849172",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Intimation under Regulation 8 of the SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106849192",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — S&P Global Corporate Sustainability Assessment Score",
+    "doc_id": "106871405",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106881486",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Mphasis is an IT services company that sells application development and modernization, business process (BPO) and infrastructure (ITO) services to large enterprises, mainly in the Americas. In Q2 FY27 the Americas made up about 85% of Direct revenue ($413 Mn of $486 Mn). Enterprise Applications was 75.6% of revenue. By vertical, Q2 FY27 Direct revenue split as follows: Banking & Financial Services $259 Mn (about 53%), TMT $94 Mn (about 19%), Insurance $71 Mn (about 15%), Others including Healthcare $44 Mn (about 9%), and Logistics & Transportation $18 Mn (about 4%). Sales for the four quarters to September 2026 were ₹17,211 crore, up about 15% on the year before. Management now guides to low double-digit growth for FY27 and an EBIT margin of 14.75%–15.75%.",
+  "new": [
+   {
+    "name": "Mphasis Tria 'Enterprise Agency' AI platform",
+    "kind": "product",
+    "what": "Tria is an AI decision platform launched in May 2026. It combines the Mphasis Modernize and Mphasis Optimize product lines, aiming to make governed AI decisions that move clients' revenue, margin and risk. Management says it is now a proof point in large-deal evaluations and is opening budgets held by business and operations leaders, not only the CIO. The first client deployments are going live across several verticals. Revenue, pipeline and client counts for Tria are not disclosed; management says it will develop these metrics over the next two quarters.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Launched May 2026 (press release dated May 27, 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we'll evolve those metrics over the next two quarters",
+     "market": "Management says business-process budgets held by business and operations leaders have 'significantly increased our TAM'; no figure is given."
+    },
+    "numbers_note": "The company declines to break out Tria revenue, pipeline or client counts. The 71% AI-led pipeline and 66% AI-led TCV cover all AI work, not just Tria.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or target figure is given for Tria, so its size against ₹17,211 crore of sales cannot be judged.",
+    "earnings_effect": "Investment phase. Management will keep investing 'at least for the near future'. The TAP acquisition behind Tria adds amortization and earn-out costs, and the H1 margin is at the low end of the band (about 14.8%). Management expects Tria-led delivery to lift gross margin over time and says Tria-led deals have a different 'sold margin shape'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have our first set of deployments going live as we speak. Remember we launched the platform in May."
+     },
+     {
+      "doc": "T1",
+      "quote": "So little bit premature to give you percentage of revenue or pipeline or TCV but we'll evolve those metrics over the next two quarters and definitely create a list that we can share with you."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we are more focused on driving gross margin higher through adoption of Tria versus driving margin higher by choking investment in Tria."
+     }
+    ],
+    "watch": "It is not yet shown that the first deployments scale into recurring revenue, because no Tria metric has been disclosed."
+   },
+   {
+    "name": "Acquisition of Theory and Practice (TAP) and its Continuum AI decision-intelligence platform",
+    "kind": "acquisition",
+    "what": "In April 2026 Mphasis bought 100% of Theory and Practice Business Intelligence Inc. TAP's Continuum AI platform does forecasting, pricing, promotion and supply-chain decisioning. The deal brought tier-one CPG and Retail clients, a sector the company says it was only now adding. TAP is the decisioning layer inside Tria.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "April 21, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No purchase price or revenue is stated. Management says about two-thirds of the potential consideration is an earn-out charged through the P&L.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or price for TAP to set against ₹17,211 crore of sales.",
+    "earnings_effect": "Q1 FY27 margin fell about 0.35 percentage points because of TAP. The earn-out runs through the P&L 'over the next couple of years', and amortization continues this year.",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "Mphasis Ireland Limited, a wholly owned subsidiary of the Company, has entered into definitive agreement(s) and acquired 100% shareholding in Theory and Practice Business Intelligence Inc. (‘TAP’) and its relevant affiliates."
+     },
+     {
+      "doc": "T3",
+      "quote": "we have also onboarded a set of tier-one enterprise clients in the CPG and Retail sectors who have already validated the platform in production environments."
+     },
+     {
+      "doc": "T2",
+      "quote": "we had TAP acquisition that kind of had a margin impact of about 0.35%."
+     }
+    ],
+    "watch": "Earn-out costs weigh on margin for years, while the revenue from TAP and from CPG/Retail is not disclosed."
+   },
+   {
+    "name": "Outcome-based revenue-share deal with a large broker-dealer",
+    "kind": "order",
+    "what": "In Q2 FY27 a large broker-dealer chose Mphasis to run and scale its advisor administration across front- and middle-office services. Mphasis is paid a percentage of the client's revenue, so it grows as the client grows, instead of being paid for effort. Management calls it one of the five large deals of the quarter and 'on the larger side'. It marks a shift from cost-side to growth-linked pricing.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Q2 FY27 (quarter to September 2026); already operationalized",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "It definitely has the potential to be bigger than what we've estimated it to be.",
+     "market": null
+    },
+    "numbers_note": "Management declined to give the deal size or its margin profile, citing competition.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value, revenue estimate or margin is given for the deal.",
+    "earnings_effect": "Not stated. Management declined to discuss the margin profile.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "a large broker -dealer selected Mphasis to scale its advisor administration business across front and middle -office services. It is a large deal with a recurring revenue-share model and significant expansion potential across the client's advisor network."
+     },
+     {
+      "doc": "T1",
+      "quote": "But it's a percentage of revenue share. In a way this is an alignment to the growth initiative of the broker dealer."
+     }
+    ],
+    "watch": "Revenue depends on the client's own growth in advisors, which management says is 'too early for us to call'."
+   },
+   {
+    "name": "Buying customer contracts in vendor-consolidation deals (Red Oak, OKIN, Mrald)",
+    "kind": "acquisition",
+    "what": "Mphasis is taking over work, staff and contracts from other vendors when clients consolidate their suppliers. It typically pays 1x to 1.2x the revenue acquired. Disclosed cases are OKIN (Q1 FY27), Red Oak (a $28 million commitment expected to close in November 2026) and the buyout of the remaining 49% of Mrald Limited, a UK insurance-operations joint venture. Analysts cited payments for acquired contracts of ₹432 crore last year and ₹143 crore in H1 FY27, which the CFO did not dispute.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "FY26; OKIN in Q1 FY27; Red Oak announced and expected to close November 2026",
+    "numbers": {
+     "revenue_cr": 38,
+     "revenue_period": "Q1 FY27 (OKIN alone, close to $4 million)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 266,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Converted at ₹95 per US$, the rate the CFO cited in T2. order_value_cr is the Red Oak $28 million commitment. FY26 contract-acquisition payments were ₹432 crore and H1 FY27 ₹143 crore, figures put by an analyst and accepted by the CFO. OKIN's total payout including contingent consideration was $5.5 million (about ₹52 crore).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "At the stated 1x–1.2x revenue payout, FY26 payments of ₹432 crore imply roughly ₹360–430 crore of annual revenue acquired (about 2–2.5% of ₹17,211 crore). Red Oak's $28 million (about ₹266 crore) adds roughly another 1.3–1.5%. The CFO expects these payments to be lower in FY28.",
+    "earnings_effect": "The upfront payment is almost entirely expensed, and deals are meant to earn the company-average margin afterwards. Cash conversion is lower meanwhile: the company targets operating cash flow at 80% of net income in FY27, against more than 100% historically, and expects a return to normal in FY28.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The typical payout that we do is between 1x and 1.2x revenue is the consideration that we pay."
+     },
+     {
+      "doc": "T1",
+      "quote": "you know that we have announced one on Red Oak which the closing conditions are expected to be concluded in November. So that's a $28 million kind of commitment."
+     },
+     {
+      "doc": "T2",
+      "quote": "Our assessment of the deal presumes that post the expensing of the upfront, you would still be profitable in line with company average."
+     }
+    ],
+    "watch": "Red Oak's start slipped from 'end of August' (July call) to November, and these deals strain cash flow (Q2 reported operating cash flow was negative before normalization)."
+   },
+   {
+    "name": "Global Capability Centre (GCC) ecosystem driving Rest-of-World growth",
+    "kind": "customer_class",
+    "what": "Mphasis is winning work from global clients' captive centres (GCCs), with some global-account deals structured in the India geography. Rest of World Direct revenue grew 23.5% year on year and 16.4% quarter on quarter in Q2 FY27, against 11.3% year-on-year growth for the company. Management attributes the growth to GCCs.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Called out from Q3 FY26 (January 2026)",
+    "numbers": {
+     "revenue_cr": 342,
+     "revenue_period": "Q2 FY27 (Rest of World Direct, $36 Mn)",
+     "share_of_sales_pct": 7.4,
+     "growth_pct": 23.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Converted at ₹95 per US$. The figure covers all Rest of World revenue, not GCC revenue alone. Some revenue was moved between regions under a globally structured deal, which flatters Rest of World and hurts EMEA.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Rest of World is $36 Mn of $486 Mn (about 7.4%) and grows about 23.5% against roughly 11% for the company. That would take it towards about 9–10% in three years if the gap holds.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Rest of the World delivered strong growth of 16.4% sequentially and 23.5% YoY in constant currency terms. This was led by our growing participation in the GCC ecosystem with our global clients."
+     },
+     {
+      "doc": "T4",
+      "quote": "This growth is partly driven by increasing presence in the GCC ecosystem with some of the deals with global accounts being structured in the India geography."
+     }
+    ],
+    "watch": "Part of the growth reflects how a global deal's revenue is allocated across regions, not only new GCC demand."
+   },
+   {
+    "name": "Mphasis NeoIP AI platform",
+    "kind": "technology",
+    "what": "NeoIP is an AI platform launched at the end of October 2025. It brings together modernization, SDLC, testing and AIOps tools (NeoZeta, NeoSaBa, NeoCrux and others) and is embedded in services deals. Management says clients using it account for more than 50% of company revenue, and credits it with record pipeline and deal wins. Platform costs were partly capitalized and are now being amortized.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched end of October 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 'more than 50% of revenue' figure is the revenue of clients that use NeoIP, not revenue earned by the platform.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "NeoIP is embedded in services contracts and has no separate revenue line, so its own share of sales cannot be sized.",
+    "earnings_effect": "Management says it gives operating leverage, which is being reinvested in the platform for now. The capitalized build is being amortized through the P&L.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "To give you a sense of traction, our customer set leveraging the NeoIP platform represents clients that contribute more than 50% of our company revenue."
+     },
+     {
+      "doc": "T4",
+      "quote": "and then when we launched the platforms on end of October, we placed it and that's getting charged off to P&L over a period of time."
+     }
+    ],
+    "watch": "The platform's own economics are not separable from ordinary services revenue."
+   },
+   {
+    "name": "AI-led business-process reimagination reaching business and operations budgets (BPO)",
+    "kind": "customer_class",
+    "what": "Using Tria, Mphasis is selling process modernization directly to business and operations leaders. Examples are lending origination, payment exception processing and client onboarding in banking, and AI-led operations at large insurers. Management says this takes it into work 'not traditionally seen as BPO able'. BPO is the fastest-growing service line, up 18.7% year on year in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Since the Tria launch in May 2026; the agentic mortgage-origination lighthouse was set up in FY26",
+    "numbers": {
+     "revenue_cr": 751,
+     "revenue_period": "Q2 FY27 (total BPO Direct revenue, $79 Mn)",
+     "share_of_sales_pct": 16.3,
+     "growth_pct": 18.7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management says business-process budgets have 'significantly increased our TAM'; no figure is given."
+    },
+    "numbers_note": "Converted at ₹95 per US$. The figures cover the whole BPO line; the new AI-led, business-budget part is not broken out.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "BPO is already $79 Mn of $486 Mn (about 16%) and is growing 18.7% against about 11% for the company. The band reflects the whole line; the new piece itself is not sized.",
+    "earnings_effect": "Not stated for BPO specifically. Management says savings-led transformation deals start at lower margins and improve as automation and the platform mature.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In BFS, it is opening business-process budgets in lending origination, payment exception processing and client onboarding as examples."
+     },
+     {
+      "doc": "T1",
+      "quote": "These budgets sit with business and operations leaders, and this has significantly increased our TAM."
+     },
+     {
+      "doc": "T1",
+      "quote": "BPO sustained its momentum, growing 6.6% sequentially and 18.7% YoY in Direct on new deal wins and AI-led propositions."
+     }
+    ],
+    "watch": "How much BPO growth comes from the new business-budget work, rather than ordinary BPO, is not disclosed."
+   },
+   {
+    "name": "AI-enabled cybersecurity and post-quantum cryptography work",
+    "kind": "product",
+    "what": "Clients are hardening their security estates for AI, including identity and access management for non-human identities. Mphasis says its post-quantum cryptography capability, built over several years, is starting to earn revenue. The work sits inside the Applications service line and is described as fast-growing.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Post-quantum cryptography work over 'the last few years'; monetization starting in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management will not break this out; it may give more detail when metrics are reset for FY28.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given; management says 'we are not a very big cyber operations shop'.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "including the work we've done in the post quantum cryptography side over the last few years that's starting to get monetized here as well."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's a fast-growing business. I don't think we will break it out."
+     }
+    ],
+    "watch": "Size is undisclosed and the company describes itself as a small cyber player."
+   },
+   {
+    "name": "Healthcare as an emerging vertical",
+    "kind": "business_line",
+    "what": "Healthcare sits inside the 'Others' segment. It won large deals in Q4 FY26 and again in Q2 FY27, and management now expects it to emerge as a growth driver. The 'Others' segment as a whole was $44 Mn in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Large deal wins called out in Q4 FY26 (April 2026) and Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we expect Healthcare to emerge as a growth driver",
+     "market": null
+    },
+    "numbers_note": "Healthcare revenue is not broken out from 'Others' ($44 Mn, about 9% of Direct revenue, including Retail).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the combined 'Others' figure (about 9% of revenue) is given; Healthcare's own share is not stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the back of recent deal wins, including a large deal win this quarter, we expect Healthcare to emerge as a growth driver."
+     },
+     {
+      "doc": "T3",
+      "quote": "Others segment grew 5.3% sequentially in constant currency, driven by recent large deal wins in Healthcare."
+     }
+    ],
+    "watch": "'Others' fell 6.4% quarter on quarter in Q2 FY27, so Healthcare growth is not yet visible in the reported numbers."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-24",
+    "what": "One of three large deals in Q1 FY27, valued at over US$100 million (about ₹950 crore at ₹95/US$)",
+    "customer": null,
+    "value_cr": 950,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We closed three large deals in Q1, including one over a $100 million deal."
+   },
+   {
+    "date": "2026-01-22",
+    "what": "Two large deals of over US$50 million each (about ₹475 crore each at ₹95/US$), among four large deals in Q3 FY26",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "We won 4 large deals in Q3. And of the 4 large deals, 2 were over $50Mn deals."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Large outcome-based, recurring revenue-share deal to scale a broker-dealer's advisor administration across front- and middle-office services",
+    "customer": "A large broker-dealer (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "a large broker -dealer selected Mphasis to scale its advisor administration business across front and middle -office services. It is a large deal with a recurring revenue-share model and significant expansion potential across the client's advisor network."
+   },
+   {
+    "date": "2026-11-05",
+    "what": "Five large deals in Q2 FY27, within net new TCV of $466 Mn for the quarter",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Five large deals in Q2FY27"
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Large Healthcare deal win in Q2 FY27",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "On the back of recent deal wins, including a large deal win this quarter, we expect Healthcare to emerge as a growth driver."
+   },
+   {
+    "date": "2026-10-06",
+    "what": "Expanded partnership supporting the core benefits platform",
+    "customer": "Social Security Scotland",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F050",
+    "quote": "Mphasis Strengthens Partnership with Social Security Scotland to Support Core Benefits Platform"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-21",
+    "kind": "acquisition",
+    "with": "Theory and Practice Business Intelligence Inc. (TAP)",
+    "what": "Bought 100% of TAP and its Continuum AI decision-intelligence platform",
+    "opens": "Decision intelligence for pricing, demand and supply chain, plus CPG and Retail clients; it forms the decisioning layer of Tria",
+    "value_cr": null,
+    "doc": "F025",
+    "quote": "Mphasis Ireland Limited, a wholly owned subsidiary of the Company, has entered into definitive agreement(s) and acquired 100% shareholding in Theory and Practice Business Intelligence Inc. (‘TAP’) and its relevant affiliates."
+   },
+   {
+    "date": "2026-11-06",
+    "kind": "acquisition",
+    "with": "Red Oak (customer-contract acquisition)",
+    "what": "Taking over contracts and employees in a client's vendor consolidation; closing expected in November 2026",
+    "opens": "An added revenue run-rate in an existing client; consideration is typically 1x–1.2x the revenue acquired",
+    "value_cr": 266,
+    "doc": "T1",
+    "quote": "you know that we have announced one on Red Oak which the closing conditions are expected to be concluded in November. So that's a $28 million kind of commitment."
+   },
+   {
+    "date": "2026-07-24",
+    "kind": "acquisition",
+    "with": "OKIN (customer-contract acquisition)",
+    "what": "Contract acquisition that produced close to $4 million of revenue in Q1 FY27, for a total payout of $5.5 million including contingent consideration (about ₹52 crore at ₹95/US$)",
+    "opens": "Added revenue in an existing client through vendor consolidation",
+    "value_cr": 52,
+    "doc": "T2",
+    "quote": "if you look at just the transaction we kind of reported, OKIN, for example, in Q1, we disclosed that we got close to $4 million of revenue in Q1. But if you look at the total contract value in terms of payout, including contingent consideration was $5.5 million."
+   },
+   {
+    "date": "2026-01-17",
+    "kind": "acquisition",
+    "with": "Ardonagh Services Limited (49% stake in Mrald Limited, UK)",
+    "what": "Bought out the joint-venture partner's 49% stake, making Mrald a wholly owned step-down subsidiary",
+    "opens": "Full ownership of a UK operations and transformation business serving insurance intermediaries and reinsurers",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "Mphasis Consulting Limited, UK, a wholly owned subsidiary of the Company, has acquired 49% shareholding in Mrlad Limited, UK, from its joint venture partner Ardonagh Services Limited."
+   },
+   {
+    "date": "2026-09-02",
+    "kind": "partnership",
+    "with": "TechnoPro Holdings",
+    "what": "Strategic agreement for AI-led enterprise transformation in Japan",
+    "opens": "Access to the Japanese market, which the documents do not otherwise mention",
+    "value_cr": null,
+    "doc": "F045",
+    "quote": "Mphasis and TechnoPro Holdings Sign Strategic agreement to Accelerate AI-led Enterprise Transformation in Japan"
+   },
+   {
+    "date": "2026-06-29",
+    "kind": "partnership",
+    "with": "Microsoft",
+    "what": "Joined the Microsoft Intelligent Security Association",
+    "opens": "Ecosystem standing for the security practice",
+    "value_cr": null,
+    "doc": "F034",
+    "quote": "Mphasis joins the Microsoft Intelligent Security Association"
+   },
+   {
+    "date": "2026-05-21",
+    "kind": "partnership",
+    "with": "Indian School of Business (ISB)",
+    "what": "Partnership to set up an AI Hub",
+    "opens": "AI research and talent links",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "Mphasis partners with Indian School of Business (ISB) to establish an AI Hub"
+   },
+   {
+    "date": "2026-09-22",
+    "kind": "partnership",
+    "with": "Copa Airlines",
+    "what": "Jointly hosted a global quantum computing challenge for airline operations",
+    "opens": "Quantum-computing use cases with an airline client",
+    "value_cr": null,
+    "doc": "F049",
+    "quote": "Mphasis and Copa Airlines Host Global Quantum Computing Challenge"
+   },
+   {
+    "date": "2025-12-03",
+    "kind": "partnership",
+    "with": "Startups (Sparkle Innovation Program)",
+    "what": "Innovation programme working with startups",
+    "opens": "Access to startup technology for clients",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "Mphasis Sparkle Innovation Program joins forces with Startups to accelerate next-gen innovation for clients"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Large enterprises are rapidly funding short-cycle work to build AI foundations, infrastructure and security, which lifts small-deal TCV (up 26% on a trailing-twelve-month basis)",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Almost every large enterprise is very rapidly focused on building the AI foundations, the AI harness, the AI infrastructure layer that will effectively enable them to adopt AI at scale"
+   },
+   {
+    "condition": "AI budgets are moving outside IT to business and operations leaders, widening what IT services firms can sell",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "found that AI is widely used but outcomes lag, that nearly half of AI budgets now sit outside IT, and that model cost is only about a third of total investment."
+   },
+   {
+    "condition": "AI productivity puts long-term annuity run contracts at risk of clients demanding the savings back (productivity passbacks)",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "the traditional way of thinking about long-term annuity run deals, I think those are highly susceptible to disruption because that's where you will have the narrative of productivity and what the client is asking for a passback."
+   },
+   {
+    "condition": "Fiercer price competition on traditional contract renewals",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "I think competitive intensity in traditional deals will get even more fierce, has gotten more fierce because everyone is trying to protect their turf when renewal cycles come."
+   },
+   {
+    "condition": "Geopolitical uncertainty weighing on Logistics and Transportation clients",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Logistics and Transportation declined 12.0% sequentially, on a smaller base. It continues to feel some impact from ongoing geopolitical uncertainty."
+   }
+  ],
+  "summary": "The newest element at Mphasis is the Tria AI 'Enterprise Agency' platform, launched in May 2026 and built partly on the April 2026 TAP acquisition. It takes the company into business-process and outcome-linked work funded by business leaders, including a revenue-share deal with a large broker-dealer. Tria is at first-deployment stage, and the company discloses no Tria revenue, pipeline or margin, so its eventual share of the ₹17,211 crore sales base cannot be sized from the documents. The parts that are measurable are extensions of the existing business. BPO, reshaped by Tria-led process work, is about 16% of revenue and growing 18.7%. Rest of World, driven by GCCs, is about 7% of revenue and growing 23.5%. Contract-acquisition deals such as Red Oak ($28 million) and OKIN, paid at 1x–1.2x revenue, add perhaps 2–4% of sales. These moves helped management raise FY27 guidance to low double-digit growth. They also cost money: TAP's earn-out and AI investment keep the margin near the bottom of the 14.75%–15.75% band, and upfront payments on large deals hold operating cash flow conversion to about 80% of net income until FY28. Still unproven are whether Tria deployments scale into recurring revenue, whether outcome-based pricing earns higher margins as claimed, and whether cash conversion recovers as promised.",
+  "nothing_new_because": null
+ }
+}

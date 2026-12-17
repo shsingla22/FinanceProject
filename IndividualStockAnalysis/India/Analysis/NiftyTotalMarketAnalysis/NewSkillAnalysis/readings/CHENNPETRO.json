@@ -1,0 +1,482 @@
+{
+ "symbol": "CHENNPETRO",
+ "stamp": "953e30f200bc8c526f032c299be4364f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:18:21",
+ "usage": {
+  "input": 29244,
+  "output": 7727,
+  "seconds": 61
+ },
+ "cost_usd": 0.271516,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 80427.0,
+   "sales_prev_ttm_cr": 61313.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 20558.0,
+   "sales_growth_latest_quarter": 0.2591412996876339,
+   "opm_pct": 16.0,
+   "industry": "Refineries & Marketing",
+   "broad_industry": "Petroleum Products",
+   "market_value_rank": 368
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-04-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106603321",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106457257",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Appointment — Appointment of Mr S G VENKATESH as Executive Director of the company w.e.f. January 05, 2026.",
+    "doc_id": "106487940",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Outcome of Board Meeting — Chennai Petroleum Corporation Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106507369",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Press Release — a press release dated January 24, 2026, titled \"CPCL s Financial Performance for the quarter ended 31.12.2025\".",
+    "doc_id": "106507387",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Appointment — Appointment of Ms Vivekanandan Unni & Associates as Other of the company w.e.f. March 26, 2026.",
+    "doc_id": "106569713",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106573311",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106576259",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Appointment — Appointment of Mr V C ASOKAN as Non- Executive Director of the company w.e.f. April 02, 2026.",
+    "doc_id": "106578632",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — Chennai Petroleum Corporation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106599313",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Press Release — a press release dated April 24, 2026, titled \"CPCL s Financial Performance for the quarter ended 31.03.2026\".",
+    "doc_id": "106599853",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106668401",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Cessation — Cessation of Mr P SHANKAR as Company Secretary & Compliance Officer of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106681968",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Chennai Petroleum Corporation Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106707870",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"CPCL S FINANCIAL PERFORMANCE FOR THE QUARTER ENDED 30.06.2026\".",
+    "doc_id": "106708772",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Updates — 'BUSINESS RESPONSIBILITY AND SUSTAINABILITY REPORT OF THE COMPANY FOR THE FY 2025-26'.",
+    "doc_id": "106721122",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Appointment — Appointment of Mr RITESH KUMAR GOLCHHA as Independent Director of the company w.e.f. October 07, 2026.",
+    "doc_id": "106810201",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — 'Reply to clarification sought on spurt in volume of CPCL Shares '.",
+    "doc_id": "106811111",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — 'The Board in the meeting dt. 22.10.2026 (Thursday) may consider declaration of interim dividend, if any for the financial year 2026-27'.",
+    "doc_id": "106819337",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — Chennai Petroleum Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106824653",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Appointment — Appointment of Ms M/S.R G N PRICE & CO as Other of the company w.e.f. October 22, 2026.",
+    "doc_id": "106824664",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"CPCL Financial Performance for the quarter ended 30.09.2026\".",
+    "doc_id": "106825152",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Cessation — Cessation of Mr P Kannan as Executive Director of the company w.e.f. October 31, 2026.",
+    "doc_id": "106838635",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Cessation — Cessation of Mr Inderjeet as Non- Executive Director of the company w.e.f. November 06, 2026.",
+    "doc_id": "106851854",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106864362",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Updates — 'Intimation regarding Change of Corporate Office address of the Registrar & Transfer Agent (RTA) '.",
+    "doc_id": "106870385",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Updates — 'DISCLOSURE UNDER OF SEBI (LISTING OBLIGATIONS AND DISCLOSURE REQUIREMENTS) REGULATIONS, 2015 - ESG RATING'.",
+    "doc_id": "106886364",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Chennai Petroleum Corporation is a crude oil refiner with 10.5 MMT of installed capacity across three crude units. In FY26 it ran at a record 11.71 MMT of crude, which is 112% of capacity, and earned a gross refining margin of US$9.28 per barrel, against US$4.22 in FY25. About 90-92% of its output, mainly diesel and petrol, is sold to Indian Oil under a long-term agreement at the refinery transfer price. The remaining 7-8% is niche products such as LS naphtha, pharma-grade hexane and MTO, and it also makes wax and Group I lube base oil. The documents give no segment split of sales; trailing four-quarter sales to September 2026 were ₹80,427 crore.",
+  "new": [
+   {
+    "name": "Group II / Group III lube base oil (LOBS) unit",
+    "kind": "capacity",
+    "what": "The company is building a new unit that will produce Group II and Group III lube base oils. Today it makes only Group I grade, and management says most Indian buyers of the higher grades import them. All approvals are in place and execution has started. The project moves output from lower-value streams, including some diesel, into higher-realisation lube feedstock.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Approved, with execution started by FY26 (stated on the April 2026 call)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1600,
+     "target": "My new unit will take me to a 250,000, 250 KTPA in Group 2, Group 3 capacity, and that will be a fresh addition.",
+     "market": "Lube manufacturers in India who have moved from Group I to Group II and III feedstock and who mostly import it today"
+    },
+    "numbers_note": "Capex of ₹1,600 crore is part of ₹2,000 crore of new projects (together with retail) to be spent over 2 to 3 years. No revenue figure is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Capacity of 250 KTPA is about 2% of the 11.71 MMT of crude processed in FY26. Part of the feed is converted from existing Group I and diesel streams, so the net addition to sales of ₹80,427 crore is likely below 2%.",
+    "earnings_effect": "Management calls it an IRR-based, economics-driven value-added project that moves product from lower realisation to higher realisation, so it should raise margin per barrel. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Some of the important projects that we'll be taking up is Group 2, Group 3 LOBS for which all approvals are in place and the project execution has started in full swing."
+     },
+     {
+      "doc": "T1",
+      "quote": "LOBS project, Group 2, Group 3 LOBS project is INR1,600 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "My new unit will take me to a 250,000, 250 KTPA in Group 2, Group 3 capacity, and that will be a fresh addition."
+     }
+    ],
+    "watch": "No commissioning date, expected revenue or IRR figure has been given, and selling into an import-dominated market is unproven."
+   },
+   {
+    "name": "Retail fuel outlets",
+    "kind": "business_line",
+    "what": "The company has taken 300 retail outlet licences and started setting up its own fuel stations. This extends it from being only a refiner selling to Indian Oil into marketing fuel itself. Management expected many outlets to be commissioned in FY27.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Licences taken and rollout started by FY26; commissioning expected in 2026-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 400,
+     "target": "And this year, that is '26-'27, we'll see a lot of commissioning out of them.",
+     "market": null
+    },
+    "numbers_note": "Capex of ₹400 crore covers around 300 outlets. No revenue or volume target is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only the outlet count (about 300) and the capex (₹400 crore). No throughput or revenue figure is given to set against sales of ₹80,427 crore.",
+    "earnings_effect": "Management says it will help expand margin and the value chain from refinery to refinery plus marketing. No figures are given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Even our retail outlet endeavor for which we had taken 300 licenses has started."
+     },
+     {
+      "doc": "T1",
+      "quote": "The retail outlet project is INR400 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Both will help me expand my margin and my value chain from only refinery to refinery plus marketing."
+     }
+    ],
+    "watch": "This is a new marketing business for a company that sells about 90% of its output to Indian Oil, and its pace of commissioning and economics are not yet shown."
+   },
+   {
+    "name": "Niche value-added products (pharma-grade hexane, MTO, LS naphtha)",
+    "kind": "product",
+    "what": "Specialty products such as pharma-grade hexane, MTO and LS naphtha reached record production and dispatch in FY26. Hexane capacity was doubled from 30 to 60 and MTO output more than doubled. Together these products are 7-8% of output but contribute about 15% of margins.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Capacity doubling and record output in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "So again, in the coming year, I may ramp up this production.",
+     "market": null
+    },
+    "numbers_note": "The 7-8% is a share of product volume, not of sales value. Hexane capacity units (30 to 60) are not stated in the documents.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management states these products are already 7-8% of output and contribute around 15% of margins. Further ramp-up is planned, but no revenue figure is given.",
+    "earnings_effect": "Higher margin than the core fuels business: about 15% of margins from 7-8% of product.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "About 7% to 8% constitutes these kinds of niche products. And this 7%–8% is currently contributing around 15% of my margins."
+     },
+     {
+      "doc": "T1",
+      "quote": "It was 30, now the capacity is 60."
+     },
+     {
+      "doc": "T1",
+      "quote": "And if you take one product like, say, MTO, it has more than doubled in the last financial year that we are talking."
+     }
+    ],
+    "watch": "No revenue breakdown has been disclosed, and these are small niche markets whose premiums may not hold as volumes grow."
+   },
+   {
+    "name": "Pentane and textile-grade MTO (trial runs)",
+    "kind": "product",
+    "what": "The company has started trial runs of two new products, pentane and textile-grade MTO. They add to the niche, higher-margin product range.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Trial runs launched during FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no volume, capacity or revenue figure; management calls them small niche products.",
+    "earnings_effect": "Management describes them as part of the niche group with potential to increase margins. No figures are given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Further, we have launched trial runs of 2 new products. One is pentane, the other is textile grade MTO."
+     }
+    ],
+    "watch": "Both products are still at trial stage, with no commercial volumes disclosed."
+   },
+   {
+    "name": "Low-cost secondary-unit debottlenecking study",
+    "kind": "capacity",
+    "what": "The refinery has run above its 10.5 MMT nameplate for several years. The company is studying low-cost debottlenecking of its secondary units, with EIL, to sustain the extra throughput at higher value. The study was expected to finish in 2026-27, and any capex would be on top of current plans.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Study under way as of April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "But in the coming year, '26-'27, we hope that ongoing study will get completed.",
+     "market": null
+    },
+    "numbers_note": "Management said the capex is not frozen.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, capex or revenue figure is given.",
+    "earnings_effect": "Management aims to sustain higher margins through secondary capacity matched to the higher primary throughput. Not quantified.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And we are talking to EIL idea is that when we are consistently able to perform at this level, can we implement some debottlenecking or enhancement in our secondary processes on a systematic basis with low-cost capex?"
+     },
+     {
+      "doc": "T1",
+      "quote": "But in the coming year, '26-'27, we hope that ongoing study will get completed."
+     }
+    ],
+    "watch": "This is still only a study, with no approved scope or capex disclosed in the documents."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Refining margins rose sharply. FY26 average GRM was US$9.28 per barrel against US$4.22 in FY25, and the Q4 FY26 GRM was US$13.75 against a Singapore benchmark of US$8.70. Management said net cracks after the export duty were close to the long-term average of about US$13 per barrel.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Average gross refining margin for the period April to March '26 is US$9.28 per barrel (April to March 2025: US$ 4.22 per barrel)."
+   },
+   {
+    "condition": "Middle East crude supply was disrupted while the Strait of Hormuz was closed. Almost all of the company's term contracts are with Middle East suppliers, and 30-40% of those cargoes were briefly affected; the gaps were filled from the spot market.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "What has impacted is that maybe 30% to 40% was affected over a very short period, but all have assured us that depending on the situation, they will make up all the cargoes."
+   },
+   {
+    "condition": "Export duties were imposed on diesel and ATF, with domestic refinery transfer prices adjusted in step. This reduces netbacks, though management said the duty is not higher than the crack.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "See, to my understanding, the export duty on that cess is part of the realization, part of the broad crack, and it is not higher than the crack."
+   },
+   {
+    "condition": "A global LPG supply shortage led the company to raise LPG output to a record 447 TMT, which management said did not hurt margins.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "With global uncertainties affecting the availability of LPG all over the world, CPCL is happy to step up the requirement when the nation needed it."
+   },
+   {
+    "condition": "Rupee depreciation caused forex losses of about ₹200 crore in Q4 FY26 and about ₹350 crore for the full year, booked in other expenses.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As we talk because the rupee movement is significant during the quarter as well as year, that is what is accounting significantly."
+   }
+  ],
+  "summary": "The company is a high-utilisation refiner selling about 90% of its output to Indian Oil, and its recent jump in sales and profit comes mainly from industry conditions rather than new businesses: stronger refining margins amid crude and LPG supply disruption, offset partly by export duties and forex losses. The genuinely new initiatives are a ₹1,600 crore Group II/III lube base oil unit of 250 KTPA and a ₹400 crore entry into fuel retailing with about 300 outlets. Both are still under construction or rollout, with no revenue disclosed. The base oil unit is about 2% of crude throughput and largely converts existing streams, so it is likely to add less than 2% to sales of ₹80,427 crore, though at better realisations. The retail business cannot be sized from the documents. The niche products (hexane, MTO, LS naphtha) are already 7-8% of output and about 15% of margins, are scaling, and are being joined by trial runs of pentane and textile-grade MTO. A debottlenecking study is only at the study stage. The only call transcript is from April 2026; later results and the Navratna status grant (June 2026) are noted in filings but give no new business detail, so the progress of these projects since then is unproven.",
+  "nothing_new_because": null
+ }
+}

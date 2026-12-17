@@ -1,0 +1,579 @@
+{
+ "symbol": "RTNINDIA",
+ "stamp": "c379aa69a279b3f9fc76667e3fa19b13",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:19:42",
+ "usage": {
+  "input": 93053,
+  "output": 12390,
+  "seconds": 97
+ },
+ "cost_usd": 0.620012,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7635.0,
+   "sales_prev_ttm_cr": 7863.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2062.0,
+   "sales_growth_latest_quarter": -0.029190207156308823,
+   "opm_pct": -0.4,
+   "industry": "E-Retail/ E-Commerce",
+   "broad_industry": "Retailing",
+   "market_value_rank": 942
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — RattanIndia Enterprises Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106436978",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — Investor presentation.",
+    "doc_id": "106436998",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — Update on Analyst / Investor Meeting",
+    "doc_id": "106442438",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Press Release — a press release dated November 24, 2025, titled \"Revolt Motors Electrifies Colombo Motor Show 2025 at BMICH with Massive Footfall and Test Rides\".",
+    "doc_id": "106452773",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Updates — 'Disclosure under Regulation 7(1)(b) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106453237",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "General Updates — Incorporation of a new step-down subsidiary company of the Company.",
+    "doc_id": "106454018",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106471218",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Press Release — a press release dated December 18, 2025, titled \"RattanIndia Announces Partnership with the noon E-Commerce Marketplace to Launch E-Commerce Retailing in the Gulf Region\".",
+    "doc_id": "106471244",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Revolt Motors Appoints Hardik Pandya As Brand Ambassador\".",
+    "doc_id": "106521414",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — RattanIndia Enterprises Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106531660",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — Investor Presentation.",
+    "doc_id": "106531666",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — Re-pricing of Existing Granted Stock Options under RattanIndia Enterprises Limited Employees Stock Option Plan-2022",
+    "doc_id": "106553805",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — RattanIndia Enterprises Limited has informed the Exchange that the Company made further investment by acquiring an additional equity stake in RattanIndia Power Limited (RPL) resulting RPL to become an associate company of the Company.",
+    "doc_id": "106570047",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"Revolt Motors Sales Triple in March, Riding EV Shift Amid Fuel Volatility \".",
+    "doc_id": "106576858",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "General Updates — the transfer of its entire shareholding in Cocoblu Retail Limited, a subsidiary of the Company to Neobrands Limited, another wholly owned subsidiary of the Company.",
+    "doc_id": "106585415",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "General Updates — submission of the disclosures received from the Trust(s) as per the SEBI Exemption order dated September 12, 2025.",
+    "doc_id": "106608393",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"PM Modi s Vision, Already on Road: Revolt Riders Cross 72 Crore Electric Kilometres\".",
+    "doc_id": "106621743",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Investors presentation.",
+    "doc_id": "106647011",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — RattanIndia Enterprises Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106647036",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Press Release — a press release dated July 02, 2026, titled \"Revolt Motors launches RVX, its most powerful electric bike yet, at an introductory price of &#8377;1.24 lakh\".",
+    "doc_id": "106684417",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — RattanIndia Enterprises Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106726266",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — Investors Presentation for the Quarter ended June 30, 2026.",
+    "doc_id": "106726298",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Outcome of Board Meeting — 16th Annual General Meeting of RattanIndia Enterprises Limited ('Company'), Cut-Off Date for Remote E-Voting and Closure of Register of Members of the Company.",
+    "doc_id": "106757485",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Investor Presentation",
+    "doc_id": "106841715",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — RattanIndia Enterprises Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841724",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Revolt Motors secures order for 1,100 electric motorcycles from Bihar Police\".",
+    "doc_id": "106843318",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "RattanIndia Enterprises is a holding company whose sales come almost entirely from its wholly owned subsidiary Cocoblu Retail. Cocoblu sells other brands' products as a seller on major online marketplaces, mainly Amazon. It reported FY2025-26 revenue of ₹7,351 crore, about 98% of consolidated revenue from operations of ₹7,530.5 crore (₹75,305.14 million). The smaller businesses are Neobrands, a house of Gen Z fashion and lifestyle brands with ₹21.3 crore of revenue; Revolt Motors, which makes electric motorcycles and whose revenue is not stated; and a drone business, Neosky and Throttle Aerospace, with about ₹31.6 crore of combined subsidiary revenue. Sales over the last four quarters were ₹7,635 crore, down from ₹7,863 crore in the four quarters before. The latest quarter's sales fell 2.9% on the same quarter a year earlier, at a 0% operating margin.",
+  "new": [
+   {
+    "name": "Cocoblu's entry into quick commerce via Amazon Now",
+    "kind": "business_line",
+    "what": "During FY2025-26, Cocoblu began selling through Amazon's quick-commerce channel, Amazon Now. The group also lists a new subsidiary, Cocoblu Quick Commerce Limited. This extends the core marketplace-selling business into fast delivery from dark stores. Because Cocoblu is nearly all of group sales, any growth here moves the group's numbers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no separate revenue for quick commerce.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No quick-commerce revenue, target or capacity is stated, so it cannot be sized against ₹7,635 crore of trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the year, Cocoblu entered the quick commerce space through Amazon Now, tapping into a fast-growing channel with significant potential to expand its reach and unlock new growth opportunities."
+     }
+    ],
+    "watch": "Group sales have fallen 2.9% over the trailing year even after this entry, so it is unproven that quick commerce adds meaningful volume."
+   },
+   {
+    "name": "Gulf e-commerce through noon and a new Dubai subsidiary",
+    "kind": "geography",
+    "what": "The group announced a partnership with the noon marketplace to start e-commerce retailing in the Gulf. It also set up Neorise Global Trading in mainland Dubai to pursue e-commerce in the Middle East. Neobrands has already started selling on noon. This is a new geography for the group's selling model, which until now was India-focused.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "November–December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No Gulf revenue is stated. Neobrands' total export revenue of ₹7.2 crore covers several countries, not only the Gulf.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or investment figure is given for the Gulf business.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "RattanIndia Announces Partnership with the noon E-Commerce Marketplace to Launch E-Commerce Retailing in the Gulf Region"
+     },
+     {
+      "doc": "F006",
+      "quote": "NEORISE GLOBAL TRADING L.L.C S.O.C intends to pursue E commerce and related activities in Middle East Asia."
+     },
+     {
+      "doc": "R1",
+      "quote": "The company also started operations on Noon, one of the largest e-commerce market-places in the GCC."
+     }
+    ],
+    "watch": "There are no disclosed sales yet, and it is unproven that the Indian seller model works in Gulf markets."
+   },
+   {
+    "name": "Drone business pivot to defence (Neosky / Throttle Aerospace)",
+    "kind": "business_line",
+    "what": "The group's drone subsidiaries make surveillance drones, counter-drone systems and training services. They have been in drones for about ten years. The company is now explicitly targeting high-value defence contracts. It says it holds a defence licence, receives Army requests for information and proposals under the FY26-27 fast-track procurement budget, and has completed a DRDO pilot project.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Drone business for about the last 10 years; defence focus stated in FY2025-26",
+    "numbers": {
+     "revenue_cr": 31.55,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 0.4,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "securing high-value defence contracts and expanding its presence in the defence sector",
+     "market": "Following Operation Sindoor the GOI approved capital acquisition proposals worth $5.385 billion for new defence procurement"
+    },
+    "numbers_note": "Revenue is the sum of the two drone subsidiaries' standalone audited FY26 revenue (₹23.42 crore and ₹8.13 crore). The share is computed against ₹7,635 crore of trailing sales. The $5.385 billion figure is total government defence procurement, not the company's addressable market.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Stated drone revenue of about ₹31.6 crore is about 0.4% of ₹7,635 crore of sales. No order book or defence contract value is disclosed that would lift it above 2%.",
+    "earnings_effect": "Small and roughly breakeven. One subsidiary had EBITDA of ₹1.82 crore and PAT of ₹1.46 crore; the other had EBITDA of ₹(1.18) crore and PAT of ₹0.98 crore.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company’s strategic focus is firmly aligned with securing high-value defence contracts and expanding its presence in the defence sector."
+     },
+     {
+      "doc": "R1",
+      "quote": "NeoSky has supplied Drones and Counter Drone solutions to the Indian Army, BSF, CRPF, Railway police, State police, Forests, FICCI & educational institutes."
+     }
+    ],
+    "watch": "Receiving RFIs and RFPs is not winning contracts, and no defence order value has been disclosed."
+   },
+   {
+    "name": "Revolt electric motorcycles for police and government buyers",
+    "kind": "customer_class",
+    "what": "Revolt Motors has so far sold electric motorcycles through dealers to retail riders. In November 2026 it won an order for 1,100 motorcycles from Bihar Police. This opens an institutional and government customer class. Revolt sales also tripled in March 2026, which the company attributes to the EV shift amid fuel volatility.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The value of the order and Revolt's revenue are not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value or Revolt revenue is disclosed to set against ₹7,635 crore of group sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F026",
+      "quote": "Revolt Motors secures order for 1,100 electric motorcycles from Bihar Police"
+     },
+     {
+      "doc": "F014",
+      "quote": "Revolt Motors Sales Triple in March, Riding EV Shift Amid Fuel Volatility"
+     }
+    ],
+    "watch": "This is a single order of undisclosed value, and it is unclear whether further government orders follow."
+   },
+   {
+    "name": "Revolt exports to Nepal and Sri Lanka",
+    "kind": "geography",
+    "what": "Revolt has an emerging presence in Nepal and Sri Lanka. It showed at the Colombo Motor Show 2025 and says it aims to enter further markets. This is a first step abroad for the EV business.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "it aims to enter new markets beyond Nepal and Sri Lanka",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No export revenue or volume is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "With a network of over 200 dealerships across India and an emerging presence in Nepal and Sri Lanka, Revolt targets the world’s largest two-wheeler market."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Company further strengthened its presence in Sri Lanka through its participation in the Colombo Motor Show 2025."
+     }
+    ],
+    "watch": "No sales figures are given, so the scale of the export business is unknown."
+   },
+   {
+    "name": "Neobrands own-brand portfolio (and new intermediate holding company)",
+    "kind": "product",
+    "what": "Neobrands runs seven of its own brands for Gen Z consumers, across apparel, ethnic wear, musical instruments and stationery. About a third of its sales are exports to the UAE, Saudi Arabia, the US, Canada and Mexico. It received ₹350 crore of capital and, from April 2026, became the holding company for Cocoblu. As a result, it is now a material subsidiary.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Revenue reported for FY2024-25 and FY2025-26",
+    "numbers": {
+     "revenue_cr": 21.3,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 0.3,
+     "growth_pct": 17,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The share is computed against ₹7,635 crore of trailing sales. The ₹350 crore capital infusion was tied to the restructuring, not stated as brand capex.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹21.3 crore of revenue growing 17% stays well under 1% of about ₹7,600 crore of group sales over three years.",
+    "earnings_effect": "Investment phase. The company says it continued to invest aggressively in brand building; profit is not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "with revenue from operations reaching Rs. 21.3 Crore in FY 2025-26, up from Rs. 18.2 Crore in FY 2024-25."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Company received a capital infusion of Rs. 350 Crore during the year, as part of a strategic group restructuring emerging as the intermediate holding company for Cocoblu Retail Limited, which was completed in April 2026."
+     }
+    ],
+    "watch": "Brand building is costly, and the revenue is too small to matter to group results."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-04",
+    "what": "Order for 1,100 Revolt electric motorcycles",
+    "customer": "Bihar Police",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F026",
+    "quote": "Revolt Motors secures order for 1,100 electric motorcycles from Bihar Police"
+   },
+   {
+    "date": null,
+    "what": "About 60+ Tavas micro surveillance drones plus other platforms, with operator training",
+    "customer": "Government of Karnataka / Karnataka State Police",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "The Company secured an order for ~ 60+ units of its indigenously developed “Tavas” micro surveillance drone, along with deployment of other platforms including Nimble-I and NS01."
+   },
+   {
+    "date": null,
+    "what": "Drone pilot training programme for 500+ students",
+    "customer": "Department of Social Welfare, Government of Karnataka",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "Successful completion of high value order of conducting training programme of 500+ students training sponsored by social welfare department"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-18",
+    "kind": "partnership",
+    "with": "noon (Gulf e-commerce marketplace)",
+    "what": "Partnership to launch e-commerce retailing in the Gulf region",
+    "opens": "Gulf markets for the group's marketplace-selling model",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "RattanIndia Announces Partnership with the noon E-Commerce Marketplace to Launch E-Commerce Retailing in the Gulf Region"
+   },
+   {
+    "date": "2026-03-26",
+    "kind": "acquisition",
+    "with": "RattanIndia Power Limited",
+    "what": "A further 0.19% stake bought on the market, taking the holding to 20.003% and making RPL an associate",
+    "opens": "Equity-accounted share of RPL's profit; the FY26 share of associate profit was ₹1.55 crore (₹15.46 million)",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "Post acquisition of such shares, total shareholding of the Company in RPL has increased from 19.813% to 20.003%, resulting RPL to become an associate company of the Company in terms of applicable accounting standards and provisions of the Companies Act, 2013."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Amazon Now",
+    "what": "Cocoblu began selling through Amazon's quick-commerce channel",
+    "opens": "The quick-commerce channel for Cocoblu",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "During the year, Cocoblu entered the quick commerce space through Amazon Now, tapping into a fast-growing channel with significant potential to expand its reach and unlock new growth opportunities."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Unnamed international technology partners",
+    "what": "Technology transfer discussions for the drone business; only discussions are reported, with no signed agreement",
+    "opens": "Possible new drone and counter-drone technologies",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Progress in Technology Transfer (ToT) discussions with international technology partners."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "India's EV sales grew 25% to over 2.5 million units in FY2025-26",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "India’s electric vehicle industry sustained its growth momentum in FY2025-26, with EV sales crossing 2.5 million units (25,50,865 units, per Vahan-based industry data) for the first time a 25% year-on-year increase over the 2.03 million units sold in FY2024-25."
+   },
+   {
+    "condition": "GST 2.0 cut the prices of petrol (ICE) vehicles, narrowing EVs' cost advantage",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Challenges: a narrower cost advantage over ICE vehicles following the GST 2.0 reform, charging infrastructure still inadequate outside metros"
+   },
+   {
+    "condition": "Fuel price volatility pushing buyers toward EVs",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "F014",
+    "quote": "Revolt Motors Sales Triple in March, Riding EV Shift Amid Fuel Volatility"
+   },
+   {
+    "condition": "Ban on imports of complete, SKD and CKD drones",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Drone imports into India are banned in completely assembled, Semi-Knocked Down (SKD) and Completely Knocked Down (CKD) forms, creating a significant opportunity for local manufacturing for both Indian and export markets"
+   },
+   {
+    "condition": "Higher defence procurement for drones and counter-drones after Operation Sindoor",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Following Operation Sindoor in 2025, the GOI approved capital acquisition proposals worth $5.385 billion for new defence procurement, indicating a clear and urgent demand for advanced, battle-proven UAS, Counter-UAS and autonomy capabilities."
+   }
+  ],
+  "summary": "RattanIndia Enterprises is in effect Cocoblu, an Amazon marketplace seller with about ₹7,351 crore of FY26 revenue, roughly 98% of group sales. Its trailing sales have slipped 2.9% to ₹7,635 crore, with a 0% operating margin in the latest quarter. The new elements are Cocoblu's entry into quick commerce via Amazon Now and a Gulf e-commerce push through noon and a new Dubai subsidiary. Others are Revolt's first police order (1,100 motorcycles for Bihar Police) and early exports to Nepal and Sri Lanka, plus a defence focus in the drone business. None of these new lines has a disclosed revenue or order value except drones (about ₹31.6 crore, roughly 0.4% of sales) and Neobrands (₹21.3 crore, about 0.3%). On the stated figures, none can be shown to reach 2% of group sales within three years. The FY26 consolidated loss of ₹166 crore was driven mainly by a ₹172 crore loss on fair-value changes in investments, not by the new businesses, which are small and roughly breakeven or in an investment phase. The biggest unknowns are whether quick commerce and the Gulf can restart growth at Cocoblu, and whether the drone business turns RFIs into actual defence contracts. No call transcripts were provided, so nothing could be checked against management's latest remarks.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,935 @@
+{
+ "symbol": "J&KBANK",
+ "stamp": "aead3ad3d0271a79cd68b6f757f25809",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:32:32",
+ "usage": {
+  "input": 119579,
+  "output": 11468,
+  "seconds": 93
+ },
+ "cost_usd": 0.707676,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": null,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "",
+   "sales_latest_quarter_cr": null,
+   "sales_growth_latest_quarter": 0.13240206498633467,
+   "opm_pct": 11.0,
+   "industry": "Private Sector Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 427
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106830653",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106722471",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106614613",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106506563",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-08",
+    "title": "Investor presentation",
+    "doc_id": "106881748",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-22",
+    "title": "Investor presentation",
+    "doc_id": "106824719",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Appointment — Appointment of Mr Sankarasubramanian Krishnan as Part Time Chairman of the Bank w.e.f. November 13, 2025.",
+    "doc_id": "106442739",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Outcome of Board Meeting — Board meeting held on November 26, 2025.",
+    "doc_id": "106455252",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Appointment — Re-appointment of Mr Sudhir Gupta as Executive Director of the company w.e.f. December 13, 2025.",
+    "doc_id": "106460335",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — COMPLIANCE UNDER REGULATION 7 READ WITH REGULATION 6 OF SEBI (PROHIBITION OF INSIDER TRADING) REGULATIONS, 2015",
+    "doc_id": "106460894",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — Penalty imposed by RBI",
+    "doc_id": "106462077",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Appointment — Re-Appointment of Ms Shahla Ayoub as Additional Director in the category of Non- Executive Independent Directors of the company w.e.f. December 26, 2025.",
+    "doc_id": "106475592",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Updates — 'COMPLIANCE UNDER REGULATION 6 AND 7 OF SEBI (LODR) REGULATIONS, 2015 '.",
+    "doc_id": "106485111",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Resignation — Resignation of Dr. Pawan Kotwal, IAS as Non- Executive Director of the company w.e.f. January 01, 2026.",
+    "doc_id": "106485246",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "General Updates — Provisional Business Figures",
+    "doc_id": "106486577",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — Board meeting held on January 20, 2026.",
+    "doc_id": "106502117",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106502135",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — REVIEWED FINANCIAL RESULTS (STANDALONE & CONSOLIDATED) OF THE BANK FOR THE QUARTER AND NINE MONTHS ENDED 31ST DECEMBER, 2025",
+    "doc_id": "106502148",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — Statement of Deviation & Variation",
+    "doc_id": "106502165",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — The Jammu & Kashmir Bank Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106502298",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Cessation — Cessation of Mr Mr. Umesh Chandra Pandey as Non- Executive Independent Director of the company w.e.f. January 20, 2026.",
+    "doc_id": "106502342",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Cessation — Cessation of Mr Anil Kumar Goel as Non- Executive Independent Director of the company w.e.f. January 20, 2026.",
+    "doc_id": "106502343",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"PRESS RELEASE ON REVIEWED FINANCIAL RESULTS OF THE BANK FOR THE QUARTER AND NINE MONTHS ENDED 31ST DECEMBER, 2025\".",
+    "doc_id": "106502453",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — INTIMATION REGARDING CHANGE IN REGISTRAR TO AN ISSUE AND SHARE TRANSFERAGENT OF THE BANK",
+    "doc_id": "106505959",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Appointment — Appointment of Mr Prafulla Premsukh Chhajed (DIN: 03544734) as Non- Executive Independent Director of the company w.e.f. February 18, 2026.",
+    "doc_id": "106538344",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106544402",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Retirement — Retirement",
+    "doc_id": "106546850",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — CHANGE OF REGISTRAR TO AN ISSUE AND SHARE TRANSFER AGENT OF THE BANK",
+    "doc_id": "106547041",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Appointment — Appointment of Mr Shailendra Kumar, IAS as Non- Executive Nominee Director of the company w.e.f. March 02, 2026.",
+    "doc_id": "106548505",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Cessation — Cessation of Mr Santosh Dattatraya Vaidya, IAS as Non- Executive Nominee Director of the company w.e.f. March 02, 2026.",
+    "doc_id": "106548506",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106552351",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — GST Demand",
+    "doc_id": "106565372",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106576454",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'COMPLIANCE UNDER REGULATION 6 AND 7 OF SEBI (LODR) REGULATIONS, 2015 '.",
+    "doc_id": "106576877",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'FUND RAISING BY ISSUANCE OF DEBT SECURITIES BY LARGE ENTITIES'.",
+    "doc_id": "106576885",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — Provisional Business Figures",
+    "doc_id": "106578415",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Appointment — Appointment of Mr Ashish Kundra IAS as an Additional Director in the category of Rotational Directors of the company w.e.f. April 23, 2026.",
+    "doc_id": "106597113",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Appointment — Appointment of Mr Pravin Raghavendra as an Additional Director in the category of Independent Directors of the company w.e.f. April 23, 2026.",
+    "doc_id": "106597114",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Cessation — Cessation of Mr Ambrish Kumar Mishra as Chief Vigilance Officer of the company w.e.f. April 23, 2026.",
+    "doc_id": "106599535",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — The Jammu & Kashmir Bank Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106609613",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — Integrated Financials",
+    "doc_id": "106609634",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — Related Party Disclosure",
+    "doc_id": "106609654",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — Statement of Deviation & Variation",
+    "doc_id": "106609664",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"PRESS RELEASE ON AUDITED FINANCIAL RESULTS OF THE BANK FOR THE QUARTER AND FINANCIAL YEAR ENDED 31ST MARCH, 2026\".",
+    "doc_id": "106609681",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106612807",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Provisional Business Figures",
+    "doc_id": "106683808",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'COMPLIANCE UNDER REGULATION 6 AND 7 OF SEBI (LODR) REGULATIONS, 2015 '.",
+    "doc_id": "106684189",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Agreements — Agreements",
+    "doc_id": "106684660",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Appointment — Appointment of Mr. Rakesh Magotra as Chief Compliance Officer (CCO)/ Group Compliance Officer (GCO)of the company w.e.f. July 04, 2026.",
+    "doc_id": "106686809",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Cessation — Cessation of Mr. Peer Masood Ahmad as Chief Compliance Officer (CCO)/ Group Compliance Officer (GCO)of the company w.e.f. July 04, 2026.",
+    "doc_id": "106686810",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — Proposed Divestment of Stake in PNB MetLife India Insurance Company Limited",
+    "doc_id": "106697705",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Appointment — Appointment of Mr. Bansi Lal Saini as Chief Vigilance Officer of the company w.e.f. July 15, 2026.",
+    "doc_id": "106698796",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Agreements — Agreement of Sale",
+    "doc_id": "106701601",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — LETTER FOR CLAIMING UNCLAIMED DIVIDEND(S) AND COMPLIANCE WITH SEBI/IEPF REQUIREMENTS",
+    "doc_id": "106703545",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — The Jammu & Kashmir Bank Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715155",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"PRESS RELEASE ON REVIEWED FINANCIAL RESULTS OF THE BANK FOR THE QUARTERENDED 30TH JUNE, 2026\".",
+    "doc_id": "106715241",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 11, 2026.",
+    "doc_id": "106737943",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — 88th Annual General Meeting of the Bank",
+    "doc_id": "106750154",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Resignation — Resignation of Mr. Ashish Kundra IAS as Non- Executive Non-Independent Director of the Bank w.e.f. August 20, 2026.",
+    "doc_id": "106751429",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106751434",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Resignation — Resignation of Mr. Ashish Kundra IAS as Non- Executive Non - Independent Director of the Bank w.e.f. August 20, 2026.",
+    "doc_id": "106751460",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Updates — 'BRSR Core'.",
+    "doc_id": "106761692",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Appointment — Appointment of Mr. Tsewang Tharchin as Non- Executive Director of the company w.e.f. August 31, 2026.",
+    "doc_id": "106762708",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Retirement — Retirement of Mr. Rakesh Koul and Mr. Syed Rais Maqbool",
+    "doc_id": "106763071",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Addendum — Addendum to the Notice of 88th Annual General Meeting of the Bank",
+    "doc_id": "106779910",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Agreements — Agreements",
+    "doc_id": "106786743",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — FINANCIAL RESULTS OF THE BANK AUDITED BY COMPTROLLER & AUDITOR GENERAL OF INDIA FOR THE FINANCIAL YEAR ENDED 31ST MARCH, 2026 (STANDALONE & CONSOLIDATED)",
+    "doc_id": "106787713",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Appointment — Appointment of Mr Rajeev Gupta as Non- Executive Director of the Bank w.e.f. September 23, 2026.",
+    "doc_id": "106788102",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Cessation — Cessation of Mr R K Chhibber as Non- Executive Director of the company w.e.f. September 22, 2026.",
+    "doc_id": "106788293",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Appointment — Appointment of Mr. Tsewang Tharchin, IA&AS as Non- Executive Director of the company w.e.f. September 22, 2026.",
+    "doc_id": "106792252",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'COMPLIANCE UNDER REGULATION 6 AND 7 OF SEBI (LODR) REGULATIONS, 2015 '.",
+    "doc_id": "106804366",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Updates — 'Provisional Business Figures'.",
+    "doc_id": "106806242",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Resignation — Resignation of Mr Mandeep K Bhandari, IAS as Non- Executive Director of the company w.e.f. October 13, 2026.",
+    "doc_id": "106815649",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106815657",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Agreements — Completion of Transaction",
+    "doc_id": "106820576",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — The Jammu & Kashmir Bank Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106824621",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"PRESS RELEASE ON REVIEWED FINANCIAL RESULTS OF THE BANK FOR THE QUARTER AND HALF YEAR ENDED 30TH SEPTEMBER, 2026\".",
+    "doc_id": "106824651",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106834218",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Appointment — Appointment of Mr Govind Jaiswal IAS as Non- Executive Director of the company w.e.f. November 14, 2026.",
+    "doc_id": "106858593",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — GST Demand",
+    "doc_id": "106885416",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Jammu & Kashmir Bank is a commercial bank. It is promoted by the governments of the UTs of J&K and Ladakh, which hold 59.40%, and it holds a 61.13% share of banking business in J&K and Ladakh. At September 2026 it had deposits of ₹1,76,796 crore and gross advances of ₹1,33,551 crore. Retail, Agriculture and MSME loans were 66.84% of advances and corporate loans 33.16%. By sector, personal loans were 34.06%, loans to financial-market players (mainly NBFCs) 18.95%, agriculture 10.77% and infrastructure 9.23%. Interest earned (₹13,145 crore in FY26 and ₹7,273 crore in H1 FY27) is the bulk of its revenue, and other income was ₹529 crore in H1 FY27. J&K and Ladakh supply 84.2% of deposits and 62.7% of gross advances, and the Rest of India supplies the remainder.",
+  "new": [
+   {
+    "name": "Shift of lending to the Rest of India",
+    "kind": "geography",
+    "what": "The bank is deliberately growing outside its home territory of J&K and Ladakh. In FY26 its Rest of India loans grew 28.8%, against 9.5% at home. The Rest of India now holds 37.3% of gross advances and about 26% of total business, and the long-term aim is a 50-50 business split. The bank has also started raising savings deposits and salary accounts outside J&K.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Rest of India branches existed before; the push was a 'recalibrated strategy' in FY 2025-26 after disturbances in J&K hit lending at home.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 28.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a 50-50 business split between Jammu, Kashmir & Ladakh and Rest of India (medium to long term); 50 to 70 new Rest of India branches in the next 2 years; Rest of India credit growth of about 25% in FY27 (July 2026 call)",
+     "market": null
+    },
+    "numbers_note": "The 28.8% is Rest of India loan growth for FY26. The 37.3% share of gross advances (P2, September 2026) and the roughly 26% share of total business (T2, June 2026) are shares of the balance sheet, not of revenue. No revenue figure is stated for the Rest of India.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The Rest of India already holds 37.3% of gross advances and about 26% of business. The stated aim is 50% of business, so its share of interest income should stay above 25% even though its yields are lower.",
+    "earnings_effect": "Lower margin than the home book. Rest of India corporate loans yield about 7.2%, against about 9% for MSME and 10% for retail loans in J&K. Management blamed the Q1 FY27 compression in net interest margin (NIM) on competitively priced corporate loans and high-cost bulk deposits taken to fund growth outside J&K.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In accordance with our recalibrated strategy for the fiscal, the loan growth in ROI was much higher at 28.8% vis-à-vis 9.5% for Jammu & Kashmir and Ladakh."
+     },
+     {
+      "doc": "T2",
+      "quote": "with Rest of India division now contributing around 26% of the business as on 30th of June 2026 compared to less than 20% a year ago."
+     },
+     {
+      "doc": "T1",
+      "quote": "The corporate yield in Rest of India is around 7.2%."
+     }
+    ],
+    "watch": "Outside J&K the bank has no deposit franchise. Growth there has been funded by home deposits and costly bulk deposits, and its loans are priced thinly, so the latest call (T1) says the bank wants future growth to come mainly from retail."
+   },
+   {
+    "name": "Lending to NBFCs (Financial Markets book)",
+    "kind": "customer_class",
+    "what": "Loans to non-bank lenders (NBFCs), reported as the 'Financial Markets' segment, rose from ₹11,164 crore in March 2025 to ₹25,310 crore in September 2026. The book is now 18.95% of gross advances. Management says the borrowers are AAA-rated NBFCs in housing, the public sector, gold loans and consumer finance, with no microfinance lenders. The loans are mostly linked to the repo rate.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "The book grew sharply during FY 2025-26 and Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The book was ₹11,164.02 crore at March 2025, ₹20,334.66 crore at March 2026 and ₹25,309.58 crore at September 2026 (P1), with gross NPA of 1.89% (P2). That is roughly 82% growth in FY26, worked out from the stated balances. No income is stated for this book.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The book is 18.95% of gross advances, and interest on advances is about 75% of interest earned. At its relatively low corporate-style yields, it likely earns a low-to-mid-teens share of interest income. Management now intends to reduce the share of competitively priced corporate lending.",
+    "earnings_effect": "These are low-yield, low-capital-charge loans to highly rated borrowers. Management links low-yielding corporate and financial-market lending to the compression in NIM, and expects some short-term loans maturing to let it shed 'very low-yielding advances'.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So this year we have had some very good NBFCs, all highly rated NBFCs, and that is the reason why this segment is showing higher growth."
+     },
+     {
+      "doc": "T3",
+      "quote": "No MFIs, zero MFIs. We have not lent to any MFI. First of all, all the companies that we have lent to, the NBFCs, are all AAA rated."
+     }
+    ],
+    "watch": "The book is concentrated in large wholesale exposures at thin spreads. The latest call (T1) puts the focus back on retail, so growth here may slow."
+   },
+   {
+    "name": "Co-lending",
+    "kind": "business_line",
+    "what": "The bank started co-lending, which means lending jointly with partner lenders, late in Q4 FY26. It has a board approval to go up to ₹5,000 crore and a starting target of about ₹1,000 crore. Co-lending arrangements are listed among its FY2025-26 initiatives.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Late in the fourth quarter of FY 2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a target of say around INR1,000 crores to start with, and we have a board approval of going up to INR5,000 crores",
+     "market": null
+    },
+    "numbers_note": "The targets are loan-book amounts, not revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The ₹1,000 crore starting target is about 0.75% of gross advances of ₹1,33,551 crore. Even the full ₹5,000 crore approval would be under 4%.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "But this year we have a target of say around INR1,000 crores to start with, and we have a board approval of going up to INR5,000 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "because the co-lending activity has just started late in the fourth quarter."
+     }
+    ],
+    "watch": "Management has given no update on co-lending volumes since the May 2026 call."
+   },
+   {
+    "name": "Revamped credit card business",
+    "kind": "product",
+    "what": "The bank revamped its credit card suite, including a RuPay credit card, as part of its FY2025-26 initiatives. Credit card users rose from 1,38,355 in September 2025 to 1,82,035 in September 2026. The card business contributed ₹41 crore to Q2 FY27 miscellaneous income.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY 2025-26 (revamped suite).",
+    "numbers": {
+     "revenue_cr": 41,
+     "revenue_period": "Q2 FY27 (card business income within miscellaneous income)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The user counts are from P2. Card users grew about 32% year on year, worked out from the stated counts.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹41 crore a quarter is about ₹164 crore a year, against interest earned of about ₹13,000 to 14,500 crore a year, or roughly 1%.",
+    "earnings_effect": "Fee income that adds to other income. Margin is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "There is a INR41 crores from card business, loan processing charges of around INR18 crores"
+     },
+     {
+      "doc": "T4",
+      "quote": "We have also had additional income from the card business, credit card business, which has improved by INR4 crores."
+     }
+    ],
+    "watch": "The business is still small, and the documents give no figure for credit losses on cards."
+   },
+   {
+    "name": "New life insurance tie-ups with SBI Life and HDFC Life",
+    "kind": "partnership",
+    "what": "On 2 July 2026 the bank signed corporate agency agreements with SBI Life and HDFC Life to sell their insurance products through its branches. These add to its existing tie-ups with LIC, PNB MetLife and Bajaj Life. Management expects higher sales volumes to offset lower commissions under new IRDAI rules, and calls J&K under-insured.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "2026-07-02",
+    "numbers": {
+     "revenue_cr": 27,
+     "revenue_period": "Q2 FY27 insurance commission, all insurers",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Jammu & Kashmir is a highly underinsured low penetration as far as life and general insurance is concerned"
+    },
+    "numbers_note": "The ₹27 crore covers all insurance partners, not only the new ones (P2).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Total insurance commission was ₹21 to 30 crore a quarter, well under 1% of interest earned.",
+    "earnings_effect": "Fee income with no balance-sheet use. Management expects volumes to make up for the IRDAI commission cuts.",
+    "evidence": [
+     {
+      "doc": "F042",
+      "quote": "the Bank has today i.e. July 02, 2026 signed Corporate Agency Agreement with SBI Life Insurance Company Limited and HDFC Life Insurance Company Limited for servicing and soliciting their insurance products through our Bank Branch Network."
+     },
+     {
+      "doc": "T1",
+      "quote": "And I expect the volumes to actually compensate for the commission difference that is going to come."
+     }
+    ],
+    "watch": "It is unproven whether higher volumes will offset the IRDAI-driven cut in commissions."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-02",
+    "kind": "partnership",
+    "with": "SBI Life Insurance and HDFC Life Insurance",
+    "what": "Corporate agency agreements to sell their life insurance products through the bank's branches.",
+    "opens": "Two more life insurers for fee income from selling third-party products.",
+    "value_cr": null,
+    "doc": "F042",
+    "quote": "the Bank has today i.e. July 02, 2026 signed Corporate Agency Agreement with SBI Life Insurance Company Limited and HDFC Life Insurance Company Limited"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "J&K Police",
+    "what": "MoU under which J&K Police salaries are credited to accounts at the bank.",
+    "opens": "Low-cost salary current and savings (CASA) deposits.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "we have had an MOU with the J&K Police, which will have the entire salary accounts of J&K Police being credited to our bank."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Government of Jammu and Kashmir",
+    "what": "A fresh 5-year salary-account MoU that was due to be signed the day after the October call.",
+    "opens": "Keeps government salary deposits at the bank.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "we are in the process of signing a fresh MOU with the Government of Jammu and Kashmir for their salary accounts."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The rate cycle has reversed. The RBI raised the repo rate by 25 bps, and about 65% of the bank's loans are repo-linked and reprice the same day. Management expects more hikes and a 'substantial' rise in NIM.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "25 bps improvement has already happened on repo, and I said 65% of my portfolio is linked to repo, which is already passed on."
+   },
+   {
+    "condition": "Savers across the industry are moving from low-cost current and savings deposits to term deposits and mutual funds. The bank's CASA ratio fell from 45.65% in March 2026 to 41.97% in September 2026, and its cost of deposits rose to 4.85%.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "This is an industrywide phenomenon driven by the evolving customer preferences for relatively higher-yielding deposit products and increasing financialization of savings"
+   },
+   {
+    "condition": "The RBI's expected credit loss (ECL) provisioning rules take effect from 1 April 2027. The bank estimated a base requirement of ₹1,600 to 1,700 crore over five years, and in the latest call said its hit will be below the industry average and that it holds a buffer of about ₹300 crore. It plans to raise ₹1,000 crore of equity and ₹500 crore of debt.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "considering that RBI has notified ECL implementation with effect from 1st April 2027, the Bank will consider raising of capital to the tune of INR 1,250 crores in the current year"
+   },
+   {
+    "condition": "Economic activity in J&K is recovering after the Pahalgam-related disruption, with tourism back to normal, which supports higher-yield retail lending at home.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "economic activity having already picked up in Jammu and Kashmir as tourism has returned to normal"
+   },
+   {
+    "condition": "GST authorities have raised demands on banks' Funds Transfer Pricing. The bank faces a demand of about ₹8,130 crore plus an equal penalty, and a further ₹200 crore demand. The bank challenged these in the J&K High Court; the outcome of the October 2026 clarification filing is cut off in the excerpt provided.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F072",
+    "quote": "Demand order dated February 04, 2025, from Joint Commissioner, Central GST Commissionerate, Jammu for GST liability of Rs. 81,30,66,42,768/-"
+   }
+  ],
+  "summary": "Little at J&K Bank is genuinely new; most of the change is a reshaping of an established regional bank. The largest shift is geographic and wholesale. The Rest of India now holds 37.3% of gross advances, against a 50-50 long-term goal, and loans to AAA-rated NBFCs have more than doubled to ₹25,310 crore, or 18.95% of advances. Both already form a large part of the loan book, but both earn thin yields (about 7.2% for Rest of India corporate loans) and contributed to NIM falling from 3.60% in FY26 to 3.22% in H1 FY27. The genuinely new lines are small. Co-lending started only in late Q4 FY26 with a ₹1,000 crore starting target, credit cards earn about ₹41 crore a quarter, and the new SBI Life and HDFC Life tie-ups add to insurance commission of about ₹27 crore a quarter. Each is under 2% of revenue. In the latest call (T1), management swung back from the corporate-led growth of Q1 to retail, agriculture and MSME lending. It raised credit growth guidance to 14%+, cut the ROA target to about 1.2%, and expects a repo hike, the run-off of high-cost deposits, write-off recoveries, a one-time gain of roughly ₹100 crore from selling its PNB MetLife stake, and a special one-time settlement scheme to lift H2 earnings. Still unproven: whether NIM recovers, the size of the ECL hit from April 2027, the outcome of the large GST demands, and whether write-off recoveries last into FY28.",
+  "nothing_new_because": null
+ }
+}

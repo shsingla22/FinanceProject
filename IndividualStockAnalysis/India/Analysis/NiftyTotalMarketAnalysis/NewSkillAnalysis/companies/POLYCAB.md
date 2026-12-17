@@ -148,17 +148,17 @@ From the documents:
 - *call of 19 Oct 2026* — “But however, we don't see any real competition in the near term, simply because that wires market is still very small part of our overall business, and the heat is on the ones who are wires heavy.”
 - *call of 19 Oct 2026* — “It is just that the geopolitical situation has dented some of the bookings for us, and obviously, there has been issues with the supply chain globally, where shipping lines have actually moved ahead 10 to 12 days.”
 
-**Across the industry** (Cables - Electricals): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Cables - Electricals): of the 10 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 17 Oct 2025 | CFO: announced, not yet effective | no successor named from Niyant Maru; CFO (Whole-Time Key Managerial Personnel) — fixed-term assignment as CFO. end of term | not counted |
+| 17 Oct 2025 | CFO: announced, not yet effective | no successor named from Niyant Maru; Chief Financial Officer (CFO) ('Whole-Time Key Managerial Personnel'). end of term | not counted |
 
-From the filings: “Mr. Maru’s appointment as Executive President – Finance is effective from October 17, 2025, and as CFO (Whole-Time Key Managerial Personnel) under Section 203 of the Companies Act, 2013, from October 28, 2025 for a fixed term of nine months, ending on July 16, 2026, or until a new CFO is appointed by the Board after which Mr. Maru will continue as an Advisor for the remainder term of his assignment.”
+From the filings: “Mr. Maru's appointment as Executive President – Finance is effective from October 17, 2025, and as CFO (Whole-Time Key Managerial Personnel) under Section 203 of the Companies Act, 2013, from October 28, 2025 for a fixed term of nine months, ending on July 16, 2026, or until a new CFO is appointed by the Board after which Mr. Maru will continue as an Advisor for the remainder term of his assignment.”
 
 ## A newer company
 

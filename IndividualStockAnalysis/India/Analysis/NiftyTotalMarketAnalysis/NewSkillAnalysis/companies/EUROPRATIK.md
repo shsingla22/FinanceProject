@@ -178,6 +178,8 @@ From the documents:
 - *call of 13 Feb 2026* — “There is a clear transition underway towards the organized segment across both categories.”
 - *call of 13 Feb 2026* — “there was some pollution restrictions in north part of the country that resulted a little bit of slip in the sales in the north India”
 
+**Across the industry** (Plywood Boards/ Laminates): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*

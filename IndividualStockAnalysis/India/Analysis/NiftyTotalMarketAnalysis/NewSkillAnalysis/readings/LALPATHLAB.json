@@ -1,0 +1,751 @@
+{
+ "symbol": "LALPATHLAB",
+ "stamp": "02fd856daea66c82aa457dd63f40cf27",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:57:28",
+ "usage": {
+  "input": 102949,
+  "output": 11207,
+  "seconds": 89
+ },
+ "cost_usd": 0.6359360000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3035.0,
+   "sales_prev_ttm_cr": 2601.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 874.0,
+   "sales_growth_latest_quarter": 0.1956224350205198,
+   "opm_pct": 32.0,
+   "industry": "Healthcare Service Provider",
+   "broad_industry": "Healthcare Services",
+   "market_value_rank": 265
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854148",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717930",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106611532",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517731",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844042",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-24",
+    "title": "Investor presentation",
+    "doc_id": "106709606",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Press Release — a press release dated November 26, 2025, titled \"Dr. Lal PathLabs Strengthens Autoimmune Diagnosis with Indias First Comprehensive Complement Lab\".",
+    "doc_id": "106454672",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — 'Updates'.",
+    "doc_id": "106464128",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — amended trustdeed w.r.t changes consequent upon introduction of Dr. Lal PathLabs EmployeeRestricted Stock Unit Plan 2025 (RSU 2025).",
+    "doc_id": "106468585",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Press Release — a press release dated January 06, 2026, titled \"Dr. Lal PathLabs launches SOVAAKA a next-generation wellness centre blending science, technology, and personalized care\".",
+    "doc_id": "106488288",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Dr. Lal Path Labs Ltd. has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106512846",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 30, 2026.",
+    "doc_id": "106512857",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Press Release on the Un-audited Financial Results (Consolidated and Standalone) for the Quarter & Nine Months ended December 31, 2025\".",
+    "doc_id": "106512890",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Updates — 'Update on Voluntary Liquidation of Suburban Diagnostics (India) Private Limited (a Wholly Owned Subsidiary of the Company) Receipt of NCLT Order'.",
+    "doc_id": "106553806",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Dr. Lal Path Labs Ltd. has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106605655",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 30, 2026.",
+    "doc_id": "106605667",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Appointment — Appointment of Mr Arvind Lal as Executive Director of the company w.e.f. April 01, 2027.",
+    "doc_id": "106605684",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Appointment — Appointment of Mr Rajit Mehta as Non- Executive Independent Director of the company w.e.f. July 27, 2026.",
+    "doc_id": "106605685",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — Convening of 32nd Annual General Meeting (AGM) of the Company on Saturday, July 25, 2026, through Video Conferencing/ Other Audio-Visual Means (VC/ OAVM).",
+    "doc_id": "106605691",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — the incorporation of a Wholly Owned Subsidiary Company",
+    "doc_id": "106605698",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — acquisition of 100% stake in Shahbazkers Diagnostic Centre Private Limited ( SDCPL ) from its existing Shareholders. Post acquisition, SDCPL shall become a Wholly Owned Subsidiary of the Company.",
+    "doc_id": "106605703",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — Senior Management Personnel",
+    "doc_id": "106605707",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — re-appointment of Auditor(s):1. M/s Ernst & Young LLP (EY) as the Internal Auditors of the Company for the Financial Year 2026-27.2. M/s A.G. Agarwal & Associates as the Cost Auditors of the Company for the Financial Year 2026-27.",
+    "doc_id": "106605710",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"Press Release on Audited Financial Results (Standalone and Consolidated) for the Quarter and Financial Year ended March 31, 2026\".",
+    "doc_id": "106605759",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "General Updates — General Updates - Update on Acquisition",
+    "doc_id": "106607053",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — General Updates- Update on Incorporation of Wholly Owned Subsidiary Company",
+    "doc_id": "106662379",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Submission of Business Responsibility and Sustainability Report for the Financial Year 2025-26 '",
+    "doc_id": "106683127",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Letter Dispatched To The Members Of The Company- Weblink Of The Annual Report FY 2025-26'.",
+    "doc_id": "106683766",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — General Updates - Received an appellant order from Income Tax Department",
+    "doc_id": "106702051",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Dr. Lal Path Labs Ltd. has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106709546",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 24, 2026.",
+    "doc_id": "106709554",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Acquisition(s) :1. Took note that the Board of Dr Lal PathLabs FZCO, Dubai, Wholly Owned Subsidiary of the Company, approved acquisition of stake in Sunshine Healthcare Limited ( SHL ), Ghana. 2. Took note that the Board of Dr. Lal Ventures Private Limited, Wholly Owned Subsidiary of the Company, approved acquisition of stake in Neuome Technologies Private Limited ( Neuome ).",
+    "doc_id": "106709559",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Press Release on Un-audited Financial Results (Standalone and Consolidated) for the Quarter ended June 30, 2026\".",
+    "doc_id": "106709599",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106711285",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — Incorporation of a Step-Down Subsidiary Company",
+    "doc_id": "106749986",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106759534",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 24, 2026.",
+    "doc_id": "106791702",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — acquisition of 70% stake in SN Genelab Private Limited ( S N Gene ) from its existing Shareholders. Post acquisition, S N Gene shall become a Subsidiary of the Company",
+    "doc_id": "106791738",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "General Updates — General Updates - Update on acquisition-SHL",
+    "doc_id": "106795819",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106805533",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106811009",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106814278",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106816269",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Dr. Lal Path Labs Ltd. has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106843919",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 04, 2026.",
+    "doc_id": "106843939",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106843958",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Appointment — Appointment of Ms Vasuta Agarwal as Additional Director designated as Non- Executive Independent Director of the company w.e.f. November 04, 2026.",
+    "doc_id": "106843976",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release on Un-audited Financial Results (Standalone and Consolidated) for the Quarter and Half Year ended September 30, 2026\".",
+    "doc_id": "106844052",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Updates — 'Appointment of Dr. Archana Lal Erdmann, Non-Executive, Non-Independent Director (a member of the Promoter Group), as Vice-Chairperson of the Board of Directors of the Company'.",
+    "doc_id": "106882972",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Dr. Lal PathLabs runs a nationwide chain of diagnostic laboratories. It is mainly pathology testing, with some radiology, and serves individual patients, hospitals, other healthcare providers and corporates. As of March 31, 2026 it had 312 labs, 7,727 patient service centres and 13,935 pick-up points. About 75% of revenue comes from direct-to-consumer (B2C) business, and its SwasthFit preventive packages are about 26-27% of revenue. By region in FY26, Delhi & NCR was 31% of revenue, UP & Uttarakhand 19%, East 15%, West 14%, Rest of North 13%, South 6% and Others 2%. Tier 3 and smaller towns gave 39% of revenue. Sales for the last four quarters were ₹3,035 crore, with a latest-quarter EBITDA margin of about 32%.",
+  "new": [
+   {
+    "name": "S N GeneLab acquisition (genomics: oncogenomics and reproductive genomics)",
+    "kind": "acquisition",
+    "what": "The company bought 70% of SN Genelab, a Surat genomics lab. SN Genelab offers specialised oncogenomics and reproductive genomics tests and runs its own R&D programme. The remaining 30% is covered by a put and call option. Management plans to offer its tests across the company's national network. Until now the company's own genomics work has been under 5% of its portfolio.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Board approved on September 24, 2026. The exchange filing says completion was October 1, 2026; on the call management said the acquisition came in August.",
+    "numbers": {
+     "revenue_cr": 57.96,
+     "revenue_period": "FY2026",
+     "share_of_sales_pct": 1.9,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 168,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Revenue is from the filing (F032): FY24 ₹43.27 crore, FY25 ₹53.36 crore, FY26 ₹57.96 crore. Management rounded FY26 to about ₹60 crore of revenue and about ₹15 crore of EBITDA. ₹168 crore is the amount the CFO said was paid for the 70% stake, before any performance-linked payment. The share of sales is ₹57.96 crore against trailing sales of ₹3,035 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "FY26 revenue of ₹58 crore is about 1.9% of trailing sales of ₹3,035 crore. It grew from ₹43 crore in FY24, which is about the company's own growth rate, so its share is likely to stay near 2% unless the planned roll-out across the network works.",
+    "earnings_effect": "It is profitable but has a lower margin than the group. About ₹15 crore of EBITDA on about ₹60 crore of revenue is roughly 25%, against the group's 32% in Q2 FY27. Analysts on the call questioned the price paid.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This asset was having a revenue last year FY26\nwas about Rs. 60 crore top line and about Rs. 15 crore EBITDA."
+     },
+     {
+      "doc": "F032",
+      "quote": "inter-alia considered and approved the acquisition of 70% stake in SN Genelab Private Limited"
+     },
+     {
+      "doc": "T2",
+      "quote": "It is still less than 5% of our portfolio."
+     }
+    ],
+    "watch": "The business case depends on selling SN Genelab's tests across the network, and the price paid was questioned by analysts."
+   },
+   {
+    "name": "International expansion beyond South Asia (Dubai holding company, Ghana acquisition, Uzbekistan JV)",
+    "kind": "geography",
+    "what": "The company set up a wholly owned subsidiary in Dubai to act as a regional holding company. Through it, the company bought 80% of Sunshine Healthcare, a diagnostics business in Ghana, and formed a 70%-owned company in Tashkent, Uzbekistan. Before this it operated only in Nepal and Bangladesh. The focus regions are Africa, the Middle East, CIS countries and Southeast Asia.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Dubai subsidiary incorporated June 12, 2026; Ghana acquisition completed in September 2026; Uzbekistan company incorporated August 19, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "International business is less than 5% and expected to stay at that contribution level 2-3 years from now",
+     "market": null
+    },
+    "numbers_note": "The Ghana consideration is stated only as not exceeding GHS 45.6 million. The documents give no exchange rate for Ghana cedis, so it is not converted. Total international business, including Nepal and Bangladesh, is stated only as under 5% of revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management says international is under 5% of revenue now and will stay at about that level 2-3 years from now.",
+    "earnings_effect": "Not stated. Management calls it a long-term project that will not be significant in the next 2-3 years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So international business is less than 5% right now. And like I have been saying that\neven 2, 3 years from now, we think it will be in that contribution level only."
+     },
+     {
+      "doc": "T2",
+      "quote": "Acquisition of 80% equity stake in Sunshine Healthcare Limited,\nGhana engaged in diagnostics business for a consideration not\nexceeding GHS 45.6 million."
+     }
+    ],
+    "watch": "Management admits it still has to learn how to run businesses outside the Indian subcontinent."
+   },
+   {
+    "name": "Sovaaka premium preventive wellness centre",
+    "kind": "business_line",
+    "what": "Sovaaka is a premium wellness centre, owned by the company, that combines pathology with high-end imaging. It offers doctor-led, personalised health screening, which the company calls AI-powered precision health screening. There is one centre so far, and no further centres are planned for FY27 while the model is stabilised.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "no plan to add centres in the next financial year",
+     "market": null
+    },
+    "numbers_note": "The company does not report Sovaaka revenue separately.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It is a single centre with no expansion planned for FY27, and management says it will be a long-term contributor rather than one in the next 2-3 years.",
+    "earnings_effect": "It is in its investment phase. The start of Sovaaka operations was cited as one reason for higher employee costs in Q4 FY26.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are not really putting Sovaaka revenue separately. I think it is just an initial single\ncenter operation right now under development."
+     },
+     {
+      "doc": "T3",
+      "quote": "But Sovaaka is one center, and there is no plan to add centres in the next financial year."
+     }
+    ],
+    "watch": "The business model is still unproven and management will only decide on scaling after the first centre has stabilised."
+   },
+   {
+    "name": "High-end radiology centres (CT/MRI)",
+    "kind": "business_line",
+    "what": "The company is opening integrated pathology and advanced radiology centres with MRI and CT machines in Delhi NCR. It has run two pilots and plans three to four centres this year, possibly including a Tier 2 town in the North. Management presents these as a way to keep patients within its network rather than as a standalone business.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "One pilot centre was running by Q3 FY26, and a second was started around January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 15.5,
+     "target": "It could be maybe three to four centers this year.",
+     "market": null
+    },
+    "numbers_note": "₹15.5 crore is the midpoint of the stated ₹15-16 crore investment per centre. Radiology is stated as less than 5% of the business.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Radiology is under 5% of revenue today. The roll-out is described as slow and calibrated, and management says it is unlikely to be a significant contributor in the next 2-3 years.",
+    "earnings_effect": "It is capital-intensive at about ₹15-16 crore per centre. Management says it does not judge these centres on standalone returns.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "But these radiology center, let us suppose if we take one center, it takes away about\nRs. 15 crore - Rs. 16 crore kind of investment."
+     },
+     {
+      "doc": "T2",
+      "quote": "It could be maybe three to four centers this year."
+     },
+     {
+      "doc": "T4",
+      "quote": "Radiology contribution to our business is less than 5%"
+     }
+    ],
+    "watch": "Returns are not tracked separately, so the capital spent on the centres could earn low returns without this being visible."
+   },
+   {
+    "name": "Rural outreach programme (GraminFit)",
+    "kind": "customer_class",
+    "what": "GraminFit is a low-cost rural preventive testing package, sold through village and market-day camps in 7 states. It reached more than 110,000 patients in Q1 FY27. It opens rural customers, a group the company's main network did not serve directly.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Started a few quarters before July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given. The package is described as much more affordable than SwasthFit.",
+    "earnings_effect": "Not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we have launched a rural outreach program, which is now active in 7 states, and\nwe have tested more than 1,10,000 patients in these areas in the first quarter of this year."
+     },
+     {
+      "doc": "P1",
+      "quote": "GraminFit is creating a scalable rural preventive healthcare program, unlocking a large\nunderserved diagnostics market."
+     }
+    ],
+    "watch": "It is not clear whether low-priced rural testing can earn meaningful revenue or profit."
+   },
+   {
+    "name": "Digital pathology platform",
+    "kind": "technology",
+    "what": "The company has built a company-wide, cloud-based platform for digital pathology that links to its lab information system. Management says it can support future business lines, including AI-led services.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or product built on the platform has been stated.",
+    "earnings_effect": "Not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have recently established an enterprise-wide foundation for digital pathology through a secure, scalable hybrid cloud platform that unifies image management, supports multiple file formats and integrates seamlessly with our LIMS solution."
+     }
+    ],
+    "watch": "It is infrastructure only so far, with no revenue-earning service announced."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-01",
+    "kind": "acquisition",
+    "with": "SN Genelab Private Limited (Surat)",
+    "what": "70% stake, with a put and call option on the remaining 30%",
+    "opens": "Specialised oncogenomics and reproductive genomics tests, an in-house genomics R&D programme and a genomics testing hub in the West",
+    "value_cr": 168,
+    "doc": "F032",
+    "quote": "inter-alia considered and approved the acquisition of 70% stake in SN Genelab Private Limited"
+   },
+   {
+    "date": "2026-09-26",
+    "kind": "acquisition",
+    "with": "Sunshine Healthcare Limited, Ghana",
+    "what": "80% stake bought through the Dubai subsidiary",
+    "opens": "First operations in Africa",
+    "value_cr": null,
+    "doc": "F033",
+    "quote": "DLPL Dubai, has completed the acquisition of 80% stake in SHL, in accordance with the agreement and prevailing provisions applicable in Ghana."
+   },
+   {
+    "date": "2026-08-19",
+    "kind": "joint_venture",
+    "with": "Dr Lal PathLabs Indomed LLC, Tashkent (70% owned)",
+    "what": "A newly incorporated joint venture company in Uzbekistan",
+    "opens": "Entry into the CIS region; management says it will start operating soon",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "has incorporated a Company in Tashkent, Uzbekistan\n    | named “Dr Lal PathLabs Indomed LLC” on August 19, 2026, and has agreed to\n    | subscribe 70% of its share capital."
+   },
+   {
+    "date": "2026-10-13",
+    "kind": "acquisition",
+    "with": "Centrapath Labs Private Limited",
+    "what": "Bought the remaining 30%, making it wholly owned",
+    "opens": "Full ownership of an existing subsidiary",
+    "value_cr": null,
+    "doc": "F037",
+    "quote": "PUPL has acquired the remaining 30% equity stake in Centrapath Labs Private Limited (\"CPL\"), a Subsidiary of PUPL, on October 13, 2026."
+   },
+   {
+    "date": "2026-08-27",
+    "kind": "acquisition",
+    "with": "Neuome Technologies Private Limited",
+    "what": "30% stake in a start-up working on sample preservation and biobanking, for up to ₹3.5 crore",
+    "opens": "Possible operating improvements in the diagnostic supply chain",
+    "value_cr": 3.5,
+    "doc": "F030",
+    "quote": "Pursuant to completion of said subscription, Neuome has now become associate of the Company."
+   },
+   {
+    "date": "2026-05-01",
+    "kind": "acquisition",
+    "with": "Shahbazkers Diagnostic Centre Private Limited (Mumbai)",
+    "what": "100% of a single lab with about ₹6 crore of revenue, for a deal size of about ₹20 crore",
+    "opens": "Presence in a Mumbai micro-market where the company was absent",
+    "value_cr": 20,
+    "doc": "F019",
+    "quote": "Dr. Lal Pathlabs Limited (\"the Company\") has\n    | completed the said acquisition on May 01, 2026"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Government (CGHS/ECHS) price increase lifting realisations. The benefit is temporary and fades after about four quarters.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "giving us an advantage between 2% to 3% in terms of the revenue growth."
+   },
+   {
+    "condition": "Rupee weakness and geopolitical tensions raising the cost of imported reagents",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We all\nknow that because of this dollar moving up, geopolitical situation and all that stuff."
+   },
+   {
+    "condition": "New labour code and provident fund rule changes raising staff costs",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "During Q3 FY26, we incurred a onetime cost of Rs. 30 crore related to\nimplementation of new labour code, which has been reported as an exceptional item."
+   },
+   {
+    "condition": "Large government screening programme for non-communicable diseases creating demand for confirmatory testing",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The need for accurate, accredited, high-quality confirmatory diagnostics tests is only going to increase."
+   },
+   {
+    "condition": "Consolidation of the organised diagnostics sector and a shift from unorganised to organised labs",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "The organized\ndiagnostics sector is also witnessing sustained\nconsolidation, creating opportunities for scaled players\nwith strong quality credentials and nationwide reach."
+   }
+  ],
+  "summary": "Most of the company's 19-20% growth comes from its core pathology network. The drivers are 8-9% patient volume growth, a richer test and geography mix, and a temporary 2-3 point lift from the government CGHS price increase, so little of the growth is from anything new. The largest new step is the 70% purchase of SN Genelab. It had about ₹58 crore of FY26 revenue and about 25% EBITDA margin, or roughly 1.9% of group sales, and slightly dilutes the group's 32% margin. The company has also expanded abroad through a Dubai holding company, an 80% Ghana acquisition and a 70% Uzbekistan joint venture. Management says total international business is under 5% of sales and will stay at that level for 2-3 years. Sovaaka (one premium wellness centre), the CT/MRI radiology centres (about ₹15-16 crore each, radiology under 5% of sales), the rural GraminFit programme and a digital pathology platform are early-stage, and none is sized by the company. Management explicitly calls Sovaaka, radiology and international long-term bets rather than contributors in the next 2-3 years. None of these new lines looks large enough within three years to change group sales or earnings materially. What remains unproven is whether SN Genelab's tests can be sold across the network and whether the overseas businesses can be run well.",
+  "nothing_new_because": null
+ }
+}

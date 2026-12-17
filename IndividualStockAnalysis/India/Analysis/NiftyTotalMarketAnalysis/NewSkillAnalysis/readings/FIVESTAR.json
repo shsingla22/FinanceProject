@@ -1,0 +1,517 @@
+{
+ "symbol": "FIVESTAR",
+ "stamp": "0c1941d73bf9d6a5ce32e7268fda26dc",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:35:49",
+ "usage": {
+  "input": 131600,
+  "output": 8969,
+  "seconds": 73
+ },
+ "cost_usd": 0.70578,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3319.0,
+   "sales_prev_ttm_cr": 3065.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 858.0,
+   "sales_growth_latest_quarter": 0.07384230287859816,
+   "opm_pct": 43.0,
+   "industry": "Non Banking Financial Company (NBFC)",
+   "broad_industry": "Finance",
+   "market_value_rank": 445
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106835916",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106719011",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106611350",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517389",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-26",
+    "title": "Investor presentation",
+    "doc_id": "106828629",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-25",
+    "title": "Investor presentation",
+    "doc_id": "106711162",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Five-Star Business Finance Limited has submitted to the Exchange, the unaudited financial results for the Quarter and nine months ended December 31, 2025.",
+    "doc_id": "106509847",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Appointment — Appointment of Ms Rajeshwari Shankar as Additional Director - Non- Executive Independent Director of the company w.e.f. February 02, 2026.",
+    "doc_id": "106509936",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Appointment — Appointment of Mr Srinivasaraghavan Thiruvallur Thattai as Non- Executive Independent Director of the company w.e.f. August 25, 2026, subject to approval of shareholders",
+    "doc_id": "106509937",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Investor Press Release on the Financial and Operational Performance of the Company for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106509955",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 17, 2026.",
+    "doc_id": "106559211",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Conversion — allotment of 3,10,000 equity shares pursuant to conversion of share warrants",
+    "doc_id": "106564767",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106587597",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Forfeiture — Forfeiture of upfront consideration and lapse of Share Warrants",
+    "doc_id": "106599601",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Five-Star Business Finance Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106603200",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Appointment — extension of tenure of Mr. Jayaraman S as Chief Risk Officer of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106603212",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Updates — amendments to the Code of Fair Disclosure pursuant to Regulation 8 of Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations 2015.",
+    "doc_id": "106603243",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Press Release — a press release dated April 28, 2026, titled \"Investor Press Release on the Financial and Operational Performance of the Company forthe quarter and year ended March 31, 2026\".",
+    "doc_id": "106603277",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Action(s) initiated or orders passed — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Receipt of communication from RBI",
+    "doc_id": "106668766",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Outcome of Board Meeting — Five-Star Business Finance Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106711142",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106711154",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Change in Management — the extension of tenure of Mr. R. Vijayaraghavan as the Chief Compliance Officer of the Company w.e.f. October 01, 2026.",
+    "doc_id": "106711155",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Appointment — the recommendation of appointment of M/s Suri & Co., Chartered Accountants as Joint Statutory Auditors of the company.",
+    "doc_id": "106711160",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Press Release — a press release dated July 25, 2026, titled \"Investor Press Release on the Financial and Operational Performance of the Company for the quarter ended June 30, 2026\".",
+    "doc_id": "106711161",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "General Updates — the 42nd Annual General Meeting",
+    "doc_id": "106711188",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "General Updates — Five-Star Business Finance Limited has informed the Exchange on Tax Deduction at Source (TDS) /withholding tax on Dividend",
+    "doc_id": "106711199",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106712385",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Submission of Business Responsibility and Sustainability Report for FY 2025-26",
+    "doc_id": "106729395",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Intimation under Regulation 29 and 50 of SEBI (LODR)- Prior Intimation for Annual General Meeting (AGM)",
+    "doc_id": "106729404",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Investor Press Release for Q2FY2027\".",
+    "doc_id": "106828630",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Five-Star Business Finance Limited has submitted to the Exchange, the financial results for the Quarter and Half year ended September 30, 2026.",
+    "doc_id": "106828686",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Appointment — Appointment of Mr Shankar Subramanian as Chief Risk Officer of the company w.e.f. October 26, 2026.",
+    "doc_id": "106828840",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Cessation — Cessation of Mr Jayaraman S as Chief Risk Officer due to internal movement within the Company w.e.f. October 26, 2026.",
+    "doc_id": "106828841",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — Change in the Corporate Office Address of Registrar and Share Transfer Agent (RTA) of the Company",
+    "doc_id": "106871540",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Five-Star Business Finance is a single-product NBFC. It makes secured loans, mainly micro loans against property, to small business owners and self-employed people who have informal incomes. Average ticket size is ₹3–5 lakh, tenures are mostly 7 years, and every loan is secured on the borrower's property, usually a self-occupied home. AUM was ₹14,640 crore at September 2026, spread across 875 branches. The book is concentrated in the South: Andhra Pradesh 36%, Tamil Nadu 27%, Telangana 19% and Karnataka 4%, with Madhya Pradesh at 10%, Maharashtra at 3% and others at 1%. Almost all income is interest on this one loan product: ₹787 crore of Q2 FY27 total income of ₹875 crore.",
+  "new": [
+   {
+    "name": "Planned new (undisclosed) loan product",
+    "kind": "product",
+    "what": "Management says it has been considering 2–3 additional products and intends to launch one, because the recent crisis taught it not to depend on a single product. In July 2026 it said entry would come in about 3–6 months. In October 2026 it said it was 'inching towards' the product and would give details next quarter. The product has not been named, and no investment or launch has been reported.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Discussed for some time. In July 2026 entry was targeted 'maybe in next 3 months or 6 months'. Still undisclosed in October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Growth guidance at that point will be 'much higher than the guidance what we have given with the Micro LAP product', on top of the existing guidance",
+     "market": null
+    },
+    "numbers_note": "No figures are given. The product is not identified.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no size, target or investment figure for the product. They only say that guidance would be raised in addition to the roughly 20% AUM growth guided for micro-LAP.",
+    "earnings_effect": "Management says new products would raise balance-sheet leverage and so improve ROE (debt/equity is about 1.0 today). No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We will definitely get into one of the products because one of the learnings that what we have learned in this crisis is not to be in a single product."
+     },
+     {
+      "doc": "T1",
+      "quote": "And to the shareholders, we are very clear, we are inching towards the new product."
+     },
+     {
+      "doc": "T2",
+      "quote": "Definitely, the guidance at that point of time will be much higher than the guidance what we have given with the Micro LAP product."
+     }
+    ],
+    "watch": "The product is still unnamed and slipped past the July timeline, so neither its economics nor its timing can be judged yet."
+   },
+   {
+    "name": "Affordable housing loans",
+    "kind": "product",
+    "what": "The company launched home loans for its existing type of customer, with a target sweet spot of ₹7–8 lakh per loan. By January 2026 it had sanctioned about 100 files. Management then deliberately held this product back while it restored growth in the core micro-LAP product. It says it will push housing harder once the core is back, possibly with a separate team.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "In January 2026 it was described as 'put in place from last quarter onwards', i.e. late 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "sweet spot to be around INR7 to INR8 lakhs",
+     "market": null
+    },
+    "numbers_note": "The only count given is about 100 files sanctioned as of January 2026. No crore figures are disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "About 100 sanctioned files at ₹7–8 lakh each would be negligible against ₹3,319 crore of sales. No growth target is stated, so the product cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "I think we have disbursed close to, or we gave sanctioned close to 100 files of housing, which has given us an encouraging feedback."
+     },
+     {
+      "doc": "T2",
+      "quote": "the housing product what we have launched 2 quarters down the line, we were not much focusing on that because we want our micro LAP to bounce back to the pre-crisis level"
+     },
+     {
+      "doc": "T3",
+      "quote": "And slowly we'll be getting into the affordable housing product where we want our sweet spot to be around INR7 to INR8 lakhs."
+     }
+    ],
+    "watch": "Management has deliberately deprioritised housing, so it may stay immaterial for some time."
+   },
+   {
+    "name": "Larger-ticket (above ₹5 lakh) borrowers",
+    "kind": "customer_class",
+    "what": "The company has been deliberately adding more loans above ₹5 lakh. These rose from 17% of AUM in September 2025 to 26% in September 2026, while loans below ₹3 lakh, where the stress was, fell from 30% to 25%. The target mix is roughly 25% below ₹3 lakh, 50% at ₹3–5 lakh and 25% above ₹5 lakh. Management says these loans carry similar yields and use the same underwriting, and that it is not leaving the small-ticket segment.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "The mix shift was guided in the July 2025 earnings call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "keeping the balance 25% of AUM in 5 lakhs plus ticket size",
+     "market": null
+    },
+    "numbers_note": "The share is of AUM, not of sales: 26% at September 2026 per the investor presentation. The call (T1) gave a slightly different split of sub-₹3 lakh at 26–27% and ₹3–5 lakh at 51–52%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The stated target is about 25% of AUM above ₹5 lakh, and the current figure is 26%. Because yields are stated to be similar, a share of income near this level is implied. The ₹5 lakh threshold may rise to ₹6 lakh with inflation.",
+    "earnings_effect": "Management says yields are largely similar and that higher yields or larger tickets do not mean worse credit. No separate margin is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we said our intent is to bring less than 3 lakh ticket size to around 25% and 3-5 lakh ticket size around 50%, which is our core and keeping the balance 25% of AUM in 5 lakhs plus ticket size."
+     },
+     {
+      "doc": "T1",
+      "quote": "Largely at the similar yields, Viral."
+     }
+    ],
+    "watch": "The larger-ticket loans are mostly under three years old, so their credit performance through a full cycle is unproven."
+   },
+   {
+    "name": "Expansion beyond the southern states (MP, Maharashtra and newer states)",
+    "kind": "geography",
+    "what": "Outside the South, the company is building out Madhya Pradesh (112 branches, 10% of AUM, up from 5% in FY23) and Maharashtra (61 branches, 3% of AUM, up from 1% in FY25). It also has a small presence in Rajasthan, Gujarat, UP and Chhattisgarh, which together are 1% of AUM. It plans to take Maharashtra to 70–80 branches. Management also said FY27 growth would come mainly from the South.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "MP grew from FY24 onwards. Maharashtra and the other newer states grew from FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "moving our branch network from close to 40 to 70, 80 branches in Maharashtra",
+     "market": null
+    },
+    "numbers_note": "The shares are of AUM: MP 10%, Maharashtra 3% and others 1%, about 14% together, at Q2 FY27. No revenue split is given.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Non-southern states are already about 14% of AUM and rising, with MP up from 5% to 10% in three years. No target share is stated.",
+    "earnings_effect": "not stated. Management says 95% of last year's roughly 90 new branches have broken even.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, we are moving our branch network from close to 40 to 70, 80 branches in Maharashtra."
+     },
+     {
+      "doc": "T3",
+      "quote": "If promising things that we see from newer states like MH, Rajasthan, Gujarat, UP, Chhattisgarh, definitely we will also increase the number of counts in those locations."
+     }
+    ],
+    "watch": "Management flagged drought talk in MP and Maharashtra, and growth focus has turned back to the core southern states."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-29",
+    "kind": "partnership",
+    "with": "Asian Development Bank",
+    "what": "A US$100 million loan agreement (external commercial borrowing) to fund loans to lower-income women borrowers. US$50 million was drawn in Q4 FY26, and the second tranche is still to be drawn.",
+    "opens": "Long-term multilateral foreign-currency funding. The all-in cost is higher than other borrowing because of hedging costs.",
+    "value_cr": 850,
+    "doc": "T4",
+    "quote": "we have signed a loan agreement with Asian Development Bank, one of the largest and most eminent global DFIs, for a sanction limit of $100 million, which will be availed over the next couple of quarters."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "RBI has started raising rates. The 25 bps repo hike already made is expected to lift the book cost of funds from about 8.78% to about 8.90% by the FY27 exit, with incremental borrowing at 8.70–8.75% in H2. Management says margin expansion is not possible.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "With the tightening rate cycle, we expect to see some inch-up in our cost of funds, both on incremental debt and on our book, which would have some impact on spread and NIM."
+   },
+   {
+    "condition": "Lending rates on new loans were raised by about 1% from October 2026, reversing part of the 200 bps cut made in October 2024. The higher yield will feed into the book over 2–3 years because existing loans are fixed-rate.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, 1% is the incremental increase across the various types of customers and risk categories."
+   },
+   {
+    "condition": "More competitors have entered the segment, pushing up employee pay and attrition and lifting opex to about 7.5% of average AUM.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "this year, given various conditions around us, especially with a few other competitors coming in, we have to be a little more competitive from an employee compensation perspective."
+   },
+   {
+    "condition": "Stress from microfinance over-leverage, which spilled into the company's book, is easing as MFI lenders apply guardrails. In July the company put customer overlap with MFIs at 16–17%, down from 20–21%. In October it put the share of customers holding an MFI loan at 35–40%, saying there was no material change; this appears to be a different measure.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "But I would say in the last couple of quarters, we are definitely seeing that the guardrails that microfinance companies have implemented has brought down the proportion of overlap in microfinance lower."
+   },
+   {
+    "condition": "A rainfall deficit or drought is being reported in parts of North Karnataka, MP and Maharashtra. Collections there are holding so far. The core states (TN, AP and Telangana, over 80% of AUM) are not affected.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "And rest of the states like parts of North Karnataka, MP and MH, people are calling out, but to be open, as I say today, our collections are holding up in these three states as well."
+   }
+  ],
+  "summary": "Five-Star remains a single-product micro loan-against-property lender, and little about it is genuinely new. The biggest changes are within the existing business. Loans above ₹5 lakh have risen to 26% of AUM from 17% a year ago, and states outside the South (mainly MP and Maharashtra) now make up about 14% of AUM; both are adjacent extensions rather than new businesses. The affordable housing product launched in late 2025 is tiny, at about 100 sanctioned files, and has been deliberately deprioritised. A further new product has been promised since mid-2026 but is still undisclosed, with details expected next quarter, so it cannot be sized against ₹3,319 crore of trailing sales. On earnings, rising rates will raise funding costs and compress margins, cushioned slowly by the 1% higher lending rates from October 2026. Management says opex has peaked and credit costs will stay flat. The main unproven elements are the new product itself and how the larger-ticket and non-southern loans perform through a full credit cycle.",
+  "nothing_new_because": null
+ }
+}

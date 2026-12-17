@@ -1,0 +1,1143 @@
+{
+ "symbol": "HAPPSTMNDS",
+ "stamp": "c4c8c8e8d94e24ac9b7ea363bcb8d4dd",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:42:12",
+ "usage": {
+  "input": 94431,
+  "output": 18171,
+  "seconds": 139
+ },
+ "cost_usd": 0.741144,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2466.0,
+   "sales_prev_ttm_cr": 2200.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 645.0,
+   "sales_growth_latest_quarter": 0.12369337979094075,
+   "opm_pct": 19.0,
+   "industry": "Computers - Software & Consulting",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 861
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853554",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-09-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106773711",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106718045",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106534567",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Press Release — a press release dated November 26, 2025, titled \"Happiest Minds Integrated Annual Report 2025 wins double Gold, ranks #56 globally at LACP Spotlight Awards\".",
+    "doc_id": "106454926",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Press Release — a press release dated November 27, 2025, titled \"Happiest Minds Launches ELAIRA, an Intelligent Digital Co-Worker for Enterprise Support\".",
+    "doc_id": "106455816",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Press Release — a press release dated December 03, 2025, titled \"Happiest Minds Recognized by Avtar and Seramount Among 2025 Best Companies for Women in IT and as an Exemplar in the Most Inclusive Companies Index\".",
+    "doc_id": "106459971",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Press Release — a press release dated December 10, 2025, titled \"Happiest Minds Recognized for Excellence in People Analytics at the SHRM Excellence Awards 2025\".",
+    "doc_id": "106465004",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Resignation — Resignation of Mr Rajiv Indravadan Shah as Executive Director of the company w.e.f. December 31, 2025.",
+    "doc_id": "106469281",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106487723",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106488060",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"HAPPIEST MINDS - AI FIRST. AGILE ALWAYS\".",
+    "doc_id": "106501933",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"Happiest Minds Recognized as Top Employer India 2026 for People-First Practices\".",
+    "doc_id": "106508302",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Happiest Minds and IBSFINtech Form Strategic Alliance to Transform Enterprise Treasury Operations\".",
+    "doc_id": "106512871",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'Intimation of Board Meeting under Regulation 29 and Regulation 50 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106513949",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Happiest Minds Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106527142",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106527157",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Press Release on the Financial Results of Q3 for FY'26\".",
+    "doc_id": "106527162",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106528059",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Updates — 'Communication to Shareholders Financial Results for the quarter and nine months endedDecember 31, 2025'.",
+    "doc_id": "106530658",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'Transcript of Earnings Call held on February 10, 2026'.",
+    "doc_id": "106534567",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106541416",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Press Release — a press release dated March 10, 2026, titled \"Citing accelerating momentum on its AI First strategy, Happiest Minds revises FY27 growth expectation to 12.5%\".",
+    "doc_id": "106553730",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "News Verification — The Exchange has sought clarification from Happiest Minds Technologies Limited with respect to recent news item captioned EQT, Partners Group & ITC Info eye a chunk of Ashok Soota s Happiest Minds. The response from the Company is awaited.",
+    "doc_id": "106561985",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "News Verification — The Exchange has sought clarification from Happiest Minds Technologies Limited with respect to recent news item captioned EQT, Partners Group & ITC Info eye a chunk of Ashok Soota s Happiest Minds. The response from the Company is attached.",
+    "doc_id": "106562138",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Press Release — a press release dated March 26, 2026, titled \"Happiest Minds and UnifyApps Announce Strategic Partnership to Accelerate Enterprise AI Adoption\".",
+    "doc_id": "106569009",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'Disclosure pursuant to Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeover)Regulations, 2011'.",
+    "doc_id": "106615316",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled \"Happiest Minds exudes confidence in AI Services growth amid platform players entering services\".",
+    "doc_id": "106628451",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"Happiest Minds Announces Board Approval of FY27 Plan; Announces its Flagship Strategic AI Initiative: The Enterprise AI Platform\".",
+    "doc_id": "106640318",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Happiest Minds Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106646274",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, titled \"Financial Results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106646305",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106646309",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106647388",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106652843",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106652856",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106656368",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Press Release — a press release dated Jun 11, 2026, titled \"Happiest Minds Launches Rel(AI)Build, an Agentic AI Platform to Transform Enterprise Software Delivery\".",
+    "doc_id": "106661014",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Communication To Shareholders - Intimation On Tax Deduction On Dividend'.",
+    "doc_id": "106685863",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106687628",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "News Verification — The Exchange has sought clarification from Happiest Minds Technologies Limited with respect to recent news item captioned ITC Infotech emerges as frontrunner to acquire majority stake in Happiest Minds.. The response from the Company is awaited.",
+    "doc_id": "106695575",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "News Verification — The Exchange has sought clarification from Happiest Minds Technologies Limited with respect to recent news item captioned ITC Infotech emerges as frontrunner to acquire majority stake in Happiest Minds.. The response from the Company is attached.",
+    "doc_id": "106695699",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Happiest Minds Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106712588",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 27, 2026, titled \"Financial Results for the quarter ended as on June 30, 2026\".",
+    "doc_id": "106712612",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106712621",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — ' Communication To Shareholders - Financial Results For The Quarter Ended June 30, 2026'.",
+    "doc_id": "106716212",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — 'Transcript of Earnings Call held on July 28, 2026'.",
+    "doc_id": "106718045",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106723879",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106748867",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "News Verification — The Exchange has sought clarification from Happiest Minds Technologies Limited with respect to recent news item captioned Happiest Minds shares fall 6% as ITC Infotech likely to buy its promoter's stake. The response from the Company is awaited.",
+    "doc_id": "106760309",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "News Verification — The Exchange has sought clarification from Happiest Minds Technologies Limited with respect to recent news item captioned Happiest Minds shares fall 6% as ITC Infotech likely to buy its promoter's stake. The response from the Company is attached.",
+    "doc_id": "106760418",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting dated August 31, 2026",
+    "doc_id": "106763032",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Agreements — Agreements",
+    "doc_id": "106763059",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106763076",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Press Release — a press release dated August 31, 2026, titled \"Happiest Minds Technologies announces merger with ITC Infotech to create a scaled, AI First Global Technology Services Enterprise with US$ 1 billion Revenue by FY28\".",
+    "doc_id": "106763094",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Press Release (Revised) — a revised press release dated August 31, 2026, titled \"Happiest Minds Technologies announces merger with ITC Infotech to create a scaled, AI First Global Technology Services Enterprise with US$ 1 billion Revenue by FY28 \".",
+    "doc_id": "106763150",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106763190",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Agreements — Agreements",
+    "doc_id": "106763209",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'The Board of Directors at their meeting held on August 31, 2026, approved the shifting of registered office of the Company from the State of Karnataka to the state of West Bengal subject to approval of the shareholders of the Company and approval of Regional Director'.",
+    "doc_id": "106763230",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — 'Transcript of Investor/ Analyst Call'.",
+    "doc_id": "106773711",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Happiest Minds Technologies Limited has submitted to the Exchange, the financial results for the Quarter and Half Year ended September 30, 2026",
+    "doc_id": "106840824",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, on the financial results of Q2 for FY 27.",
+    "doc_id": "106840895",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106840905",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — the Communication to Shareholders Financial Results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106845427",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — ' Communication To Shareholders - Intimation on Tax Deduction on Dividend'.",
+    "doc_id": "106848664",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Updates — Transcript of Earnings Call held on November 03, 2026.",
+    "doc_id": "106853554",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Press Release — a press release dated November 18, 2026, titled \"Happiest Minds Arttha deployed by Absa's Spark in Mauritius for Digital Banking Services\".",
+    "doc_id": "106864813",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Press Release — a press release dated November 23, 2026, titled \"Happiest Minds Earns Global Top 50 Ranking at LACP 2026; Integrated Annual Report and ESG Report Win Gold\".",
+    "doc_id": "106868859",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — 'Change in Address of Registrar and Share Transfer Agent'.",
+    "doc_id": "106872616",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106877264",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Press Release — a press release dated December 02, 2026, titled \"Happiest Minds Receives CCI Approval for Proposed Combination with ITC Infotech\".",
+    "doc_id": "106877268",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106878795",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — the Updates on Acquisition",
+    "doc_id": "106886593",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Appointment — Appointment of Mr Manas Chakraborty as Non- Executive Non-Independent Director of the company w.e.f. December 14, 2026.",
+    "doc_id": "106886665",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Happiest Minds is a Bengaluru-based IT services company that sells digital and product engineering, AI, data, cloud, infrastructure management and cybersecurity services, plus some proprietary platforms, mainly to large enterprises. It runs three business units: product and digital engineering (PDES, the largest), infrastructure management and security (IMSS, where security is about 40%) and Generative AI Business Services (GBS). In Q2 FY27 revenue was ₹645 crore, up 12.5% year on year in rupees and 6.8% in constant currency, with an operating margin of 18.5%. BFSI is the largest vertical at about 28% of revenue; by geography the Americas give about 56%, India 18% and APAC 9%; the company has 311 active customers and 6,466 employees.",
+  "new": [
+   {
+    "name": "Merger into ITC Infotech",
+    "kind": "acquisition",
+    "what": "On August 31, 2026 the promoter, Ashok Soota, agreed to sell 22.1% of the company to ITC Infotech in two tranches. The board also approved a scheme to merge Happiest Minds into ITC Infotech, under which shareholders get 25 ITC Infotech shares for every 81 Happiest Minds shares. CCI approval came on December 2, 2026, and the first 11% tranche was completed on December 14, 2026. The combined company, controlled 73.4% by ITC, would have about ₹7,033 crore of FY26 pro-forma revenue, roughly three times Happiest Minds alone, and adds ITC Infotech's SAP, PLM, Industry 4.0 and enterprise transformation businesses.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Definitive agreements signed August 31, 2026; first tranche completed December 14, 2026; merger expected to complete around October-November 2027",
+    "numbers": {
+     "revenue_cr": 4718,
+     "revenue_period": "FY26 (ITC Infotech standalone)",
+     "share_of_sales_pct": null,
+     "growth_pct": 18.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "an aspiration to achieve US$1 billion in annual revenue by FY28",
+     "market": null
+    },
+    "numbers_note": "₹4,718 crore is ITC Infotech's FY26 revenue as stated on the September 1 call. Growth of 18.5% is ITC Infotech's Q2 FY27 year-on-year rupee growth. Combined FY26 pro-forma revenue is about ₹7,033 crore. The promoter's sale consideration of about ₹1,330 crore goes to the promoter, not the company.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "ITC Infotech's FY26 revenue of ₹4,718 crore is about twice Happiest Minds' FY26 revenue of ₹2,315 crore. Management said ITC Infotech is about 2.17 times larger, so after the merger the acquired business would be the majority of combined sales.",
+    "earnings_effect": "Management gives FY26 EBITDA margins of about 17.3% for Happiest Minds and 18.3% for ITC Infotech, and 18.1% combined, and says there is no margin dilution. It targets about 100 bps of margin expansion from scale, office consolidation and pooled bench.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "On a FY26 pro-forma basis, the two businesses generated approximately INR7,033 crores in revenue."
+     },
+     {
+      "doc": "T2",
+      "quote": "ITC Infotech's margin percentage is about 18.3% EBITDA and we are talking about 18.1% for the combined entity."
+     },
+     {
+      "doc": "F068",
+      "quote": "With the completion of the above transaction, the Purchaser now holds 1,67,50,229 equity shares, constituting 11% of the paid-up share capital of the Company."
+     }
+    ],
+    "watch": "The merger still needs shareholder and NCLT approval, and the integration, cross-selling and margin synergies are untested, with no retention contracts for top management."
+   },
+   {
+    "name": "Generative AI Business Services (GBS) unit",
+    "kind": "business_line",
+    "what": "GBS is a separate business unit set up about a year and a half before the Q1 FY27 call to sell generative and agentic AI solutions. It has moved from proofs of concept to larger, longer engagements, mostly with existing customers. GBS grew about 135% year on year in constant currency in H1 FY27, and management wants it to reach at least 10% of company revenue.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Set up about 1.5 years before July 2026, as one of the 10 strategic initiatives announced March 26, 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 135,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "it should soon become at least 10% of the overall company's business",
+     "market": null
+    },
+    "numbers_note": "Growth of 135% is year on year in constant currency for H1 FY27. An analyst on the Q1 FY27 call put GBS at around 5.5% to 6% of revenue; management did not confirm a figure.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "If GBS is around 5.5-6% of sales today (analyst figure) and growing more than 100% a year, management's stated aim of at least 10% of company revenue looks reachable within about three years.",
+    "earnings_effect": "GBS turned profitable in Q3 FY26. Management says profitability is decent because it sells into existing customers, though continued investment may cause segment margins to fluctuate.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are also encouraged by the momentum in our generative AI business services unit, which delivered approximately 135% year-onyear growth in constant currency terms in the first half of FY27."
+     },
+     {
+      "doc": "T3",
+      "quote": "So the idea was when we started GBS, it should soon become at least 10% of the overall company's business."
+     },
+     {
+      "doc": "T3",
+      "quote": "that we are showing a decent level of profitability, that's because we are able to sell into our existing customers."
+     }
+    ],
+    "watch": "Growth starts from a small base, management has not disclosed GBS revenue, and the promised company-wide 'AI-led revenue' figure had not been given in the Q2 call."
+   },
+   {
+    "name": "Rel(AI)Build and Enterprise AI Platform (agentic AI delivery platforms)",
+    "kind": "technology",
+    "what": "Rel(AI)Build is a proprietary agentic AI software-delivery platform launched in June 2026. It lets AI agents and engineers work together across the development lifecycle, and about 15 existing customers have adopted it. The Enterprise AI Platform, announced in May 2026, is a modular, model-agnostic base for building industry AI solutions. Management says these platforms let it bid more aggressively on fixed-price deals, and they contributed to IP-led revenue rising to 10.5% of sales.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Enterprise AI Platform announced May 25, 2026; Rel(AI)Build launched June 11, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 10.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "10.5% is total IP-led revenue for Q2 FY27, up from 9.3% in Q1. That figure also includes ELLIPSE, SecAIGenie, Arttha and other platforms, not only Rel(AI)Build.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated for these platforms alone. They are mostly used inside service deals, and only the combined IP-led share of 10.5% is given.",
+    "earnings_effect": "Management says IP-led business carries a slightly higher margin and helped lift operating margin from 17.5% to 18.5%. AI productivity is used partly to cut prices and partly to keep margins healthier.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are seeing encouraging traction with around 15 existing customers adopting Rel(AI)Build across our engineering use cases."
+     },
+     {
+      "doc": "T1",
+      "quote": "This allowed us to make more aggressive bids than competition on fixed-bid deals."
+     },
+     {
+      "doc": "T1",
+      "quote": "largely thanks to all the IP-led business that we are talking about, which is slightly at a slightly higher margin."
+     }
+    ],
+    "watch": "Productivity committed in fixed bids, such as an agentified SDLC by FY28, has to be delivered, or margins on those deals suffer."
+   },
+   {
+    "name": "AI security and infrastructure platforms in IMSS (SecAIGenie, ELLIPSE)",
+    "kind": "product",
+    "what": "IMSS sells AI-driven managed services through ELLIPSE, an AIOps infrastructure monitoring platform with about 21 customers onboarded, and SecAIGenie, a productized AI security service. Security is now about 40% of IMSS. Annuity deals, including large ones in the Middle East and India, drove sharp sequential IMSS growth in Q2 FY27 and also lifted IP-led revenue.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Already in use by Q3 FY26 (February 2026 call); called out as driving IP-led growth in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue is stated. Security is about 40% of IMSS revenue, but IMSS's share of company sales is not given in these documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only customer counts (21 on ELLIPSE) and security's 40% share of IMSS, with no revenue figure to size these platforms against company sales.",
+    "earnings_effect": "Management says the platforms add to IP-led revenue, which carries slightly higher margins, and that most of the work is annuity-based.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we have now -- we are having about 21 customers onboarded on this particular platform."
+     },
+     {
+      "doc": "T1",
+      "quote": "Almost 40% of our IMSS business comes from security."
+     },
+     {
+      "doc": "T1",
+      "quote": "A new AI-based security services called SecAIGenie is also looking very promising and the customers are very interested in this particular productized service"
+     }
+    ],
+    "watch": "Part of the Q2 IMSS jump came from revenue shifted from Q1 into Q2, so the underlying growth rate is not yet proven."
+   },
+   {
+    "name": "EduWeave AI platform for universities",
+    "kind": "customer_class",
+    "what": "EduWeave is a modular AI platform for universities. Management says universities are a segment it had not really pursued before, since its EdTech business served mainly US companies. The platform is being built on work with customers in the US and the Philippines. It is generating interest in Southeast Asia, the Middle East and India, with about four advanced conversations at the Q1 FY27 call.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Universities targeted from early 2026 (February 2026 call); EduWeave named in the Q1 and Q2 FY27 calls",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The EdTech vertical as a whole was 16% of revenue in Q1 FY27; EduWeave's own revenue is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only a pipeline and advanced conversations are described; there is no revenue or deal value to size the platform by.",
+    "earnings_effect": "Management describes such platforms as non-linear growth at higher gross margins than normal services.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "EduWeave, our AI solution targeted at universities, is generating encouraging interest across Southeast Asia, the Middle East and India as educational institutions explore AI-led transformation."
+     },
+     {
+      "doc": "T3",
+      "quote": "The second is, we are targeting increasingly universities. That's a segment that we haven't really pursued earlier."
+     }
+    ],
+    "watch": "The US EdTech market, which supplies about 90% of EdTech revenue, is still weak, and EduWeave will not offset that."
+   },
+   {
+    "name": "AI-first GCC-as-a-Service and private equity go-to-market",
+    "kind": "customer_class",
+    "what": "The company now offers to set up, scale and transform global capability centres (GCCs) for clients under a Build, Operate, Transform, Agentify and Transfer (BOTAT) model. In Q2 FY27 it won a multimillion-dollar BOTAT deal with a global digital asset management company. Separately, it runs a private equity initiative selling to PE firms and their portfolio companies.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First BOTAT deal won in Q2 FY27 (July-September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The BOTAT deal is described only as 'multimillion dollar', with no figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "One deal with an unstated value is the only evidence, so there is nothing to size these initiatives against sales.",
+    "earnings_effect": "Not stated, except that the deal included committed AI productivity percentages.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the quarter, we secured a multimillion dollar BOTAT, which is Build, Operate, Transform, Agentify and Transfer engagement with a global digital asset management company."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our private equity ecosystem initiative provides another strategic avenue to engage PE firms and their portfolio companies, supporting their technology modernization, operational transformation and value creation priorities."
+     }
+    ],
+    "watch": "A BOTAT deal ends with transfer of the centre to the client, so the revenue is finite, and the productivity commitments are aggressive."
+   },
+   {
+    "name": "Industry IP platforms: multi-omics, Insurance in a Box, Arttha",
+    "kind": "product",
+    "what": "The company is building reusable industry platforms on which it hopes to earn subscription or licence revenue. In healthcare, the multi-omics platform is ready and in go-to-market. Insurance in a Box and an agentic-AI-enabled Arttha are aimed at insurers and banks. Arttha, the only existing SaaS line, was deployed by Absa's Spark in Mauritius in November 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Multi-omics ready by February 2026; Arttha is older",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "These platforms sit within IP-led revenue (10.5% of sales in Q2 FY27); their individual revenue is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated for these platforms individually, only that they are part of IP-led sales.",
+    "earnings_effect": "Management says these offerings are at much higher gross margins than normal services.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "In terms of the healthcare platform that we talked about, I think we have one platform that's ready, the multi-omics platform."
+     },
+     {
+      "doc": "F062",
+      "quote": "Happiest Minds’ Arttha deployed by Absa's Spark in Mauritius for Digital Banking Services"
+     }
+    ],
+    "watch": "Arttha licence deals have slipped between quarters before, so revenue from these platforms is lumpy."
+   },
+   {
+    "name": "Middle East and APAC expansion (Gavs Middle East business)",
+    "kind": "geography",
+    "what": "The company bought the Middle East business of Gavs Technologies, with entities in Dubai, Oman and Saudi Arabia, and finished integrating it in January 2026. Management says growth is increasingly coming from the Middle East, India and Southeast Asia. APAC grew about 10% sequentially in Q2 FY27 to 9% of revenue, and large Middle East deals were won in IMSS and managed security.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Agreement February 2, 2025; integration completed January 5, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 9,
+     "growth_pct": 10,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "9% share and about 10% sequential growth are for APAC in Q2 FY27. The documents do not state whether the Middle East falls inside APAC.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "APAC is 9% of sales and the Middle East is not shown separately, so the new geography cannot be sized from the documents.",
+    "earnings_effect": "Management says constant-currency growth figures understate this business because it is measured in dollars; margin effect not stated.",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "the Company executed Share Purchase Agreement with Gavs Technologies Limited to acquire 100% business interest of their Middle East business"
+     },
+     {
+      "doc": "T1",
+      "quote": "APAC delivered healthy sequential growth of approximately 10%, increasing its contribution to 9%, while India contributed 18%."
+     }
+    ],
+    "watch": "These regions are a small part of sales next to the flat US business, which has run at $38-39 million a quarter for six quarters."
+   },
+   {
+    "name": "Project Reimagine: shift to outcome-based delivery",
+    "kind": "technology",
+    "what": "Project Reimagine is a program to change how the company hires, delivers and prices work. The aim is to move from effort-based billing toward outcome-driven engagements, using AI agents to cut delivery effort. Management is already using AI productivity to price fixed bids below competitors while keeping margins.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Initiated by Q2 FY27 (November 2026 call)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "55% of projects are delivered with AI enablement and 72% of developers and testers use advanced AI tools (Q2 FY27).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a change in delivery and pricing model, not a separate revenue line, so it cannot be sized as a share of sales.",
+    "earnings_effect": "Management aims to share some of the productivity gains with customers and keep part as margin; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It represents a shift from predominantly effort-based delivery towards more outcome-driven engagements with greater emphasis on the business and technology value we create for our customers."
+     }
+    ],
+    "watch": "If customers capture most of the productivity gains, revenue per project could fall faster than costs."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-03",
+    "what": "Multimillion-dollar Build, Operate, Transform, Agentify and Transfer (BOTAT) GCC engagement",
+    "customer": "A global digital asset management company",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "During the quarter, we secured a multimillion dollar BOTAT, which is Build, Operate, Transform, Agentify and Transfer engagement with a global digital asset management company."
+   },
+   {
+    "date": "2026-07-28",
+    "what": "Large deals closed in Q1 FY27 and July 2026; one drove High-Tech vertical growth",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We've closed a couple of large deals, one of them in Q1 and another one just little earlier this month, which is beginning to ramp up and which will get into three digits in terms of the total size."
+   },
+   {
+    "date": "2026-11-03",
+    "what": "Large IMSS annuity deals in the Middle East and India",
+    "customer": "A Middle East conglomerate and a large Indian bank",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We have had 3 or 4 good annuity-based business and also one large deal in Middle East from a conglomerate and also one large deal from a large bank in India."
+   },
+   {
+    "date": "2026-11-03",
+    "what": "Unified digital planning and execution platform for production planning",
+    "customer": "An Indian steel manufacturing company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In Q2, we secured a deal with an Indian steel manufacturing company to build a unified digital planning and execution platform that could transform the entire production planning from reactive process into a structured, transparent and AI-enabled."
+   },
+   {
+    "date": "2026-11-03",
+    "what": "Connected vehicle platform and software-defined vehicle work",
+    "customer": "A leading Indian commercial vehicle manufacturer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "A leading Indian commercial vehicle manufacturer selected us to support its next-generation connected vehicle platform and softwaredefined vehicle journey."
+   },
+   {
+    "date": "2026-11-03",
+    "what": "Multiyear IT managed services engagement",
+    "customer": "A U.S. skin care, beauty and personal care manufacturer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "And for a U.S. skin care, beauty and personal care manufacturer, we secured a multiyear IT managed services engagement."
+   },
+   {
+    "date": "2026-07-28",
+    "what": "Selected as strategic data and AI partner",
+    "customer": "A leading North American energy infrastructure company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Some notable wins during the quarter included our selection as the strategic data and AI partner for a leading North American energy infrastructure company"
+   },
+   {
+    "date": "2026-07-28",
+    "what": "Multi-year managed security services engagement",
+    "customer": "A major Middle Eastern retailer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "and a multi-year managed security services engagement with a major Middle Eastern retailer."
+   },
+   {
+    "date": "2026-11-18",
+    "what": "Arttha digital banking platform deployment",
+    "customer": "Absa's Spark, Mauritius",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F062",
+    "quote": "Happiest Minds’ Arttha deployed by Absa's Spark in Mauritius for Digital Banking Services"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-31",
+    "kind": "acquisition",
+    "with": "ITC Infotech India Limited",
+    "what": "Share purchase agreement for the promoter's 22.106% stake, sold in two tranches; the first 11% tranche was completed on December 14, 2026",
+    "opens": "Control passes to the ITC group and sets up the merger with a business about twice Happiest Minds' size",
+    "value_cr": 1329.7,
+    "doc": "F048",
+    "quote": "Mr Ashok Soota and Ashok Soota Medical Research LLP (“Selling Promoters”) have informed us that the Selling Promoters have executed a share purchase agreement with ITC Infotech India Limited (“Purchaser”) dated August 31, 2026 (“SPA”)"
+   },
+   {
+    "date": "2026-08-31",
+    "kind": "acquisition",
+    "with": "ITC Infotech India Limited",
+    "what": "Scheme to merge Happiest Minds into ITC Infotech, with 25 ITC Infotech shares for every 81 Happiest Minds shares",
+    "opens": "SAP, PLM, Industry 4.0 and enterprise transformation capabilities, plus 500+ ITC Infotech customers",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Under the scheme, Happiest Minds shareholders will receive 25 shares of ITC Infotech for every 81 shares of Happiest Minds they hold."
+   },
+   {
+    "date": "2026-03-26",
+    "kind": "partnership",
+    "with": "UnifyApps",
+    "what": "Strategic partnership to use UnifyApps' AI OS architecture to help enterprises become AI-native",
+    "opens": "An AI agent and app-builder platform to move clients' GenAI pilots into production",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "today announced a strategic partnership with UnifyApps, the AI Agent and App Builder Platform for the Enterprise."
+   },
+   {
+    "date": "2026-01-30",
+    "kind": "partnership",
+    "with": "IBSFINtech",
+    "what": "Strategic alliance on enterprise treasury operations",
+    "opens": "Treasury technology offerings for enterprises",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "Happiest Minds and IBSFINtech Form Strategic Alliance to Transform Enterprise Treasury Operations"
+   },
+   {
+    "date": "2026-11-03",
+    "kind": "technology_tie_up",
+    "with": "EC-Council",
+    "what": "Collaboration supporting AI-led cybersecurity and AI governance offerings",
+    "opens": "Strengthens the security practice's AI governance capability",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We are also strengthening our AI-led cybersecurity capabilities through SecAIGenie and our AI governance offerings, complemented by a collaboration with EC-Council."
+   },
+   {
+    "date": "2026-01-05",
+    "kind": "acquisition",
+    "with": "Gavs Technologies Limited (Middle East business)",
+    "what": "Acquisition of Gavs' Middle East entities in Dubai, Oman and Saudi Arabia; integration completed January 5, 2026",
+    "opens": "Presence in the Middle East",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "the Company executed Share Purchase Agreement with Gavs Technologies Limited to acquire 100% business interest of their Middle East business"
+   },
+   {
+    "date": "2026-06-05",
+    "kind": "acquisition",
+    "with": "PureSoftware Technologies Private Limited (wholly owned subsidiary)",
+    "what": "NCLT approval of the merger of the subsidiary into the company, with appointed date April 1, 2026",
+    "opens": "Legal consolidation of an earlier acquisition; nothing new opened",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "has approved the Scheme as aforesaid. The Appointed Date for the said merger is April 01, 2026."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Enterprises are moving AI from experiments to enterprise-scale adoption, increasing demand for AI, modernization, data and cybersecurity work",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We continue to see more opportunities across AI, modernization, data and cybersecurity with AI increasingly moving from experimentation towards enterprise-scale adoption."
+   },
+   {
+    "condition": "Enterprise technology spending remains selective, with discretionary spend focused on clear outcomes",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Enterprise technology spending remains selective with clients prioritizing investments that deliver clear and measurable business outcomes, especially in the near to medium term."
+   },
+   {
+    "condition": "AI productivity is changing the economics of IT services delivery, and customers ask vendors to show AI productivity gains",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "These shifts are also fundamentally changing the economics of technology delivery and shaping how we think about our own business model."
+   },
+   {
+    "condition": "Weakness in the US EdTech market, which supplies about 90% of the company's EdTech revenue",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And the U.S. EdTech market has been going through its challenges."
+   },
+   {
+    "condition": "War and inflation as a risk to sustaining growth",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "I think it's the elephant in the room, right, if you look at the current war and the impact having on inflation and other things."
+   }
+  ],
+  "summary": "The biggest new thing is a change of ownership and scale. The promoter is selling 22.1% of the company to ITC Infotech (the first 11% was completed on December 14, 2026), and the company is to merge into ITC Infotech, whose FY26 revenue of ₹4,718 crore is about twice Happiest Minds' ₹2,315 crore. The combined company, with about ₹7,033 crore of FY26 pro-forma revenue, would have an FY26 EBITDA margin of about 18.1% and a target of US$1 billion revenue by FY28; shareholder and NCLT approvals are still pending, with completion expected around late 2027. Within the existing business, the fastest-growing new line is the Generative AI Business Services unit, up about 135% in H1 FY27 in constant currency from a small base. Management wants GBS to reach at least 10% of revenue, but has not disclosed its revenue. AI platforms such as Rel(AI)Build, ELLIPSE and SecAIGenie, and industry platforms such as EduWeave, multi-omics and Arttha, are lifting IP-led revenue (10.5% of sales, up from 9.3%), which management says carries slightly higher margins. New channels (GCC-as-a-Service, private equity, universities, the Middle East) have first wins but no stated values. What remains unproven: whether the merger synergies arrive, how large GBS and the platforms really are, and whether AI-driven fixed-price and outcome-based deals protect margins as productivity gains are passed to customers.",
+  "nothing_new_because": null
+ }
+}

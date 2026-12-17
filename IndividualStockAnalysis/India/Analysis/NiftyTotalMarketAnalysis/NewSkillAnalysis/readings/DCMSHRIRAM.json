@@ -1,0 +1,899 @@
+{
+ "symbol": "DCMSHRIRAM",
+ "stamp": "aa95d1fe76a21fe791bdd9a760f44420",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:38:38",
+ "usage": {
+  "input": 106841,
+  "output": 15613,
+  "seconds": 126
+ },
+ "cost_usd": 0.7396240000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 14545.0,
+   "sales_prev_ttm_cr": 12778.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3977.0,
+   "sales_growth_latest_quarter": 0.21546454767726164,
+   "opm_pct": 7.0,
+   "industry": "Diversified",
+   "broad_industry": "Diversified",
+   "market_value_rank": 452
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106842623",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106726370",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106633642",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106511482",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-26",
+    "title": "Investor presentation",
+    "doc_id": "106829019",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-28",
+    "title": "Investor presentation",
+    "doc_id": "106713917",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares: RTA Report'.",
+    "doc_id": "106463088",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Press Release — a press release dated December 10, 2025, titled \"DCM Shriram Limited and Bayer Crop Science Limited Sign Strategic MoU to Advance Sustainable and Future-Ready Agriculture.\".",
+    "doc_id": "106465141",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106472377",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106475331",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106476762",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Updates — 'Relodgement of Transfer Requests of Physical Shares - RTA Report'.",
+    "doc_id": "106502084",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — DCM Shriram Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106502335",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"DCM Shriram Ltd. Delivers Resilient Q3 Performance as Chemicals Expansion and Agri Businesses Drive Growth\".",
+    "doc_id": "106503782",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 12, 2026.",
+    "doc_id": "106555948",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Press Release — a press release dated March 13, 2026, titled \"Press Release on Investment by International Finance Corporation\".",
+    "doc_id": "106556844",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106561540",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106577527",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106591444",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 16, 2026.",
+    "doc_id": "106591449",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Press Release — a press release dated April 16, 2026, titled \"DCM Shriram, Teknor Apex forge JV to Strengthen Positioning in Advanced Polymer compounds \".",
+    "doc_id": "106591664",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106608040",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Sale or disposal — Sale or disposal for land at Telangana.",
+    "doc_id": "106608341",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — ' the execution of the Tripartite Agreement between the Company, MCS Share Transfer Agent Limited (erstwhile RTA) and KFin Technologies Limited (new RTA) on 4th May 2026.",
+    "doc_id": "106611432",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — DCM Shriram Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106620958",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 13, 2026.",
+    "doc_id": "106620970",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106620981",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Consideration and approval of the Board, subject to approval of the shareholders of the Company, cancellation of 39,00,000 forfeited equity shares of the Company at it's meeting held on 13th May 2026.",
+    "doc_id": "106620992",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Others — Consideration and approval, subject to approval of the shareholders of the Company, cancellation of 39,00,000 forfeited equity shares of the Company at it's meeting held on 13th May 2026.",
+    "doc_id": "106621006",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"Press Release on Audited Financial Results (both Standalone and Consolidated) of the Company for the year ended 31st March 2026\".",
+    "doc_id": "106621295",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106621298",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 19, 2026.",
+    "doc_id": "106667681",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106667684",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106668418",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Acquisition — update on Acquisition for the intimation dated 28th October 2025",
+    "doc_id": "106682048",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106683175",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106686210",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Appointment — Appointment of Justice (Retd.) Sanjay Kishan Kaul (DIN:10670291) and Ms. Rumjhum Chatterjee (DIN:00283824) as Non- Executive Independent Director of the company w.e.f. August 09, 2026.",
+    "doc_id": "106686222",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106686865",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "News Verification — The Exchange has sought clarification from DCM Shriram Limited with respect to recent news item captioned Maersk places order for 1,000 shipping containers with DCM Shriram Group. The response from the Company is awaited.",
+    "doc_id": "106687357",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "News Verification — The Exchange has sought clarification from DCM Shriram Limited with respect to recent news item captioned Maersk places order for 1,000 shipping containers with DCM Shriram Group. The response from the Company is attached.",
+    "doc_id": "106687430",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106701997",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Press Release — a press release dated July 17, 2026, titled \"DCM Shriram Ltd. signs definitive agreement with Serentica Renewables to source 58 MW of Renewable Energy for its facilities in Bharuch, Gujarat\".",
+    "doc_id": "106702003",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106710481",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Resignation — Resignation of Mr. Sandeep Girotra as Other of the company w.e.f. July 24, 2026.",
+    "doc_id": "106710486",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — DCM Shriram Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106713709",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \"Press Release regarding Unaudited Financial Results (both Standalone and Consolidated) for the quarter ended 30th June 2026\".",
+    "doc_id": "106713964",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Cessation — Cessation of Mr Pravesh Sharma & Vikramajit Sen as Non- Executive Independent Director of the company w.e.f. August 09, 2026 on completion of their tenure as Independent Directors.",
+    "doc_id": "106733506",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Appointment — Appointment of Mr Sanjay Kishan Kaul as Non- Executive Independent Director of the company w.e.f. August 09, 2026.",
+    "doc_id": "106749988",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Appointment — Appointment of Rumjhum Chatterjee as Non- Executive Independent Director of the company w.e.f. August 09, 2026.",
+    "doc_id": "106749989",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106764479",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106803214",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — DCM Shriram Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106828723",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106828786",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 26, 2026 regarding the approval of Capital Expenditure as per Outcome attached",
+    "doc_id": "106828795",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Appointment — Appointment of Mr Salil Vishwanath as Nominee Director - Non- Executive Director of the company w.e.f. November 01, 2026.",
+    "doc_id": "106828815",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Cessation — Cessation of Mr. Rabinarayan Mishra as Nominee Director - Non- Executive Director of the company w.e.f. November 01, 2026.",
+    "doc_id": "106828820",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106828831",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Press release regarding Unaudited Financial Results (both Standalone and Consolidated) for the quarter and half year ended 30th September 2026\".",
+    "doc_id": "106828994",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106833747",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106834900",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106834912",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Intimation regarding shifting of corporate office of RTA",
+    "doc_id": "106842683",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106881927",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "DCM Shriram is a diversified Indian manufacturer with three groups of businesses. The agri-rural group (sugar and ethanol, Shriram Farm Solutions seeds and crop inputs, urea fertilizer and Bioseed) made 56% of FY2025-26 net revenue. Chemicals and Vinyl (caustic soda, chlorine, hydrogen peroxide, aluminium and calcium chloride, epichlorohydrin, epoxy resins, PVC and calcium carbide, made at Bharuch in Gujarat and Kota in Rajasthan) made 34%. Fenesta Building Systems (uPVC and aluminium windows and doors, facades, hardware) made 8%. FY26 net revenue was ₹13,538 crore and PBDIT was ₹1,694 crore; sales over the last four quarters were ₹14,545 crore.",
+  "new": [
+   {
+    "name": "Advanced materials: glycerine to epichlorohydrin (ECH) to epoxy value chain",
+    "kind": "business_line",
+    "what": "The company has built a chain that starts with refining glycerine, converts it into epichlorohydrin at a 52,000 TPA plant at Bharuch, and then turns ECH into epoxy resins. The epoxy step came through the August 2025 acquisition of Hindusthan Speciality Chemicals (HSCL). The Board has approved ₹101 crore to expand HSCL's formulated-resin capacity by 36 KTPA, taking it to 50 KTPA by Q2 FY28. Management says 70-75% of ECH output will be sold in the open market. This moves the company from bulk chlor-alkali into specialty chemicals.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "HSCL was acquired in August 2025. 35,000 TPA of ECH was commissioned in October 2025 and the balance 17,000 TPA on 1 April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 101,
+     "target": "So in the next year, FY '27 onwards, we should see a good profitability from this vertical.",
+     "market": null
+    },
+    "numbers_note": "HSCL revenue was stated only as about ₹90-100 crore for Q3 FY26. The 34-35% figure covers all new chemical products, including hydrogen peroxide, as a share of chemicals revenue, not of company sales. Capex shown is the ₹101 crore formulated-resin expansion only.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "HSCL alone runs at about ₹90-100 crore a quarter, or roughly ₹360-400 crore a year, which is about 2.5-2.75% of ₹14,545 crore. On top of this come external sales from a 52,000 TPA ECH plant, 70-75% of which goes to the market, and a formulated-resin expansion from 14 KTPA to 50 KTPA. Together these point to a mid-single-digit share of company sales.",
+    "earnings_effect": "This is still in a ramp-up phase. HSCL had marginal EBITDA losses in Q3 FY26 and ECH was not yet profitable then. Management expected HSCL to be a little better than break-even in FY27. In Q2 FY27, sharp swings in raw-material and product prices forced liquidation of high-cost inventory. Chemicals PBDIT margin fell to 11.7% from 27.9% a year earlier, part of which was a ₹76 crore one-off incentive in the base quarter.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Now the new products contribute about 34% or 35% and going forward this will increase."
+     },
+     {
+      "doc": "T4",
+      "quote": "So revenue was in the range of around INR90 crore to INR100 crore for the quarter from HSCL which is currently a subsidiary, and there were marginal losses at EBITDA level."
+     },
+     {
+      "doc": "T1",
+      "quote": "The segment witnessed sharp swings in both product and raw material prices, with the steep increase in Q1 followed by an equally sharp correction."
+     }
+    ],
+    "watch": "Margins in ECH and epoxy depend on volatile glycerine and product prices, and these products have not yet shown steady profitability."
+   },
+   {
+    "name": "Hydrogen peroxide plant",
+    "kind": "product",
+    "what": "A 52,500 TPA hydrogen peroxide plant at Bharuch, commissioned in August 2024, uses hydrogen made in-house from the chlor-alkali process. In Q2 FY27 it was the one chemical product that clearly did better, because higher gas prices lifted industry prices while the company's own hydrogen cost is not linked to gas.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "August 2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue is disclosed for this product. Capacity is shown as 165 TPD in the Q2 FY27 presentation.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (52,500 TPA) and utilisation (about 85% in Q1 FY27) but no price or revenue, so its share of sales cannot be sized.",
+    "earnings_effect": "Margins improved in Q2 FY27 because in-house hydrogen insulates costs from gas prices. Earlier calls described the Indian market as oversupplied, with prices under pressure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The only product which has definitely done better is hydrogen peroxide."
+     },
+     {
+      "doc": "T2",
+      "quote": "The plant has delivered a healthy operating performance with capacity utilization at around 85%."
+     },
+     {
+      "doc": "T4",
+      "quote": "As an industry in India, it is an oversupply scenario at this point."
+     }
+    ],
+    "watch": "The recent gain rests on high gas prices; if they ease, an oversupplied domestic market and imports could press prices again."
+   },
+   {
+    "name": "Aluminium chloride expansion and new calcium chloride plant",
+    "kind": "capacity",
+    "what": "A new 100 TPD aluminium chloride plant took total capacity to 250 TPD. A new calcium chloride plant of two 133 TPD lines was also built; one line started on 30 September 2026 and the second on 8 December 2026. Both products consume chlorine, a low-value or negatively priced by-product of caustic soda, so they let the company run its caustic plants harder.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Both plants were commissioned on 30 September 2026; the second calcium chloride line followed on 8 December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue or capex is stated for these plants.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management calls aluminium chloride a small part of the business whose main role is to support caustic utilisation. No revenue is given for either product.",
+    "earnings_effect": "The plants raise chlorine integration and caustic utilisation; caustic utilisation rose to 88-89% from about 79-81%. After all projects, captive chlorine use is expected at about 45% at Bharuch and 62% at Kota, which reduces exposure to negative chlorine prices. Depreciation was said to rise only slightly.",
+    "evidence": [
+     {
+      "doc": "F058",
+      "quote": "Calcium Chloride Plant has 2 lines of 133 TPD each, out of which 1 line had already commissioned on 30th September 2026 and the quality of the product has been well accepted in the domestic & export markets."
+     },
+     {
+      "doc": "T1",
+      "quote": "Again, as I said, aluminium chloride is one which is a small part of the business. And the reason why aluminium chloride is there is to support the caustic utilization."
+     }
+    ],
+    "watch": "These are newly started plants; their ramp-up and their real effect on chlorine realisations are not yet visible in the numbers."
+   },
+   {
+    "name": "Fenesta new platforms: facades, aluminium extrusion, wooden doors, hardware",
+    "kind": "product",
+    "what": "Fenesta, historically a uPVC windows business, is adding facades, aluminium windows, a hardware maker (a 53% stake in DNV Global, acquired May 2025), an aluminium extrusion plant at Kota and a wooden doors facility. Phase one of the extrusion plant was commissioned on 1 September 2026, and wooden doors are expected later in FY27. The aim is a broader building-materials offering and backward integration.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "DNV was acquired in May 2025, extrusion phase one started in September 2026, and wooden doors are under construction.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I would say this business should be around 14% once we have the scale and cost advantage is coming from backward integration.",
+     "market": null
+    },
+    "numbers_note": "Revenue for the new platforms is not split out. All of Fenesta made ₹1,112 crore in FY26 and ₹344 crore in Q2 FY27 (+22%). The 14% target is an EBITDA margin for Fenesta as a whole.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The new platforms are not separately disclosed. Fenesta as a whole is about 8% of company sales, so the new platforms are a fraction of that.",
+    "earnings_effect": "This is an investment phase. Fenesta's margin slipped to 14.3% from 15.2% because of product mix, higher fixed costs for new platforms and input costs. Management targets about 14% once scale and backward integration arrive.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So see currently we are investing in growth, right. As I mentioned, facade is doing well, our aluminum extrusion plant will come online in next 3 to 4 months."
+     },
+     {
+      "doc": "F045",
+      "quote": "we further inform you that the Main Aluminium Extrusion Plant has been commissioned today i.e., 1st September 2026 at 10:30 a.m. and Surface Finish Plants are in the process of installation and Commissioning."
+     }
+    ],
+    "watch": "Fenesta's quarterly order booking fell 27% year on year in Q2 FY27, and the new platforms have not yet shown margin benefits."
+   },
+   {
+    "name": "Shriram Teknor polymer compounds joint venture",
+    "kind": "partnership",
+    "what": "The company sold 50% of its polymer compounding subsidiary, Shriram Polytech, to Teknor Apex to form a joint venture. The JV is now setting up lines for specialty PVC compounds, medical grades and halogen-free flame-retardant compounds, products it did not make before. The total project cost is ₹133 crore, of which the company will put in up to ₹50 crore as equity.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "The Board approved the deal on 16 April 2026; the new lines are expected in Q3 FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 48,
+     "capex_cr": 133,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order_value_cr field is used here for the stake-sale consideration of USD 5.6 million, converted at 85 per US$ (about ₹48 crore). The company's equity commitment is up to ₹50 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The business is now a 50:50 JV, so its revenue will not be consolidated. Existing polymer compound capacity is only 24,050 TPA.",
+    "earnings_effect": "H1 FY27 included a one-time exceptional gain of ₹79.4 crore from the sale of land and this stake sale. Future earnings will come through the JV share. Margins are not stated.",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "pursuant to which the Company will transfer 50% equity stake held in SPL to Teknor, for a cash consideration of USD 5.6 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our investment will be up-to Rs. 50 crores as Equity into the JV."
+     }
+    ],
+    "watch": "The specialty lines are not yet built, and the JV's sales and profit are not disclosed."
+   },
+   {
+    "name": "Industrial salt works acquisition",
+    "kind": "acquisition",
+    "what": "The company agreed to buy 100% of four companies that produce industrial salt in Gujarat, with total capacity of 208,000 MTPA. Salt is a raw material for caustic soda, so this would give backward integration into a key input. Completion has been pushed to 31 December 2026 while approvals are pending.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "The agreement was approved on 28 October 2025; the deadline was extended in June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No price or revenue is stated for the acquisition.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The output looks mainly captive for caustic production, and no external revenue is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F029",
+      "quote": "However, the said transactions are pending completion of certain conditions precedent, including necessary approvals, and therefore, the parties have extended the timelines to 31st December 2026."
+     },
+     {
+      "doc": "P1",
+      "quote": "The proposed acquisition of salt works with an installed capacity of 208000 MTPA in the state of Gujarat is under the process of regulatory approvals."
+     }
+    ],
+    "watch": "Completion depends on regulatory approvals that have already caused one delay."
+   },
+   {
+    "name": "Captive renewable power replacing coal",
+    "kind": "technology",
+    "what": "The company is moving its captive power, the main cost in chlor-alkali and PVC, from coal toward renewables. A 68 MW (peak) hybrid project at Kota was fully commissioned in October 2026. A 58 MW project at Bharuch was signed with Serentica in July 2026, and a 40 MW solar plant at Kota for ₹145 crore was announced in October 2026. Management targets about one-third of power from renewables within a year.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Kota injection began in May 2026 and the project was fully commissioned in October 2026. Bharuch and the Kota solar plant are due in Q1 FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 145,
+     "target": "renewable also our target is in the next, 1 year, out of a total power requirement, around one-third should be coming from renewable.",
+     "market": null
+    },
+    "numbers_note": "Capex shown is the 40 MW Kota solar plant. Equity in the Bharuch SPVs is up to ₹105 crore, and the Q1 FY27 presentation cited a ₹235 crore investment for Bharuch.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a cost initiative rather than a sales line; it produces no external revenue.",
+    "earnings_effect": "Management says these investments earn returns above 20-25% and should lower energy costs, which are 60-70% of production cost in vinyl.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But yes, all these investments have returns on investment in excess of 20%-25%."
+     },
+     {
+      "doc": "F055",
+      "quote": "we wish to inform you that the renewable power project has been fully commissioned."
+     }
+    ],
+    "watch": "Coal still forms most of the power cost, so the saving depends on coal prices and on Bharuch commissioning on time."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": 1000,
+   "as_of": "2026-07-30 (Q1 FY27 call), Fenesta",
+   "doc": "T2",
+   "quote": "The total order book is close to around about INR1,000 crore if I put all together."
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-17",
+    "kind": "partnership",
+    "with": "Serentica Renewables India 38 Private Limited",
+    "what": "A definitive agreement to source about 58 MW (peak) of renewable power for Bharuch, with an equity stake in the SPV.",
+    "opens": "Renewable power at Bharuch rises to about 108 MW, lowering energy cost.",
+    "value_cr": 105,
+    "doc": "F036",
+    "quote": "the Company has entered into a Definitive Agreement with Serentica Renewables India 38 Private Limited for the said purpose on 17th July 2026."
+   },
+   {
+    "date": "2026-04-16",
+    "kind": "joint_venture",
+    "with": "Teknor Apex B.V.",
+    "what": "Sale of a 50% stake in Shriram Polytech to form a polymer compounds JV.",
+    "opens": "Global formulation know-how and specialty, medical and halogen-free flame-retardant compounds.",
+    "value_cr": 48,
+    "doc": "F013",
+    "quote": "pursuant to which the Company will transfer 50% equity stake held in SPL to Teknor, for a cash consideration of USD 5.6 million."
+   },
+   {
+    "date": "2026-06-30",
+    "kind": "acquisition",
+    "with": "Four industrial salt producers in Gujarat (not named)",
+    "what": "Acquisition of 100% of four salt companies with 208,000 MTPA total capacity; still pending.",
+    "opens": "Backward integration into salt, a raw material for caustic soda.",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "the Board of Directors of the Company had approved entering into a definitive agreement to acquire 100% equity share capital of four companies engaged in producing and selling industrial salt."
+   },
+   {
+    "date": "2025-12-10",
+    "kind": "mou",
+    "with": "Bayer Crop Science Limited",
+    "what": "An MoU to explore cooperation in agri inputs. One crop protection product has been tied up so far.",
+    "opens": "Access to Bayer products and technology through the company's farm distribution network.",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "The MoU establishes a strategic framework for collaboration across areas such as agri-inputs, digital advisory, sustainable farming practices, and value-chain strengthening."
+   },
+   {
+    "date": "2026-10-29",
+    "kind": "partnership",
+    "with": "JSW Renew Energy Thirty Two Limited",
+    "what": "A group-captive SPV supplying about 68 MW (peak) of hybrid renewable power to Kota, now fully commissioned.",
+    "opens": "Replaces coal-based power at Kota.",
+    "value_cr": null,
+    "doc": "F055",
+    "quote": "we wish to inform you that the renewable power project has been fully commissioned."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A minimum import price of US$766 per tonne on suspension-grade PVC, plus reinstated customs duty, is supporting domestic PVC prices.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The policy support towards introduction of the Minimum Import Price of USD 766 per Metric Ton helped domestic realizations and a weaker rupee further supported PVC prices."
+   },
+   {
+    "condition": "Rising coal and energy costs are lifting production costs across chemicals and vinyl.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "What you said is right, power is the key raw material, and there the coal prices have gone up significantly and they are still going up."
+   },
+   {
+    "condition": "The 2026-27 ethanol tender limits sugarcane-based feedstocks and cuts the maize ethanol price, hurting the economics of distillery investments.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Ethanol procurement price of maize based ethanol has been reduced while that of C-Heavy based ethanol has not been revised, despite the increase in sugarcane price."
+   },
+   {
+    "condition": "An El Nino-driven weak monsoon is hurting demand for seeds and farm inputs.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The quarter was shaped by one of the weakest monsoons in over a decade, driven by El Nino conditions."
+   },
+   {
+    "condition": "Two large new caustic soda capacities are announced in India, raising the risk of oversupply.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, there have been announcements of two large capacities coming into the market over the next couple of years."
+   }
+  ],
+  "summary": "The main new thing at DCM Shriram is its move from bulk chlor-alkali into specialty chemicals: a 52,000 TPA epichlorohydrin plant and the HSCL epoxy acquisition. Together with hydrogen peroxide, these new products already make about 34-35% of chemicals revenue. HSCL alone runs at roughly ₹90-100 crore a quarter, and a ₹101 crore resin expansion could lift advanced materials to about 5-10% of company sales. Smaller additions are the new aluminium and calcium chloride plants, which mainly absorb chlorine and lift caustic utilisation, and Fenesta's facades, aluminium extrusion, hardware and wooden doors. There are also a 50:50 polymer compounds JV with Teknor Apex and a pending salt-works acquisition. None of these has yet improved earnings: chemicals PBDIT fell to ₹158 crore from ₹254 crore in Q2 FY27 on higher input costs and volatile advanced-materials prices, and HSCL and ECH are only now nearing break-even. Captive renewable power, with claimed returns above 20-25%, and the PVC minimum import price help. Coal costs, ethanol policy, a weak monsoon and new caustic capacity in India work against the company. A planned demerger is targeted to go to the Board around Q1 FY28. The exchange queried a news item about a 1,000-container Maersk order with the 'DCM Shriram Group', but the company's response is not in these documents, so it is not counted as an order.",
+  "nothing_new_because": null
+ }
+}

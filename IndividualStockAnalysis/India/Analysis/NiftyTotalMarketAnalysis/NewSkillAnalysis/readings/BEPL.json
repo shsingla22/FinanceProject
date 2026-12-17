@@ -1,0 +1,322 @@
+{
+ "symbol": "BEPL",
+ "stamp": "dc86b132584e818a208ecf9ace63001c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:04:11",
+ "usage": {
+  "input": 42823,
+  "output": 5675,
+  "seconds": 46
+ },
+ "cost_usd": 0.284792,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1518.0,
+   "sales_prev_ttm_cr": 1324.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 403.0,
+   "sales_growth_latest_quarter": 0.24,
+   "opm_pct": 20.0,
+   "industry": "Petrochemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 1002
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-21",
+    "title": "Investor presentation",
+    "doc_id": "106823239",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-20",
+    "title": "Investor presentation",
+    "doc_id": "106703094",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — Order passed by the Commissioner of Income Tax Appeals.",
+    "doc_id": "106526537",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — Bhansali Engineering Polymers Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106535433",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Updates — '3rd Interim Dividend for the F Y 2025-26 will be paid on or before 15th March 2026'.",
+    "doc_id": "106535594",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — Bhansali Engineering Polymers Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106599819",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — Final Dividend for the FY 2025-26 will be paid on or before 31st July, 2026.",
+    "doc_id": "106599865",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — 'Closure Of Register Of Members And Share Transfer Books Of The Company From 14th July, 2026 To 20Th July 2026 (Both Days Inclusive)'.",
+    "doc_id": "106599871",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Change in Management — Board at its meeting held today approved the re-appointment of Mr. Dilip Krushnarao Shendre (DIN: 10566412) as the Whole - Time Director of the Company for a period of 3 years w.e.f.1st April, 2027 to 31st March, 2030 subject to the approval of Members in the ensuing AGM.",
+    "doc_id": "106599876",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — '42nd Annual General Meeting ('AGM') of the Company scheduled on Tuesday, 21st July, 2026 at 11:30 a.m. at Walchand Hirachand Hall, 4th Floor, Indian Merchant Chambers, Veer Nariman Road , Churchgate, Mumbai - 400020.'.",
+    "doc_id": "106599880",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — '42Nd Annual General Meeting Scheduled To Be Held On Tuesday 21St July 2026 At 11:30 AM Will Now Be Held Through VC (Video Conferencing) / OAVM (Other Audio Visual Means).'.",
+    "doc_id": "106656070",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — Web-Link of the Annual Report for the Financial Year 2025-26",
+    "doc_id": "106679363",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Outcome of Board Meeting — Bhansali Engineering Polymers Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106702649",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Updates — 'First Interim Dividend for FY 2026-27 will be paid on or before 16th August, 2026'.",
+    "doc_id": "106702662",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Press Release — a press release dated July 18, 2026, titled \"Press Release for the Quarter ended 30th June, 2026\".",
+    "doc_id": "106702727",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Press Release (Revised) — a revised press release dated July 18, 2026, titled \"Revised press release in relation to Un-audited Financial Results for the quarter ended 30th June, 2026.\".",
+    "doc_id": "106702763",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — Order passed by National Faceless Assessment Centre (NFAC)",
+    "doc_id": "106783359",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Updates — 'Commissioning of 1300 KW DC capacity ground mounted solar power plant at company's manufacturing unit at satnoor (M.P) with capex of RS. 642 Lacs.'.",
+    "doc_id": "106812651",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Outcome of Board Meeting — Bhansali Engineering Polymers Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106821811",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Updates — '2nd Interim Dividend 2026-27 will be paid on or before 17th November, 2026'.",
+    "doc_id": "106821862",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bhansali Engineering Polymers makes Acrylonitrile Butadiene Styrene (ABS) and other styrenic engineering plastics, sold under its ABStron brand. It also sells ASA, PC-ABS and custom specialty compounds. Customers are makers of home appliances, automotive parts (two- and four-wheelers), consumer electronics, electrical products, kitchenware and healthcare goods. It runs two plants: Satnoor (Madhya Pradesh) makes the HRG rubber intermediate for its own use, and Abu Road (Rajasthan) makes 52,000 MTPA of SAN for its own use and 75,000 MTPA of finished ABS. The documents give no split of sales by product or end-market. Sales were ₹1,518 crore over the four quarters to September 2026, and Q2 FY27 revenue was ₹403.4 crore, up 24.1% year on year.",
+  "new": [
+   {
+    "name": "ABS capacity expansion from 75,000 to 100,000 TPA",
+    "kind": "capacity",
+    "what": "The company is debottlenecking its existing Abu Road plant to lift ABS capacity by a third, from 75,000 TPA to 100,000 TPA, at an estimated cost of about ₹200 crore paid from its own cash. Purchase orders for long-lead equipment were placed by February 2026. Commissioning was meant to happen by September 2026 but has slipped to March 2027 because equipment deliveries were late. It matters because the company has no debt and its ABS plant is described as fully used, so new volume can only come from new capacity, while imports still meet about 30-40% of Indian demand.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Shown as 2024-27 in the company's 'Journey So Far'; purchase orders for critical equipment were released by February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "Commissioning is now targeted for March 2027, subject to timely equipment delivery and completion of installation and commissioning activities; optimal utilisation of expanded capacity expected by end of FY28.",
+     "market": "Domestic players are expanding capacity to capture the ~30-40% of demand currently met by imports."
+    },
+    "numbers_note": "The capex is an estimate. The company states no revenue target for the added capacity. The commissioning target moved from September 2026 (Q1 FY27 presentation, February 2026 filing) to March 2027 (Q2 FY27 presentation).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Adding 25,000 TPA to 75,000 TPA raises ABS capacity by 33%. If the new capacity is fully used by end-FY28, as management expects, the added volume would be about 25% of total output. Applied to the ₹1,518 crore trailing sales at similar prices, that implies incremental sales of roughly ₹380 crore, at the top of the 10-25% band. The company itself gives no revenue figure for it.",
+    "earnings_effect": "Not stated, beyond the point that the roughly ₹200 crore cost is fully funded from internal accruals. The company remains debt-free with gross debt/equity of 0.0x.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "ABS capacity is being expanded from 75,000 TPA to 100,000 TPA at an estimated capex of ₹200 crore."
+     },
+     {
+      "doc": "P1",
+      "quote": "Commissioning is now targeted for March 2027, subject to timely equipment delivery and completion of installation and commissioning activities."
+     },
+     {
+      "doc": "P2",
+      "quote": "Optimal utilisation of expanded capacity expected by end of FY28."
+     }
+    ],
+    "watch": "The project has already slipped six months on equipment delays, and it is unproven that the extra 25,000 TPA can be sold at current realisations rather than through price cuts against imports."
+   },
+   {
+    "name": "Specialty polymer pipeline (ASA, flame-retardant PC-ABS, recycled PC/ABS)",
+    "kind": "product",
+    "what": "Drawing on its long-standing joint venture with Nippon A&L of Japan, the company is developing higher-value grades. These include weather-resistant ASA for automotive use, non-halogenated flame-resistant PC-ABS blends for electronics, and PC/ABS blends made with post-consumer recycled material. It reports 17 new grades and 20 new or improved products moved into commercial production. The aim, in its words, is a shift from commoditized ABS to high-value specialty polymers.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Not dated in the documents; the Nippon A&L joint venture dates from 2013.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The global market is shifting toward specialty & colored grades, moving away from commoditized transparent resins to higher-margin applications."
+    },
+    "numbers_note": "No revenue, volume or share figure is given for specialty products.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales, volume or target for ASA, PC-ABS or specialty grades, so their share of sales cannot be sized.",
+    "earnings_effect": "The company says the focus on property improvements is meant to drive better margins and long-term customer retention. No figures are given.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Commercialization: Successfully transitioned 20 new/improved products (including 18 color grades) from R&D to commercial production."
+     },
+     {
+      "doc": "P1",
+      "quote": "Enables shift from commoditized ABS to high-value specialty polymers."
+     }
+    ],
+    "watch": "There is no disclosure of how much specialty grades sell today, so it cannot be checked whether the mix is actually shifting."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Higher selling prices (realisations) drove revenue growth in Q1 FY27; revenue rose 53.3% year on year in Q1 and 24.1% in Q2.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F014",
+    "quote": "Revenue growth was driven by higher realizations, while operating leverage and improved cost efficiencies contributed to a significant expansion in profitability."
+   },
+   {
+    "condition": "Possible anti-dumping duties and import monitoring on low-cost Asian ABS imports would favour domestic producers.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Policy protection through the monitoring of imports and potential anti-dumping duties on low-cost Asian imports provides a significant competitive advantage to local producers."
+   },
+   {
+    "condition": "Imports still meet about 30-40% of Indian ABS demand, leaving room for domestic producers to replace them.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Import substitution is a primary theme, as domestic players expand capacity to capture the ~30-40% of demand currently met by imports."
+   },
+   {
+    "condition": "Demand is shifting toward specialty and coloured grades used in higher-margin applications.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "The global market is shifting toward specialty & colored grades, moving away from commoditized transparent resins to higher-margin applications."
+   },
+   {
+    "condition": "Geopolitical and supply-chain disruptions have delayed equipment for the capacity expansion.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "The project has been delayed due to geopolitical disruptions, supply chain constraints and logistical challenges."
+   }
+  ],
+  "summary": "The main new development is a capacity expansion of the existing business, not a new business. ABS capacity is going from 75,000 to 100,000 TPA for about ₹200 crore, funded from internal cash. Commissioning has slipped from September 2026 to March 2027, and management expects optimal use of the new capacity by end-FY28. A fully used 25,000 TPA would be about a quarter of output, which points to incremental sales of up to roughly 10-25% of today's ₹1,518 crore if prices hold. The company states no revenue or margin figure for the expansion. It is also developing higher-value grades with its Japanese partner Nippon A&L, including ASA, flame-retardant PC-ABS and recycled blends, but gives no sales figures for them, so their weight cannot be judged. Recent growth (Q2 FY27 revenue +24.1%, EBITDA +56.1%) came mainly from higher realisations, and the presentation cites possible anti-dumping duties and import substitution as tailwinds. The main unproven points are on-time commissioning, whether the extra volume can be sold without cutting prices, and the negative operating cash flow of ₹-22.8 crore in H1 FY27 after a large working-capital build. There were no large orders or new partnerships in the year.",
+  "nothing_new_because": null
+ }
+}

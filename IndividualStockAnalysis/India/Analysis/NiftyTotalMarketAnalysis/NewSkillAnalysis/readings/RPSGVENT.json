@@ -1,0 +1,481 @@
+{
+ "symbol": "RPSGVENT",
+ "stamp": "7a87f3416d67e78610c5c88e6ba9f5e7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:52:55",
+ "usage": {
+  "input": 96661,
+  "output": 10642,
+  "seconds": 84
+ },
+ "cost_usd": 0.599484,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 12502.0,
+   "sales_prev_ttm_cr": 10565.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3243.0,
+   "sales_growth_latest_quarter": 0.21551724137931028,
+   "opm_pct": 13.0,
+   "industry": "Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)",
+   "broad_industry": "Commercial Services & Supplies",
+   "market_value_rank": 1052
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — RPSG VENTURES LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106434523",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106449336",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106450237",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — RPSG VENTURES LIMITED has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523086",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Resignation — Resignation of Mr. Sudhir Langer as the Whole-time Director and as the Director of the Company w.e.f. March 31, 2026.",
+    "doc_id": "106567966",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 30, 2026.",
+    "doc_id": "106573845",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106573877",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106595938",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106612820",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106622227",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — RPSG VENTURES LIMITED has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106633381",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106634498",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Appointment — Appointment of Ms. Kusum Dadoo as Non- Executive Independent Director of the company w.e.f. September 23, 2026.",
+    "doc_id": "106634634",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106655121",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 25, 2026 for approval of Acquisition and Composite Scheme of Arrangement.",
+    "doc_id": "106675639",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106675702",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106675703",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — RPSG VENTURES LIMITED has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741371",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106810409",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106840617",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — RPSG VENTURES LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846672",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "RPSG Ventures is a holding company in the RP-Sanjiv Goenka Group. On its own it sells IT services (application development, infrastructure, cyber security, GIS) mainly to group power companies such as CESC, with standalone revenue of ₹270.5 crore in 2025-26. Its consolidated sales (₹11,323.1 crore in 2025-26, ₹12,502 crore over the four quarters to September 2026) come mostly from its 53.66%-owned listed BPM subsidiary Firstsource Solutions, whose total income of ₹9,563.8 crore is roughly 84% of consolidated total income of ₹11,364.8 crore. Smaller subsidiaries are: FMCG snacks and personal care at Guiltfree Industries (total income ₹560.9 crore, about 5%); the Quest mall in Kolkata (operating income ₹136.7 crore); Dr. Vaidya's Ayurveda at Herbolab (₹25.4 crore); and sports franchises (Lucknow Super Giants, Durban's Super Giants, Manchester Super Giants, Mohun Bagan Super Giant). The documents give no revenue figure for the sports franchises. These subsidiary figures are each company's total income, not reported segment shares.",
+  "new": [
+   {
+    "name": "Manchester Super Giants (The Hundred, England)",
+    "kind": "acquisition",
+    "what": "RPSG Sports Ventures, 51% owned by the company, bought 70% of Manchester Originals Limited in July 2025. That company runs a men's and a women's team in the ECB's 'The Hundred' cricket league, and the team was renamed Manchester Super Giants in January 2026. This adds a third cricket league and a first English franchise to the existing IPL and SA20 teams. The company's effective economic interest is 35.70%.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "28 July 2025 (acquisition); renamed 15 January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No purchase price, revenue or profit is given for the franchise in the documents provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, price or target for the franchise, so it cannot be sized against ₹12,502 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "On 28th July 2025, RSVPL acquired 70% stake in Manchester Originals Limited which owns and operates a men’s and a women’s team participating in “The Hundred” cricket league organised by the England and Wales Cricket Board (ECB)."
+     },
+     {
+      "doc": "R1",
+      "quote": "I am very excited with the opportunities in this space."
+     }
+    ],
+    "watch": "The documents give no figures on what the franchise earns or costs, so its contribution to group profit is unknown."
+   },
+   {
+    "name": "40% stake in FSP Design (Falguni Shane Peacock)",
+    "kind": "acquisition",
+    "what": "In November 2025 the company bought 40% of FSP Design Private Limited for cash. The deal valued the whole business at an enterprise value of ₹455.17 crore. The company also has a right to buy a further 10% within 18 to 24 months. This is a first step into a lifestyle and fashion-type consumer business, in line with the annual report's stated push into consumer and lifestyle segments.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Board approval 18 November 2025; shares acquired 19 November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Enterprise value of ₹455.17 crore is for 100% of FSP Design and is subject to closing adjustments. The cash actually paid for the 40% is not stated in the excerpt.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "FSP Design is an associate, so its sales are not added to consolidated sales. Only a share of its profit is counted. Even after the option to reach 50%, the documents do not say it would become a subsidiary.",
+    "earnings_effect": "not stated (counted through share of associate profit)",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "for the proposed acquisition of 40% of the total issued and paid-up share capital of FSP Design, at an enterprise value of INR 455.17 crores which is subject to closing price adjustment / true-up adjustment (if any) in accordance with the terms of the SSPA"
+     },
+     {
+      "doc": "F003",
+      "quote": "representing 40% of its equity share capital and accordingly FSP Design has become an associate company of the Company effective today."
+     }
+    ],
+    "watch": "No revenue or profit of FSP Design is disclosed, so the value of the stake cannot be checked against what was paid."
+   },
+   {
+    "name": "Healthcare: Clarionix acquisition and scheme with Woodlands Multispeciality Hospital",
+    "kind": "business_line",
+    "what": "On 25 June 2026 the board approved buying 100% of Clarionix Healthcare Private Limited, which became a wholly owned subsidiary that day. The board also approved a composite scheme of arrangement among Woodlands Multispeciality Hospital Limited, the company and Clarionix. This points to an entry into hospitals, a business the group has not been in. The filing excerpt does not give the scheme's terms, values or timeline.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "25 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The filing excerpt is truncated; no consideration, hospital revenue or swap ratio is available in the documents provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, bed count or deal value for Woodlands or Clarionix appears in the documents, so the business cannot be sized against ₹12,502 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F016",
+      "quote": "Acquisition of 100% equity shareholding of Clarionix Healthcare Private Limited {CIN: U86100WB2026PTC288277) (\"RPSG WOS\") and consequently it has become a wholly-owned subsidiary of the Company effective today."
+     },
+     {
+      "doc": "F017",
+      "quote": "B. Composite Scheme of Arrangement amongst Woodlands Multispeciality Hospital Limited and RPSG Ventures Limited and Clarionix Healthcare Private Limited and their respective shareholders and creditors under Sections 230 to 232 and other applicable provisions of the Companies Act, 2013"
+     }
+    ],
+    "watch": "The scheme's terms, its approvals and the size of the hospital business are not disclosed in these documents."
+   },
+   {
+    "name": "FMCG brands going international (US, UK, Maldives, Middle East)",
+    "kind": "geography",
+    "what": "In 2025-26 Guiltfree Industries established an initial presence for its snacks and personal care brands in the United States, United Kingdom and Maldives. In April 2026 the company set up RPSG Brands Mena Private Limited. In October 2026 that company formed a Dubai free-zone trading subsidiary, which has not yet started business. Guiltfree says it aims to expand internationally further in 2026-27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "2025-26 (first overseas presence); RPSG Brands Mena 21 April 2026; Dubai FZE 29 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the company aims to expand its international footprint further in 2026–27",
+     "market": null
+    },
+    "numbers_note": "Guiltfree's total income was ₹560.9 crore in 2025-26 against ₹557.5 crore a year earlier. The international part is not stated. The Dubai FZE has share capital of AED 50,000 and no turnover.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "All of Guiltfree is about ₹561 crore, roughly 4.5% of ₹12,502 crore of sales, and was flat on the year. An international business that is only at initial presence is very likely to stay a small fraction of that, but no figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the year, GIL ventured into international markets, establishing an initial presence in the United States, United Kingdom, and Maldives."
+     },
+     {
+      "doc": "R1",
+      "quote": "Building on this, the company aims to expand its international footprint further in 2026–27."
+     },
+     {
+      "doc": "F020",
+      "quote": "Turnover: Nil, as FZE is newly incorporated and is yet to commence business operations."
+     }
+    ],
+    "watch": "Guiltfree's own income barely grew in 2025-26, and there are no numbers yet on overseas sales."
+   },
+   {
+    "name": "Firstsource 'agent-first' AI delivery model",
+    "kind": "technology",
+    "what": "Firstsource, the BPM subsidiary that makes up most of consolidated income, now describes itself as an agent-first, AI-enabled delivery business. Under its 'Intelligence That Operates' model it says it underwrites outcomes rather than effort. ISG ranked it a Leader in Generative AI Services. The repositioning matters because Firstsource drives group sales, which grew 19.9% at Firstsource in 2025-26.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "described in the 2025-26 annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Firstsource's total income was ₹9,563.8 crore in 2025-26 (up 19.9%) and its PAT ₹674.4 crore (up 13.4%). No revenue is given for AI-led or outcome-priced work specifically.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not split out revenue from AI or agent-based services, so its share of sales cannot be measured.",
+    "earnings_effect": "not stated; Firstsource's PAT (13.4%) grew more slowly than its income (19.9%) in 2025-26",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Firstsource combines twenty-five years of domain expertise with an agent-first delivery model to design, build and operate intelligent enterprise operations."
+     },
+     {
+      "doc": "R1",
+      "quote": "Under its ‘Intelligence That Operates’ model, Firstsource underwrites outcomes — not effort — turning deep domain intelligence into compounding operational advantage for the world’s most regulated industries."
+     }
+    ],
+    "watch": "There is no disclosure of how much revenue or margin the AI and outcome-based model actually brings in."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-25",
+    "kind": "acquisition",
+    "with": "Clarionix Healthcare Private Limited / Woodlands Multispeciality Hospital Limited",
+    "what": "100% acquisition of Clarionix and a board-approved composite scheme with Woodlands Multispeciality Hospital",
+    "opens": "An entry into hospitals and healthcare services",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "Acquisition of 100% equity shareholding of Clarionix Healthcare Private Limited {CIN: U86100WB2026PTC288277) (\"RPSG WOS\") and consequently it has become a wholly-owned subsidiary of the Company effective today."
+   },
+   {
+    "date": "2025-11-19",
+    "kind": "acquisition",
+    "with": "FSP Design Private Limited (Falguni Shane Peacock and Shane Jude Peacock)",
+    "what": "40% stake bought for cash, with a right to buy a further 10% within 18 to 24 months",
+    "opens": "A presence in a lifestyle and fashion-type consumer business",
+    "value_cr": 455.17,
+    "doc": "F002",
+    "quote": "for the proposed acquisition of 40% of the total issued and paid-up share capital of FSP Design, at an enterprise value of INR 455.17 crores which is subject to closing price adjustment / true-up adjustment (if any) in accordance with the terms of the SSPA"
+   },
+   {
+    "date": "2025-07-28",
+    "kind": "acquisition",
+    "with": "Manchester Originals Limited (remaining 30% held by Lancashire County Cricket Club Limited)",
+    "what": "70% stake bought through RPSG Sports Ventures",
+    "opens": "A franchise in England's 'The Hundred' cricket league, for both men's and women's teams",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "On 28th July 2025, RSVPL acquired 70% stake in Manchester Originals Limited which owns and operates a men’s and a women’s team participating in “The Hundred” cricket league organised by the England and Wales Cricket Board (ECB)."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Jaye Inc. d/b/a TeleMedik, Pastdue Credit Solutions Limited and new Firstsource entities in Canada and the Middle East",
+    "what": "New subsidiaries added under Firstsource during 2025-26",
+    "opens": "More BPM capability and new geographies for Firstsource; the documents give no detail",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "During the year under review Manchester Originals Limited, Jaye Inc. d/b/a TeleMedik, Firstsource Solutions Canada Inc., Pastdue Credit Solutions Limited, Firstsource Middle East Services LLC became subsidiaries of the Company"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "War in the Middle East from February 2026 has darkened the global and Indian growth outlook.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The global macroeconomic outlook was largely positive until the war broke out in the Middle East in February 2026."
+   },
+   {
+    "condition": "The RBI expects Indian growth to slow in 2026-27, with downside risks.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "the RBI in its recent Monetary Policy Report released in April 2026 has projected growth to moderate to 6.9% in 2026-27, with further downside risks due to the prevailing conditions."
+   },
+   {
+    "condition": "Consumers are shifting to e-commerce and quick commerce channels for packaged snacks and personal care.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Notably, e-commerce and quick commerce channels delivered a strong 95% year-on-year revenue growth, underscoring their growing importance in driving scale and consumer access."
+   },
+   {
+    "condition": "Weakness in the power sector could cut the IT spending of the group power companies that are the standalone business's customers.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Therefore, any deterioration in the outlook for the power sector can affect the Company through rationalisation of IT projects and spends."
+   },
+   {
+    "condition": "Demand for natural and Ayurveda products is growing.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Rising expenditure on healthcare, combined with a growing preference for natural and herbal products, has expanded the market for Ayurveda-based products."
+   }
+  ],
+  "summary": "Most of RPSG Ventures' sales come from Firstsource's BPM business, which grew 19.9% in 2025-26; consolidated sales rose to ₹12,502 crore over the last four quarters, with the latest quarter up 21.6%. The genuinely new moves are mostly acquisitions outside that core. The largest step into a new field is healthcare: in June 2026 it bought Clarionix and approved a scheme with Woodlands Multispeciality Hospital, but no size or terms are disclosed. Other new moves are a 40% stake in FSP Design at a ₹455 crore enterprise value, the Manchester Super Giants cricket franchise in England, and first steps overseas for its FMCG brands (US, UK, Maldives, and a Dubai entity not yet trading). Firstsource has also repositioned around an AI-led, outcome-priced delivery model, but its revenue from this is not split out. None of these comes with revenue figures, so none can be sized against group sales: FSP Design is an associate whose sales are not consolidated, and the FMCG unit as a whole is only about 4.5% of sales and was flat. The documents state no earnings effect for any new item. Group PAT was only ₹1.7 crore in 2025-26 because of a ₹100.5 crore exceptional charge and high tax, so the payoff from these diversification bets is still unproven.",
+  "nothing_new_because": null
+ }
+}

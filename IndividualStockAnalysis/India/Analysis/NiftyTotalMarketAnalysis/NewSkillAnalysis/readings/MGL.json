@@ -1,0 +1,690 @@
+{
+ "symbol": "MGL",
+ "stamp": "7949de5babafb56d79c85212583ce1e8",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:03:38",
+ "usage": {
+  "input": 83440,
+  "output": 15765,
+  "seconds": 125
+ },
+ "cost_usd": 0.64906,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 9023.0,
+   "sales_prev_ttm_cr": 7944.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2538.0,
+   "sales_growth_latest_quarter": 0.23804878048780487,
+   "opm_pct": 12.0,
+   "industry": "LPG/CNG/PNG/LNG Supplier",
+   "broad_industry": "Gas",
+   "market_value_rank": 568
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850638",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106732119",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106623519",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536614",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844226",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-31",
+    "title": "Investor presentation",
+    "doc_id": "106719123",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Appointment — Appointment of Mr Ajay Sinha as Executive Director of the company w.e.f. August 23, 2025.",
+    "doc_id": "106449078",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Appointment — Appointment of Mr Pankaj Kuchhal as Non- Executive Independent Director of the company w.e.f. August 23, 2025.",
+    "doc_id": "106449079",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "News Verification — The Exchange has sought clarification from Mahanagar Gas Limited with respect to recent news item captioned Mumbai CNG Crisis Ends: Damaged CNG Pipeline Restored, Supply to Resume Shortly. The response from the Company is awaited.",
+    "doc_id": "106449092",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "News Verification — The Exchange has sought clarification from Mahanagar Gas Limited with respect to recent news item captioned Mumbai CNG Crisis Ends: Damaged CNG Pipeline Restored, Supply to Resume Shortly. The response from the Company is attached.",
+    "doc_id": "106449230",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — Mahanagar Gas Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106525141",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — Communication on Tax Deduction at Source ( TDS ) on Interim Dividend for the Financial Year 2025-26",
+    "doc_id": "106526313",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Cessation — Cessation of Shri Sandeep Kumar Gupta (DIN: 07570165) as Director and Chairman of the Company with effect from March 01, 2026, pursuant to GAIL (India) Limited nomination withdrawal letter dated February 27, 2026.",
+    "doc_id": "106547463",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Cessation — Cessation of Shri Sandeep Kumar Gupta (DIN: 07570165) as Director and Chairman of the Company with effect from March 01, 2026, pursuant to GAIL (India) Limited nomination withdrawal letter dated February 27, 2026.",
+    "doc_id": "106547464",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Appointment — appointment of Shri Deepak Gupta (DIN: 09503339), as an Additional Director in the category of Non-Executive Non-Independent Director designated as Chairman of the Company with effect from March 01, 2026, until further orders from GAIL (India) Limited, subject to approval of shareholders of the Company.",
+    "doc_id": "106547465",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Appointment — appointment of Shri Deepak Gupta (DIN: 09503339), as an Additional Director in the category of Non-Executive Non-Independent Director designated as Chairman of the Company with effect from March 01, 2026, until further orders from GAIL (India) Limited, subject to approval of shareholders of the Company.",
+    "doc_id": "106547466",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106552852",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106555140",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Appointment — Appointment of Mr Praveer Kumar Srivastava as Managing Director of the company w.e.f. April 30, 2026.",
+    "doc_id": "106587055",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Cessation — Cessation of Mr. Ashu Shinghal as Managing Director of the company w.e.f. April 30, 2026.",
+    "doc_id": "106587056",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Mahanagar Gas Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106613518",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Appointment — Appointment of Mr Deepak Gupta as Chairman of the company w.e.f. March 01, 2026.",
+    "doc_id": "106631953",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Appointment — Appointment of Mr Praveer Kumar Srivastava as Managing Director of the company w.e.f. April 30, 2026.",
+    "doc_id": "106631954",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-31",
+    "title": "Retirement — Retirement",
+    "doc_id": "106650358",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Retirement — Retirement",
+    "doc_id": "106682033",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Appointment — Appointment of Mr Sanket Dhotre as Vice President, Human Resources & Corporate Social Responsibility of the company w.e.f. July 01, 2026.",
+    "doc_id": "106682034",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Appointment — Appointment of Mr Mukesh Panhotra as Vice President, Marketing of the company w.e.f. July 01, 2026.",
+    "doc_id": "106682035",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Mahanagar Gas Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717020",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — General Updates-Letter sent to Shareholders whose email address are not registered.",
+    "doc_id": "106723086",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the financial year 2025-26",
+    "doc_id": "106723097",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Mahanagar Gas Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841677",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Amendments to Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information",
+    "doc_id": "106841732",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Mahanagar Gas is a city gas distributor. It sells compressed natural gas (CNG) for vehicles and piped natural gas (PNG) to homes, commercial establishments and industry in Mumbai (GA-1), Thane and adjoining areas (GA-2) and Raigarh (GA-3). It also serves three areas taken over with the former Unison Enviro (UEPL): Ratnagiri, Latur & Osmanabad, and Chitradurga & Davanagere. By sales volume in Q2 FY27, CNG was 72.62%, domestic PNG 13.07%, commercial 3.27% and industrial 11.04%; the documents give these as volume shares, not revenue shares. Q2 FY27 standalone revenue was ₹2,537 crore, up 23.8% year on year. EBITDA fell to ₹305 crore and the EBITDA margin to 12.01%, because higher imported-LNG costs during the West Asia crisis were only partly passed on.",
+  "new": [
+   {
+    "name": "Government-driven shift from bottled LPG to piped gas (domestic and commercial PNG)",
+    "kind": "customer_class",
+    "what": "Since the March 2026 LPG supply disruption, the government has pushed households and eateries from LPG cylinders to piped gas. It has also eased pipeline permissions and road-reinstatement (RI) charges. MGL connected a record ~95,000–97,000 homes in Q1 FY27 and 70,501 in Q2 FY27. Commercial registrations rose from hundreds to thousands, and small commercial volume grew about 12% in H1. MGL lifted its FY27 capex guidance from about ₹1,200 crore to ₹1,500–1,800 crore to capture this demand.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "March 2026 (the government's 24 March notification and LPG shortage)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 9.84,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1500,
+     "target": "We can do 8 lakhs to 10 lakhs given if there are no bottlenecks in this year itself; at least 0.06, 0.07 mmscmd addition on 0.65 base",
+     "market": "a potential of around 3.8 million to 4 million households, of which almost 3.3 million connected and about 2.3 million consuming"
+    },
+    "numbers_note": "Growth is Q2 FY27 domestic PNG volume growth year on year. Capex is the company-wide FY27 guidance (₹1,500–1,800 crore), not capex for this item alone. Domestic PNG is 13.07% of volume; its share of revenue is not stated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management expects at least 0.06–0.07 mmscmd of extra domestic volume a year from new connections. That is about 1.3–1.4% of Q2 FY27 total volume of 4.892 mmscmd, or roughly 2–5% added over three years if sustained. New customers are expected to consume less per head than the existing base.",
+    "earnings_effect": "Domestic PNG runs on capped-price domestic (APM) gas. Management says it will accept temporarily lower margins to gain volume and infrastructure. Heavier capex leaves free cash flow about ₹200–300 crore negative in FY27–28, funded from surplus cash without debt.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And if you see my number of domestic connections added is almost 95,000 for first quarter, which was never the case in the history."
+     },
+     {
+      "doc": "T2",
+      "quote": "So at least 0.06, 0.07 kind of addition is seen on 0.65 base."
+     },
+     {
+      "doc": "T3",
+      "quote": "I mean previously, the registrations would number in 100s. Now they're coming in 1000s."
+     }
+    ],
+    "watch": "Connections fell from about 97,000 in Q1 to 70,501 in Q2, and labour, material and permission bottlenecks plus low per-capita use by new customers could keep the volume gain small."
+   },
+   {
+    "name": "Former Unison Enviro (UEPL) geographies",
+    "kind": "geography",
+    "what": "MGL took over Unison Enviro's areas in Maharashtra and Karnataka (appointed date 1 February 2024) and has since amalgamated them. CNG stations there rose from 53 at acquisition to 100 by January 2026. Volume reached 0.322 mmscmd in Q1 FY27, up from 0.224 a year earlier, growing much faster than the core Mumbai areas.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Acquired around February 2024 (appointed date 01.02.2024)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "it has a potential of almost 1.2 mmscmd. We are currently serving a little more than 0.3",
+     "market": "about 1.2 mmscmd of potential volume in the UEPL areas"
+    },
+    "numbers_note": "Growth is management's 'more than 30%, 35%' for UEPL volume year on year. Capex is the roughly ₹200 crore planned for the three Unison areas in FY27, as stated in February 2026. The revenue share is not stated; volume share in Q1 FY27 was 0.322 of 4.766 mmscmd.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "UEPL was about 6.8% of company volume in Q1 FY27 (0.322 of 4.766 mmscmd) and is growing above 30% against roughly 6–7% for the company. The stated 1.2 mmscmd potential would equal about a quarter of today's total volume, but no date is given for reaching it.",
+    "earnings_effect": "Not stated. A small part of the PNGRB minimum-work-programme shortfall penalty was borne by MGL after the takeover.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "I already said earlier, SBUs of Unison is roughly 0.322 mmscmd."
+     },
+     {
+      "doc": "T2",
+      "quote": "Compared to last year same quarter, it was almost 0.224. So you can see it is almost growing more than 30%, 35%."
+     },
+     {
+      "doc": "T4",
+      "quote": "At the time of acquisition, UEPL geographical areas had 53 CNG outlets."
+     }
+    ],
+    "watch": "Lower per-capita consumption and newer, less dense markets may make the stated fourfold potential slow to reach."
+   },
+   {
+    "name": "Large commercial vehicle / fleet CNG programme",
+    "kind": "customer_class",
+    "what": "Bus and car demand in Mumbai is threatened by electrification. MGL has therefore launched a fleet programme that pays incentives to transporters to buy CNG vehicles above 10 tonnes. About 800 vehicles are registered and committed. Roughly 110 had been delivered by Q2 FY27, at about ₹3.5 lakh incentive per vehicle. Earlier, a JNPT-area transporter was signing up to convert about 300 trucks.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY26–FY27; the fleet programme was described in July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Incentive cost was about ₹3.5–4 crore in Q2 FY27, at roughly ₹3.5 lakh (₹0.035 crore) per vehicle. Volume from these vehicles is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give vehicle counts (800 committed, 110 delivered) but no volume or revenue for this segment. For scale, all buses together are about 4–5% of CNG volume.",
+    "earnings_effect": "The incentives are booked as expenses, about ₹3.5–4 crore in Q2 FY27. Incentives are paid only once a vehicle is delivered and starts buying gas.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Coming to marketing scheme, yes, we have continued with the large-size commercial vehicle, the schemes and almost there is a registration and commitment for more than 800 vehicles, okay?"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, by now out of those 800, roughly 110 vehicles have been delivered and expenses incurred in the range of, you know, if you consider roughly 3.5 lakh is per vehicle, around INR3.5 crores to INR4 crores expenses has been incurred in this quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, this fleet program is already giving us a good traction."
+     }
+    ],
+    "watch": "Only about 110 of 800 committed vehicles are on the road, and the CNG discount to diesel is just 10–11%."
+   },
+   {
+    "name": "Compressed biogas (CBG) plant with MCGM",
+    "kind": "business_line",
+    "what": "MGL has signed an agreement with the Mumbai municipal corporation (MCGM) and received land for a compressed biogas plant. The first phase will process about 350 tonnes of municipal solid waste. MGL already blends a little CBG into its grid (three stations, about 14,000 kg/day, below 1% of volume), but producing it is new.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Agreement and land allocation disclosed in July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a plant of around 350 ton municipal solid waste, which is only the first phase",
+     "market": null
+    },
+    "numbers_note": "No capex or output figure is given. Current CBG blending is about 14,000 kg/day against about 23 lakh kg/day of CNG sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give feedstock capacity (350 tonnes of waste a day in phase one) but no gas output, revenue or capex to size it against ₹9,023 crore of annual sales.",
+    "earnings_effect": "Investment phase. Management says it is prepared to raise debt partly because the CBG plant will need money.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Another is our initiative on compressed biogas. So there, we have signed agreement and land allocation has happened through MCGM."
+     },
+     {
+      "doc": "T2",
+      "quote": "We will be very soon setting up a plant of around 350 ton municipal solid waste, which is only the first phase of our proposed CBG plant with MCGM on the MCGM land."
+     }
+    ],
+    "watch": "Management itself says CBG producers struggle with feedstock availability, quality and economics, and no construction timeline is given."
+   },
+   {
+    "name": "Long-haul LNG fuelling stations",
+    "kind": "product",
+    "what": "MGL has commissioned two LNG fuelling stations for long-haul trucks. Volumes are about 5 tonnes a day, and the business is only breaking even.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Before July 2026 (two stations commissioned)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Volume is about 5 tonnes a day; no revenue is stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About 5 tonnes a day against roughly 23 lakh kg (2,300 tonnes) a day of CNG sales is a fraction of 1% of volume, and no expansion plan is given.",
+    "earnings_effect": "Just breaking even.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And currently, only 2 stations and volumes are in the range of, say, 5 tons a day."
+     },
+     {
+      "doc": "T2",
+      "quote": "It is just breaking even and not added much, so to say, which you can see the difference between my standalone and consolidated results, okay?"
+     }
+    ],
+    "watch": "No growth plan or target is stated."
+   },
+   {
+    "name": "Battery cell manufacturing (International Battery Company)",
+    "kind": "business_line",
+    "what": "MGL has a battery-cell venture, the International Battery Company. Land is in hand and imported Korean cells are being tested in two-wheelers. The project is on hold and being restructured: cell prices fell from above $100 to about $70–75 per kWh, and the partner had trouble putting in capital. Up to about ₹380 crore was approved for two phases, but management says the spend may be lower.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Approval disclosed about 12 months before February 2026; on hold since early 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 380,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹380 crore is the approved maximum for two phases, not money spent. Revenue is described only as 'very nominal'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The project is on hold and being restructured, and no capacity or revenue target is given.",
+    "earnings_effect": "Revenue is nominal and only covers salaries; management says little money or management time will go to it for 3–5 years.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "As far as the battery initiative is concerned, it is right now on hold, except that the cells which we are importing from Korea and trying out on multiple 2-wheeler segment."
+     },
+     {
+      "doc": "T2",
+      "quote": "So we have been in the process of restructuring the whole project."
+     },
+     {
+      "doc": "T4",
+      "quote": "We have in our hand approval of roughly INR380 crores for 2 phases, okay."
+     }
+    ],
+    "watch": "Falling cell prices and partner funding problems could mean the project never goes ahead."
+   },
+   {
+    "name": "Electric three-wheeler cargo manufacturing and logistics start-up",
+    "kind": "business_line",
+    "what": "Through a start-up investment, MGL is in the manufacture of electric three-wheeler cargo vehicles and runs a logistics arm. Management describes it as a small learning investment to understand the electric-vehicle market.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management calls it a small investment relative to MGL's size and does not plan to scale it for 3–5 years.",
+    "earnings_effect": "Loss-making; it has not yet broken even.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Coming to EV, where the business is manufacturing the 3-wheeler cargo vehicles and operating a logistics arm."
+     },
+     {
+      "doc": "T2",
+      "quote": "So there also, it has not yet broken even or it is making profits."
+     }
+    ],
+    "watch": "Management cites problems with vehicle uptime and maintenance across the EV three-wheeler sector."
+   },
+   {
+    "name": "Captive solar power venture (FPEL Reliant Energy)",
+    "kind": "partnership",
+    "what": "In March 2026 MGL agreed to take a 26% stake in FPEL Reliant Energy for ₹389 lakh. The venture will build a solar plant in Maharashtra to supply power to MGL's CNG stations.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "2026-03-09",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3.89,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹389 lakh = ₹3.89 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It is a captive power source for MGL's own CNG stations with a ₹3.89 crore investment, so it adds no external sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F011",
+      "quote": "FPEL Reliant, by investing an amount Rs. 389 Lakh, to set up solar power plant at State of"
+     }
+    ],
+    "watch": "No power-cost saving or commissioning date is stated."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-04",
+    "what": "Registrations and commitments for more than 800 large CNG commercial vehicles under the fleet incentive scheme",
+    "customer": "Large fleet operators (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Coming to marketing scheme, yes, we have continued with the large-size commercial vehicle, the schemes and almost there is a registration and commitment for more than 800 vehicles, okay?"
+   },
+   {
+    "date": "2026-02-09",
+    "what": "Agreement being signed to convert about 300 trucks to CNG",
+    "customer": "A large transporter in the JNPT area (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "We have had some traction with one large transporter in the JNPT area, with whom we are signing for converting about 300 of its trucks on to CNG."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-09",
+    "kind": "acquisition",
+    "with": "FPEL Reliant Energy Private Limited and FPEL Saur Vidyut Private Limited",
+    "what": "26% equity stake in a solar power company",
+    "opens": "Captive solar power for CNG stations in Maharashtra",
+    "value_cr": 3.89,
+    "doc": "F011",
+    "quote": "FPEL Reliant, by investing an amount Rs. 389 Lakh, to set up solar power plant at State of"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Municipal Corporation of Greater Mumbai (MCGM)",
+    "what": "Agreement and land allocation for a compressed biogas plant on MCGM land",
+    "opens": "Production of compressed biogas from municipal solid waste",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Another is our initiative on compressed biogas. So there, we have signed agreement and land allocation has happened through MCGM."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Fleet operators and transporters (not named)",
+    "what": "MoUs under the fleet programme to put CNG buses and trucks on the road",
+    "opens": "Larger commercial vehicles and private bus fleets as CNG customers",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So, there are a lot of number of MOUs we have signed and quite a number of vehicles, which we have already signed and which would be on road in the next few months."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "LNG suppliers (not disclosed)",
+    "what": "New term LNG contracts of about 40,000 MMBtu, mostly Henry Hub-linked with some Brent-linked, already flowing",
+    "opens": "Less reliance on costly spot LNG during the supply disruption",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Signed and is already flowing in, yes."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia conflict and disruption at the Strait of Hormuz have cut LNG supply and raised prices. Gas to industrial customers has been curtailed and costs only partly passed on, so EBITDA per SCM fell to ₹6.77 in Q2 FY27 against ₹8–9 guidance.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The ongoing West Asia conflicts and uncertainties surrounding the Strait of Hormuz continue to affect global LNG availability and prices."
+   },
+   {
+    "condition": "The government is pushing households and eateries from LPG cylinders to piped gas, with deemed road-digging permissions and lower road-reinstatement charges.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "RI charges have been slashed down and central has specified very lower RI."
+   },
+   {
+    "condition": "HPHT gas sold on the exchange is now allocated in proportion to each distributor's CNG and domestic sales, phased in up to July 2027. MGL expects its share to rise from about 5,000–6,000 to about 16,000–18,000 MMBtu a day, lowering gas cost.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The new formula is that allocation will happen in the ratio of whatever is your previous consumption for CNG and domestic."
+   },
+   {
+    "condition": "Industrial and commercial prices are linked to alternative fuels, so high Brent raises realisations by more than MGL's mostly Henry Hub-linked gas costs.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Especially in the I&C segment, on absolute terms, the increase in gas cost is lower than the realization."
+   },
+   {
+    "condition": "Electrification of Mumbai's municipal (BEST) bus fleet is cutting CNG demand in the core city.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "One is the BEST CNG fleet is reducing."
+   }
+  ],
+  "summary": "Mahanagar Gas is mostly unchanged: a Mumbai-area CNG and piped-gas distributor whose growth comes from adding customers in areas it already serves. The biggest new force is the government's push from LPG cylinders to piped gas since March 2026, which produced record home connections and lifted capex guidance to ₹1,500–1,800 crore. Management expects this to add only about 0.06–0.07 mmscmd of domestic volume a year on a 4.9 mmscmd base. The former Unison areas, about 7% of volume and growing more than 30%, are the most meaningful new geography, with a stated potential of 1.2 mmscmd but no timeline. A fleet incentive programme for heavy CNG vehicles has about 800 commitments and 110 deliveries. The genuinely new businesses are all small or stalled: a biogas plant with Mumbai's municipal corporation is at the land stage, two long-haul LNG stations only break even, the battery-cell project (up to ₹380 crore approved) is on hold, the electric three-wheeler start-up loses money, and a ₹3.89 crore solar venture is captive. Near-term earnings are dominated by the LNG supply crisis, which cut H1 FY27 PAT by 36% year on year. None of the new lines has yet shown it can move sales or profit meaningfully.",
+  "nothing_new_because": null
+ }
+}

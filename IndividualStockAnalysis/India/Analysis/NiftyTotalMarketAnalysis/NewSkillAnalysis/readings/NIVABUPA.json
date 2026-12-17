@@ -1,0 +1,711 @@
+{
+ "symbol": "NIVABUPA",
+ "stamp": "083971506a1e7cfc775b27513d889c68",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:44:27",
+ "usage": {
+  "input": 94035,
+  "output": 9215,
+  "seconds": 77
+ },
+ "cost_usd": 0.5604399999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 8905.0,
+   "sales_prev_ttm_cr": 6910.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2572.0,
+   "sales_growth_latest_quarter": 0.2552464616886285,
+   "opm_pct": 7.0,
+   "industry": "General Insurance",
+   "broad_industry": "Insurance",
+   "market_value_rank": 479
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854291",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106722313",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106620802",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517933",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844321",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106717283",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI(Listing Obligations and Disclosure Requirements) Regulations, 2015.'.",
+    "doc_id": "106441412",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Allotment of 11,11,500 Equity Shares pursuant to ESOP Scheme 2020'.",
+    "doc_id": "106443377",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Regulations,), 2015- ESG Rating'.",
+    "doc_id": "106470511",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Updates — allotment of 88,000 Equity shares under Niva Bupa Employee Stock Option Plan 2020.",
+    "doc_id": "106482564",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Niva Bupa Health Insurance Company Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106511682",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Press Release - Unaudited Financial Results for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106511706",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Appointment — Appointment of Mr. Roger William John Davis as Non- Executive Director of the company w.e.f. January 29, 2026.",
+    "doc_id": "106511796",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Appointment — Appointment of Mr Roger John William Davis as Non- Executive Director of the company w.e.f. January 29, 2026.",
+    "doc_id": "106511807",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Appointment — Appointment of Ms Aparna Sharma as Company Secretary & Compliance Officer of the company w.e.f. January 29, 2026.",
+    "doc_id": "106511815",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'Disclosure under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )'.",
+    "doc_id": "106511822",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'Unaudited interim condensed IFRS financial statements for the period ended December 31, 2025.'.",
+    "doc_id": "106511916",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Action(s) initiated or orders passed — Niva Bupa Health Insurance Company Limited has informed the Exchange - Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106546678",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Updates — 'Allotment of 258200 Equity shares'.",
+    "doc_id": "106550624",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-15",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106557822",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.'",
+    "doc_id": "106586575",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Niva Bupa Health Insurance Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106614850",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Audited IFRS Financial Statements for the financial year ended March 31, 2026.",
+    "doc_id": "106614855",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a press release dated May 08, 2026, titled \"Press Release-Audited financial results for the quarter and financial year ended March 31, 2026.\".",
+    "doc_id": "106614898",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Appointment — Appointment of Mr. Christopher Patrick Carroll as Non- Executive Director of the company w.e.f. May 15, 2026.",
+    "doc_id": "106614928",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Appointment — Appointment of Ms. Siobhan Djihan Moynihan as Non- Executive Director of the company w.e.f. May 15, 2026.",
+    "doc_id": "106614932",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Change in Management — elevation of Mr. Ankur Kharbanda (currently designated as Executive Director and Chief Business Officer) as Executive Director and Deputy Chief Executive Officer effective May 08, 2026.",
+    "doc_id": "106614938",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Resignation — Resignation of Ms. Penelope Ruth Dudley as Non- Executive Director of the company w.e.f. May 08, 2026.",
+    "doc_id": "106614955",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Resignation — Resignation of Mr. Carlos Antonio Jaureguizar Ruiz-Jarabo as Non- Executive Director of the company w.e.f. May 08, 2026.",
+    "doc_id": "106614956",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106615023",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'Allotment of 3,00,500 Equity shares'.",
+    "doc_id": "106625661",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — '' Annual Secretarial Compliance Report FY2025-26.\"",
+    "doc_id": "106641825",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106653609",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Resignation — Resignation of Mr. Milind Gajanan Barve as Non- Executive Independent Director of the company w.e.f. close of business hours on Jun 02, 2026.",
+    "doc_id": "106653610",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106653615",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106653619",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — update on pending litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106698646",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Niva Bupa Health Insurance Company Limited has submitted BRSR for the Financial Year ended March 31, 2026",
+    "doc_id": "106701705",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — outcome of Board meeting on approval of financial results for quarter ended June, 2026.",
+    "doc_id": "106717271",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — outcome of Board meeting on approval of fund raising by issuance of Non-convertible debentures.",
+    "doc_id": "106717272",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release on Unaudited financial results for quarter ended June, 2026.",
+    "doc_id": "106717308",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Receipt of approval from Insurance Regulatory and Development Authority of India ( IRDAI ) for appointment of Mr. Ashwani Bhatia (DIN: 07423221) as the Chairperson of Niva Bupa Health Insurance Company Limited ( the Company )'.",
+    "doc_id": "106736163",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Action(s) taken or orders passed — receipt of the Order from the Insurance Regulatory and Development Authority of India",
+    "doc_id": "106750962",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates - ESG Rating",
+    "doc_id": "106781592",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Cessation — change in Management of the Company w.e.f September 16, 2026",
+    "doc_id": "106782076",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Appointment — change in Management of the Company w.e.f September 16, 2026",
+    "doc_id": "106782077",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — dispatch of call option Notice.",
+    "doc_id": "106818765",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Cessation — Cessation of Mr Roger William John Davis as Non- Executive Director of the company w.e.f. October 17, 2026.",
+    "doc_id": "106822479",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Niva Bupa Health Insurance Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844278",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Amendments to the PIT Policies'.",
+    "doc_id": "106844361",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Unaudited Financial Results for the Quarter and half year ended September 30, 2026\".",
+    "doc_id": "106844962",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Redemption — Redemption of Debentures.",
+    "doc_id": "106859030",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.'.",
+    "doc_id": "106859246",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Product launch — Product launch-\"Meridian\".",
+    "doc_id": "106865396",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106884759",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Niva Bupa is a standalone health insurer that sells health insurance to individuals and families (retail health) and to employers, banks and lenders (group health), plus a small personal-accident and travel book. It sells through individual agents, banks and other corporate agents, brokers (including Policybazaar), direct digital sales and other intermediaries. In H1 FY27 retail health was 75.2% of gross written premium on the 1/n basis, group health 23.4% and PA & travel 1.4%. Gross written premium was ₹4,634 crore on the 1/n basis (₹5,004 crore without 1/n), and profit after tax under Ind AS was ₹273.4 crore. Management said the employer-employee (B2B) group business is only about 7-8% of what the company does.",
+  "new": [
+   {
+    "name": "ReAssure 3.0 retail health product",
+    "kind": "product",
+    "what": "ReAssure 3.0 is a retail health plan with lifetime inflation-proofing, unlimited sum insured, OPD and wellness cover, and customisable options. Management called it the fastest-growing product. In the latest call they credited it with improving the quality and claims ratio of the fresh retail book through higher sums insured and ticket sizes. It matters because retail health is about three-quarters of premium and drives the company's growth.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Launched in August of the prior year (August 2025), per the July 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no premium figure for this product. Company-wide indicators that move with it: the agency average ticket size rose to ₹30,349 in H1 FY27 from ₹25,215, and the share of new retail indemnity premium with sum insured of ₹1 million or more rose to 93.2% from 83.8%. These are not product-level figures.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No premium, share or target is stated for ReAssure 3.0. The only sizing is that it is the fastest-growing product inside a retail health book that was 75.2% of H1 FY27 premium.",
+    "earnings_effect": "Management said the fresh book written on the back of ReAssure 3.0 has a better claims ratio than historical fresh business, while the renewal book runs at about a 75% claims ratio.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Our most recently launched product Reassure 3.0 has found really great favor with the market. It has in a short period of time become the fastest growing product."
+     },
+     {
+      "doc": "T1",
+      "quote": "So that book is -- especially on the back of the ReAssure 3.0 product, is even better than what historically we have written."
+     }
+    ],
+    "watch": "The better claims experience is on a young book, and it is unproven whether the lifetime inflation-proof and unlimited-cover features stay profitable as policyholders age and claims mature."
+   },
+   {
+    "name": "Meridian health product with international coverage",
+    "kind": "product",
+    "what": "On November 18, 2026 the company launched a new health insurance product called Meridian, which offers domestic and international coverage. The filing gives no features, pricing or targets, and the November 4 call did not discuss it.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "November 18, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the launch filing exists, with no premium, target or market size stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F048",
+      "quote": "We hereby inform that the Company has launched a new product “Meridian” on November 18, 2026."
+     },
+     {
+      "doc": "F048",
+      "quote": "Domestic and international coverage"
+     }
+    ],
+    "watch": "Nothing is disclosed about who it targets or how it sells, so its contribution cannot be judged yet."
+   },
+   {
+    "name": "SME group health push",
+    "kind": "customer_class",
+    "what": "Within group health the company is turning away large corporate accounts it considers underpriced and is focusing on small and medium enterprises and affinity groups. Management said SME is growing 50% plus. It also said the SME business has not fully offset the large B2B renewals lost on pricing, and group growth was flat in Q1 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Described as an ongoing focus in the July 2026 and November 2026 calls",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Overall mix guidance of around 70% retail and around 30% group",
+     "market": null
+    },
+    "numbers_note": "The 50% is management's \"50% plus\" growth figure for SME, with no premium base given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "SME premium is not disclosed. It sits inside employer-employee business, which management put at about 7-8% of the total, so today it is a fraction of that.",
+    "earnings_effect": "Management said the SME focus helps group loss ratios, which have improved mainly through mix.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And again, to remind all of you, within that, we are certainly doubling down on the SME opportunity, and that is actually growing 50% plus."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our proportion within the employee-employer groups, the SME groups continues to perform robustly with the growth."
+     }
+    ],
+    "watch": "SME growth has so far not offset lost large-group renewals, and the base is small."
+   },
+   {
+    "name": "Bharat initiative for Tier 2, Tier 3 and smaller towns",
+    "kind": "geography",
+    "what": "The company is pushing its agency, virtual agency and bank distribution deeper into Tier 2, Tier 3 and smaller towns. It expanded in a couple of geographies in FY26, reported success there, and plans to add more geographies in FY27. This is largely more distribution of the same kind, extended to under-penetrated towns.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Management described it as a strategy pursued for about the last two years (May 2026 call)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "sustain 8 to 10 percentage points faster than market growth on retail health specifically (company-wide target, not specific to Bharat)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No premium from these towns is disclosed. The only stated target is company-wide retail growth of 8-10 percentage points above the market.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And last time I mentioned, we're doubling down quite seriously on what we refer to as the Bharat initiative, which is to penetrate Tier 2, Tier 3 towns and beyond."
+     },
+     {
+      "doc": "T3",
+      "quote": "We have doubled down in a couple of geographies last year. That's given us success and the idea this year is to expand to more geographies."
+     }
+    ],
+    "watch": "Its contribution is not separated out, so it cannot be told apart from ordinary branch and agent expansion."
+   },
+   {
+    "name": "Generative AI across claims, underwriting and service",
+    "kind": "technology",
+    "what": "The company has moved generative AI from pilots into production, using its in-house AI Lab and third-party products across sales, underwriting, claims, service and renewals. Cashless claims auto-adjudication rose to 39.1% in H1 FY27 from 12.5% a year earlier. Management credits this technology with bending the cost curve and improving the consistency of claims decisions.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Pilots described in earlier calls; in production by the July 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expense of management to stabilise at 32% to 33% (company-wide, not AI-specific)",
+     "market": null
+    },
+    "numbers_note": "This is a cost lever, not a revenue line.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It does not generate sales. Its effect shows up in expense ratios, which management expects to fall from 34.7% (H1 FY27 expense of management) toward 32-33%.",
+    "earnings_effect": "Management names technology, analytics and Gen AI as one of three levers lowering the expense ratio. That supports its FY29 guidance of a combined insurance service ratio of about 99% and a mid- to high-teens ROE.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And third, a lot of investment has been made in technology, analytics, Gen AI. So that's also something which is helping to bend the cost curve."
+     },
+     {
+      "doc": "T2",
+      "quote": "we've gone well beyond the pilots that we updated you a couple of quarters ago, and we do have a number of GenAI initiatives that are in production"
+     }
+    ],
+    "watch": "No rupee saving from AI is quantified, so its share of the expense improvement is unproven."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Glasgow 2026 Commonwealth Games",
+    "what": "Niva Bupa was the official health insurance principal partner for the Games.",
+    "opens": "Brand visibility only. Nothing in the documents suggests a new business or market.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Niva Bupa served as the Official Health Insurance Principal Partner for Glasgow 2026 Commonwealth Games."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The GST exemption on health insurance has lowered retail premiums and lifted demand. Industry retail health grew 31.6% in Q1 FY27 and the company's reported retail growth was 47% in H1 FY27. The base effect arrived in October, when management said retail growth was still in the 30s.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "As far as overall industry growth is concerned, the industry continues to benefit from the GST tailwind as well as the 1/n industry impact."
+   },
+   {
+    "condition": "The regulator's draft distribution norms would cut commissions sharply, with the savings meant to pass to policyholders. Management said its acquisition ratio near 29% would fall to about 21% on the proposed rates, but declined to say where it would end. Management expects volume gains through price elasticity. Value from attachment and aggregator (Policybazaar) channels may fall, and the effect on solvency is still open.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So regardless of where the level comes up with, clearly, we believe that volume growth and expansion of market will get a significant steer from whatever comes out."
+   },
+   {
+    "condition": "Industry-wide common empanelment of hospitals and standard treatment workflows are being run through the General Insurance Council, aimed at containing claims cost. More than 5,000 hospitals have signed MOUs, though the largest hospital chains have so far been left out of empanelment.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So as we speak, the MOU has been signed with more than 5,000 hospitals under the common empanelment initiative, and we will be going live with 18 standard treatment workflows out of the 154 that ICMR has defined."
+   },
+   {
+    "condition": "Competitors are pricing large employer group health below expected claims, so the company has let such renewals go. Group growth was flat in Q1 FY27.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The market is operating at claims minus in terms of pricing, annualized claims forecasted minus."
+   },
+   {
+    "condition": "The Insurance Amendment Act now allows 100% foreign direct investment in insurers.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "Of course, a big one from our standpoint is the 100% FDI, which really clears the way for more foreign participation, not just in Niva Bupa, but also into the industry."
+   }
+  ],
+  "summary": "Niva Bupa is a fast-growing standalone health insurer whose newness is mostly within its existing business rather than in new lines. The most visible new element is the ReAssure 3.0 retail product, launched in August 2025, which management calls its fastest-growing product and credits with better fresh-book claims ratios. No premium figure is given for it, so its share of the roughly ₹8,905 crore of trailing revenue cannot be sized. Smaller items are the Meridian product with international coverage (launched November 18, 2026, with no details), an SME group-health push growing 50%+ from an undisclosed small base, the Bharat expansion into smaller towns, and generative AI in production that management says is lowering costs. The biggest change is in the industry: the GST exemption drove 47% reported retail growth in H1 FY27, now slowing to the 30s as the base normalises. Draft commission cuts could lower acquisition costs but must largely be passed to customers. On earnings, management guides to a combined ratio of about 99% and a mid- to high-teens ROE by FY29 (13.8% on a rolling four quarters now), driven mainly by lower expense ratios. Still unproven are how the young high-sum-insured book ages, how the commission norms are finalised, and solvency (down to 2.03x from 2.49x), with a ₹500 crore debt-raising approval in hand.",
+  "nothing_new_because": null
+ }
+}

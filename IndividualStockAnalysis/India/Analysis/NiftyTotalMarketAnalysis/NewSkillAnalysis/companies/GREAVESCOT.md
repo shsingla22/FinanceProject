@@ -223,15 +223,17 @@ From the documents:
 - *call of 12 Aug 2026* — “This compares with the 75% growth that the industry brought in.”
 - *call of 4 Nov 2026* — “Indeed, that data center area worldwide has been booming and there is going to continue to boom in the coming period.”
 
+**Across the industry** (Compressors, Pumps & Diesel Engines): of the 10 other companies read, 90% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
 | 13 Mar 2026 | CFO: effective | Manish Poddar takes over from Akhila Balachandar (external); Group Chief Financial Officer and Key Managerial Personnel of the Company. resignation | 25 |
 
-From the filings: “On the recommendation of the Nomination and Remuneration Committee & Audit Committee, approved the appointment of Mr. Manish Poddar as the Group Chief Financial Officer and Key Managerial Personnel of the Company with effect from 19th March, 2026 .”
+From the filings: “On the recommendation of the Nomination and Remuneration Committee & Audit Committee, approved the appointment of Mr. Manish Poddar as the Group Chief Financial Officer and Key Managerial Personnel of the Company with effect from 19th March, 2026.”
 
 ## A newer company
 
@@ -253,11 +255,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 100 | 1 × 90 + 0.3 × 50 + 0.15 × 40 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 25 | a new chief financial officer |
-| 1c. New industry conditions | 60 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **79** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 76 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **83** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **70** | 30% of the rating |
-| **Rating** | **64 — B** |  |
+| **Rating** | **67 — B+** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

@@ -1,0 +1,747 @@
+{
+ "symbol": "MARATHON",
+ "stamp": "414ef4947fda3817cb17276f15b90fc0",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:53:45",
+ "usage": {
+  "input": 103667,
+  "output": 14671,
+  "seconds": 116
+ },
+ "cost_usd": 0.708088,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 566.0,
+   "sales_prev_ttm_cr": 530.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 129.0,
+   "sales_growth_latest_quarter": 0.10256410256410264,
+   "opm_pct": 35.0,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 1051
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855213",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106745107",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106656218",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106542439",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447765",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844717",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106734414",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on November 11, 2025.",
+    "doc_id": "106438030",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Marathon Nextgen Realty Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106438065",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Press Release on unaudited financial results for the quarter and half year ended September 30, 2025\".",
+    "doc_id": "106438704",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Press Release - Marathon Nextgen Realty Launches &#8377;600 Crore Residential Development in Panvel\".",
+    "doc_id": "106438750",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Press Release - Marathon Nextgen Realty launches Rs. 370 Crores Residential Development in Bhandup\".",
+    "doc_id": "106440995",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Board meeting held on February 13, 2026.",
+    "doc_id": "106534452",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 13, 2026.",
+    "doc_id": "106534471",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Acquisition of 90% Shareholding in Sunset Spaces Private Limited (SSPL)",
+    "doc_id": "106534855",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Press Release — a press release dated February 16, 2026, titled \"Press Release on unaudited financial results for the 3rd quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106537085",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Updates — 'Disclosure Under Regulation 7(2)(B) Securities And Exchange Board Of India (Prohibition Of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106549433",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Updates — 'Disclosure Under Regulation 7(2)(B) Securities And Exchange Board Of India (Prohibition Of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106550238",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Updates — 'Disclosure Under Regulation 7(2)(B) Securities And Exchange Board Of India (Prohibition Of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106551263",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Updates — 'Disclosure Under Regulation 7(2)(B) Securities And Exchange Board Of India (Prohibition Of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106552934",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Updates — 'Disclosure Under Regulation 7(2)(B) Securities And Exchange Board Of India (Prohibition Of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106553737",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Updates — 'Disclosure Under Regulation 7(2)(B) Securities And Exchange Board Of India (Prohibition Of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106556960",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Updates — 'Disclosure Under Regulation 7(2)(B) Securities And Exchange Board Of India (Prohibition Of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106562045",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — 'Disclosure Under Regulation 7(2)(B) Securities And Exchange Board Of India (Prohibition Of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106568494",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Scheme of Arrangement — The Company is pleased to inform that it has received from BSE observation letter dated March 25, 2026 with no adverse objection for the Scheme of Amalgamation and Arrangement",
+    "doc_id": "106569972",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Acquisition — Acquisition by Nexzone IT Infrastructure Private Limited, WOS (wholly owned subsidiary) of the Company.",
+    "doc_id": "106572431",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Scheme of Arrangement — The Company is pleased to inform that it has received from NSE observation letter dated March 30, 2026 with no adverse objection for the Scheme of Amalgamation and Arrangement",
+    "doc_id": "106575546",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"Marathon Acquires Three Real Estate Entities with Projects worth a GDV of over &#8377;840 Crore\".",
+    "doc_id": "106577091",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Marathon Nextgen Realty Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106644160",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Change in Management — appointment of Internal Auditor and Cost Auditor for FY 2026-27",
+    "doc_id": "106644188",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Appointment of Internal Auditor and Cost Auditor for FY 2026-27",
+    "doc_id": "106644197",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"Press Release on audited financial results for the fourth quarter and year ended March 31, 2026.\".",
+    "doc_id": "106644547",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Annual Secretarial Compliance Report for Financial Year ended March 31, 2026'.",
+    "doc_id": "106648372",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Resignation — Resignation of Mr. Deepak Ramkrishna as Senior Management Personnel of the company w.e.f. Jun 12, 2026.",
+    "doc_id": "106660051",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106660088",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Press Release — a press release dated July 03, 2026, titled \"Marathon expands Mumbai footprint with Rs. 450+ Crore GDV Versova Premium Redevelopment Project\".",
+    "doc_id": "106685386",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Press Release — a press release dated August 01, 2026, titled \"Marathon Nextgen Realty enters Sewri with Rs. 450 crore GDV Residential project\".",
+    "doc_id": "106720957",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Scheme of Arrangement — the Notice of NCLT convened meeting of the Equity Shareholders and the Unsecured Creditors of the Company to be held on Monday, September 7, 2026 at 11:00 am and 12:30 p.m. respectively, pursuant to the order dated July 2, 2026 passed by the Hon'ble National Company Law Tribunal, Mumbai Bench",
+    "doc_id": "106727554",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Marathon Nextgen Realty Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106731470",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Press Release — a press release dated August 08, 2026, titled \"Financial results for the first quarter ended June 30, 2026\".",
+    "doc_id": "106732952",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Response of Marathon Nextgen Realty Limited to the email dated August 24, 2026",
+    "doc_id": "106757399",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — Business Responsibility and Sustainability Reporting for FY 2025-26",
+    "doc_id": "106770766",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — Proceedings of Court Convened General Meeting of Unsecured Creditors held on September 07, 2026",
+    "doc_id": "106773357",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Marathon Nextgen Realty Limited has submitted the Exchange a copy Srutinizers report of Court Convened General Meeting held on September 07, 2026'.",
+    "doc_id": "106775400",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — name change of Wholly Owned Subsidiary Company",
+    "doc_id": "106803207",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Outcome of Board Meeting — Marathon Nextgen Realty Limited has submitted to the Exchange, Outcome of Board Meeting held on October 21, 2026",
+    "doc_id": "106823943",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Financial results for the second quarter and half year ended September 30, 2026\".",
+    "doc_id": "106825370",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — Acquisition of full economic interest in Monte South Project, Byculla by acquiring additional 60% stake in Swayam Realtors and Traders LLP ( SRTL ), a Joint Venture",
+    "doc_id": "106838045",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Press Release — a press release dated October 31, 2026, titled \"Acquisition of Adani Group's 60% Stake in Monte South\".",
+    "doc_id": "106838545",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106881335",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Marathon Nextgen Realty is a Mumbai Metropolitan Region developer. It sells luxury flats (Monte South, Byculla, so far through a 40% joint venture), affordable and mid-income homes (Nexzone township in Panvel and the Neo series in Bhandup), and Grade-A and small-business offices (Futurex in Lower Parel and Millennium in Mulund), mostly through outright sales with some leasing. Management said that for the nine months to December 2025 the top line was 'roughly 60% Residential and 40% Commercial'. Q2 FY27 total income was ₹145 crore, EBITDA ₹61 crore and profit after tax ₹45 crore. Pre-sales on the existing portfolio were ₹154 crore, with Monte South counted at its 40% share.",
+  "new": [
+   {
+    "name": "Full ownership of Monte South (buying Adani's 60% stake)",
+    "kind": "acquisition",
+    "what": "The board approved buying Adani Group's 60% stake in the Monte South project in Byculla for about ₹335 crore. ₹200 crore has already been paid and completion is expected in the December 2026 quarter. Ownership will rise from 40% to 100%. As a minority partner the company booked only a single profit line from this project; after completion it will consolidate the project's full revenue. Management puts the remaining future gross development value at about ₹6,500–7,000 crore on a 100% basis, including the unlaunched Tower D and the commercial tower.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval on 31 October 2026; completion expected in the December 2026 quarter",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 335,
+     "target": "if we had INR1,000 crores sales, then at least INR600 crores worth of additional revenue is what we can expect over the full year",
+     "market": "Approximately ₹6,500 crore of estimated future gross development value remaining on a 100% project basis; the company's share of unsold GDV rises from about ₹2,600 crore to about ₹6,500 crore"
+    },
+    "numbers_note": "₹335 crore is the purchase price, paid as ₹135 crore cash and ₹200 crore bank guarantee according to the presentation. Management uses 'sales' and 'revenue' loosely for bookings, while revenue is recognised as construction progresses. Figures differ between documents: the call gives a rough total GDV of ₹10,000 crore with ₹7,000 crore still to be booked, while the presentation gives ₹9,400 crore total and about ₹6,500 crore unsold.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management expects at least ₹600 crore a year of additional bookings from moving to 100%, more than the company's trailing sales of ₹566 crore. About ₹6,500–7,000 crore of value is still to be booked over roughly four years per tower launch.",
+    "earnings_effect": "Management states project EBITDA margins of 30–35% and an estimated surplus of about ₹2,100 crore over the next few years on the whole project. Profit share moves from 40% to 100%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As announced on October 31, our Board has approved the acquisition of Adani Group's 60% stake in the project for INR335 crores. An amount of INR200 crores has already been paid."
+     },
+     {
+      "doc": "T1",
+      "quote": "So in that sense, the last year, if we had INR1,000 crores sales, then at least INR600 crores worth of additional revenue is what we can expect over the full year."
+     },
+     {
+      "doc": "T1",
+      "quote": "And considering our margin, that is EBITDA margin of about 30% plus, this results in a surplus of about INR2,100 crores over next few years."
+     }
+    ],
+    "watch": "Closing is not yet complete, and the larger figures depend on Tower D (planned for FY29) and the commercial tower, which are still unlaunched, as well as on luxury demand holding up."
+   },
+   {
+    "name": "Monte South Commercial (Grade-A office and retail in Byculla)",
+    "kind": "product",
+    "what": "This is a planned commercial development of about 7.5 lakh sq ft of offices and retail inside the Monte South campus, with an estimated GDV of ₹3,400 crore. It will be wholly owned once the Adani stake purchase completes. Management plans two office towers over retail and parking, with launch in the next financial year (FY28). It extends the company's Lower Parel office business (Futurex) into a much larger new building about 3 km away.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Announced in November 2025; launch planned for FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Monte South, commercial will be launched in the next financial year. Again, the GDV of that is around INR3,400 crores.",
+     "market": null
+    },
+    "numbers_note": "₹3,400 crore is the GDV for the whole project. The company's share is ₹1,360 crore at its current 40% stake and the full amount after the acquisition.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The ₹3,400 crore GDV is six times trailing sales of ₹566 crore. However, no sales pace is given, the first tower takes about 4 years and the second may be deferred by 1–1.5 years, so its share three years out cannot be sized from the documents.",
+    "earnings_effect": "Not stated for this project specifically; management cites 30–35% EBITDA margins for Monte South generally.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "The project will offer approximately 7.5 lakh square feet of premium commercial space with an estimated GDV of INR3,400 crores, marking a significant expansion in our presence in the South Mumbai commercial market."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, launch will be next financial year. And after the launch, normally one tower takes about 4 years, another tower probably gets deferred by 1/1.5 years."
+     }
+    ],
+    "watch": "Nothing is launched or sold yet, and the timing depends on how fast the market absorbs office space."
+   },
+   {
+    "name": "Permanent Transit Camp (PTC) B2B vertical in Kanjurmarg",
+    "kind": "business_line",
+    "what": "Through a wholly owned subsidiary, the company took controlling interest in three Kanjurmarg entities for ₹70 crore. These entities hold six projects with a GDV of over ₹840 crore. A large part is earmarked for permanent transit camp units, which are sold to other developers so they can unlock extra development rights (FSI). This is a business-to-business sales line the company was not in before. One 23-storey building is under construction, and management said it contributed some profit in the first two quarters of FY27.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Acquisition in Q4 FY26 (intimation dated 27 March 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 70,
+     "target": "Totally, out of INR 840 crores, more than INR 225 crores will be launched in 12 months.",
+     "market": "GDV of over ₹840 crore across six projects (5.94 lakh sq ft carpet area); company share of unsold GDV ₹286 crore"
+    },
+    "numbers_note": "The stake is described inconsistently: a 51% controlling interest in the press release, a 'one third economic interest' with 50% control on the call, and 34% in the presentation. ₹70 crore is the acquisition cost, not capex.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The company's share of unsold GDV is ₹286 crore of a total ₹840 crore, with more than ₹225 crore to be launched within 12 months. Recognised over several years, this is small against ₹566 crore of trailing sales unless the full project is consolidated.",
+    "earnings_effect": "Management expects EBITDA margins in its usual 30–40% range on these projects.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "This has created a differentiated business segment within our portfolio, expanding our revenue streams beyond traditional B2C to now establishing a scalable B2B vertical also."
+     },
+     {
+      "doc": "T2",
+      "quote": "So this is the vertical that we just started after our acquisition in Q4 of FY26 of the Kanjurmarg land."
+     },
+     {
+      "doc": "T1",
+      "quote": "Kanjurmarg is slightly different. The project is already on. In fact, the first and the second quarter, we saw some profit from that as well."
+     }
+    ],
+    "watch": "No PTC pre-sales have been reported yet; the presentation shows nil bookings for Kanjurmarg. Demand depends on neighbouring redevelopment activity and on FSI rules."
+   },
+   {
+    "name": "Society and cluster redevelopment (Versova and Sewri)",
+    "kind": "business_line",
+    "what": "Through its 90%-owned subsidiary Sunset Spaces, the company signed a development agreement to redevelop a 1.5-acre housing society in Versova (GDV over ₹450 crore). It also signed a joint development agreement for a 7,500 sq m cluster redevelopment in Sewri (GDV about ₹450 crore). Management calls this its first major entry into society redevelopment and has a 12-person team bidding for more. Both projects are to launch within the next two financial years, after environmental and government approvals that typically take 8–12 months.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Versova on 3 July 2026; Sewri on 1 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The combined GDV or that is around INR900 crores. Both of which in the next 2 financial years will be launched.",
+     "market": null
+    },
+    "numbers_note": "In the Q2 FY27 call the chairman grouped these two projects with Kanjurmarg at a combined GDV of ₹1,740 crore. Both are shown at 100% ownership in the presentation.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Combined GDV is ₹900 crore against ₹566 crore of trailing sales. Launches are 1–2 years away and revenue is recognised as construction progresses, so only part of this would show in sales about three years out.",
+    "earnings_effect": "Not stated per project. Management says it targets 30–35% EBITDA margins when acquiring projects and avoids high-priced redevelopment deals.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "This is an important milestone for Marathon as it marks our first major entry through society redevelopment."
+     },
+     {
+      "doc": "T1",
+      "quote": "The combined GDV or that is around INR900 crores. Both of which in the next 2 financial years will be launched."
+     },
+     {
+      "doc": "T1",
+      "quote": "Now comes the process of environmental clearance and government approval so that typically takes around 8 to 12 months, the process of getting the approval."
+     }
+    ],
+    "watch": "Approvals, society negotiations and plan changes can delay redevelopment; management itself notes that many high-priced redevelopment deals get stuck."
+   },
+   {
+    "name": "Amalgamation of promoter-group real estate into the listed company",
+    "kind": "acquisition",
+    "what": "Under a composite scheme of amalgamation, promoter-group entities would merge into the listed company. This would bring in 418 acres of land in Panvel, Dombivli and Bhandup with about 4.2 crore sq ft of development potential, plus ready inventory at Futurex 2 and Chambers and live projects such as Nextown in Dombivli. Both stock exchanges gave no-adverse-observation letters, and the shareholder and creditor meetings ordered by the NCLT approved the scheme. NCLT hearings were scheduled for November 2026. Management also mentions plotted development in Panvel, a segment it is not in today, as a possibility once the land arrives.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approved in 2025; exchange letters March 2026; NCLT-convened meetings 7 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "418 acres with 4.20 crore sq ft developable or unsold area; Futurex 2 unsold GDV ₹516 crore; Nextown company-share unsold GDV ₹506 crore"
+    },
+    "numbers_note": "The merged portfolio added bookings of ₹256 crore in FY26 (₹832 crore merged versus ₹576 crore existing) and ₹119 crore in H1 FY27 (₹359 crore versus ₹240 crore). These are bookings, not reported revenue.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The merged entities already add about ₹250 crore a year of bookings (₹256 crore in FY26), roughly 45% of ₹566 crore trailing sales. On top of this, 4.2 crore sq ft of land potential sits unlaunched.",
+    "earnings_effect": "Not stated as a margin. Management says ready Futurex inventory needs no cost to complete, and the presentation cites the prospect of a stronger credit profile.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The consolidation will bring over 400 acres of land, several ongoing projects and some ready inventory at Futurex into the company's portfolio."
+     },
+     {
+      "doc": "T3",
+      "quote": "Pre-sales stood at INR 832 crores, including the post-merger portfolio."
+     },
+     {
+      "doc": "T1",
+      "quote": "As a next step, all unsecured and secured equity stakeholders meeting, as convened by NCLT, is over with positive reports filed with NCLT. Hearings of NCLT is scheduled this month."
+     }
+    ],
+    "watch": "Final NCLT sanction and its timing are uncertain, and the large land banks need environmental clearances and approvals before any launch."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-04",
+    "what": "An existing occupier expanded its space at Marathon Futurex, Lower Parel, by about 45,000 sq ft",
+    "customer": "A leading financial services group (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "A leading financial services group recently expanded its presence in the building by about 45,000 sq. ft., a clear sign of occupier confidence in the asset."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-31",
+    "kind": "acquisition",
+    "with": "Adani Group (Adani Realty)",
+    "what": "Purchase of Adani's 60% stake in the Monte South joint venture (Swayam Realtors and Traders LLP)",
+    "opens": "100% ownership, full revenue consolidation and full control of the Monte South residential towers and commercial tower",
+    "value_cr": 335,
+    "doc": "F042",
+    "quote": "has approved the acquisition of Adani Group's 60% stake in Monte South for a consideration of approximately ₹335 crore."
+   },
+   {
+    "date": "2026-03-27",
+    "kind": "acquisition",
+    "with": "DVK Developers, Shree S S Developers and Shree Swami Samarth Builders",
+    "what": "Controlling interest in three Kanjurmarg real estate entities via subsidiary Nexzone IT Infrastructures",
+    "opens": "Six projects with GDV over ₹840 crore and the new permanent transit camp business-to-business vertical",
+    "value_cr": 70,
+    "doc": "F021",
+    "quote": "has acquired a 51% controlling interest in three real estate entities."
+   },
+   {
+    "date": "2026-08-01",
+    "kind": "partnership",
+    "with": "Sewri cluster society (via subsidiary Sunset Spaces)",
+    "what": "Joint development agreement for a cluster redevelopment project",
+    "opens": "Entry into Sewri, South Mumbai; GDV about ₹450 crore",
+    "value_cr": null,
+    "doc": "F030",
+    "quote": "entered into a Joint Development Agreement for a cluster redevelopment project in Sewri, Mumbai."
+   },
+   {
+    "date": "2026-07-03",
+    "kind": "partnership",
+    "with": "Versova housing society (via subsidiary Sunset Spaces)",
+    "what": "Development agreement to redevelop a 1.5-acre society",
+    "opens": "First society redevelopment project; GDV over ₹450 crore",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "has executed a Development Agreement for the redevelopment of the society located at Versova, Mumbai."
+   },
+   {
+    "date": "2026-02-13",
+    "kind": "acquisition",
+    "with": "Sunset Spaces Private Limited (related party)",
+    "what": "Acquisition of a 90% stake",
+    "opens": "Two Dombivli projects of about 75,000 sq ft each and a vehicle for redevelopment projects",
+    "value_cr": 8.1,
+    "doc": "T4",
+    "quote": "this is a pre-money investment of 90%, which is roughly about INR 8.10 crores."
+   },
+   {
+    "date": "2026-03-26",
+    "kind": "acquisition",
+    "with": "Promoter-group entities (Matrix Water Management, Sanvo Resorts, Marathon Realty and others)",
+    "what": "Composite scheme of amalgamation and arrangement into the listed company",
+    "opens": "418 acres of land, Futurex 2 and Chambers inventory, Nextown and other live projects",
+    "value_cr": null,
+    "doc": "F018",
+    "quote": "The Scheme remains subject to the approval of the shareholders/creditors of the respective companies involved in the Scheme and other statutory and regulatory approvals, as may be required."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Navi Mumbai International Airport is now operational and Panvel corridor connectivity is improving",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "With the Navi Mumbai International Airport now fully operational and connectivity across the Panvel corridor continuing to improve, we remain confident in the longterm potential of this micro market."
+   },
+   {
+    "condition": "Prices at Monte South rose about 10% over the past year",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And if you see the growth over the last 1 year, we have seen 10% value increase or price increase in each of these segments."
+   },
+   {
+    "condition": "Limited new supply of Grade-A office space in South and Central Mumbai alongside strong demand",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "And overall, what we are also seeing is that demand remains high and supply is not as much as it used to be."
+   },
+   {
+    "condition": "Goregaon–Mulund Link Road construction improving Bhandup's access",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And regarding Bhandup, GMLR is what is going to change the whole story of Bhandup."
+   },
+   {
+    "condition": "Rival developers bidding aggressively for Mumbai redevelopment projects",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "And of course, there are a lot of examples where developers are offering very high percentages."
+   }
+  ],
+  "summary": "The largest change is the pending purchase of Adani's 60% stake in Monte South for about ₹335 crore. Once it closes, the company will consolidate the full revenue of a project with about ₹6,500–7,000 crore of value still to be sold, instead of booking a single profit line from a 40% stake. Management expects this to add at least ₹600 crore a year of bookings, more than today's ₹566 crore trailing sales, at 30–35% EBITDA margins. The pending merger of promoter-group assets would add 418 acres of land plus ready Futurex 2 and Nextown inventory; on a merged basis this already adds about ₹250 crore a year of bookings. Two genuinely new lines are small so far: a business-to-business permanent transit camp vertical in Kanjurmarg (₹840 crore project GDV, of which the company's share is ₹286 crore), and society and cluster redevelopment in Versova and Sewri (₹900 crore GDV, launches within two years). Monte South Commercial (₹3,400 crore GDV) is due to launch in FY28. Still unproven: the Adani deal must close, the merger needs final NCLT sanction, approvals are needed for redevelopment and the land banks, and the large Monte South phases (Tower D and the commercial tower) have not yet been launched or sold. Two figures have shifted between documents: the Tower D GDV rose from ₹1,600 crore in the August presentation to ₹1,800 crore in the November one, and the Monte South remaining value is given as about ₹7,000 crore on the call versus about ₹6,500 crore in the presentation.",
+  "nothing_new_because": null
+ }
+}

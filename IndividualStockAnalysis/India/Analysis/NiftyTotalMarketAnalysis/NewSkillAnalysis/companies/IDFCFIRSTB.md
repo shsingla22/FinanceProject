@@ -146,11 +146,11 @@ From the documents:
 - *call of 30 Oct 2026* — “But this impact of the El Nino and the drought in Maharashtra, Karnataka, etcetera, we want to watch it much more carefully and cautiously before we make new comments.”
 - *call of 30 Oct 2026* — “the impact is broadly sort of neutral on the CET-1 ratio.”
 
-**Across the industry** (Private Sector Bank): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Private Sector Bank): of the 18 other companies read, 78% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

@@ -1,0 +1,728 @@
+{
+ "symbol": "SHAILY",
+ "stamp": "da9a1470d43589e78377ba95e7f60259",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:43:09",
+ "usage": {
+  "input": 111099,
+  "output": 18989,
+  "seconds": 150
+ },
+ "cost_usd": 0.824176,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1088.0,
+   "sales_prev_ttm_cr": 920.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 320.0,
+   "sales_growth_latest_quarter": 0.24513618677042803,
+   "opm_pct": 30.0,
+   "industry": "Plastic Products - Consumer",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 469
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106849835",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747430",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643023",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106541030",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447031",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106835116",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-08",
+    "title": "Investor presentation",
+    "doc_id": "106733491",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106447503",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Updates — 'Initmation of receipt of \"Top 50 Innovative Company\" award by Confederation of Indian Industry'.",
+    "doc_id": "106472469",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Shaily Engineering Plastics Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532235",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106544524",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Submission of Outcome of Board Meeting held on May, 19 2026 as per Reg.30 of SEBI LODR 2015",
+    "doc_id": "106629820",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 19, 2026.",
+    "doc_id": "106629841",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 19, 2026.",
+    "doc_id": "106629912",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Disclosure of material issue — Shaily Engineering Plastics Limited has informed regarding Grant of 3000 Employee Stock Options",
+    "doc_id": "106630289",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Disclosure of material issue — Shaily Engineering Plastics Limited has informed regarding Allotment of 40,155 Employee Stock Options",
+    "doc_id": "106630309",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Appointment — Appointment of Mr Chi Hung Kam as Other of the company w.e.f. May 20, 2026.",
+    "doc_id": "106630382",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \" Shaily Engineering Plastics Limited Announces Regulatory Approval & Launch of Customer Combination Product Incorporating its ShailyPen Neo Device Technology \".",
+    "doc_id": "106631413",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Saturday August 8, 2026",
+    "doc_id": "106733451",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 8, 2026",
+    "doc_id": "106733453",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106733495",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Shaily Engineering Plastics Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834929",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Disclosure of material issue — Shaily Engineering Plastics Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106835024",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Disclosure of material issue — Shaily Engineering Plastics Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106850693",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Shaily Engineering Plastics makes precision injection-moulded plastic parts and devices from seven plants in Gujarat. It reports three segments. Healthcare (pen injectors, auto-injectors and other drug-delivery devices for pharma companies) had Q2 FY27 revenue of ₹175 crore, which was 55% of sales. Consumer (mainly home-furnishing components exported to Europe and the US, plus FMCG and other parts) had ₹116 crore. Industrial (automotive, appliances, power tools, LED lighting, consumer electronics and semiconductor trays) had ₹29 crore. Consolidated revenue was ₹320 crore at a 31.9% EBITDA margin, and exports were 62.9% of H1 FY27 revenue.",
+  "new": [
+   {
+    "name": "Generic GLP-1 (semaglutide) pen injectors",
+    "kind": "product",
+    "what": "Shaily's own patented pen platforms, Harmony and Neo, are now sold commercially for generic semaglutide. Customers launched in India in March 2026, then in Canada and Brazil, and the company has a USFDA tentative approval with a partner. This has made healthcare the company's largest segment: healthcare revenue grew 78% in Q2 FY27, and the company delivered 10.4 million devices in that quarter. The device business existed before (insulin and other pens), but the generic GLP-1 wave is what is new and driving growth.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Supplies for launches began in Q3 FY26. The India launch was in March 2026 and the Canada launch in May 2026.",
+    "numbers": {
+     "revenue_cr": 175,
+     "revenue_period": "Q2 FY27 (whole Healthcare segment; H1 FY27 ₹318 crore)",
+     "share_of_sales_pct": 55,
+     "growth_pct": 78,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Exceed full-year FY27 guidance of 36 million devices. For FY28 the analyst asked about 50 million, and management said 'give or take, 15% is what we're targeting ... It's not a guidance.'",
+     "market": "'between semaglutide and tirzepatide, you have 1.5 billion devices potentially being made every year'"
+    },
+    "numbers_note": "The revenue figure is for the whole Healthcare segment, which also includes insulin and other therapies. Management put the FY27 device split at roughly 70% GLP-1 and 30% other.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Healthcare is already 55% of Q2 FY27 sales (₹175 crore of ₹320 crore). H1 FY27 healthcare revenue was ₹318 crore, up 81%, and was led by GLP-1 pens.",
+    "earnings_effect": "Higher margin than the rest of the business. Gross margin rose as revenue from the company's own patented pen platforms grew. Management expects to hold margins despite 10–15% price erosion that is built into contracts, because utilisation is only about 52% and operating leverage has yet to come through.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Healthcare contributed 55% of revenue compared with 38% a year ago."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have delivered 10.4 million devices in the quarter and remain on track to exceed our full year guidance of 36 million devices."
+     },
+     {
+      "doc": "T1",
+      "quote": "Now I'm very confident we will be able to maintain our margins."
+     }
+    ],
+    "watch": "Several risks remain: device price erosion as generic drug makers compete, possible Chinese copycat pens, the regulatory fortunes of customers, and only three markets have launched so far."
+   },
+   {
+    "name": "Indian pen-injector capacity doubling (two 25-million-pen lines)",
+    "kind": "capacity",
+    "what": "The company is adding two high-speed pen-assembly lines of 25 million pens each at its Gujarat site. This takes installed pen capacity to about 75–80 million a year, up from about 30–40 million. The first line came in around March 2026 and had start-up and rejection problems. The second line was entering qualification in November 2026, with sales from it expected from December 2026.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "The first line was being qualified from February to March 2026. The second line was being qualified from November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 125,
+     "target": "Total installed pen injector capacity of approximately 75 million pens per annum. Management stated that it is 'more or less fully backed by commercial contracts'.",
+     "market": null
+    },
+    "numbers_note": "The ₹125 crore is the FY26 healthcare capacity investment stated in the Q2 FY26 call (T5). The documents give capacity as about 75 million (T2) and 80 million (T4).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management said to think of 2–2.5x fixed-asset turnover on its investment. Applied to the ₹125 crore spend, that gives roughly ₹250–310 crore, or about 23–29% of ₹1,088 crore of sales. This revenue is the same healthcare revenue described in the GLP-1 item, not an addition to it.",
+    "earnings_effect": "Management says scaling automated lines should let it keep or raise healthcare margins as manual overhead falls.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "As committed earlier, our additional 25 million pen capacity is expected to become operational by end of September, taking our total installed pen injector capacity to approximately 75 million pens per annum."
+     },
+     {
+      "doc": "T1",
+      "quote": "So it starts qualification next week. If all goes well, we should be in a position to start selling from that capacity in December."
+     }
+    ],
+    "watch": "The first line took months longer than planned to reach speed, and the second line has already slipped from the end-of-September date given in August."
+   },
+   {
+    "name": "Abu Dhabi pen and auto-injector plant",
+    "kind": "capacity",
+    "what": "The company is building its first overseas manufacturing plant, in Abu Dhabi. It will make about 75 million pens and auto-injectors a year using only high-speed 16-cavity lines. A wholly owned subsidiary for it was incorporated on 6 November 2026. Management says about half the capacity is already backed by customer commitments, and that the plant serves regulated markets and business continuity.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced in February 2026. The subsidiary was incorporated on 6 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 350,
+     "target": "Commercial sales by end of FY28; capacity of 75 Mn pens annually",
+     "market": "Aimed at markets opening up in Europe in 2028, insulin, and markets opening globally in 2030–31"
+    },
+    "numbers_note": "The capex is AED 130–150 million, which the company translates as ₹300–350 crore (T4) and about ₹350 crore (P1).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The company's stated 2–2.5x asset-turnover rule on ₹300–350 crore of investment implies ₹600–875 crore at full use. However, the plant only starts selling at the end of FY28, and management warns first-year utilisation could be very low. Three years out, only part of that can show up against today's ₹1,088 crore.",
+    "earnings_effect": "This is an investment phase funded by internal accruals and debt. Management cites lower operating and expatriate talent costs in Abu Dhabi than in India, but gives no margin figure.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The planned investment is in the range of AED130 million to AED150 million, translating to about INR300 crores to INR350 crores to build a capacity of approximately 75 million pen injectors -- pen/auto-injectors per year."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think we've said roughly 50%, 55% is kind of commitments and indication on that kind of that capacity."
+     },
+     {
+      "doc": "F017",
+      "quote": "Company has been incorporated in Abu Dhabi, UAE on November 06, 2026."
+     }
+    ],
+    "watch": "Execution abroad is unproven, about half the capacity is not yet committed, and management admits it is already eating into its schedule buffer."
+   },
+   {
+    "name": "Consumer electronics precision components",
+    "kind": "business_line",
+    "what": "Shaily has entered high-precision, small internal plastic components for consumer electronics devices assembled in India. Commercial supplies to a first customer began in Q4 FY26. A second, new customer awarded 5 components, which start supply between Q3 and Q4 FY27. Management calls this a major scale-up opportunity over the next 36 months and plans a new plant in southern India.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Commercial supplies began in Q4 FY26 (January–March 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "To an analyst's question on reaching $10 million revenue: '24 to 30 months is the short answer. Again, this is not a guidance.'",
+     "market": "Management said it 'could be a $20 million business or could be a $100 million business, I really don't know' (Nov 2025)"
+    },
+    "numbers_note": "$10 million is about ₹85 crore at an assumed ₹85 per US$, because the documents give no exchange rate. The capex is stated as ₹80–100 crore (T2) and about ₹100 crore, possibly ₹80–120 crore (T1).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The stated projection is about $10 million (roughly ₹85 crore) within 30 months of August 2026. That is about 8% of the ₹1,088 crore last-twelve-month sales, and less of a larger future total.",
+    "earnings_effect": "Margins will be low until the business reaches scale. Management expects them to be below healthcare but well above home furnishings once scaled. About ₹100 crore of capex is needed.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "I'm pleased to share that we successfully commenced commercial supplies to our consumer electronics customer during Q4 FY '26."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think 24 to 30 months is the short answer. Again, this is not a guidance. So this is what our projections look like. We think we can get to that number within 30 months."
+     },
+     {
+      "doc": "T4",
+      "quote": "The margin is not going to be healthcare margins, but I'd say certainly higher than our home furnishings, much, I would say, higher than our home furnishings business."
+     }
+    ],
+    "watch": "Revenue is not disclosed, the business depends on a few unnamed customers, and the southern plant has not yet been announced."
+   },
+   {
+    "name": "Semiconductor trays and packaging",
+    "kind": "business_line",
+    "what": "Shaily signed a supply agreement with a large Korean maker of semiconductor trays, which serves over 150 customers globally. Under it, Shaily will make JEDEC trays, carrier tapes and wafer boxes in conductive plastic for chip-packaging plants (OSAT units) in India, and possibly export to the partner. It is investing about ₹5 crore in an existing facility. Trial production is set for Q3 FY27 and commercial shipments for Q4 FY27.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "The supply agreement was announced in May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5,
+     "target": "Commercial shipments from Q4 FY27",
+     "market": "A consumable needed 'in millions', made by fewer than a dozen companies globally. Management gives no size for the Indian market."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declines to give volumes or revenue. It says demand depends on how fast Indian chip-packaging plants ramp up, and it is starting with small capacity.",
+    "earnings_effect": "Expected to be better than the average margins of the consumer and industrial businesses.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We would start trial production of Semiconductor Packaging in Q3 FY27, expect to start commercial shipments in Q4."
+     },
+     {
+      "doc": "T2",
+      "quote": "Semiconductor Trays, I think we have mentioned that we are looking at investing about INR5 crores in our existing facility, which would meet initial requirements."
+     },
+     {
+      "doc": "T1",
+      "quote": "From a margin perspective, our take is that it will be better than the average margins on the consumer or the industrial business."
+     }
+    ],
+    "watch": "Demand depends on Indian chip plants that are not yet fully running, and management says it will not be cheaper than competing suppliers."
+   },
+   {
+    "name": "Innovator (originator) pharma customers",
+    "kind": "customer_class",
+    "what": "Shaily has so far supplied generic drug makers and is now trying to win large global originator pharma companies for next-generation GLP-1 and other molecules. It has hired dedicated business-development heads in Europe and North America, is taking part in requests for quotation, and markets newer platforms such as Axiom Max to them. No agreement has been signed yet.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Pursued since at least 2025. Business-development heads were appointed in 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'by the end of calendar '27, we should be able to crack 1 or 2 innovators'",
+     "market": "'at a minimum 50 million pens to 100 million pens is the potential for innovators to come in' (Feb 2026)"
+    },
+    "numbers_note": "The timing has slipped. In February 2026 management said a signing could come in calendar 2026, in August 2026 it said within 4–6 quarters, and the latest call says by end of calendar 2027.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says revenue starts 3–4 years after a win. A win by end-2027 would therefore bring little or no revenue within three years.",
+    "earnings_effect": "Not stated, beyond management saying it does not intend to sell on a cost-plus basis.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I'm fairly confident that, yes, by the end of calendar '27, we should be able to crack 1 or 2 innovators."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's going to be a 3- to 4-year journey before you see revenue flow in."
+     }
+    ],
+    "watch": "No innovator contract exists, and the expected signing date has repeatedly moved out."
+   },
+   {
+    "name": "Toby Reusable auto-injector",
+    "kind": "product",
+    "what": "This is a two-step reusable auto-injector for weekly GLP-1 therapy. A single-use syringe pod clips onto a driver that the patient reuses for over 200 injections. Management says it cuts material, energy use, shipping and cold-chain load, and targets originator pharma companies. It was launched at the CPHI exhibition in October 2026 with about 80% of development done, and the company is seeking a partner.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Shown at the CPHI exhibition in October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "'over 1 billion injectors that end up in the landfill every year' from Mounjaro/Zepbound and Wegovy"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is no customer, and management says 'we don't know what the market looks like.'",
+    "earnings_effect": "Management expects the same or possibly higher profitability than existing devices.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Toby Reusable was just launched at CPHI. It's a product where we have completed potentially 80% of development."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we have a very nice solution where I think you maintain either same or higher possibly profitability, but providing a very, very unique solution to the customer"
+     }
+    ],
+    "watch": "Development is not finished and no partner has signed."
+   },
+   {
+    "name": "Emergency-use auto-injector",
+    "kind": "product",
+    "what": "This is an auto-injector for emergency drugs such as epinephrine, built on the Toby platform with automatic needle insertion and a very high reliability requirement. Shaily is developing it for 2 active customers. Clinical batches are due at the end of 2027, and the earliest commercial production would be around the end of calendar 2028.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "In development for about 18 months as of August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Clinical batches due end of 2027; earliest commercialisation end of calendar 2028",
+     "market": "Volumes of 'mid-single-digit millions to high single digit, maybe low double-digit millions' at a device price of $6–10"
+    },
+    "numbers_note": "$6–10 per device is about ₹510–850 at an assumed ₹85 per US$. No revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Commercial production starts at the earliest at the end of 2028, so little can show in three years. No revenue target is stated.",
+    "earnings_effect": "Management describes it as high risk and high reward, with a high-value device, but gives no margin figure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have 2 active customers on emergency use for whom we are developing this product."
+     },
+     {
+      "doc": "T2",
+      "quote": "So think of it this way, something like emergency use would be mid-single-digit millions to high single digit, maybe low double-digit millions."
+     }
+    ],
+    "watch": "The product must prove 99.999% reliability and clear clinical and regulatory steps before any revenue."
+   },
+   {
+    "name": "Mira on-body injector for oncology biologics",
+    "kind": "product",
+    "what": "This is an on-body injector for large-volume, high-viscosity biologics, aimed at oncology drugs moving from intravenous infusion to injection under the skin. It was prototyped 2–3 years ago. Management says it is close to finalising a customer, after which clinical batches would take 14 months.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Prototyped about 2–3 years before August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Device price of $15 to $25 or $35, at 'very low millions, maybe 1 or 2' units"
+    },
+    "numbers_note": "Prices are in US$ and are not converted, because no revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is no customer yet, and management says it has no clear answer on total volume.",
+    "earnings_effect": "Management says margins in supply are 'far higher than that of GLP-1s', but the product needs high upfront capex and development cost.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I think we're close to finalizing a customer for the on-body Mira, post which we will have a 14-month time line to deliver clinical batches"
+     }
+    ],
+    "watch": "No customer has signed, and any revenue is several years away."
+   },
+   {
+    "name": "Eye applicator",
+    "kind": "product",
+    "what": "This is a healthcare applicator for a single customer for regulated markets. It replaces a product that customer currently imports. It has completed qualification, and supply is expected around the turn of Q3 to Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Machines were commissioned around May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or market figure, and there is one customer.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Eye applicator has just completed qualifications. We should be in supply by the end of this quarter, early next quarter."
+     },
+     {
+      "doc": "T3",
+      "quote": "We've done for a single customer at the moment."
+     }
+    ],
+    "watch": "It depends on a single customer, and its size is undisclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-02-25",
+    "what": "Manufacturing and commercial supply agreement for pen injectors, with supply over 4 years",
+    "customer": "Large domestic pharma company (not named)",
+    "value_cr": 423,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "The size of the contract is approx. Rs. 423 crores"
+   },
+   {
+    "date": "2026-05-20",
+    "what": "Supply agreement to manufacture and supply semiconductor trays",
+    "customer": "A Korean semiconductor tray company (not named)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "We have signed a supply agreement with the Korean company for the manufacture and supply of semiconductor trays."
+   },
+   {
+    "date": "2026-08-10",
+    "what": "Orders for 5 consumer electronics components from a new customer",
+    "customer": "New consumer electronics customer (not named)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "We also onboarded a new customers with orders covering 5 Consumer Electronic components."
+   },
+   {
+    "date": "2026-02-13",
+    "what": "2 new GLP-1 customers onboarded and 2 new pen-injector contracts with global pharma, one of them with a completely new customer",
+    "customer": "Global pharma companies (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "In the Healthcare segment, beyond the upcoming facility, we have onboarded 2 new customers for GLP-1s and have also additionally signed 2 new contracts with Global Pharma for the manufacture and supply of pen injectors."
+   },
+   {
+    "date": "2026-10-30",
+    "what": "2 new contracts for the company's own patented device platforms in Q2 FY27",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "During the quarter, we signed 2 new contracts for these platforms and launched our latest"
+   },
+   {
+    "date": "2026-08-10",
+    "what": "2 new device platform projects in Q1 FY27",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "also signed 2 new platform projects, further strengthening our long-term product pipeline."
+   },
+   {
+    "date": "2026-10-30",
+    "what": "Business confirmation for 7 new power-tool products and new knobs from an appliance customer",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "During the quarter, we received business confirmation for 7 new power tool products and new knobs from an Appliance customer."
+   },
+   {
+    "date": "2026-08-10",
+    "what": "Global project from an FMCG customer and new business in LED lighting",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "In Q1 FY27, we secured a global project from an FMCG customer and also won new business in the LED lighting segment."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-20",
+    "kind": "technology_tie_up",
+    "with": "A Korean semiconductor tray maker (not named) that serves 150+ customers globally",
+    "what": "Shaily will contract-manufacture JEDEC trays, carrier tapes and wafer boxes by replicating the partner's manufacturing process, and may export to the partner in Korea and Taiwan.",
+    "opens": "Entry into the semiconductor packaging-consumables supply chain in India",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "we have tied up with a Korean partner who are now the large players in this segment of the market and work with around 150-plus customers globally."
+   },
+   {
+    "date": "2026-05-20",
+    "kind": "partnership",
+    "with": "Orbicular Pharmaceutical Technologies",
+    "what": "Strategic partner whose customer launched generic semaglutide in Canada using the ShailyPen Neo platform. The product is also sold in India and has USFDA tentative approval.",
+    "opens": "Regulated-market launches (Canada, and potentially the US) for Shaily's pen platform",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "of drug delivery systems, today announced that its strategic partner Orbicular"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Semaglutide patents are expiring in a first wave of markets, and generic launches in India, Canada and Brazil are lowering drug prices and widening patient access, which raises demand for delivery devices.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "With semaglutide patent protection expiring in the first wave of markets, generic competition is gaining momentum."
+   },
+   {
+    "condition": "Only a handful of pen makers exist globally, so device supply is tight and is being allocated against firm, take-or-pay commitments.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "So I would assume that supply is limited and supply will only happen with firm commitments."
+   },
+   {
+    "condition": "Competition among generic drug makers is pushing down device prices, although the erosion is built into long-term contracts.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "There is pricing pressure. And for all the long-term contracts that we currently have in place, a) price erosion has already been built into that contract."
+   },
+   {
+    "condition": "Conflict in West Asia has raised polymer and freight costs. These are passed on to customers with a lag of 2–4 months.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Development in West Asia continued to impact freight cost and polymer prices, while demand for home furnishings in Europe and the U.S. remained subdued."
+   },
+   {
+    "condition": "Weak demand for home furnishings in Europe and the US cut Consumer segment revenue by 19% in H1 FY27.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Performance reflected softer demand in home furnishings across Europe and United States, our largest export markets for the business."
+   }
+  ],
+  "summary": "The biggest new thing at Shaily is that its own pen-injector platforms now serve the generic semaglutide (GLP-1) launches, which began in India in March 2026 and then Canada and Brazil. This has turned healthcare into 55% of sales (₹175 crore in Q2 FY27, up 78%) and is already a major part of the business, with management confident of beating its FY27 guidance of 36 million devices. Capacity is the main constraint. A second 25-million-pen line in India should start selling in December 2026, and a roughly ₹300–350 crore, 75-million-pen Abu Dhabi plant (subsidiary incorporated November 2026, about half the capacity committed) is due to sell from the end of FY28. Two businesses that are new to the company are at an early stage. Consumer electronics components started supplying in Q4 FY26, with a projection of about $10 million (roughly ₹85 crore, about 8% of current sales) within 30 months and about ₹100 crore of capex. Semiconductor trays, made under a Korean tie-up with ₹5 crore of capex, start commercial shipments in Q4 FY27 with no size given. Further out are a reusable auto-injector, an emergency-use auto-injector, an on-body oncology injector and hoped-for originator pharma customers, none of which will bring meaningful revenue within about three years. On earnings, healthcare carries the higher margins, and management says it can hold them despite 10–15% price erosion because utilisation is only about 52%. The unproven parts are line ramp-up, device pricing as generics compete, Abu Dhabi execution, and whether the electronics and semiconductor businesses reach scale.",
+  "nothing_new_because": null
+ }
+}

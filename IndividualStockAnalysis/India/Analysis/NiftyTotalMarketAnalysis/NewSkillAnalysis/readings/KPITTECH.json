@@ -1,0 +1,1002 @@
+{
+ "symbol": "KPITTECH",
+ "stamp": "51d91a5816f373bf850c7249d4b46f4a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:46:20",
+ "usage": {
+  "input": 150146,
+  "output": 21513,
+  "seconds": 172
+ },
+ "cost_usd": 1.030844,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6694.0,
+   "sales_prev_ttm_cr": 6133.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1691.0,
+   "sales_growth_latest_quarter": 0.06486146095717893,
+   "opm_pct": 16.0,
+   "industry": "Computers - Software & Consulting",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 481
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106843037",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106725198",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106621461",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106524612",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448013",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106831867",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106715127",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 10, 2025",
+    "doc_id": "106434492",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — KPIT Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106434501",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "General Updates — Update on Strategic Investment in N-Dream AG.",
+    "doc_id": "106448012",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — Update on acquisition of Caresoft.",
+    "doc_id": "106449812",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Cessation — KPIT Technologies Limited has informed the Exchange that Mr. B V R Subbu (DIN: 00289721) completed his 2nd term as an Independent Director of the Company on January 15, 2026, and consequently has ceased to be a Director of the Company w.e.f. the end of business hours of said date.",
+    "doc_id": "106498365",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "General Updates — request received from Promoter for Reclassification.",
+    "doc_id": "106500080",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-18",
+    "title": "General Updates — Update on request received from Promoters on Reclassification.",
+    "doc_id": "106500265",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — Grant of Options to eligible employees of the Company.",
+    "doc_id": "106510315",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — KPIT Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106510967",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Appointment — Appointment of Mr Parag Shah as Non- Executive Independent Director of the company w.e.f. January 29, 2026.",
+    "doc_id": "106511038",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Change in Management — Appointment of Mr. Anup Sable as Chief Operating Officer (COO) and Key Managerial Personnel of the Company.",
+    "doc_id": "106511053",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — submission of application for reclassification of Promoters.",
+    "doc_id": "106516724",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — Update on N Dream AG ( N-Dream ) Subsidiary of the Company.",
+    "doc_id": "106564473",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — Grant of Options to eligible employees of the Company.",
+    "doc_id": "106603363",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — Approval for Reclassification of two promoters of the Company from Promoter Category to Public Category.",
+    "doc_id": "106605058",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — KPIT Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106610911",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Acquisition — Acquisition of strategic stake in Cymotive Technologies LTD (\"Cymotive\"), a leading automotive cybersecurity specialist headquartered in Israel.",
+    "doc_id": "106610994",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — - Outlook for Q1FY27 and for the remainder of the year.",
+    "doc_id": "106681737",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Clarification on Outlook for Q1FY27 and for the remainder of the year'.",
+    "doc_id": "106682688",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Other Restructuring — Update on voluntary liquidation & dissolution of Somit Solutions Inc., wholly owned step-down subsidiary of KPIT Technologies (UK) Limited, wholly owned subsidiary of the Company.",
+    "doc_id": "106696861",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — Grant of 8,000 Options to the eligible employees covered under the KPIT Technologies Limited - Restricted Stock Unit Plan 2022",
+    "doc_id": "106713720",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — KPIT Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715108",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — authorization to determine materiality of an event or information and make disclosures to the Stock Exchange(s) with effect from July 29, 2026.",
+    "doc_id": "106715141",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Change in Management — changes in Directors and Senior Management of the Company.",
+    "doc_id": "106715366",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — Business Responsibility and Sustainability Report for FY 2025-26.",
+    "doc_id": "106727410",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — the Company will be sending a letter providing a web link of the Annual Report 2025-26 to those Members who have not registered their e-mail addresses with the Registrar & Share Transfer Agent /Depository Participant",
+    "doc_id": "106731867",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — KPIT Technologies Limited 9th AGM to be held on August 31, 2026 - Response to Institutional Investor Advisory Services India (IiAS) Voting Recommendation",
+    "doc_id": "106752708",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — KPIT Technologies Limited 9th Annual General Meeting to be held on August 31, 2026 - Response to Stakeholders Empowerment Services (SES) Voting Recommendations",
+    "doc_id": "106755711",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Reconstitution of Nomination and Remuneration (HR) Committee of the Board.",
+    "doc_id": "106757211",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI LODR - adjudication order from the Office of the Collector of Stamps",
+    "doc_id": "106759014",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — the grant of 54,100 Options to the eligible employees covered under the KPIT Technologies Limited - Restricted Stock Unit Plan 2022",
+    "doc_id": "106831000",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — KPIT Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106831828",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 28, 2026.",
+    "doc_id": "106831835",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Appointment — Appointment of Independent Director, Mr. Anant Talaulicar - Chairman of the Board, on the Board of KPIT Technologies Inc., material subsidiary of the Company w.e.f. October 28, 2026.",
+    "doc_id": "106831889",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Acquisition — KPIT Technologies Limited has informed the Exchange that the Board of Directors of the Company approved the proposal of incorporation of a wholly owned subsidiary of the Company in Vietnam.",
+    "doc_id": "106831890",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Sale or disposal — KPIT Technologies Limited has informed the Exchange that the Board of Directors of the Company approved the Strike-off of Somit Solutions Limited, wholly owned step-down subsidiary of the Company.",
+    "doc_id": "106831891",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Cessation — KPIT Technologies Limited has informed the Exchange that Prof. Rajiv Lal (DIN: 09360601) completed his 2nd term as an Independent Director of the Company on October 31, 2026, and consequently he has ceased to be a Director of the Company w.e.f. the end of business hours of said date.",
+    "doc_id": "106838441",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'change in the address of the Corporate Office of the KFin Technologies Limited, Registrar and Share Transfer Agent with effect from December 1, 2026.",
+    "doc_id": "106843088",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "KPIT Technologies sells software engineering, integration and validation services, and a growing set of software products, to vehicle makers (OEMs) and some Tier-1 suppliers, mainly for software-defined vehicles. In Q2 FY27 revenue was US$176.8 million (₹1,691 crore). Passenger cars were US$132.36 million (about 75%) and commercial vehicles, meaning trucks and off-highway, were US$39.98 million (about 23%). By geography, Europe was US$74.47 million (about 42%), the US US$62.40 million (about 35%), Japan-Korea-China (JKC) US$31.01 million (about 18%) and Southeast Asia-India-Middle East-Africa (SIMA) US$8.93 million (about 5%). Fixed-price work is 70.6% of revenue, and the company is moving from services toward 'solutions and products' built around its AI platform, Beacon.",
+  "new": [
+   {
+    "name": "Trucks and off-highway (software-defined machines)",
+    "kind": "business_line",
+    "what": "KPIT has pushed into trucks and especially off-highway machines (construction, mining, agriculture), where makers are starting their first software-defined machine (SDM) programs. It won a long-term off-highway program in North America worth over US$50 million, has 3 off-highway clients and is adding 2 more, and has 2 further SDM consulting engagements. This vertical is growing while passenger cars shrink, and it offset most of the fall at the two largest clients.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Expansion into trucks and off-highway decided in FY26 ('last year we decided that we will expand into truck and off-highway as a segment', May 2026 meet)",
+    "numbers": {
+     "revenue_cr": 382,
+     "revenue_period": "Q2 FY27 (quarter)",
+     "share_of_sales_pct": 22.6,
+     "growth_pct": 27.3,
+     "order_book_cr": null,
+     "order_value_cr": 425,
+     "target": "We believe that there is going to be growth ... increasing revenue over the midterm in off-highway, absolutely no two ways about it (no number given)",
+     "market": "Truck spend is concentrated in about five OEMs outside China; off-highway makers are '15 years behind' in software investment (no value stated)"
+    },
+    "numbers_note": "Commercial vehicle revenue is US$39.98 million in Q2 FY27. It is converted at about ₹95.6/US$, the rate implied by that quarter's reported ₹16,909.66 million on US$176.8 million. The order value is the 'in excess of 50 million' North American off-highway deal at ₹85/US$, so it is a minimum.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The vertical is already 22.6% of quarterly revenue (US$39.98m of US$176.8m). It grew 27.3% year on year while total US$ revenue fell 2.2%, so continued faster growth would take it above 25% within about three years.",
+    "earnings_effect": "Not stated specifically. Management says trucks and off-highway will contribute 'to our top line and bottom line increasingly going forward'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "off highway and Commercial has grown 27% year-on-year and 17.6% quarter-on-quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "off-highway is somewhat new to us, so we already have 3 clients and we're adding 2 more."
+     },
+     {
+      "doc": "T2",
+      "quote": "Number two, we have opened seven different OEMs in off-highway segment."
+     }
+    ],
+    "watch": "Growth is still concentrated in about three off-highway clients, and the truck market has been sluggish for several quarters."
+   },
+   {
+    "name": "Products and solutions (Beacon, Technica, i-Dart, N-Dream)",
+    "kind": "product",
+    "what": "KPIT is shifting from billing for engineering effort toward reusable solutions and licensed products, all built on its Beacon AI platform. Products named include Technica validation tools, i-Dart aftersales, N-Dream in-car gaming and Cymotive cybersecurity. Product revenue grew 25% year on year in Q2 FY27 while services were flat. Management wants these to become about half of revenue, and says they drive the planned margin increase.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built over roughly the last four years; made the central strategy in FY26-FY27",
+    "numbers": {
+     "revenue_cr": 935,
+     "revenue_period": "FY26 (about US$110 million)",
+     "share_of_sales_pct": 15,
+     "growth_pct": 25,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "target": "50% revenue share to be achieved from solutions and product; We expect 30% year-on-year revenue growth in solution and products",
+     "market": null
+    },
+    "numbers_note": "The 'about 110 odd million' FY26 figure came from an analyst at the May 2026 meet. The CEO replied 'Yeah, absolutely'. It is converted at the default ₹85/US$. The 25% growth is for products only, for Q2 FY27 year on year. The company does not yet report product revenue separately.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "About 15% of FY26 revenue today. Management targets 50% in about three years, which an analyst put at roughly US$550-600 million against about US$1 billion of total revenue. Even the stated 30% a year growth alone would push the share past 25%.",
+    "earnings_effect": "Higher margin than services. Management ties the medium-term EBITDA target of 22-24% to this mix shift, against 17.8% in Q2 FY27. Q2 FY27 EBITDA rose 60 bps 'largely' because of the higher product contribution. Development spend is rising, and ₹118 million was capitalised in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So overall services revenue has been flattish, but Products have grown 5% quarter-on-quarter and 25% year-on-year."
+     },
+     {
+      "doc": "T3",
+      "quote": "We expect 30% year-on-year revenue growth in solution and products, and we hope it will increase over the period."
+     },
+     {
+      "doc": "T3",
+      "quote": "So we expect the EBITDA to be between 22% to 24% from where we are today."
+     }
+    ],
+    "watch": "Reaching 50% needs the segment to grow three to four times in three years. Part of it comes from relabelling converted services contracts, and the numbers are not yet disclosed separately."
+   },
+   {
+    "name": "AI-first delivery and the Beacon AI platform",
+    "kind": "technology",
+    "what": "KPIT has built Beacon, a 'mobility intelligence' AI platform. It uses Beacon internally to deliver projects, and plans to license it to OEMs, with Microsoft as a go-to-market partner. About 9% of revenue now comes from projects built on AI. The platform has over 9,000 users, more than 5 million transactions in the quarter, and 12,000 engineering agents built.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "AI organisation built over the last few years; Microsoft partnership announced around January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 9,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "target": "we expect this to go up significantly",
+     "market": null
+    },
+    "numbers_note": "The 9% overlaps with the products-and-solutions bucket. It is not additional revenue.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Already about 9% of revenue (roughly ₹150 crore a quarter on ₹1,691 crore), and management expects it to rise 'significantly'. No target is given.",
+    "earnings_effect": "Expected to raise productivity and margins on fixed-price work. The company has also flagged near-term cannibalisation of existing services revenue.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Roughly around 9% of the revenues come from what we call AI first projects."
+     },
+     {
+      "doc": "T1",
+      "quote": "There are more than 9,000 users of the AI platform, our overall AI product."
+     },
+     {
+      "doc": "T4",
+      "quote": "The second thing is also on AI, we announced the partnership with Microsoft."
+     }
+    ],
+    "watch": "AI-led productivity can shrink billable work faster than new revenue arrives; the company cited about US$20 million of cannibalised revenue earlier."
+   },
+   {
+    "name": "SIMA region: India, Southeast Asia, Middle East",
+    "kind": "geography",
+    "what": "KPIT split SIMA out as a separate region in FY27 because it sees this as its largest growth opportunity. India was historically very small for KPIT. Growth now comes from Indian OEMs and from global OEMs building cars for India. The board approved a wholly owned subsidiary in Vietnam, and KPIT has opened a Hanoi technology centre and signed a regional MoU with Vietsol.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "India push 'starting this financial year' (FY27); Vietnam subsidiary approved 2026-10-28",
+    "numbers": {
+     "revenue_cr": 85,
+     "revenue_period": "Q2 FY27 (quarter)",
+     "share_of_sales_pct": 5.1,
+     "growth_pct": 41.3,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "target": "India, we will be Almost doubling, it's a small base, but doubling the revenue",
+     "market": "India expected to become the number 3 vehicle market, possibly number 2 in ten years (management view)"
+    },
+    "numbers_note": "SIMA revenue is US$8.93 million, converted at about ₹95.6/US$, the rate implied by Q2 FY27 reported revenue. India alone was about 4% of revenue in May 2026.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "SIMA is 5.1% of quarterly revenue and growing 41% year on year. India is about 4% and management expects it to roughly double this year, which would put the region in the 5-10% range.",
+    "earnings_effect": "Management says it will lead with products and solutions in these markets, which it calls 'a lot more profitable for KPIT'. No figures are given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, we do believe that SIMA offers the largest opportunity for growth for us."
+     },
+     {
+      "doc": "F035",
+      "quote": "the Board of Directors of the Company approved the proposal of incorporation of a wholly owned subsidiary of the Company in Vietnam."
+     }
+    ],
+    "watch": "The base is small and quarterly SIMA revenue swings with one-off product sales; Q4 FY26 had a significant product sale and Q1 FY27 fell 41%."
+   },
+   {
+    "name": "Chinese OEMs and Tier-1s as customers",
+    "kind": "customer_class",
+    "what": "KPIT now has engagements with Chinese OEMs and Tier-1s inside China, and it sells Technica products there. It is building a delivery centre in Vietnam with a large Chinese Tier-1 to serve a Chinese OEM's global programs, and it has put its N-Dream gaming platform into Zeekr vehicles. Management also says it is in early talks with three Chinese OEMs expanding in Europe.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Two Chinese OEM engagements reported by early 2026; Vietnam centre and Zeekr win disclosed October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "target": null,
+     "market": "China described as a 30 million passenger car market with close to 100 OEMs"
+    },
+    "numbers_note": "Management declined to give China's share of revenue and said only that it 'is similar to India' (about 4%).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order value or target is given for Chinese customers. Management says 'we will be very patient with China'.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "now we have two clear Chinese OEM engagements, which even though the revenues are not that great, I'm very proud about it."
+     },
+     {
+      "doc": "T1",
+      "quote": "Number 2, we are actually building a centre along with one large Chinese Tier 1."
+     }
+    ],
+    "watch": "Revenues are still small, and Chinese engineering firms are strong local competitors."
+   },
+   {
+    "name": "Caresoft acquisition: vehicle engineering and cost reduction",
+    "kind": "acquisition",
+    "what": "KPIT bought Caresoft (US, UK, Mexico, Italy), which does vehicle benchmarking, mechanical engineering and manufacturing consulting. KPIT uses it to sell cost-reduction work to OEMs and to win off-highway and commercial vehicle clients. The deal added about 800 people and moved KPIT beyond pure software.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Initial consideration paid August 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Total consideration is up to US$157 million, including US$15 million variable. That is about ₹1,335 crore at the default ₹85/US$. Caresoft's revenue is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no stated Caresoft revenue. The consideration was cut from US$191 million to US$157 million after 'changes in the macros business environment'.",
+    "earnings_effect": "It added amortisation and notional interest on the deferred consideration, and it has higher receivable days (DSO) than KPIT's core business. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "the parties together renegotiated & finalized the total consideration amount for acquisition of Caresoft up to US$ 157 Million (including US$ 15 Million variable pay based on achievement of revenue and other business synergy milestones)."
+     },
+     {
+      "doc": "T2",
+      "quote": "we have done an acquisition Caresoft some time back. And now we are leveraging that for cost reduction programs, and we will do that more actually."
+     }
+    ],
+    "watch": "Revenue came in lower than expected at closing, and the synergy payout depends on milestones that have not been disclosed."
+   },
+   {
+    "name": "N-Dream / AirConsole in-car gaming",
+    "kind": "acquisition",
+    "what": "KPIT raised its stake in N-Dream, a Swiss cloud gaming platform sold to OEMs on a per-vehicle licence, to 90%. It launched in India with Tata Motors on the Sierra.ev and in Zeekr cars for the global market. It is KPIT's first per-vehicle royalty product.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Initial 13% stake 2023; majority control 2025; India launch around July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "target": "we expect it to be about three million vehicles next year",
+     "market": null
+    },
+    "numbers_note": "The stake purchases were €6.5m, €16.35m and €2.82m. They are not converted because no euro rate is stated for them. Revenue is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is stated. Management calls it 'a small acquisition relatively' with high growth and profitability potential.",
+    "earnings_effect": "It caused a higher share of losses in Q2 FY26 because of one-off write-offs. Management says it has high profitability potential. No figures are given.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "KPIT’s subsidiary N-Dream (Brand : AirConsole) entered the Indian market through an exclusive launch with Tata Motors Passenger Vehicles on the all-new Sierra.ev"
+     },
+     {
+      "doc": "T2",
+      "quote": "And the business model here is per vehicle we charge. License model."
+     }
+    ],
+    "watch": "Per-vehicle licence revenue depends on vehicle volumes and is likely small against a ₹6,700 crore revenue base."
+   },
+   {
+    "name": "Cymotive automotive cybersecurity stake",
+    "kind": "acquisition",
+    "what": "In May 2026 KPIT bought a strategic stake in Cymotive, an Israeli automotive cybersecurity firm co-founded with Volkswagen's software unit, and made the initial payment in Q2 FY27. Cymotive's solution is already in millions of VW Group vehicles. KPIT plans to take it to other OEMs.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Board approval 2026-05-06; initial payment Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 95.4,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order_value_cr field holds the Q2 FY27 cash outflow for the Cymotive investment, ₹954 million. It is not a sales order.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated. Management said Cymotive's revenue came down after Cariad moved work to India.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "Acquisition of strategic stake in Cymotive Technologies LTD (\"Cymotive\"), a leading automotive cybersecurity specialist headquartered in Israel."
+     },
+     {
+      "doc": "T1",
+      "quote": "There was an acquisition payment of Cymotive in the sense the initial payment of Cymotive about a billion."
+     }
+    ],
+    "watch": "Revenue has depended on one OEM group, and selling to other OEMs is unproven."
+   },
+   {
+    "name": "Qorix middleware joint venture",
+    "kind": "partnership",
+    "what": "Qorix is an equity-accounted associate that owns KPIT's middleware products (KSAR Classic, KSAR Adaptive and a Performance Stack). The OEM architecture programs it was built for have been pushed out from 2028 to 2029-30. KPIT is now looking at robotics and other adjacencies for it, and at more partners.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Set up in the last two to three years; delay disclosed through FY26-FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "KPIT's share of Qorix's loss was ₹156 million (₹15.6 crore) in Q2 FY27 and ₹140 million in Q1 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Qorix is equity-accounted, so it does not add to KPIT's reported sales. Its main market has slipped to 2029-30.",
+    "earnings_effect": "It is a loss-making drag on profit. The company says the loss is 'expected to reduce from Q3'.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Share of loss from Qorix at ₹ 156M (Q1 - ₹ 140M)- due to revenue delay."
+     },
+     {
+      "doc": "T1",
+      "quote": "Those are mostly scheduled to happen by 2029-'30 now."
+     }
+    ],
+    "watch": "Losses may continue for years if OEM architecture programs slip further."
+   },
+   {
+    "name": "Micromobility (two- and three-wheelers)",
+    "kind": "business_line",
+    "what": "KPIT revived a micromobility practice for two-wheelers, three-wheelers and last-mile vehicles, starting in India. It signed a partnership with Hero and reports some early wins.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Revived around late 2025 / early 2026 after a six-year pause",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given. Management only says that by 2032 it will be 'a very big part of the business'.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "In terms of micro-mobility, we have done a partnership with Hero Group, HMC HIVE."
+     },
+     {
+      "doc": "T2",
+      "quote": "We already have some wins, which is in the area of last mile connectivity."
+     }
+    ],
+    "watch": "There are no revenue figures, and software spend per vehicle in two-wheelers is likely low."
+   },
+   {
+    "name": "Energytech and deep tech (data centres, defence, robotics)",
+    "kind": "business_line",
+    "what": "KPIT is creating specific offerings for energy technology, starting from existing client work such as data-centre work for Cummins, and for deep tech such as defence, robotics and drones. It has signed a defence R&D MoU with IIT Ropar. Management expects early successes in two to three quarters but a meaningful impact only later.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Offerings being created as of October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given. Management says 'we are not factoring any significant growth right now'.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So these are the two areas where we are now creating specific offerings."
+     },
+     {
+      "doc": "T2",
+      "quote": "The second is the data center opportunity where some of our clients like Cummins or some other clients are engaged meaningfully."
+     },
+     {
+      "doc": "P1",
+      "quote": "IIT Ropar and KPIT Technologies signed an MoU to collaborate on defence research, development and indigenization."
+     }
+    ],
+    "watch": "These are still plans and offerings, with no stated customers or revenue."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-05-07",
+    "what": "Total contract value of engagements closed in Q4 FY26, led by off-highway, commercial and traditional clients",
+    "customer": null,
+    "value_cr": 2966.5,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "The key highlight, if you want to ask me, is the 349 million worth increments closed during the quarter."
+   },
+   {
+    "date": "2026-07-29",
+    "what": "Total contract value of new engagements won in Q1 FY27 (connected, digital cockpit, autonomous, aftersales, CV); about ₹2,434 crore at the ₹94.7/US$ rate implied by Q1 revenue",
+    "customer": "European and American car and CV OEMs, an Asian car OEM",
+    "value_cr": 2434,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Strong Wins - TCV of new engagements won during Q1FY27 : $ 257 million"
+   },
+   {
+    "date": "2026-10-28",
+    "what": "Total contract value of new engagements won in Q2 FY27; about ₹2,036 crore at the ₹95.6/US$ rate implied by Q2 revenue",
+    "customer": "American car and CV OEMs, European car OEMs, an Asian car OEM",
+    "value_cr": 2036,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Strong Wins - TCV of new engagements won during Q2FY27 : $ 213 million"
+   },
+   {
+    "date": "2025-11-10",
+    "what": "Multi-year, multi-domain deal with a European OEM, described as a three-digit US$ million value over three years",
+    "customer": "A European OEM",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "But right now, I would say, put it as a three digit number over three years."
+   },
+   {
+    "date": "2026-05-07",
+    "what": "Long-term software-defined machine program (current and next generation) with a North American off-highway OEM, over US$50 million (over about ₹425 crore at ₹85/US$)",
+    "customer": "An off-highway OEM in North America",
+    "value_cr": 425,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "It's a long-term partnership in excess of 50 million, focus on large-scale software-deﬁned transformation."
+   },
+   {
+    "date": "2026-05-07",
+    "what": "Next-generation digital cockpit platform delivered through a Japanese Tier-1 to 3 OEMs, rising to 5",
+    "customer": "A leading Japanese Tier-1",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "This is the second thing is leading Japanese tier one and to deliver the next generation of digital cockpit."
+   },
+   {
+    "date": "2026-07-29",
+    "what": "Exclusive per-vehicle licence launch of AirConsole in-car gaming on the Sierra.ev",
+    "customer": "Tata Motors Passenger Vehicles",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P2",
+    "quote": "KPIT’s subsidiary N-Dream (Brand : AirConsole) entered the Indian market through an exclusive launch with Tata Motors Passenger Vehicles on the all-new Sierra.ev"
+   },
+   {
+    "date": "2026-10-28",
+    "what": "N-Dream in-car gaming placed in Zeekr vehicles for the global market",
+    "customer": "Zeekr (Geely Group)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Zeekr, which is part of Geely Group. We have put our N-Dream in car gaming in there."
+   },
+   {
+    "date": "2026-01-30",
+    "what": "Second Chinese OEM client won",
+    "customer": "A Chinese OEM",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "You might have seen this time, this is the second OEM we have won which is a Chinese OEM, which we are very proud of."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-06",
+    "kind": "acquisition",
+    "with": "Cymotive Technologies (Israel)",
+    "what": "Strategic stake in an automotive cybersecurity specialist co-founded with VW Group's software unit",
+    "opens": "In-vehicle and off-board cybersecurity products already deployed in millions of vehicles",
+    "value_cr": 95.4,
+    "doc": "F017",
+    "quote": "Acquisition of strategic stake in Cymotive Technologies LTD (\"Cymotive\"), a leading automotive cybersecurity specialist headquartered in Israel."
+   },
+   {
+    "date": "2025-11-19",
+    "kind": "acquisition",
+    "with": "Caresoft (US, UK, Mexico, Italy)",
+    "what": "100% acquisition for up to US$157 million (about ₹1,335 crore at ₹85/US$)",
+    "opens": "Vehicle engineering, benchmarking, cost reduction and manufacturing consulting, plus leads in off-highway and commercial vehicles",
+    "value_cr": 1334.5,
+    "doc": "F004",
+    "quote": "the parties together renegotiated & finalized the total consideration amount for acquisition of Caresoft up to US$ 157 Million (including US$ 15 Million variable pay based on achievement of revenue and other business synergy milestones)."
+   },
+   {
+    "date": "2025-11-17",
+    "kind": "acquisition",
+    "with": "N-Dream AG (Switzerland)",
+    "what": "Stake raised to 90% through KPIT UK",
+    "opens": "Per-vehicle licensed in-car gaming and cockpit experiences",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "taking the total of KPIT group shareholdings to 88.9% in N-Dream at a consideration of EURO 16.35 million."
+   },
+   {
+    "date": "2026-01-30",
+    "kind": "partnership",
+    "with": "Microsoft",
+    "what": "AI partnership; Microsoft recognised KPIT as a frontier partner",
+    "opens": "Global go-to-market for the Beacon AI platform in automotive",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "The second thing is also on AI, we announced the partnership with Microsoft."
+   },
+   {
+    "date": "2026-01-30",
+    "kind": "partnership",
+    "with": "Hero Group (HMC HIVE)",
+    "what": "Micromobility partnership",
+    "opens": "Two- and three-wheeler and last-mile vehicle software in India",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "In terms of micro-mobility, we have done a partnership with Hero Group, HMC HIVE."
+   },
+   {
+    "date": "2026-10-28",
+    "kind": "partnership",
+    "with": "A large Chinese Tier-1 (subsidiary of a large Chinese OEM)",
+    "what": "Joint delivery centre in Vietnam",
+    "opens": "Delivering a Chinese OEM's global programs outside China",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Number 2, we are actually building a centre along with one large Chinese Tier 1."
+   },
+   {
+    "date": "2026-10-28",
+    "kind": "mou",
+    "with": "Vietsol",
+    "what": "MoU on mobility software and engineering services",
+    "opens": "OEM programs across Vietnam, Malaysia, Thailand, Indonesia and the Philippines",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "KPIT and Vietsol signed an MoU to collaborate on mobility software and engineering services across Vietnam, Malaysia, Thailand, Indonesia and the Philippines."
+   },
+   {
+    "date": "2026-10-28",
+    "kind": "mou",
+    "with": "IIT Ropar",
+    "what": "Defence research and indigenisation MoU",
+    "opens": "A first step into defence as a deep-tech adjacency",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "IIT Ropar and KPIT Technologies signed an MoU to collaborate on defence research, development and indigenization."
+   },
+   {
+    "date": "2025-11-10",
+    "kind": "technology_tie_up",
+    "with": "Helm.ai",
+    "what": "Minority investment in a California autonomous-driving software company",
+    "opens": "Autonomous driving stack expertise for integration work, including off-highway",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "However, we had the payouts in terms of Caresoft acquisition, investment into Helm.ai, and of course, the dividend payment."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "European passenger car OEMs are under heavy margin and market-share pressure from Chinese competition and US tariffs, and are cutting costs sharply. Two of KPIT's largest clients cut programs, causing a roughly 13% year-on-year decline in those accounts.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Yes, actually all the PASSCAR OEMs in Europe are looking to further cut their costs dramatically as their margins continue to drop, as they drop their market share specifically in China."
+   },
+   {
+    "condition": "New vehicle architecture (Gen 4) programs have been pushed from 2028 to 2029-30, which delays demand for middleware and Qorix.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Those are mostly scheduled to happen by 2029-'30 now."
+   },
+   {
+    "condition": "European OEMs are consolidating suppliers and moving work from high-cost local vendors to India-based partners, which KPIT expects to benefit from in H1 of next year.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, I believe by the end of first quarter next year, the consolidation process will be meaningfully concluded, is what I think."
+   },
+   {
+    "condition": "Truck and off-highway makers are starting their first software-defined machine programs, following the path passenger cars took about four years ago.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Especially they are going through the change or transformation which pass car went through 4 years back."
+   },
+   {
+    "condition": "AI-led engineering raises productivity but cannibalises some existing billable services revenue in the near term.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "In terms of headwinds, AI-led transformation led to nearterm cannibalization in some areas."
+   }
+  ],
+  "summary": "Three new things matter at KPIT, alongside its core business of automotive software services for European, US and Japanese car makers. The first and largest is trucks and off-highway machines. This vertical is already about 23% of revenue (US$40 million, about ₹382 crore in Q2 FY27), is growing 27% a year, and offset most of a roughly 13% drop at its two largest passenger car clients. The second is a push into products and AI-led solutions built on its Beacon platform. These were about 15% of FY26 revenue, with products growing 25% and AI-first projects about 9% of revenue. Management targets about 50% of revenue from this bucket and links it to a 22-24% EBITDA margin goal, against 17.8% now. The third is the SIMA region, led by India and Vietnam, which is only about 5% of revenue but growing 41%. Smaller bets include the Caresoft, Cymotive and N-Dream acquisitions, micromobility, energytech and defence, and Chinese OEM customers. Most of these have no disclosed revenue, and Qorix, the middleware associate, is a loss of about ₹15.6 crore a quarter. Unproven are the three-to-four-fold growth needed in products and solutions, whether AI cannibalises services faster than it adds revenue, and the timing of the promised recovery from Q4 FY27, which management says will come without giving numbers.",
+  "nothing_new_because": null
+ }
+}

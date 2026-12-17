@@ -1,0 +1,829 @@
+{
+ "symbol": "GRAVITA",
+ "stamp": "732fa6b7c287a4560d2c174a66fb7035",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:01:31",
+ "usage": {
+  "input": 110439,
+  "output": 13183,
+  "seconds": 102
+ },
+ "cost_usd": 0.705416,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5092.0,
+   "sales_prev_ttm_cr": 4109.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1427.0,
+   "sales_growth_latest_quarter": 0.3774131274131274,
+   "opm_pct": 9.0,
+   "industry": "Industrial Minerals",
+   "broad_industry": "Minerals & Mining",
+   "market_value_rank": 557
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106838037",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717776",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106616466",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106507920",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106830896",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-27",
+    "title": "Investor presentation",
+    "doc_id": "106712140",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106446599",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106470142",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106473752",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106475869",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Gravita India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106503860",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Appointment — Appointment of Mr Bhupendra Kumar Dak as Non- Executive Independent Director of the company w.e.f. March 16, 2026.",
+    "doc_id": "106503869",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"Gravita India Limited ventures into Lithium-Ion Battery Recycling at Mundra\".",
+    "doc_id": "106506749",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 09, 2026.",
+    "doc_id": "106526690",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106526701",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Gravita signs binding term sheet for acquisition of Rasthriya Metal Industries Limited\".",
+    "doc_id": "106526720",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106526741",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106541394",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Press Release — a press release dated February 25, 2026, titled \"Expansion in production capacity at Mundra plant of Gravita\".",
+    "doc_id": "106544827",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106544859",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Updates — 'Intimation pursuant to Regulations 30 and 31A of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"Listing Regulations\") - Demise of Dr. Mahavir Prasad Agarwal, Promoter of the company'.",
+    "doc_id": "106553709",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106556249",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Press Release — a press release dated March 12, 2026, titled \"Global recycling leader Gravita India has signed Definitive Agreements to acquireRashtriya Metal Industries Limited\".",
+    "doc_id": "106556374",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Resignation — Resignation of Mr Satish Kumar Agrawal as Non- Executive Independent Director of the company w.e.f. March 18, 2026.",
+    "doc_id": "106561439",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Resignation — Resignation of Mr Vijay Kumar Pareek as Other of the company w.e.f. March 31, 2026.",
+    "doc_id": "106561610",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106589558",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106591783",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Gravita India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106613395",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106613449",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled \"Gravita India Limited to Set up Copper Recycling Plant at Mandvi, Gujarat\".",
+    "doc_id": "106613502",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106614864",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106626531",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106632232",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Press Release — a press release dated Jun 17, 2026, titled \"Company sMundra plant has received prestigious LME brand Accreditation\".",
+    "doc_id": "106665957",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Gravita India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106711893",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106711899",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Closure of operations — Closure of operations",
+    "doc_id": "106711905",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106750199",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Press Release — a press release dated August 19, 2026, titled \"The Company has planned to Set up Copper Recycling Plant at Mundra, Gujarat.\".",
+    "doc_id": "106750206",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'Business Responsibility and Sustainable Report (BRSR)'.",
+    "doc_id": "106766215",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'Book closure'.",
+    "doc_id": "106766295",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106766497",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106803407",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 05, 2026.",
+    "doc_id": "106806959",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106806969",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Acquisition — Intimation for incorporation of Step down Wholly Owned Subsidiary of the Company",
+    "doc_id": "106811825",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Acquisition — The Company has approved the subscription to the Rights Issue of Rashtriya Metal Industries Limited (RMIL) by subscribing to the equity shares offered under the Rights Issue.",
+    "doc_id": "106821205",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106828354",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Gravita India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106830633",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — the financial results for the quarter and half year ended 30th September 2026.",
+    "doc_id": "106830684",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — Gravita India Limited has informed the Exchange that our Registrar and Share Transfer Agent, i.e. KFin Technologies Limited has informed the Company regarding a change in its Corporate Office address with effect from December 01st 2026.",
+    "doc_id": "106873032",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Updates — 'Clarification and Rectification of typographical error in the LR Report of theConsolidated financial results for the quarter and half year ended September 30, 2026'.",
+    "doc_id": "106882833",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Gravita India recycles scrap into metal and plastic products. Its main business is lead: it turns used batteries and other lead scrap into refined lead and customised lead alloys, which it sells to battery makers and other buyers in India and abroad. It also recycles aluminium, plastic and rubber, and it runs a turnkey recycling-plant business, with plants in India, Africa, Sri Lanka, the Dominican Republic and Romania. Since March 2026 it also makes copper and copper-alloy products such as strips, sheets, brass cups and coin blanks through its acquired subsidiary RMIL, which supplied ₹420 crore of the ₹1,427 crore Q2 FY27 revenue (about 29%). Value-added products were 64% of revenue, and FY26 revenue was ₹4,265 crore.",
+  "new": [
+   {
+    "name": "Copper and copper-alloy products via the RMIL acquisition",
+    "kind": "acquisition",
+    "what": "In March 2026 Gravita bought about 99.44% of Rashtriya Metal Industries Ltd (RMIL), a copper and copper-alloy maker founded in 1946. RMIL has a 31,200 MTPA plant at Sarigam, Gujarat, and sells strips, sheets, foils, brass cups for ammunition and coin blanks to electrical, defence and coinage customers. It is already the main reason consolidated revenue grew 38–42% in each of the last two quarters while lead volumes fell. Gravita is also putting a further ₹94.42 crore into RMIL through a rights issue, and plans to debottleneck the plant and later double its capacity.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Definitive agreements signed and acquisition completed on 12 March 2026; the stake was raised to 99.44% in April 2026.",
+    "numbers": {
+     "revenue_cr": 420,
+     "revenue_period": "Q2 FY27 (Q1 FY27: ₹376 crore)",
+     "share_of_sales_pct": 29.4,
+     "growth_pct": 12,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "EBITDA of around ₹65–70 per kg for the next few quarters, rising to ₹80–90 per kg in 2–3 years once own recycling backward integration is in place. Utilisation to reach 65–70% in 2–3 quarters. Copper capacity to double to around 60,000 MTPA in 3 years.",
+     "market": null
+    },
+    "numbers_note": "The 29.4% share is computed as ₹420 crore ÷ ₹1,427 crore. The 12% growth is the H1 FY27 sales increase the company states for the copper segment. The acquisition price was ₹559.08 crore for 98.95%, and the presentation gives ₹561.84 crore for 99.44%. This is an acquisition price, not capex. RMIL reported FY26 revenue of ₹1,040 crore and EBITDA of ₹82 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "RMIL already supplies about 29% of quarterly sales (₹420 crore of ₹1,427 crore). Management plans to lift utilisation from 50% to 65–70% and to double capacity to about 60,000 MTPA within three years.",
+    "earnings_effect": "Lower margin in percentage terms than the group: RMIL's EBITDA margin was 8.5% against the group's roughly 10%. Profit per tonne is high and rising: copper EBITDA rose from ₹55,151 per tonne in Q1 FY27 to ₹84,671 per tonne in Q2 FY27. Management says the Q2 figure was helped by one-off high-value orders. Working capital lengthens because more copper scrap is now imported from the US. Guidance has risen over the year: the T3 call gave about ₹45,000 per tonne now and ₹65,000 later, the T2 call gave about ₹55,000 per tonne, and the T1 call gives ₹65–70 per kg near term and ₹80–90 per kg later.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "RMIL contributed INR420 crores to consolidated revenue during Q2 FY27 with an EBITDA margin of 8.5%."
+     },
+     {
+      "doc": "F016",
+      "quote": "representing ~98.95% of the paid-up share capital of RMIL for a total consideration of INR 559.08 Crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "In copper, we expect that for the next few quarters, you will have a sustainable number of around INR65 to INR70 per kg."
+     }
+    ],
+    "watch": "Q2's jump in profit per tonne partly came from one-off specialty orders, and going beyond 65–70% utilisation needs about three years of further capex."
+   },
+   {
+    "name": "Copper scrap recycling plants at Mandvi and Mundra",
+    "kind": "capacity",
+    "what": "Gravita is building a 29,400 MTPA copper recycling plant at Mandvi, Gujarat, for about ₹160 crore, due within about 12 months. In August 2026 it also announced a further 59,200 MTPA of copper recycling capacity at Mundra for about ₹64 crore, to be commissioned in phases by March 2029. Most of the output is meant to feed RMIL as backward integration, which is the basis for the higher copper margin guidance.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Mandvi was announced on 7 May 2026 and Mundra on 19 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 224,
+     "target": "Mandvi to be commissioned within the next 12 months. Mundra capacity to be commissioned in phases by March 31, 2029. Copper EBITDA to rise to ₹80–90 per kg once backward integration is in place.",
+     "market": null
+    },
+    "numbers_note": "The capex figure is the sum of ₹160 crore (Mandvi) and ₹64 crore (Mundra).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (29,400 plus 59,200 MTPA) but no revenue figure. The company says most of the output will go into RMIL rather than to outside buyers, so how much it adds to external sales cannot be sized.",
+    "earnings_effect": "Management expects higher copper margins from backward integration, with ROCE in the 20%+ range for the combined copper business. The plants will also need more working-capital debt, which management put at a peak of about ₹800–900 crore.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At Mandvi, Gujarat, work is progressing on our 29,400 metric ton per annum copper recycling facility with an estimated investment of approximately INR160 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "At Mundra, we have announced plans to add 59,200 metric tons per annum of copper recycling capacity with an estimated investment of approximately INR64 crores to be funded through internal accruals."
+     },
+     {
+      "doc": "T3",
+      "quote": "Major part would go into RMIL only."
+     }
+    ],
+    "watch": "Mandvi still awaits its licence to operate, and the margin benefit depends on building Gravita's own scrap-yard network in developed countries."
+   },
+   {
+    "name": "US scrap sourcing subsidiary (Gravita Recyclers USA)",
+    "kind": "geography",
+    "what": "In October 2026 Gravita incorporated Gravita Recyclers USA Inc. to set up its own scrap yards, mostly leased, in the US and neighbouring countries. The yards will buy copper and battery scrap and ship it to its Indian plants. This is a new sourcing geography: until now Gravita has bought copper scrap from the US through aggregators, and little lead scrap from there. The move also reduces dependence on Gulf scrap, which was disrupted by the West Asia conflict.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "The board approved it on 5 October 2026 and the subsidiary was incorporated in October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Fully operational over the next 1 to 2 years.",
+     "market": null
+    },
+    "numbers_note": "Initial capital is US$50,000, which is about ₹0.43 crore at an assumed ₹85 per US$; the document gives no exchange rate.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says the subsidiary is a sourcing arm and will not generate revenue directly.",
+    "earnings_effect": "Management says sourcing through its own yards gives about 2–3% additional margin compared with buying from aggregators. Capex is small because the yards will be leased, but working capital will be needed.",
+    "evidence": [
+     {
+      "doc": "F042",
+      "quote": "Company has incorporated Gravita Recyclers USA Inc. as a Wholly owned subsidiary of the company."
+     },
+     {
+      "doc": "T1",
+      "quote": "So it is not going to generate the revenue directly. But yes, it will help us to reduce the scrap collection costs."
+     },
+     {
+      "doc": "T1",
+      "quote": "give you around 2% to 3% additional margins after taking care of all the expenses that you incur in operating those scrap yards."
+     }
+    ],
+    "watch": "The US has no operations yet, and battery scrap there costs more than in Africa."
+   },
+   {
+    "name": "Lithium-ion battery recycling",
+    "kind": "technology",
+    "what": "In January 2026 Gravita commissioned a 6,000 MTPA pilot lithium-ion battery recycling plant at Mundra for about ₹14 crore. The plant produces black mass, and the company is doing R&D on a refining stage to extract lithium and other minerals. Management calls it a pilot to learn the technology.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Commissioned in January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 14,
+     "target": "Some volumes in the next 4 to 5 years on a conservative outlook. No lithium-ion revenue is included in the Vision 2030 targets.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management excludes it from its Vision 2030 targets and expects meaningful feedstock only in 4–5 years, so it is very unlikely to be material within three years.",
+    "earnings_effect": "Not stated, beyond its being an investment and pilot phase.",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "is proud to announce the launch of its state-of-the-art lithium-ion battery recycling plant in Mundra, Gujarat with a capacity of 6,000 MTPA."
+     },
+     {
+      "doc": "T3",
+      "quote": "lithium-ion battery is just a pilot project where we are trying to understand the technology."
+     },
+     {
+      "doc": "T1",
+      "quote": "in our Vision 2030, we've not taken any revenue or any inputs from lithium-ion battery revenue for our target for 2030."
+     }
+    ],
+    "watch": "Feedstock depends on EV batteries reaching end of life, and the refining stage is not yet built."
+   },
+   {
+    "name": "Large lead capacity additions at Mundra and Phagi",
+    "kind": "capacity",
+    "what": "Gravita added 80,300 MTPA of lead capacity at Mundra in February 2026 (₹49 crore) and 40,500 MTPA at Phagi, Jaipur, in May 2026 (about ₹30 crore). Installed capacity is now about 4.76–4.97 lakh MTPA, with a target of 8 lakh+ MTPA by FY29. The new capacity has largely gone unused because the West Asia disruption cut scrap supply. Group utilisation was 47% at the end of October 2026, and lead volumes fell about 11% year on year in Q2.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "February 2026 (Mundra) and May 2026 (Phagi).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 79,
+     "target": "Lead volume growth of around 18–20% CAGR for the next three years.",
+     "market": null
+    },
+    "numbers_note": "The capex figure is ₹49 crore plus ₹30 crore. For Phagi, management said 70% utilisation would add around ₹50 crore of revenue per month.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹50 crore a month from Phagi alone is about ₹600 crore a year, roughly 12% of trailing sales of ₹5,092 crore. This is the existing lead business made bigger, not a new business.",
+    "earnings_effect": "Under-use has weighed on ROCE, which management put at about 20%. Lead EBITDA was ₹22,620 per tonne in Q2 FY27, against the ₹19–20 per kg that management calls sustainable.",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "The existing capacity of said unit for Lead recycling has been increased by 80,300 MTPA and as on date after the expansion the total capacity of this unit for Lead recycling will be 1,45,100 MTPA."
+     },
+     {
+      "doc": "F027",
+      "quote": "The existing capacity of said unit for Lead recycling has been increased by 40,500 MTPA and as on date the total capacity of this unit for Lead recycling is 75,819 MTPA."
+     },
+     {
+      "doc": "T1",
+      "quote": "we believe that going forward, the lead would grow at around 18% to 20% for the next three years in volume terms."
+     }
+    ],
+    "watch": "Filling this capacity depends on scrap supply recovering, through new geographies and India's reverse-charge change."
+   },
+   {
+    "name": "LME brand listing for lead (GRAVITA M)",
+    "kind": "customer_class",
+    "what": "In June 2026 the Mundra plant's lead received a London Metal Exchange brand listing. This makes the lead deliverable to LME warehouses worldwide, in addition to MCX. Management says the aim is easier approval from global OEMs and better liquidity, not selling on the exchange.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or customer figure is given for business opened by the listing.",
+    "earnings_effect": "Not stated. Management says selling on the LME itself is less profitable than selling directly to OEMs.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "With this listing, our lead products are now eligible for delivery across all LME-approved warehouses worldwide in addition to our existing deliverability on MCX."
+     },
+     {
+      "doc": "T2",
+      "quote": "Generally, if you have an LME brand, then it gives you -- it's an easier path to an OEM approval."
+     }
+    ],
+    "watch": "No new OEM wins attributable to the listing have been disclosed yet."
+   },
+   {
+    "name": "Rubber (tyre) recycling",
+    "kind": "business_line",
+    "what": "Gravita recycles tyres in Romania, where the plant started selling in Q3 FY26, and it uses tyre pyrolysis oil as fuel at its own plants. A planned rubber plant at Mundra, guided earlier for H1 FY27, has been put on hold so that copper can be prioritised. India rubber is now expected within three years.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Rubber recycling in Europe from 2022 per the company timeline; Romania revenue began in Q3 FY26.",
+    "numbers": {
+     "revenue_cr": 3.5,
+     "revenue_period": "Q3 FY26 (Romania)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "A tyre recycling plant in India within the next three years. EBITDA of around ₹7–8 per kg.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Revenue was about ₹3.5 crore in a quarter, set against quarterly sales of about ₹1,400 crore, and the Indian plant is on hold.",
+    "earnings_effect": "Management guides about ₹7–8 per kg EBITDA, below the ₹19–20 per kg it guides for lead.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "It is a very significant revenue which is coming from our Romania facility, which is just started in this quarter itself, which is almost Rs. 3.5 crores in this quarter itself."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have put the rubber capacities on hold right now, and we are fast tracking copper"
+     },
+     {
+      "doc": "T1",
+      "quote": "we have kind of put it on a back burner right now."
+     }
+    ],
+    "watch": "The business has been deprioritised, and Indian rules restricting imported scrap tyres limit its economics."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-12",
+    "kind": "acquisition",
+    "with": "Rashtriya Metal Industries Limited (RMIL)",
+    "what": "Acquired about 98.95% of RMIL for ₹559.08 crore.",
+    "opens": "Entry into copper and copper-alloy value-added products for electrical, defence and coinage customers.",
+    "value_cr": 559.08,
+    "doc": "F016",
+    "quote": "representing ~98.95% of the paid-up share capital of RMIL for a total consideration of INR 559.08 Crores."
+   },
+   {
+    "date": "2026-04-16",
+    "kind": "acquisition",
+    "with": "Rashtriya Metal Industries Limited (RMIL)",
+    "what": "Bought a further 0.49% of RMIL.",
+    "opens": "Raises Gravita's holding to 99.44%.",
+    "value_cr": null,
+    "doc": "F021",
+    "quote": "the Company's shareholding in Rashtriya Metal Industries Limited has been increased from the current 98.95% to 99.44%."
+   },
+   {
+    "date": "2026-10-17",
+    "kind": "acquisition",
+    "with": "Rashtriya Metal Industries Limited (RMIL)",
+    "what": "Gravita will subscribe to RMIL's ₹94.81 crore rights issue.",
+    "opens": "Funding for RMIL's strategic initiatives and debottlenecking.",
+    "value_cr": 94.42,
+    "doc": "F041",
+    "quote": "the Company has approved to make an additional investment approx. Rs. 94.42 crores or such higher amount as may be required to subscribe to the Rights Issue in the RMIL"
+   },
+   {
+    "date": "2026-10-26",
+    "kind": "acquisition",
+    "with": "Gravita Recyclers USA Inc. (new wholly owned subsidiary)",
+    "what": "Incorporated a US subsidiary to procure scrap.",
+    "opens": "Own scrap yards in the US for copper and battery scrap.",
+    "value_cr": null,
+    "doc": "F042",
+    "quote": "Company has incorporated Gravita Recyclers USA Inc. as a Wholly owned subsidiary of the company."
+   },
+   {
+    "date": "2026-10-08",
+    "kind": "acquisition",
+    "with": "Green Maputo Recyclers, LDA (new step-down subsidiary, Mozambique)",
+    "what": "Incorporated a new step-down wholly owned subsidiary in Mozambique.",
+    "opens": "Additional presence in Mozambique; the filing excerpt does not state its purpose.",
+    "value_cr": null,
+    "doc": "F040",
+    "quote": "has incorporated Green Maputo Recyclers, LDA as a step-down Wholly owned subsidiary of the company."
+   },
+   {
+    "date": "2025-12-24",
+    "kind": "acquisition",
+    "with": "Gravita Europe S.R.L. (Romania)",
+    "what": "Gravita Netherlands BV bought a further 15% of Gravita Europe.",
+    "opens": "Raises control of the European rubber recycling unit from 80% to 95%.",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "As a result of this acquisition, Gravita Netherlands B.V.'s shareholding in Gravita Europe S.R.L. will increase from the current 80% to 95%."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The GST Council has recommended a reverse charge mechanism on scrap bought from unregistered suppliers. This removes an 18% advantage the informal sector had and is already bringing more domestic battery scrap to organised recyclers.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The 57th GST Council has recommended bringing electrical and electronic waste scrap under the reverse charge mechanism for procurement from unregistered suppliers."
+   },
+   {
+    "condition": "The West Asia conflict has cut off Gulf scrap, which was 15–20% of Gravita's supply. Lead volumes fell and new lead capacity went unused.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "I mean the entire gulf from where we used to get around 15% to 20% of our total scrap, we've hardly got anything."
+   },
+   {
+    "condition": "The 7-year compliance window under the battery waste (BWMR/EPR) rules closes around FY29. Management expects a surge in demand for EPR credits, plus an electronic trading platform and audits.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So once this window of 7 years closes, then there will be certainly a surge in demand."
+   },
+   {
+    "condition": "India has removed the import duty on copper scrap, which encourages scrap imports for domestic processing.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Because copper scrap earlier, there was a duty on the copper scrap and then government stopped charging that duty -- import duty on copper scrap rather."
+   },
+   {
+    "condition": "Europe restricts scrap exports. Gravita says its aluminium is sourced mostly within Africa, so it depends little on European scrap.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "And as it is -- if you talk about Europe, all the scrap is banned. They don't export it from Europe."
+   }
+  ],
+  "summary": "The genuinely new thing at Gravita is copper. The March 2026 acquisition of RMIL already supplies about 29% of sales (₹420 crore of ₹1,427 crore in Q2 FY27) and drove revenue growth of nearly 40% while lead volumes fell. Gravita is now building its own copper scrap recycling: 29,400 MTPA at Mandvi for ₹160 crore and 59,200 MTPA at Mundra for ₹64 crore. It has also set up a US subsidiary to source scrap directly. Both steps aim to lift copper profit from about ₹65–70 per kg now to ₹80–90 per kg in 2–3 years, but copper still carries a lower percentage margin (8.5%) than the group and lengthens working capital. Lithium-ion recycling is only a 6,000 MTPA pilot and is excluded from the 2030 targets, and rubber has been shelved in India. Large lead capacity additions are an expansion of the existing business rather than something new, and they sit underused because Gulf scrap supply is disrupted. The new reverse-charge GST rule could help fill them. Still unproven: whether Q2's jump in copper profit per tonne holds without one-off orders, whether the copper recycling plants and US yards deliver the promised integration margin, and when lead scrap supply normalises.",
+  "nothing_new_because": null
+ }
+}

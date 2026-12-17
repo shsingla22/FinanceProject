@@ -1,0 +1,653 @@
+{
+ "symbol": "CENTURYPLY",
+ "stamp": "4ce372adf8ff43c1f7910c744a7365d3",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:36:00",
+ "usage": {
+  "input": 125837,
+  "output": 13738,
+  "seconds": 112
+ },
+ "cost_usd": 0.778108,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6183.0,
+   "sales_prev_ttm_cr": 4893.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1780.0,
+   "sales_growth_latest_quarter": 0.28427128427128423,
+   "opm_pct": 13.0,
+   "industry": "Plywood Boards/ Laminates",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 442
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852396",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106728614",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643130",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528158",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447375",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844873",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-31",
+    "title": "Investor presentation",
+    "doc_id": "106719116",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Century Plyboards (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439109",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106444523",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Century Plyboards (India) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106519335",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 04, 2026.",
+    "doc_id": "106519339",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106519375",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106519376",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106519377",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Cessation — Cessation of Mr Ashok Kumar Goyal as Plant Head Hoshiarpur of the company w.e.f. February 07, 2026.",
+    "doc_id": "106525308",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Cessation — Cessation of Mr Bhargab Dutta as Chief Digital Officer of the company w.e.f. April 01, 2026.",
+    "doc_id": "106525309",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — 'Intimation regarding second 100 days campaign- Saksham Niveshak '.",
+    "doc_id": "106598098",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Century Plyboards (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106636116",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 22, 2026.",
+    "doc_id": "106636141",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 22, 2026.",
+    "doc_id": "106636142",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106636143",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — General UpdatesThis is to inform you that the newly set-up resin manufacturing unit of the Company s step-down subsidiary Century Adhesives & Chemicals Ltd. at Naidupetta in Andhra Pradesh has successfully started its commercial production on 28th May, 2026.",
+    "doc_id": "106644982",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Century Plyboards (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106718945",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 31, 2026.",
+    "doc_id": "106718967",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Cessation — Cessation of Ratan Rajkhowa as Other of the company w.e.f. August 01, 2026.",
+    "doc_id": "106720622",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106720648",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106754416",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — ''.",
+    "doc_id": "106754583",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106781717",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Updates — 'Sustainability Report of the Company for FY 25-26'.",
+    "doc_id": "106825074",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Updates — 'Commencement of commercial production at newly set-up plywood manufacturing unit at Hoshiarpur, Punjab'.",
+    "doc_id": "106839184",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Century Plyboards (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106843920",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106843933",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Updates — ''Incorporation of wholly owned subsidiary of the Company in Singapore.\"",
+    "doc_id": "106878002",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Century Plyboards makes and sells wood panels and interior products in India and abroad. Its main lines are plywood and decorative veneers, sold under brands such as Club Prime, Architect Ply and Sainik; decorative and compact laminates; MDF; and particle board. It also runs a logistics business made up of container freight stations and a port terminal at Kolkata. In the September 2026 quarter, consolidated revenue was ₹1,780 crore. By segment, plywood was ₹971.6 crore (about 55%), MDF ₹376.5 crore (about 21%), laminates ₹223.1 crore (about 12.5%), particle board ₹101.3 crore (about 6%), logistics ₹58.8 crore (about 3%) and others ₹29.9 crore. These shares are worked out from the segment tables in P1.",
+  "new": [
+   {
+    "name": "New continuous particle board plant at Chennai",
+    "kind": "capacity",
+    "what": "The company replaced its old multi-daylight particle board plant, which has been shut and will most likely be scrapped, with a new continuous production line at Chennai. The new line began commercial production in the September 2025 quarter. Particle board crossed ₹100 crore of quarterly revenue for the first time in Q2 FY27, and EBITDA margin excluding forex rose to 7.4% from 3.7% in the previous quarter. Management puts the revenue potential of current capacity at ₹600 crore plus, which would make this a visible new contributor to sales.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Commercial production and sales began in the quarter to September 2025 (T5).",
+    "numbers": {
+     "revenue_cr": 101.3,
+     "revenue_period": "Q2 FY27 (quarter to September 2026)",
+     "share_of_sales_pct": 5.7,
+     "growth_pct": 215.4,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 702.4,
+     "target": "INR600 crores plus based on current pricing; FY27 revenue growth 100%+ with double-digit EBITDA by year end; close to 15% particle board margins towards next year",
+     "market": null
+    },
+    "numbers_note": "The 5.7% share is ₹101.30 crore divided by consolidated revenue of ₹1,780 crore. Capex of ₹702.4 crore is the cumulative line 'Particle Board - Greenfield at Chennai' in the P1 capex table. Management said in T3 that the plant cost about ₹550 crore. Growth is the year-on-year change in net revenue; growth in total income was 211%.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management sizes current capacity (2.4 lakh CBM) at ₹600 crore plus of revenue. That equals about 9.7% of trailing four-quarter sales of ₹6,183 crore, and less than that as total sales grow.",
+    "earnings_effect": "Still dilutive for now. The segment made a loss after depreciation of ₹4.44 crore in Q2 FY27, against an EBITDA margin excluding forex of 7.4%. Margins are rising with utilisation, which is below 70%, and management targets about 15% EBITDA and a 20% ROCE over time.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our Particle Board business crossed the quarterly revenue milestone of INR100 crores for the first time."
+     },
+     {
+      "doc": "T1",
+      "quote": "Currently, there is no further expansion plans that we have in Particle Board. Currently, what we are looking at is INR600 crores plus based on current pricing."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think quarter-on-quarter, you will see particle board margins going up as we increase capacity utilization."
+     }
+    ],
+    "watch": "The segment still makes a loss after depreciation, and its margin depends on filling a plant that is less than 70% utilised in a market that management describes as competitive."
+   },
+   {
+    "name": "Plywood capacity build-out: Hoshiarpur greenfield, brownfield expansions and Uttar Pradesh plant",
+    "kind": "capacity",
+    "what": "The company says its plywood plants run at about 100% utilisation. In response, it is raising plywood capacity by about 30% this year. This comes from a new 60,000 CBM per year plant at Hoshiarpur, which started commercial production on 2 November 2026, and from brownfield expansions at Chennai, Kandla and Guwahati. It also plans a first plywood phase in Uttar Pradesh once it has the land. Part of the new capacity will bring Sainik MR in-house; this product is currently outsourced and is about 8% of plywood revenue.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Hoshiarpur started commercial production on 2 November 2026 (F024). The Uttar Pradesh plywood unit was proposed on 4 February 2026 (F007).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 214.8,
+     "target": "FY27 plywood revenue growth 25%+ with EBITDA 14 to 15%; goal of 15% market share in the coming 5 years, up from about 9.5% to 10%",
+     "market": "Plywood industry growing at 5% to 7%; company market share about 9.5% to 10% at the end of FY26"
+    },
+    "numbers_note": "Capex of ₹214.8 crore is the cumulative 'Plywood at Hoshiarpur' line in the P1 capex table. F007 put Uttar Pradesh plywood at about ₹200 crore for Phase 1 (60,000 CBM) and ₹130 crore for Phase 2 (30,000 CBM). T1 now describes the Uttar Pradesh first phase as about 108,000 cubic metres. No revenue figure is given for the new capacity.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Capacity of 4,06,000 CBM is rising by about 30%, roughly 120,000 CBM. At the Q2 FY27 average plywood realisation of ₹60,297 per CBM, that works out to about ₹720 crore, or roughly 10% of trailing sales of ₹6,183 crore. Hoshiarpur alone is about ₹360 crore. Part of this replaces outsourced Sainik MR rather than adding new sales.",
+    "earnings_effect": "Plywood is the highest-margin segment, at 15.7% EBITDA in Q2 FY27. Management guides 14 to 15% for the year because marketing spend rises in the second half. Debt is said to have peaked, and future capex beyond the Uttar Pradesh plywood unit is to wait until long-term debt falls below 1x EBITDA.",
+    "evidence": [
+     {
+      "doc": "F024",
+      "quote": "This is to inform you that the Company’s newly set-up plywood manufacturing unit at Hoshiarpur, Punjab has successfully started commercial production on 2nd November, 2026."
+     },
+     {
+      "doc": "T3",
+      "quote": "We are increasing our capacity by about 30% within this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "If you see right now, we are at a 100% capacity utilization."
+     }
+    ],
+    "watch": "Growth of 30% has relied partly on a 7% price increase in April and dealer stocking, while the industry grows only 5% to 7%. Some of the new volume also replaces outsourced product, so capacity growth will exceed sales growth."
+   },
+   {
+    "name": "Century Ports terminal at Khidderpore Docks, Kolkata",
+    "kind": "business_line",
+    "what": "A wholly owned subsidiary, Century Ports, began commercial operation of a port terminal at the rejuvenated Khidderpore Docks in Kolkata in Q4 FY26. This extends the company's existing container freight station business. It handled more than 9,000 containers in July 2026. Logistics revenue rose 72.7% year on year to ₹58.8 crore in Q2 FY27. Management calls the business non-core and is open to bringing in a strategic partner.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Commercial operation began in Q4 FY 2025-26 (T3).",
+    "numbers": {
+     "revenue_cr": 58.83,
+     "revenue_period": "Q2 FY27 (quarter to September 2026), whole logistics segment",
+     "share_of_sales_pct": 3.3,
+     "growth_pct": 72.7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 193.4,
+     "target": "Logistics FY27 revenue growth 65%+ with EBITDA 20+%",
+     "market": null
+    },
+    "numbers_note": "Revenue is for the whole logistics segment, which includes the older container freight station business. Capex of ₹193.4 crore is the cumulative 'Century Port' line in the P1 capex table. The two documents give different pictures of profitability: T1 says the business is 'nearing EBITDA breakeven', while P1 shows a logistics segment EBITDA margin excluding forex of 25.5%. The T1 statement probably refers to the port alone, but the documents do not say so.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "FY26 logistics income was ₹159 crore. Growth of 65%+ would take it to about ₹262 crore, or roughly 4% of trailing sales of ₹6,183 crore. Only half of Phase 1 of the port is operating so far.",
+    "earnings_effect": "The P1 segment table shows an EBITDA margin excluding forex of 25.5%, above the group average. T1 says the port is only nearing EBITDA breakeven in its second quarter. Management says the port gives no cost saving to the plywood business.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Century Ports, a wholly owned subsidiary of Century Plyboards India Limited, commenced commercial operation during Q4 FY '25-'26 at the rejuvenated Khidderpore Docks, KPD-1 West at Syama Prasad Mookerjee Port, Kolkata."
+     },
+     {
+      "doc": "T1",
+      "quote": "The logistics segment reported revenue of INR58.8 crores, registering year-on-year growth of 72.7%, and is already nearing EBITDA breakeven in only its second quarter of operation."
+     },
+     {
+      "doc": "T2",
+      "quote": "Having said that, we are looking at maybe if a strategic partner comes in going forward, but it will all have to be at the valuation that is beneficial to Century Plyboards India Limited."
+     }
+    ],
+    "watch": "Management calls the business non-core and may sell a stake, so it may not stay fully within the company."
+   },
+   {
+    "name": "Large-format and compact laminates for export (Badvel plant and new press)",
+    "kind": "product",
+    "what": "The company added larger-format presses at its Andhra Pradesh laminate plant, including a new press commissioned in July 2026 at a cost of about ₹25 crore. It is shifting away from low-value liners toward decorative and compact laminates. Exports of large sizes are winning customers in new geographies. Laminate revenue grew about 20% in Q2 FY27 even though volumes fell, and the margin rose to 11.6%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Larger-capacity presses were added for exports during FY26 (T3). The third press was commissioned at the end of July 2026 (T2).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 25,
+     "target": "Laminates FY27 revenue growth 20%+ with EBITDA 10 to 12%",
+     "market": null
+    },
+    "numbers_note": "The company does not disclose export revenue. The whole laminate segment earned ₹223.11 crore in Q2 FY27, up 19.3% year on year. The ₹25 crore capex is for the third press only, as stated in T2.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Export and large-format revenue is not disclosed. The whole laminate segment is about 12.5% of sales and is guided to grow 20%+.",
+    "earnings_effect": "Better product mix lifted the laminate EBITDA margin excluding forex to 11.6% from 9.5% a year earlier.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On exports, customer addition in new geographies have contributed to volume growth, with larger format products gaining acceptance."
+     },
+     {
+      "doc": "T1",
+      "quote": "Capacity enhancement at both units, including the commissioning of new press at Vardhaman for larger format laminates, has increased production capacity and supported gross margin improvement through better efficiency and product mix."
+     }
+    ],
+    "watch": "Export revenue is not disclosed, and laminate volumes are still falling, so the strength of the new export business cannot be checked."
+   },
+   {
+    "name": "Total Cover Guarantee furniture warranty on premium plywood",
+    "kind": "product",
+    "what": "In 2026 the company launched a 10-year warranty on Club Prime and Architect Ply. It reimburses eligible costs of the furniture built with defective plywood, including laminates, veneers, labour and transport. The launch is backed by a national campaign featuring Aamir Khan. Management says it ran the scheme informally for about two years first and that its claim ratio is 0.06%.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in Q2 FY27; the campaign began in August 2026 (T1, T2).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Total brand and marketing spend is usually 4% to 4.5% of revenue. The company gives no separate figure for this campaign and does not disclose sales of the premium brands.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a warranty attached to existing premium plywood brands, which management does not break out, so it has no separate sales line to size.",
+    "earnings_effect": "Higher marketing spend in Q3 and Q4 is the reason plywood margin guidance is 14 to 15%, against 16.2% in the first half. Claims are said to be small, at a 0.06% claim ratio.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This is India's first comprehensive plywood warranty, extending protection beyond the plywood itself to the customer's overall furniture investment."
+     },
+     {
+      "doc": "T1",
+      "quote": "Going forward, because we will be spending on a campaign that we really believe in, and it was in the planning, it is not something that is out of plan, that is why we said 14%-15% for this year."
+     },
+     {
+      "doc": "T2",
+      "quote": "So our claim ratio is actually 0.06% of our thing."
+     }
+    ],
+    "watch": "Wider awareness of the warranty could push claims above the historical 0.06%, while the marketing cost weighs on plywood margins in the second half."
+   },
+   {
+    "name": "Uttar Pradesh MDF plant (330,000 CBM)",
+    "kind": "capacity",
+    "what": "In February 2026 the board approved a plant in Uttar Pradesh with 330,000 CBM per year of MDF capacity, costing about ₹800 crore, targeted for Q2 FY2028-29. In the latest call, management said there is no firm date and that it will decide later. The plywood phase on the same land comes first. Management has also said large capex will wait until long-term debt falls to within 1x EBITDA.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Board approved the proposal on 4 February 2026 (F007). The latest call (T1) says there is no firm commissioning date.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 800,
+     "capex_cr": 800,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The approximate ₹800 crore investment is from F007. The order_value_cr field repeats the capex because no order value is stated; it should be read as investment, not an order. The F007 timeline of Q2 FY2028-29 has been withdrawn in T1. Land acquisition is still in progress.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is no firm date and no revenue estimate. The company's existing roughly 6 lakh CBM of MDF capacity is sized at about ₹2,000 crore, but the documents give no timing for the new plant.",
+    "earnings_effect": "Not stated. Management expects MDF margins to stay depressed by industry overcapacity until about FY29.",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "considered a proposal for setting up a new unit in the state of Uttar Pradesh for manufacturing of Plywood and Medium Density Fiber boards (MDF)."
+     },
+     {
+      "doc": "T1",
+      "quote": "The MDF plant, we will take a call on it as time progresses. Currently, there is no firm date on commissioning."
+     }
+    ],
+    "watch": "The project has already been deferred and depends on getting the land, on deleveraging and on MDF overcapacity clearing."
+   },
+   {
+    "name": "In-house resin manufacturing unit (Naidupetta, Andhra Pradesh)",
+    "kind": "capacity",
+    "what": "A step-down subsidiary, Century Adhesives & Chemicals, began commercial production at a new resin plant at Naidupetta in Andhra Pradesh on 28 May 2026. Resins and chemicals are inputs whose prices rose sharply during the 2026 geopolitical disruption, so making them in-house could matter for costs.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial production began on 28 May 2026 (F015).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The P1 capex table has a 'Resin Plant' line totalling ₹45.3 crore, but no document explicitly links that line to the Naidupetta unit.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no output, revenue or captive-use figures.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "This is to inform you that the newly set-up resin manufacturing unit of the Company’s step-down subsidiary Century Adhesives & Chemicals Ltd. at Naidupetta in Andhra Pradesh has successfully started its commercial production on 28th May, 2026."
+     }
+    ],
+    "watch": "Management has not said whether the plant supplies only the company's own needs, how much it saves, or whether it will sell resin to others."
+   },
+   {
+    "name": "New overseas subsidiaries in Singapore and Hong Kong",
+    "kind": "geography",
+    "what": "In November 2026 the company announced a wholly owned subsidiary in Singapore. It also announced a Hong Kong step-down subsidiary under Centuryply Furniture Fittings Ltd. Century Impex Pte. Ltd. was incorporated in Singapore on 3 December 2026 with share capital of SGD 10,000. The filings do not state the purpose of either entity.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Intimation on 4 November 2026 (F026); Singapore entity incorporated on 3 December 2026 (F027).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Share capital is SGD 10,000. The documents give no conversion rate and no business plan.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no activity, revenue or investment beyond nominal share capital.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F027",
+      "quote": "It is further informed that Century Impex Pte. Ltd. is not a material subsidiary of the Company."
+     }
+    ],
+    "watch": "The purpose of the entities is undisclosed; they may only serve trading or sourcing."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Government of Odisha",
+    "what": "A memorandum of understanding for a possible plywood plant and an MDF or particle board plant in Odisha. Land has not yet been chosen.",
+    "opens": "A future manufacturing location close to raw material. Management says it does not see this going live within about two years.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "Right now, it is just an MoU that we have done with the government with very, very rough calculations."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "MDF overcapacity. New capacity of 30% plus is being added across the industry over about a year, which compresses prices and margins. Management expects recovery toward 20% margins only from FY29.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "I was saying we're in a typical overcapacity situation here, where till the excess capacity is absorbed, it's very difficult to margins to go back to the erstwhile 20% range."
+   },
+   {
+    "condition": "Geopolitical disruption raised chemical and resin input costs. The company raised plywood prices about 7% in April 2026, while MDF price increases were largely rolled back.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Like I mentioned in MDF, we've already rolled back a large part of the price increase that was taken."
+   },
+   {
+    "condition": "BIS quality control orders have largely stopped imports of plywood and MDF. Making domestic producers comply will take time.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Yes, we've been able to stop the import, but ensuring that the domestic players are BIS compliant is going to take time, and I think government is doing a good job about it."
+   },
+   {
+    "condition": "Timber availability has improved compared with last year.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "No, I think for us, wood availability has in fact improved compared to last year."
+   },
+   {
+    "condition": "The plywood industry grows only 5% to 7%, so the company's 30% growth depends on market-share gains and price increases.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "And answering the second part of the question that is the industry growing and how have we got this growth, the industry is growing at 5% to 7%."
+   }
+  ],
+  "summary": "Little at Century Plyboards is truly new. Most of what has changed is new capacity in businesses it was already in. The most visible change is the new Chennai particle board line. It reached ₹101 crore in quarterly revenue, about 6% of sales, and management sizes it at ₹600 crore plus, roughly 10% of current trailing sales, though it still makes a loss after depreciation. Plywood capacity is rising about 30% this year, through the Hoshiarpur plant that started on 2 November 2026 plus brownfield expansions. At current realisations that capacity is worth roughly ₹700 crore of sales, in the company's highest-margin segment, but part of it only replaces outsourced product. The Kolkata port terminal adds a small logistics business growing about 70%, which management may partly sell. Large-format export laminates, the Total Cover warranty and a new resin plant are smaller extensions whose revenue is not disclosed. The big Uttar Pradesh MDF plant now has no firm date. Against all this, the main industry condition is a strong headwind: MDF overcapacity is expected to keep MDF margins near 10% until about FY29.",
+  "nothing_new_because": null
+ }
+}

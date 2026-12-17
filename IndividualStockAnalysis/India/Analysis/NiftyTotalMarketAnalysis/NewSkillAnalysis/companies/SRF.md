@@ -197,15 +197,17 @@ From the documents:
 - *presentation of 22 Oct 2026* — “Recovery in agrochemical volumes is visible across select pockets”
 - *presentation of 22 Oct 2026* — “Aggressive expansion in new markets helped offset softness in the US market.”
 
+**Across the industry** (Commodity Chemicals): of the 8 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 27 Oct 2025 | CFO: effective | Samir Kashyap takes over from Rahul Jain (external); President & Chief Financial Officer (Key Managerial Personnel). resignation | 25 |
+| 20 Jan 2026 | CFO: effective | Samir Kashyap takes over from Rahul Jain (external); President & Chief Financial Officer. resignation | 25 |
 
-From the filings: “His resignation will be effective from the close of business hours of December 12, 2025 when he would cease to be the President & Chief Financial Officer (Key Managerial Personnel) of the Company.”
+From the filings: “the Board of Directors of the Company today i.e. on January 20, 2026, approved the appointment of Mr. Samir Kashyap as the President & Chief Financial Officer, Key Managerial Personnel of the Company with effect from January 27, 2026.”
 
 ## A newer company
 

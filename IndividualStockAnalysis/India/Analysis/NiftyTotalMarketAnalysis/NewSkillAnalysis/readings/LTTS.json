@@ -1,0 +1,920 @@
+{
+ "symbol": "LTTS",
+ "stamp": "a7881e943c04cf0cca8aebe2c5658130",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:55:58",
+ "usage": {
+  "input": 115348,
+  "output": 14840,
+  "seconds": 117
+ },
+ "cost_usd": 0.758192,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 11625.0,
+   "sales_prev_ttm_cr": 10642.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3040.0,
+   "sales_growth_latest_quarter": 0.12053077773682275,
+   "opm_pct": 19.0,
+   "industry": "IT Enabled Services",
+   "broad_industry": "IT - Services",
+   "market_value_rank": 256
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106827850",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106703190",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106601280",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106502303",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-19",
+    "title": "Investor presentation",
+    "doc_id": "106822017",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-17",
+    "title": "Investor presentation",
+    "doc_id": "106746965",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"L&T Technology Services, Autodesk Partner to Drive Digital Transformation in Process and Manufacturing Industries\"",
+    "doc_id": "106438576",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Appointment — Appointment of Mr. Mritunjay Kumar Singh as Chief Operating Officer of the company w.e.f. November 14, 2025.",
+    "doc_id": "106445313",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Press Release — a press release dated December 01, 2025, titled \"\"L&T Technology Services Transforms Respiratory Diagnostics with NVIDIA AI-Powered Digital Twin Technology \".",
+    "doc_id": "106457801",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Press Release — a press release dated December 10, 2025, titled \"L&T Technology Services, PALFINGER Inaugurate GDC as Part of Multi-Year Engagement to Accelerate Product Development\".",
+    "doc_id": "106464737",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Change in Management — change in Management - Ms. Seema Ghanekar, Chief Segment Officer - Comms, Media, and Tech (Senior Management Personnel) of the Company has superannuated from the services of the Company from close of business hours of December 31, 2025.",
+    "doc_id": "106484519",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — change in the constitution of the Statutory Auditors",
+    "doc_id": "106498158",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Outcome of Board Meeting — L&T Technology Services Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106498220",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Press Release — a press release dated January 15, 2026, titled \"Press Release and Investor Presentation for the quarter and nine months period ended December 31, 2025\".",
+    "doc_id": "106498225",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — L&T Technology Services Limited has attached machine readable unaudited financial results for the quarter and nine months period ended December 31, 2025.",
+    "doc_id": "106499164",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106503479",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Change in Management — resignation of Mr. Rajkumar Ravindranathan as Chief Business Officer - EMEA & RoW (Senior Management Personnel) effective from closure of business hours of January 31, 2026.",
+    "doc_id": "106514990",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Appointment — Appointment of Mr Indrajit Sen as Chief Business Officer Europe & RoW (designated as Senior Management Personnel) of the Company with effect from February 4, 2026.",
+    "doc_id": "106520159",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Change in Management — resignation of Mr. Rajkumar Ravindranathan as Chief Business Officer - EMEA & RoW (Senior Management Personnel) effective from closure of business hours of January 31, 2026.",
+    "doc_id": "106521950",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Change in Management — resignation of Dr. Narayanan Ramanathan as Chief Delivery Officer (Senior Management Personnel) effective from closure of business hours of February 19, 2026.",
+    "doc_id": "106540342",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — General Updates - Clarification sought by BSE on Volume Movement",
+    "doc_id": "106558191",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Press Release — a press release dated March 16, 2026, titled \"L&T Technology Services Launches NVIDIA-Powered AI Lung Digital Twin Platform for Advanced Respiratory Diagnostics\".",
+    "doc_id": "106558268",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — entering into Business Transfer Agreement to sell and transfer the Smart World and Communication Business Unit of the Company comprising of the safe and smart segment and communication segment, on a slump sale basis to AMI Paradigm Solutions Private Limited.",
+    "doc_id": "106568837",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Press Release — a press release dated March 25, 2026, titled \"L&T Technology Services Pivots on Engineering Intelligence, Divests SWC Business\".",
+    "doc_id": "106568839",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — LTTS: L&T Technology Services, a global leader in AI, Digital & ER&D Consulting Services, is partnering with a leading global energy major to be its engineering services and technology partner for its Digital Expertise centre in India for about 500 Engineers",
+    "doc_id": "106592390",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Outcome of Board Meeting — L&T Technology Services Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106597303",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 22, 2026.",
+    "doc_id": "106597308",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Press Release — a press release dated April 22, 2026, titled \"Audited (Consolidated and Standalone) Financial results for the quarter and financial year ended March 31, 2026\".",
+    "doc_id": "106597316",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Appointment — Re-appointment of Mr Alind Saxena (DIN: 10118258) as Executive Director & President Strategic Initiatives and Growth Markets of the company w.e.f. April 26, 2026 up to and including April 25, 2029.",
+    "doc_id": "106597331",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Appointment — Appointment of Mr Rajeev Gupta (DIN: 06782710) as Executive Director and Chief Financial Officer of the company w.e.f. April 22, 2026 up to and including April 21, 2029",
+    "doc_id": "106597332",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Appointment — Appointment of Mr Amitabh Kant (DIN:00222708) as Non- Executive Independent Director of the company w.e.f. April 22, 2026 up to and including April 21, 2031.",
+    "doc_id": "106597333",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — L&T Technology Services Limited has informed the Exchange that the 14th Annual General Meeting of the Company will be held on June 1, 2026",
+    "doc_id": "106597339",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Appointment — Appointment of Ms. Sumithra Gomatam (DIN: 07262602) as Non- Executive Independent Director of the company w.e.f. May 09, 2026.",
+    "doc_id": "106614586",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Updates — 'Integrated Annual Report for FY 2025-26'.",
+    "doc_id": "106616121",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26'.",
+    "doc_id": "106616123",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'Annual Secretarial Compliance Report for FY 2025-26'.",
+    "doc_id": "106616942",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"L&T Technology Services and Emerson Announce a Global Cooperation and Strategic Engagement to Drive Innovation in Engineering Excellence\".",
+    "doc_id": "106617898",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"L&T Technology Services Unveils Europe s First EI Center; Ushers in New Era of Engineering Intelligence for Products, Platforms & Manufacturing\".",
+    "doc_id": "106632728",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Press Release — a press release dated Jun 11, 2026, titled \"L&T Technology Services, Databricks Partner to Deliver Industrial AI at Scale for Asset-Intensive Industries\".",
+    "doc_id": "106660521",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Updates — 'Disclosure under Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Request for re-classification received from Nabha Power Limited'.",
+    "doc_id": "106678377",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Press Release — a press release dated Jun 30, 2026, titled L&T Technology Services Launches Ainfonix TM 4.0 to Unlock Engineering Intelligence Across Process Industries\".",
+    "doc_id": "106681467",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Updates — L&T Technology Services Limited has clarified the Exchange regarding 'Incorrect Reference to L&T Technology Services Limited in Media Report'. The said letter is attached.",
+    "doc_id": "106695553",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Outcome of Board Meeting — L&T Technology Services Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106697516",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Outcome of Board Meeting — completion of term of Mr. Narayanan Kumar as an Independent Director and Re-appointment of Mr. Luis Miranda as an Independent Director of the Company.",
+    "doc_id": "106697517",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Press Release — a press release dated July 14, 2026, titled \"Unaudited (Consolidated and Standalone) Financial Results of the Company for the quarter ended June 30, 2026.\".",
+    "doc_id": "106697524",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Press Release — a press release dated July 14, 2026, titled \"L&T Technology Services Partners with Anthropic to Deliver AI-Powered Engineering Intelligence for Products and Manufacturing\".",
+    "doc_id": "106697536",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106697541",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — 'Pursuant to Regulation 31A(8)(b) of SEBI (LODR), Board has approved the request of Nabha Power Limited ( NPL ) received vide letter dated June 26, 2026, for re-classification from the Promoter Group category to the Public category.",
+    "doc_id": "106697549",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — 'Submission of Application to Stock Exchanges under Regulation 31A of SEBI (LODR)'.",
+    "doc_id": "106701678",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"L&T Technology Services Launches AgenticIQ, an End-to-End Agentic AI Platform for Engineering, Manufacturing and Customer Experience\".",
+    "doc_id": "106735934",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Bagging/Receiving of orders/contracts — L&T Technology Services has secured a landmark engagement valued at over $75 Million from a leading global technology enterprise.",
+    "doc_id": "106749122",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — completion of sale of the Smart World and Communication Business Unit of the Company to AMI Paradigm Solutions Private Limited, pursuant to the Business Transfer Agreement.",
+    "doc_id": "106765091",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — Receipt of No-objection letters from the Stock Exchanges for Reclassification of Nabha Power Limited from the Promoter Group to Public Category",
+    "doc_id": "106770443",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Press Release — a press release dated September 24, 2026, titled \"L&T Technology Services Partners with Cognite to Advance Engineering Intelligence with Industrial AI\".",
+    "doc_id": "106791350",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Updates — 'Board of Directors to consider Interim Dividend for Half year ending September 30, 2026'.",
+    "doc_id": "106791619",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Press Release — a press release dated October 12, 2026, titled \"L&T Technology Services Launches EI Lab for Manufacturing and Operations, Featuring NVIDIA Accelerated AI-Native Factory\".",
+    "doc_id": "106814342",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Outcome of Board Meeting — L&T Technology Services Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106821996",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Press Release — a press release dated October 19, 2026, titled \"Unaudited (Consolidated and Standalone) Financial Results of the company for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106822016",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"L&T Technology Services and Nokia Forge Engineering Collaboration\".",
+    "doc_id": "106827909",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — Intimation Under SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 - Change In Corporate Office Address Of Registrar And Share Transfer Agent",
+    "doc_id": "106847414",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Press Release — a press release dated November 23, 2026, titled \"L&T Technology Services Launches SDVault.ai to Bring Engineering Intelligence to the Software-Defined Vehicle V-Cycle\".",
+    "doc_id": "106868418",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — L&T Technology Services Limited has clarified regarding reports of cybersecurity incident.",
+    "doc_id": "106868746",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Press Release — a press release dated December 02, 2026, titled \"L&T Technology Services Unveils Multi-Organ Digital Twin Platform Powered by NVIDIA\".",
+    "doc_id": "106876727",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Bagging/Receiving of orders/contracts — L&T Technology Services Limited has secured a $50 million cybersecurity engagement from a leading global industrial technology enterprise. Intimation in this regard is attached.",
+    "doc_id": "106887321",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "L&T Technology Services is an engineering research and development (ER&D) services company. It sells design, development, testing and sustenance engineering to large global manufacturers and technology companies, and its customer base includes 69 Fortune 500 companies. In Q2 FY27 it had three segments: Sustainability at 38.0% of revenue (plant engineering and industrial products), Mobility at 32.3% (automotive, trucks and off-highway, aerospace and rail) and Tech at 29.7% (MedTech, communications/media/tech including semiconductors and telecom infrastructure, and software and platforms). North America provided 60.7% of revenue. Q2 FY27 revenue was ₹3,040 crore ($317.1 million) with an EBIT margin of 16.3%. The Smart World and Communication (SWC) business was sold on 1 September 2026.",
+  "new": [
+   {
+    "name": "Engineering Intelligence (EI) / AI-led solutions revenue",
+    "kind": "technology",
+    "what": "The company is repositioning itself from an engineering services firm to an 'Engineering Intelligence' solutions firm. This means delivering engineering work through its own AI platforms, including EIOne (100+ solutions), AgenticIQ, PLxAI and Ainfonix, with a 'human plus agent' delivery model. Management counts revenue as AI-led when a significant part of the deliverable is created using its AI stack. That revenue reached a $120 million annualized run-rate in Q2 FY27, about 9.5% of revenue, and over 50% of Q2's $203 million large-deal TCV was AI-led. It matters because it is now visibly in the numbers and management cites it as a margin lever.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The pivot to full-stack EI was announced in Q3 FY26 (January 2026). AI-led revenue was first quantified in Q2 FY27, when management said it was 'a lot lower' the previous quarter.",
+    "numbers": {
+     "revenue_cr": 1151,
+     "revenue_period": "Q2 FY27 annualized run-rate",
+     "share_of_sales_pct": 9.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we will continue to quantify this every quarter, right? So, you will see that the AI led revenues improving quarter-on-quarter.",
+     "market": null
+    },
+    "numbers_note": "$120 million converted at the Q2 FY27 realized rate of ₹95.9 per US$ stated in T1. This is an annualized run-rate, not reported annual revenue. The figure is the company's own classification of AI-delivered work and is not wholly new revenue.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "$120 million annualized against a Q2 run-rate of about $1,268 million ($317.1 million × 4) gives the stated ~9.5%. Over half of the latest $203 million large-deal TCV is AI-led and management says most of those deals have barely started billing, so the share should pass 10%. No target is given.",
+    "earnings_effect": "Management says it charges a premium and calls AI revenue 'a lever for margin improvement'. It does not disclose margins for this revenue. Separately, it has said it must pass some AI productivity gains to clients to win bids.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "EI has an annualized led revenue of $120 million for us in this quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "the number that you see around 9.5% for the quarter, which is like 120 million odd."
+     },
+     {
+      "doc": "T1",
+      "quote": "the AI revenue is, in fact, a lever for margin improvement and will continue to be so."
+     }
+    ],
+    "watch": "The 'AI-led' label is management's own definition and covers much existing work now delivered with AI tools, and productivity pass-through to clients could shrink billable effort faster than new AI work grows."
+   },
+   {
+    "name": "Dedicated Data Center Engineering business line",
+    "kind": "business_line",
+    "what": "The company has set up a dedicated Data Center Engineering business line. It serves AI infrastructure, servers, the storage ecosystem, ODMs and OEMs, spanning physical infrastructure work with electrical and HVAC OEMs (booked in Sustainability) and GPU bring-up and cluster validation (booked in Tech). Management says the offering was started two quarters before the Q2 FY27 call and has its first win. A large AI-led telecom equipment deal to service a data center began ramping in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Started about two quarters before October 2026 (around Q4 FY26/Q1 FY27); first disclosed on the Q2 FY27 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We expect it to become an important growth area as customers redesign infrastructure for AI workloads.",
+     "market": null
+    },
+    "numbers_note": "No revenue or order figure is given for the business line on its own.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order book or target for this line, only that it has a first win and that data-center work is spread across Sustainability and Tech.",
+    "earnings_effect": "Not stated for the line. The CFO said the ramp-up of the AI-led telecom equipment engagement aided the Tech segment's 50 bps sequential margin improvement to 12%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have set up a dedicated Data Center Engineering business line, servicing AI Infrastructure, Servers, Storage Ecosystem, ODMs and OEMs."
+     },
+     {
+      "doc": "T1",
+      "quote": "Now the Data Centre offering, we started two quarters ago. We didn't talk to you about it because we wanted to get some wins."
+     }
+    ],
+    "watch": "It is unsized and depends on continued AI data-center capex, and the presentation itself flags the Tech big bet as 'Contingent on deal conversion & margin discipline'."
+   },
+   {
+    "name": "Physical AI for manufacturing, products and healthcare (NVIDIA EI Lab, digital twins)",
+    "kind": "technology",
+    "what": "The company is building physical AI applications: AI embedded in machines, factories and medical devices. In October 2026 it launched an EI Lab for Manufacturing and Operations with NVIDIA, featuring an AI-native factory. It has also launched NVIDIA-powered lung and multi-organ digital twin platforms for diagnostics. Its platform line-up includes LightsOutFactory, HumanNoids (industrial robotics) and TrackEi (rail inspection). Revenue is not separated out.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "EI Lab with NVIDIA launched October 2026; lung digital twin platform launched March 2026; multi-organ twin unveiled December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, orders or target is stated for physical AI applications. Any revenue would sit inside the $120 million EI-led figure.",
+    "earnings_effect": "Not stated. The presentation lists physical AI and industrial robotics among future frontier tech bets, pursued through partnership, minority investment or internal build.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "EI for Manufacturing and Operations, we launched a new EI lab in partnership with NVIDIA to build and deliver next-gen physical AI native applications across manufacturing, robotics and supply chain."
+     },
+     {
+      "doc": "F057",
+      "quote": "L&T Technology Services Unveils Multi-Organ Digital Twin Platform Powered by NVIDIA"
+     }
+    ],
+    "watch": "These are labs and platform launches with no disclosed customers or revenue yet."
+   },
+   {
+    "name": "Industrial OT cybersecurity",
+    "kind": "order",
+    "what": "In December 2026 the company won a five-year, $50 million engagement from a global industrial technology enterprise. The scope is to secure operational technology (industrial control systems) across that customer's global portfolio. Cyber capabilities originally came with the SWC acquisition and were kept and folded into the company when SWC was sold. This is the largest cyber award in the documents.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Order disclosed 15 December 2026; cyber capability retained from SWC, per the April 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 425,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "$50 million converted at the default ₹85 per US$ because F058 states no rate. At the Q2 FY27 realized rate of ₹95.9 it would be about ₹480 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "$50 million over five years is about $10 million a year, against a Q2 FY27 annualized revenue run-rate of about $1,268 million. That is under 1% of sales unless more such deals follow.",
+    "earnings_effect": "Not stated for this deal. Management described the cyber business inside SWC as 'running actually at record margins'.",
+    "evidence": [
+     {
+      "doc": "F058",
+      "quote": "has secured a $50 million cybersecurity engagement from a leading global industrial technology enterprise."
+     },
+     {
+      "doc": "T3",
+      "quote": "The Cyber business, which was running actually at record margins, again, we were able to take those capabilities and be able to infuse them within the company"
+     }
+    ],
+    "watch": "This is a single deal disclosed on the same day as unconfirmed reports of a cybersecurity incident at the company (F056), which could weigh on credibility in this line."
+   },
+   {
+    "name": "Pharma and life sciences engineering",
+    "kind": "customer_class",
+    "what": "Within MedTech, the company is expanding beyond medical devices into pharmaceutical and life-sciences clients. It combines engineering, manufacturing and healthcare capabilities and offers a PharmaWiseAI platform for pharma R&D. It reported design mandates in biologics and drug-delivery devices from two global pharma companies. The presentation calls MedTech 'Repositioning to MedTech & Pharma Engineering story'.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Mandates from two global pharma companies reported on the Q4 FY26 call (April 2026); expansion reiterated in July and October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Healthcare/Medtech 6–7% CAGR and a named hotspot; digital engineering share rising 55% → 65%."
+    },
+    "numbers_note": "The market statement is for Healthcare/MedTech ER&D overall, not pharma alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order value or target for pharma is given. MedTech as a whole is not separately sized.",
+    "earnings_effect": "Not stated. Management calls the medical domain 'a profitable vertical for us', but in Q2 FY27 a large MedTech program ramped down and the follow-on only starts in H2.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are expanding in Pharma and Life Sciences, while demand remains healthy across Digital Health Diagnostics and Connected Devices."
+     },
+     {
+      "doc": "T3",
+      "quote": "We have secured multiple design and development mandates in human, biologics and drug delivery devices from 2 leading global pharmaceutical companies."
+     }
+    ],
+    "watch": "MedTech is currently weak, with management guiding a recovery only in Q4 FY27, and pharma revenue is not disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-19",
+    "what": "Large-deal TCV for Q2 FY27 of $203 million: one $75 million deal, one $30+ million, one $25 million and six $10+ million deals, more than half AI-led. This total includes the $75 million deal listed separately below.",
+    "customer": null,
+    "value_cr": 1947,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Large deal TCV was at $203 million across segments with over 50% of them being AI-led wins."
+   },
+   {
+    "date": "2026-04-22",
+    "what": "Large-deal TCV for Q4 FY26 of $182 million, over 40% in Mobility and over 50% in Sustainability. Converted at the Q4 realized rate of ₹93.43.",
+    "customer": null,
+    "value_cr": 1700,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Our large deal win continued its momentum with a healthy TCV of $182 Mn in the quarter"
+   },
+   {
+    "date": "2026-07-14",
+    "what": "Large-deal TCV for Q1 FY27 of nearly $100 million; some deals slipped into Q2. Converted at the Q1 realized rate of ₹94.86.",
+    "customer": null,
+    "value_cr": 949,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "In Q1, we recorded large deal TCV wins of nearly $100 Mn"
+   },
+   {
+    "date": "2026-08-19",
+    "what": "Five-year EI engagement of over $75 million. It covers end-to-end product development plus a dedicated Engineering Center. The investor presentation describes it as a global telecom equipment provider deal. Converted at the default ₹85 per US$.",
+    "customer": "A leading global technology enterprise (name not disclosed)",
+    "value_cr": 637.5,
+    "new_segment": false,
+    "doc": "F045",
+    "quote": "has secured a landmark engagement valued at over $75 Million from a leading global technology enterprise."
+   },
+   {
+    "date": "2026-12-15",
+    "what": "Five-year OT/industrial control system cybersecurity engagement worth $50 million. Converted at the default ₹85 per US$.",
+    "customer": "A leading global industrial technology enterprise (name not disclosed)",
+    "value_cr": 425,
+    "new_segment": false,
+    "doc": "F058",
+    "quote": "has secured a $50 million cybersecurity engagement from a leading global industrial technology enterprise."
+   },
+   {
+    "date": "2026-04-17",
+    "what": "Engineering services and technology partner for a global energy major's Digital Expertise centre in India of about 500 engineers.",
+    "customer": "A leading global energy major (name not disclosed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F019",
+    "quote": "is partnering with a leading global energy major to be its engineering services and technology partner for its Digital Expertise centre in India for about 500 Engineers."
+   },
+   {
+    "date": "2026-10-19",
+    "what": "Renewal and scale-up of AI-powered product and digital engineering work for an automotive technology provider.",
+    "customer": "A leading automotive technology provider (name not disclosed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In a strategic deal a leading automotive technology provider renewed and scaled their engagement with us for AI-powered engineering across product and digital engineering."
+   },
+   {
+    "date": "2025-12-10",
+    "what": "Global Design Center inaugurated as part of a multi-year product development engagement.",
+    "customer": "PALFINGER",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "L&T Technology Services, PALFINGER Inaugurate GDC as Part of Multi-Year Engagement to Accelerate Product Development"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-14",
+    "kind": "technology_tie_up",
+    "with": "Anthropic",
+    "what": "Integration of Claude models across engineering processes and the company's AI platforms (AgenticIQ, PLxAI and others).",
+    "opens": "Frontier AI models and workflows to take to engineering and manufacturing clients.",
+    "value_cr": null,
+    "doc": "F040",
+    "quote": "L&T Technology Services Partners with Anthropic to Deliver AI-Powered Engineering Intelligence for Products and Manufacturing"
+   },
+   {
+    "date": "2026-10-12",
+    "kind": "technology_tie_up",
+    "with": "NVIDIA",
+    "what": "EI Lab for Manufacturing and Operations featuring an NVIDIA-accelerated AI-native factory; also NVIDIA-powered medical digital twins.",
+    "opens": "Physical AI applications across manufacturing, robotics and supply chain.",
+    "value_cr": null,
+    "doc": "F050",
+    "quote": "L&T Technology Services Launches EI Lab for Manufacturing and Operations, Featuring NVIDIA Accelerated AI-Native Factory"
+   },
+   {
+    "date": "2026-05-12",
+    "kind": "partnership",
+    "with": "Emerson",
+    "what": "Global cooperation in which Emerson selected the company as global system integrator and technology development partner.",
+    "opens": "Systems integration role across Emerson's advanced systems engineering platforms.",
+    "value_cr": null,
+    "doc": "F031",
+    "quote": "L&T Technology Services and Emerson Announce a Global Cooperation and Strategic Engagement to Drive Innovation in Engineering Excellence"
+   },
+   {
+    "date": "2026-06-11",
+    "kind": "technology_tie_up",
+    "with": "Databricks",
+    "what": "Partnership to deliver industrial AI for asset-intensive industries.",
+    "opens": "Data and AI platform offerings for plant and industrial clients.",
+    "value_cr": null,
+    "doc": "F033",
+    "quote": "L&T Technology Services, Databricks Partner to Deliver Industrial AI at Scale for Asset-Intensive Industries"
+   },
+   {
+    "date": "2026-09-24",
+    "kind": "partnership",
+    "with": "Cognite",
+    "what": "Co-development and delivery of industrial AI and data solutions.",
+    "opens": "Industrial data and AI solutions for asset-intensive industries.",
+    "value_cr": null,
+    "doc": "F048",
+    "quote": "L&T Technology Services Partners with Cognite to Advance Engineering Intelligence with Industrial AI"
+   },
+   {
+    "date": "2026-10-26",
+    "kind": "partnership",
+    "with": "Nokia",
+    "what": "Engineering collaboration, released 'with reference to the earlier disclosure'. The documents do not say which disclosure.",
+    "opens": "Telecom equipment engineering work.",
+    "value_cr": null,
+    "doc": "F053",
+    "quote": "L&T Technology Services and Nokia Forge Engineering Collaboration"
+   },
+   {
+    "date": "2025-11-12",
+    "kind": "partnership",
+    "with": "Autodesk",
+    "what": "Partnership for digital transformation in process and manufacturing industries.",
+    "opens": "Design-software-led digital offerings for plant and manufacturing clients.",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "L&T Technology Services, Autodesk Partner to Drive Digital Transformation in Process and Manufacturing Industries"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Client technology spending is moving toward AI infrastructure, silicon, cloud and data centers. This benefits Tech Infra, semiconductor and industrial work.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Technology spending is shifting towards AI Infrastructure, Silicon, Cloud Platforms, Data Centers and Time to Market."
+   },
+   {
+    "condition": "Clients are cutting legacy engineering spend and redirecting the money to AI.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Now the legacy spends are going down, no two questions about it. And that money is shifting, if I may to AI, number one."
+   },
+   {
+    "condition": "European automotive OEMs remain weak while they reset strategy. Management expects recovery only in the next 9–12 months.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Auto Europe remained muted, but we believe it should bounce back next year, and we continue to see significant large deals in the pipeline in Europe."
+   },
+   {
+    "condition": "AI tools force the company to pass part of its productivity gains to clients in order to win bids.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "But the tools are being used as part of our bids to our customers, and we are having to pass on some productivity improvement. Absolutely. Otherwise, we will not win it."
+   },
+   {
+    "condition": "New AI tools are disrupting pure-play software development work in the Software & Platforms sub-segment.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Pure-play software world is impacted with the adoption of new age AI tools."
+   }
+  ],
+  "summary": "The main new thing at L&T Technology Services is its pivot from labour-based engineering services to AI-delivered 'Engineering Intelligence'. That revenue already runs at about $120 million a year (about ₹1,150 crore, roughly 9.5% of sales), and over half of the $203 million of large deals won in Q2 FY27 were AI-led, so this share should rise above 10%. Around it sit smaller, newer bets: a dedicated data-center engineering line with its first win, physical-AI labs and digital twins with NVIDIA, a $50 million OT-cybersecurity contract (about ₹425 crore over five years, under 1% of annual sales), and an expansion into pharma engineering, none of which has disclosed revenue. The company also sold its low-margin SWC business, booking a one-time gain of ₹165 crore in Q2 FY27, and reached its mid-16% EBIT margin target (16.3%) about two quarters early. Management attributes part of that margin gain to AI-led revenue, for which it says it charges a premium. Against this, it must pass AI productivity gains to clients, faces a 50–80 bps margin hit from Q3 wage hikes, and expects Tech to stay muted in Q3 with European auto weak. Management's stated aspiration is 13–15% revenue CAGR with 16–17% EBIT margins over five years. What remains unproven is how much AI-led revenue is genuinely incremental rather than existing work relabelled, and whether the data-center, physical-AI and cyber lines scale beyond single deals.",
+  "nothing_new_because": null
+ }
+}

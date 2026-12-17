@@ -1,0 +1,881 @@
+{
+ "symbol": "MANAPPURAM",
+ "stamp": "0141350413402b8791ff963c08977110",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:59:52",
+ "usage": {
+  "input": 109636,
+  "output": 8219,
+  "seconds": 65
+ },
+ "cost_usd": 0.602924,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 11364.0,
+   "sales_prev_ttm_cr": 9456.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3362.0,
+   "sales_growth_latest_quarter": 0.47910250769907603,
+   "opm_pct": 30.0,
+   "industry": "Non Banking Financial Company (NBFC)",
+   "broad_industry": "Finance",
+   "market_value_rank": 278
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106866337",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106864466",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747338",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106616897",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517687",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-12",
+    "title": "Investor presentation",
+    "doc_id": "106856872",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106736884",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Updates — 'Prior Intimation of the Meeting of Financial Resources and Management Committee of the Board of Directors of Manappuram Finance Limited ( the Company ) under Regulation 29 & 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements), Regulations 2015 ( SEBI LODR Regulations) regarding issue of the Debentures '.",
+    "doc_id": "106458209",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Appointment — Appointment of as Other of the company w.e.f. December 01, 2025.",
+    "doc_id": "106458396",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106459908",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Appointment — Appointment of Mr Ashish N Chandak as Group Chief Compliance Officer and a Senior Management Personnel of the Company of the company w.e.f. December 03, 2025.",
+    "doc_id": "106460110",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106461664",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106461666",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 26, 2025.",
+    "doc_id": "106478198",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106478200",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "News Verification — The Exchange has sought clarification from Manappuram Finance Limited with respect to recent news item captioned Manappuram's Bain deal delayed by Indian regulatory concerns, sources say. The response from the Company is awaited.",
+    "doc_id": "106492813",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "News Verification — The Exchange has sought clarification from Manappuram Finance Limited with respect to recent news item captioned Manappuram's Bain deal delayed by Indian regulatory concerns, sources say. The response from the Company is attached.",
+    "doc_id": "106493404",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Manappuram Finance Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511363",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106535798",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106544809",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Appointment — Appointment of Mr Sreekanth P V as Other of the company w.e.f. March 07, 2026.",
+    "doc_id": "106552173",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106557542",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106560570",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Press Release — a press release dated March 18, 2026, titled \"RBI grants all approvals for Bain Capital to acquire joint control of Manappuram Finance and itssubsidiaries.\".",
+    "doc_id": "106560583",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — Kotak Mahindra Capital Company Limited has Submitted to the Exchange a copy of Letter of Offer.",
+    "doc_id": "106566908",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106570837",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106573165",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 30, 2026.",
+    "doc_id": "106574976",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Appointment — Appointment of Mr Narayanan Easwaran as Group Chief Technology Officer and Senior Management Personnel of the Company of the company w.e.f. March 30, 2026.",
+    "doc_id": "106574985",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 30, 2026.",
+    "doc_id": "106574990",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — Kotak Mahindra Capital Company Ltd has submitted to the Exchange a copy of Pre-offer advertisement in accordance with Regulation 18(7) of the SEBI (SAST) Regulations, 2011, and Subsequent amendments thereto, and corrigendum to the detailed public statement and addendum to the letter of offer with respect to the open offer, for the attention of the public shareholders of the company.",
+    "doc_id": "106578429",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — Kotak Mahindra Capital Company Ltd has informed the Exchange that in relation to the Open Offer Nil Equity Shares, have been tendered in the Open Offer Escrow Demat Account namely \"MIIPL MANAPPURAM FINANCE OPEN OFFER ESCROW DEMAT ACCOUNT\" opened with Ventura Securities Limited bearing depository participant identification number IN303116 and the client identification number 15544837 , as per Open ",
+    "doc_id": "106580985",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — Kotak Mahindra Capital Company Ltd has informed the Exchange that in relation to the Open Offer Nil Equity Shares, have been tendered in the Open Offer Escrow Demat Account namely \"MIIPL MANAPPURAM FINANCE OPEN OFFER ESCROW DEMAT ACCOUNT\" opened with Ventura Securities Ltd bearing depository participant identification number IN303116 and the client identification number 15544837, as per Open Offer",
+    "doc_id": "106582586",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — ' Intimation Of Violation Of Code Of Conduct Under SEBI (PIT) Regulations,2015'.",
+    "doc_id": "106583739",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — Manappuram Finance Limited has informed the Exchange that in relation to the Open Offer Nil Equity Shares, have been tendered in the Open Offer Escrow Demat Account namely \"MIIPL MANAPPURAM FINANCE OPEN OFFER ESCROW DEMAT ACCOUNT\" opened with Ventura Securities Ltd bearing depository participant identification number IN303116 and the client identification number 15544837 , as per Open Offer Escrow",
+    "doc_id": "106583995",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — Kotak Mahindra Capital Company ltd has informed the Exchange that in relation to the Open Offer Nil Equity Shares, have been tendered in the Open Offer Escrow Demat Account namely \"MIIPL MANAPPURAM FINANCE OPEN OFFER ESCROW DEMAT ACCOUNT\" opened with Ventura Securities Ltd bearing depository participant identification number IN303116 and the client identification number 15544837 , as per Open Offe",
+    "doc_id": "106585394",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — Kotak Mahindra Capital Company ltd has informed the Exchange that in relation to the Open Offer Nil Equity Shares, have been tendered in the Open Offer Escrow Demat Account namely \"MIIPL MANAPPURAM FINANCE OPEN OFFER ESCROW DEMAT ACCOUNT\" opened with Ventura Securities Ltd bearing depository participant identification number IN303116 and the client identification number 15544837 , as per Open Offe",
+    "doc_id": "106586867",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Updates — Kotak Mahindra Capital Company ltd has informed the Exchange that in relation to the Open Offer Nil Equity Shares, have been tendered in the Open Offer Escrow Demat Account namely \"MIIPL MANAPPURAM FINANCE OPEN OFFER ESCROW DEMAT ACCOUNT\" opened with Ventura Securities Ltd bearing depository participant identification number IN303116 and the client identification number 15544837 , as per Open Offe",
+    "doc_id": "106588493",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Updates — Kotak Mahindra Capital Company ltd has informed the Exchange that in relation to the Open Offer Nil Equity Shares, have been tendered in the Open Offer Escrow Demat Account namely \"MIIPL MANAPPURAM FINANCE OPEN OFFER ESCROW DEMAT ACCOUNT\" opened with Ventura Securities Ltd bearing depository participant identification number IN303116 and the client identification number 15544837 , as per Open Offe",
+    "doc_id": "106590642",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106595726",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Updates — Kotak Mahindra Capital Company ltd has informed the Exchange that in relation to the Open Offer Nil Equity Shares, have been tendered in the Open Offer Escrow Demat Account namely \"MIIPL MANAPPURAM FINANCE OPEN OFFER ESCROW DEMAT ACCOUNT\" opened with Ventura Securities Ltd bearing depository participant identification number IN303116 and the client identification number 15544837 , as per Open Offe",
+    "doc_id": "106594496",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — Kotak Mahindra Capital Company Ltd has submitted to the Exchange a copy of Post offer advertisement in accordance with Regulation 18(12) of the SEBI (SAST) Regulations, 2011, and Subsequent amendments thereto for the attention of the public shareholders of the company.",
+    "doc_id": "106599621",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106600335",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — Manappuram Finance Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106608266",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 04, 2026.",
+    "doc_id": "106608376",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 04, 2026.",
+    "doc_id": "106608503",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106609196",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 05, 2026.",
+    "doc_id": "106609200",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106609202",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106609385",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106610466",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106618012",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106668648",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 23, 2026.",
+    "doc_id": "106670673",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106670674",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 23, 2026.",
+    "doc_id": "106670681",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106670707",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 23, 2026.",
+    "doc_id": "106670724",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Resignation — Resignation of Mr Deepak Reddy as Chief Executive Officer of the company w.e.f. December 31, 2026.",
+    "doc_id": "106685949",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106686025",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106700053",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Manappuram Finance Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736840",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Press Release\".",
+    "doc_id": "106737016",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 11, 2026.",
+    "doc_id": "106737152",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 11, 2026.",
+    "doc_id": "106737177",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Appointment of Mr Ashish Singh as Managing Director & CEO of the company w.e.f. January 01, 2027.",
+    "doc_id": "106737283",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106737324",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106737378",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 11, 2026.",
+    "doc_id": "106737399",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 11, 2026.",
+    "doc_id": "106737448",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Utilisation of Funds — Utilisation of Funds",
+    "doc_id": "106737502",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106747409",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Resignation — Resignation of Mr Kamal P Parmar as Other of the company w.e.f. September 01, 2026.",
+    "doc_id": "106765026",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106765054",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106780367",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106780377",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106852000",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Resignation — Resignation of Mr Narayanan Easwaran as Group Chief Technology Officer of the company w.e.f. November 07, 2026.",
+    "doc_id": "106852003",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Manappuram Finance Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106856859",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Utilisation of Funds — Utilisation of Funds",
+    "doc_id": "106856917",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 12, 2026.",
+    "doc_id": "106856940",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Press Release on the unaudited financial results of the Company for the quarter and half yearended September 30, 2026\".",
+    "doc_id": "106857594",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Resignation — Resignation of Mr Vinod Venugopal as Head of Vigilance Department and a Senior Management Personnel of the company w.e.f. December 07, 2026.",
+    "doc_id": "106880332",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106880382",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Manappuram Finance is mainly a gold loan company. It lends against household gold jewellery to individuals, small traders and farmers through about 5,375 branches across the group. Gold loans were ₹60,640 crore, or 83% of consolidated assets under management (AUM) of ₹73,303 crore, at September 2026. The rest is microfinance through its subsidiary Asirvad (₹5,396 crore of microfinance loans), MSME and allied loans (₹3,361 crore), vehicle finance (₹2,169 crore, where new lending is paused and the book is being run down) and housing finance through Manappuram Home Finance (₹1,780 crore). The documents give AUM by segment but not revenue by segment. Consolidated revenue for the September 2026 quarter was ₹3,356 crore.",
+  "new": [
+   {
+    "name": "Income-generating gold loans and EMI / short-tenor gold loan schemes",
+    "kind": "product",
+    "what": "New RBI gold loan rules took effect in April 2026. After that, the company launched monthly-interest, EMI and shorter-tenor gold loan schemes, and an 'income-generating' gold loan for business borrowers. The income-generating loan is underwritten on the borrower's cash flow and allows a loan-to-value (LTV) ratio of up to 85%. These schemes are 8-10% of the business, both of the book and of new disbursements, and the rest is still traditional bullet-repayment loans. They matter because they are the main reason gold loan Stage 2 (overdue) loans rose to about 5% from about 0.5% in Q1 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "April 2026 (Q1 FY27)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "You will see gradual increase in the disbursal in IGGL going forward. (For short-tenor products:) Short-term products will come down, and more of it will go down to one-year product.",
+     "market": null
+    },
+    "numbers_note": "T1 says monthly and quarterly payment schemes are '8%-10% only' of the business and of incremental disbursement. T3 says the income-generating scheme carries interest of 14%-16%, against an overall gold yield of about 18%. No revenue figure is given.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "These schemes are 8-10% of the gold book, and gold is 83% of consolidated AUM, so they are roughly 7-8% of AUM today. Management says income-generating loans will rise gradually, but it is moving uncertain borrowers from short-tenor loans back to one-year loans.",
+    "earnings_effect": "Pricing is lower than the core business (14%-16% against about 18% overall). Stage 2 gold loans rose to about 5% from about 0.5%. Management attributes this to borrowers being unused to the new products and has added provision overlays of about 70-80 basis points.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "According to the customer requirement and request some of the products like monthly interest payment or monthly EMI scheme category products also we launched as a part of that."
+     },
+     {
+      "doc": "T1",
+      "quote": "Currently around this less than 10% only, 8%-10% only, this monthly or quarterly payment category scheme."
+     },
+     {
+      "doc": "T1",
+      "quote": "Stage 2, I would say it is about 5% or thereabouts."
+     }
+    ],
+    "watch": "It is unproven whether the Stage 2 spike cures as management expects or turns into losses and auctions; first-half auctions were already ₹115 crore."
+   },
+   {
+    "name": "Gold loans inside the Asirvad microfinance subsidiary",
+    "kind": "business_line",
+    "what": "Asirvad, previously a microfinance lender, now also makes gold loans through 541 branches. Its gold book roughly doubled in a year to ₹2,508 crore, which is about 32% of Asirvad's AUM. The secured gold book is helping the subsidiary recover from heavy microfinance losses and is expected to help it negotiate cheaper borrowing.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Already ₹1,111 crore by Q1 FY26; growing since",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 97.6,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Portfolio strengthening - Continue to expand gold loan branch network in metros and new geographies",
+     "market": null
+    },
+    "numbers_note": "The growth figure is year-on-year AUM growth from P1 (₹1,269 crore to ₹2,508 crore), not revenue growth. The '10% QoQ and 28.5% YoY' that T1 attaches to this sentence appear to describe Asirvad's total AUM.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Asirvad's gold loans of ₹2,508 crore are about 3.4% of consolidated AUM of ₹73,303 crore. No separate target is stated for this book.",
+    "earnings_effect": "Asirvad earned a profit after tax of ₹32 crore in Q2 FY27, against a ₹168 crore loss a year earlier. Management says the secured gold book gives it room to negotiate a lower cost of borrowing, which is 10.2% today.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Asirvad AUM stands at INR7,919 crores, and this includes a gold AUM of INR2,508 crores, up 10% quarter-on-quarter and 28.5% year-on-year."
+     },
+     {
+      "doc": "T3",
+      "quote": "you rightly pointed out when we have over 30% of our books in the secured gold loan, it gives us definitely an opportunity to go back to our lenders and negotiate prices for a better cost of borrowing"
+     },
+     {
+      "doc": "P1",
+      "quote": "Portfolio strengthening - Continue to expand gold loan branch network in metros and new geographies"
+     }
+    ],
+    "watch": "This is the parent's own product run through a higher-cost subsidiary; the cheaper borrowing has not yet appeared, since Asirvad's cost of borrowing is still 10.2%."
+   },
+   {
+    "name": "Gold loans at Manappuram Home Finance",
+    "kind": "business_line",
+    "what": "The housing finance subsidiary started gold lending in Q1 FY27 through 5 dedicated branches. Its gold book was ₹35 crore at September 2026. Management plans co-lending both with the parent and with banks.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 375.0,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "It will certainly be within the limits of qualifying assets.",
+     "market": null
+    },
+    "numbers_note": "The growth figure is quarter-on-quarter AUM growth, from ₹7 crore to ₹35 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The ₹35 crore book is under 0.1% of consolidated AUM of ₹73,303 crore. It is also capped by the housing finance company's 'qualifying assets' limit.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Gold Loan launched in Q1 FY 27| 5 Exclusive branches | AUM – Rs 35 Cr"
+     },
+     {
+      "doc": "T3",
+      "quote": "We will resort to co-lending model also, not only with the parent company, with the banks also."
+     }
+    ],
+    "watch": "Regulatory limits on non-housing assets keep this book small."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-27",
+    "kind": "acquisition",
+    "with": "Bain Capital affiliates (BC Asia Investments XXV Limited and BC Asia Investments XIV Limited)",
+    "what": "Bain Capital invested through a preferential allotment of shares and took joint control of Manappuram and its subsidiaries, after RBI approvals in February and March 2026. No shares were tendered in the related open offer.",
+    "opens": "New equity capital and a new co-promoter. Consolidated net worth rose 36% year-on-year to ₹17,289 crore, and two Bain partners joined the board.",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "This is to inform you that (a) BC Asia Investments XXV Limited (“Investor 1”) has been allotted 9,29,01,373 equity shares of Manappuram Finance Limited (“Target Company”)"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Gold prices are well above year-ago levels, which raises the value of collateral and the size of loans customers can take.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Domestic gold prices remained significantly higher than a year earlier, although they had moderated from the recent peaks and remained volatile."
+   },
+   {
+    "condition": "Banks and NBFCs are pushing harder into gold loans. Peers allege Manappuram is pricing low, which management denies; it guides to gold yields of about 17-18%.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Competition is intensifying as banks and NBFCs widen their reach."
+   },
+   {
+    "condition": "New RBI gold loan rules from April 2026 changed LTV calculations and led to new loan structures, followed by a rise in Stage 2 loans.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "in April, you had this change to regulations that came into effect, and you had a set of new products that were launched, which were the shorter tenor and the EMI-based products."
+   },
+   {
+    "condition": "RBI removed the need for prior approval to open gold loan branches, which supports the plan for about 500 new branches.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Now, one good news for us is the requirement of prior approval from RBI has been removed, which facilitates the opening of the branches."
+   },
+   {
+    "condition": "Interest rates are rising. Management expects its cost of borrowing to rise by 25-30 basis points to about 9% by the end of Q4.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But having said that, given the environment and the expected rate increases, from an overall Q4 exit, you could probably expect my cost of borrowing to go up more towards the 9% handle."
+   }
+  ],
+  "summary": "Manappuram is still essentially a gold lender: gold loans are 83% of AUM, gold AUM grew 92.5% year-on-year, and management guides to 25-30% gold loan growth for FY27. What is new is mostly next to that core business. First, new loan structures under RBI's April 2026 rules (income-generating loans, EMI loans and shorter-tenor loans) now make up 8-10% of the gold business. They carry lower interest rates of 14%-16% and coincide with a rise in gold Stage 2 loans to about 5% from about 0.5%. Second, gold lending is spreading into the subsidiaries: Asirvad's gold book is ₹2,508 crore, about 3.4% of group AUM, and roughly doubled in a year, while the housing subsidiary's gold book is only ₹35 crore. Third, Bain Capital took joint control in March-April 2026 and strengthened the balance sheet. None of these is a new market; they mainly redistribute and reshape the existing gold loan franchise, and the main earnings risk is whether the Stage 2 spike cures without losses. The revised call transcript (T1) corrected the earlier version (T2): vehicle finance, not microfinance, is the business where lending has been paused, and AUM growth was 60.1%, not 50.1%.",
+  "nothing_new_because": null
+ }
+}

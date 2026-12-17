@@ -1,0 +1,743 @@
+{
+ "symbol": "SANOFI",
+ "stamp": "ad95ff5757fcd83d3d79c31ed30f6211",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:27:21",
+ "usage": {
+  "input": 57700,
+  "output": 10410,
+  "seconds": 85
+ },
+ "cost_usd": 0.43900000000000006,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1822.0,
+   "sales_prev_ttm_cr": 1932.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 492.0,
+   "sales_growth_latest_quarter": 0.03578947368421059,
+   "opm_pct": 33.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 693
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734192",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-03-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106550399",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106726027",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-02-26",
+    "title": "Investor presentation",
+    "doc_id": "106545537",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106473172",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106473631",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — Sanofi India Limited has informed the Exchange Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106476363",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106482668",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Change in Management — Resignation of Senior Management Personnel of the Company",
+    "doc_id": "106532237",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106540904",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Outcome of Board Meeting — Sanofi India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106544690",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Appointment — Appointment of Mrs. Rajani Kesari as Non- Executive Independent Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106544723",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Resignation — Resignation of Mr. Rodolfo Hrosz as Non- Executive Director of the company w.e.f. February 28, 2026.",
+    "doc_id": "106544737",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Appointment — Appointment of Ms. Sudipta Chakraborty as Executive Director of the company w.e.f. March 01, 2026.",
+    "doc_id": "106544768",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Appointment — appointment of Mr. Siraj Azmat Chaudhry as Non- Executive Independent Director of the Company w.e.f. April 01, 2026.",
+    "doc_id": "106567026",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — convening of the Seventieth Annual General Meeting of the Company",
+    "doc_id": "106567106",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — 'Intimation of Book CLosure Dates'.",
+    "doc_id": "106567166",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "General Updates — Please find enclosed disclosure received under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106573054",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — Business Responsibility and Sustainability Report for the financial year ended 31st December 2025",
+    "doc_id": "106578701",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — 'Intimation Regarding Receipt Of Central Government Approval For Appointment Of The Managing Director Of The Company'.",
+    "doc_id": "106578763",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — Communication of Tax Deduction at Source on Final Dividend for the Financial Year ended December 31, 2025",
+    "doc_id": "106578767",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — dispatched of letters to shareholders, providing the weblink and QR code for accessing the Notice of the 70th Annual General Meeting and Integrated Annual Report for the financial year ended 31st December 2025",
+    "doc_id": "106578768",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Refund Order",
+    "doc_id": "106595867",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Sanofi India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106603053",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Press Release — a press release dated April 28, 2026, titled \"Sanofi India Limited continues to deliver strong performance in insulin portfolio\".",
+    "doc_id": "106603068",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106603093",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Appointment — Appointment of Mr. Rahul Bhatnagar as Chairman of the company w.e.f. April 30, 2026.",
+    "doc_id": "106603121",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"Please find enclosed Press Release dated 30th April 2026.\".",
+    "doc_id": "106605820",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Please find enclosed intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106643008",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Change in Management — appointment of Mr. Debajit Roy as Sales & Customer Engagement Head Diabetes of the Company.",
+    "doc_id": "106653400",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — Please find enclosed intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106659046",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106672733",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106685378",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106707581",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106707583",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Resignation — resignation of Mr Rachid Ayari as Chief Financial Officer of the Company with effect from the close of business hours on 30th September 2026",
+    "doc_id": "106707591",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Resignation — Resignation of Mr Rachid Ayari as Whole Time Director and Chief Financial Officer of the Company w.e.f. September 30, 2026.",
+    "doc_id": "106707609",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106707780",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Change in Management — change in Senior Management Personnel Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106719042",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Sanofi India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106725138",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Sanofi India delivers strong Q2 2026 performance, Led by double digit growth in Diabetes Portfolio and a Robust Profit Momentum\".",
+    "doc_id": "106725144",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Re-constitution of the Committees of the Company.",
+    "doc_id": "106725149",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Intimation Under Regulation 30(5) Of the Listing Regulations",
+    "doc_id": "106725153",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Please find enclosed intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106736394",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — Please find enclosed intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106741012",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Receipt of Show Cause Notice from GST Authorities",
+    "doc_id": "106763231",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI (LODR) Regulations )",
+    "doc_id": "106774799",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Action(s) taken or orders passed — Disclosure Under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106786181",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Receipt of Show Cause Notice from GST Authorities",
+    "doc_id": "106795032",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Updates — 'Disclosure Under Regulation 7(2)(B) Of The SEBI (Prohibition Of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106797219",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Updates — Disclosure received by the Company on 25th September 2026 under Regulation 7(2)(a) of the SEBI (Prohibition of Insider Trading) Regulations, 2015 from Sanofi Healthcare India Private Limited, an entity of the Promoter Group of the Company",
+    "doc_id": "106797228",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Receipt of Show Cause Notice from GST Authority.",
+    "doc_id": "106799569",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Sanofi India Limited has submitted to the Exchange, the unaudited financial results for the quarter and nine months ended 30th September 2026.",
+    "doc_id": "106834974",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Sanofi India delivers strong Q3 2026 performance, led by 9% growth in Diabetes Portfolio resulting in robust profit momentum\".",
+    "doc_id": "106835077",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — Communication of Tax Deduction at Source on Interim Dividend for the Financial Year 2026",
+    "doc_id": "106835382",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Action(s) taken or orders passed — Update on Show Cause Notice received from GST Authorities dated 25th September 2026.",
+    "doc_id": "106864026",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 15, 2026.",
+    "doc_id": "106887324",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Appointment — Appointment of Mr Kashyap Shah as an Interim Chief Financial Officer of the Company w.e.f. December 15, 2026.",
+    "doc_id": "106887329",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — re-constitution of the Corporate Social Responsibility Committee of the Company.",
+    "doc_id": "106887335",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sanofi India sells prescription medicines in India and exports from its Goa plant to about 25 countries. Domestic sales of ₹1,511 crore in 2025 were roughly half diabetes (insulins such as Lantus, Toujeo and Soliqua) and half a legacy cardiovascular, CNS and oral anti-diabetic portfolio. Partners Emcure and Cipla now sell that legacy portfolio, and Sanofi India books its sales to them. In Q2 2026 domestic sales were ₹355.9 crore: insulins ₹203.1 crore (57%), partnerships ₹145.7 crore (41%) and other ₹7.1 crore. Exports were ₹224 crore in 2025, down 40%, and ₹116.2 crore in H1 2026, down 7%.",
+  "new": [
+   {
+    "name": "Soliqua (insulin glargine plus GLP-1 fixed-dose combination)",
+    "kind": "product",
+    "what": "Soliqua combines basal insulin glargine with a GLP-1 drug in one injection. It was launched in India about a year before the February 2026 call. Management positions it for patients not controlled on oral drugs, patients not controlled on basal insulin, and the premix segment. It has also gained access to public-sector CARE accounts. A local Phase IV study in obese adults finished recruitment in December 2025, and a reusable-pen version is being evaluated.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "About 2025 ('Soliqua is just 1 year old in the game', February 2026 call)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 16,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our plan is to how we can accelerate the double-digit growth for Soliqua moving forward both in private and in public sector",
+     "market": "Management cites about 100 million diabetes patients in India; Soliqua is aimed at the premix, oral-drug-failure and basal-uncontrolled segments"
+    },
+    "numbers_note": "Soliqua's own sales are not disclosed. The whole insulin franchise was ₹203.1 crore in Q2 2026 (₹2,031 million), up 14%, and grew 17% in H1 2026. The 16% is the growth management cited for Soliqua.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no Soliqua revenue, target or market-share goal. Management declined to give a market-share figure ('this cannot be a forward-looking'). Its contribution within the ₹203.1 crore quarterly insulin franchise therefore cannot be sized.",
+    "earnings_effect": "Not stated for Soliqua specifically. Management credits the diabetes business, together with opex cuts, for the 19% Q2 2026 rise in profit before tax.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Soliqua is just 1 year old in the game."
+     },
+     {
+      "doc": "T1",
+      "quote": "Soliqua continues to grow by 16% quarter-by-quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "Soliqua has a unique opportunity of playing in all the 3 segments."
+     }
+    ],
+    "watch": "Soliqua's actual size is undisclosed, and GLP-1 drugs and Novo Nordisk's once-weekly insulin could limit its growth."
+   },
+   {
+    "name": "Entry into public-sector CARE and state accounts for Toujeo and Soliqua",
+    "kind": "customer_class",
+    "what": "The company is taking its newer insulins, Toujeo and Soliqua, into government and institutional buyers. These include CGHS, ESI, Railways, defence and state rate contracts. Management says public-sector sales grew about 70% and accounts for close to 70% of the diabetes growth in Q2 2026. This is a new channel for the innovative insulins alongside private-market pharmacies.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "2025, during the restructuring ('Soliqua gained access on CARE accounts', Q4 2025 presentation)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 70,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Public-sector care segment: CGHS, ESI, Railway, State and Army accounts"
+    },
+    "numbers_note": "Public-sector revenue is not disclosed. The 70% is the stated public-sector growth. Management also has no IQVIA data for the public segment.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only a growth rate (70%) is given, with no revenue base. Its weight within the ₹203.1 crore quarterly insulin franchise cannot be sized.",
+    "earnings_effect": "Not stated. Institutional business has faced aggressive competitor discounting on the partnership side, but no margin is given for insulin tenders.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Entry in CARE Accounts with a growth of 70% with Innovative Portfolio in Diabetes"
+     },
+     {
+      "doc": "T1",
+      "quote": "the expansion into public sector, whether it's to CGHS, ESI, Railway, State, and Army, will continue helping us in terms of bringing the innovation into the access market."
+     },
+     {
+      "doc": "P2",
+      "quote": "Soliqua gained access on CARE accounts."
+     }
+    ],
+    "watch": "Tender business can be lumpy and price-driven, and the size of public-sector sales is not disclosed."
+   },
+   {
+    "name": "Partnership model for legacy brands (Emcure for CV and OAD, Cipla for CNS)",
+    "kind": "partnership",
+    "what": "Sanofi India handed distribution and promotion of its legacy brands to partners. Cardiovascular and CNS went to Emcure and Cipla in March 2024, and oral anti-diabetic (Amaryl) went to Emcure in July 2025. The company now books primary sales to the partners and saves operating costs. Safety-stock and transition one-offs caused large swings in reported partnership sales through 2025 and Q1 2026. Q2 2026 growth was only 2% on a like-for-like basis.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "March 2024 (CV and CNS), extended to OAD in July 2025",
+    "numbers": {
+     "revenue_cr": 145.7,
+     "revenue_period": "Q2 2026 (quarter to June 2026)",
+     "share_of_sales_pct": 41,
+     "growth_pct": 2,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "maybe 2026, I don't I'm not expecting that we'll reach the industry growth. 2027, this is what we -- where we are evaluating right now.",
+     "market": null
+    },
+    "numbers_note": "₹1,457 million in Q2 2026, which is 41% of domestic sales (not total sales). Full-year partnership sales were ₹739.0 crore in 2025 against ₹751.5 crore in 2024 (-2%). Q2 2026 partnership sales are about 35% of Q2 total sales of ₹416.2 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Partnerships already make up 41% of domestic sales (₹145.7 crore in Q2 2026) and about ₹739 crore a year. That is well over 25% of the ₹1,822 crore trailing total sales.",
+    "earnings_effect": "Lower reported revenue but lower operating costs. Management says the top line is hit but opex is saved, and the full benefit comes over 3–4 years. Opex fell 15% in H1 2026, and Q2 2026 profit before tax rose 19% to ₹112 crore, a margin of 27% against 24%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, we signed, you know, the partnership for cardiovascular and CNS, in March 2024."
+     },
+     {
+      "doc": "T2",
+      "quote": "And there is the partnership that we signed as well where there is an impact in terms of top line, but we are saving in the opex."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, maybe 2026, I don't I'm not expecting that we'll reach the industry growth."
+     }
+    ],
+    "watch": "Growth has lagged the market in aggressively competitive generic CV and CNS segments. Management has pushed catch-up from 2026 out to 2027 at the earliest."
+   },
+   {
+    "name": "Goa site specialisation for global supply and new export markets",
+    "kind": "geography",
+    "what": "Exports fell sharply after the Ankleshwar site was divested and mature products lost ground in Australia. In response, the company is making Goa a specialised site that makes certain products for Sanofi worldwide. It has added supplies to France, Italy, Turkey and Russia and is awaiting South African tender results. It is also trying to bring back products outsourced to contract manufacturers. One product has been won so far.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "2026 (described on the Q2 2026 call)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "strategy is there to offset these losses by other markets and it's working",
+     "market": null
+    },
+    "numbers_note": "Revenue from the new markets is not stated. Total exports were ₹116.2 crore in H1 2026 (-7%) and ₹60.3 crore in Q2 2026, from P1 in ₹ million.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or target is given for the new products or markets. The stated aim is only to offset Australian losses within an export line that is about 13% of H1 2026 sales.",
+    "earnings_effect": "Not stated. Bringing products back from contract manufacturers is meant to raise volume at the Goa site.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "the losses that we have in Australia, we try to compensate with other markets and that's what have been done with France, Italy, Turkey and Russia, by the way."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we succeed already for one product and still we’ve still waiting certain other action."
+     },
+     {
+      "doc": "T1",
+      "quote": "In addition to that there are certain products that were outsourced with CMOs. We are trying to get them back as this will increase the volume in the site as well."
+     }
+    ],
+    "watch": "So far the effort is defensive, aimed at offsetting losses, with one product won and South African tenders still pending."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Emcure",
+    "what": "Emcure distributes and promotes the cardiovascular portfolio and, since the latest change, Amaryl and the oral anti-diabetic portfolio.",
+    "opens": "Wider reach in Tier 2 and Tier 3 markets for legacy brands at lower operating cost.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "the last changes which we did in the partnership is the with Amaryl in with Emcure"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Cipla",
+    "what": "Cipla distributes and promotes the CNS portfolio.",
+    "opens": "Partner-led distribution of legacy CNS brands.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "In fact, if you take the partnership with the cardiovascular market is still very important for us, and the CNS with Cipla, the same."
+   },
+   {
+    "date": "2026",
+    "kind": "mou",
+    "with": "National Health Mission (NHM), Madhya Pradesh",
+    "what": "A CSR MoU to expand the KiDS diabetes-in-schools programme and Mobile Medical Units into Madhya Pradesh.",
+    "opens": "A social programme for screening and diagnosis, not a commercial line.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "And we recently added an MoU signature with NHM in MP"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "GLP-1 drugs are raising attention on diabetes treatment. Management says this helps Soliqua and analog insulins, though it slows insulin initiation.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "even Soliqua, a 16% growth is attributed to the increased share of voice of GLP-1"
+   },
+   {
+    "condition": "Novo Nordisk has introduced Awiqli, a once-weekly basal insulin. Management sees different patient profiles and no major shift yet.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So, you have Novo Nordisk with Awiqli, which has come out, which is a higher insulin unit dosage format for long-acting basal insulin injections."
+   },
+   {
+    "condition": "Patients are shifting from human insulin to analog insulin, helped by Novo Nordisk discontinuing human-insulin pens.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "I think the overall analog got benefit of moving from human to analog so we were party of it."
+   },
+   {
+    "condition": "There is aggressive competition in the generic cardiovascular and CNS markets served by the partnerships.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But still, you know, the competition in the market is quite aggressive in this portfolio."
+   },
+   {
+    "condition": "There is heavy competition for mature products in Australia, a key export market.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And we are facing certain challenge from Australia market where, heavy competition in this market for the mature products, but the good thing that,"
+   }
+  ],
+  "summary": "Little at Sanofi India is new in the sense of a new business. The changes are a narrower focus on insulins and a different way of selling the legacy brands. Within the insulin franchise (₹203.1 crore in Q2 2026, up 14%, and up 17% in H1), the newest pieces are Soliqua, launched about a year before February 2026 and growing 16%, and entry into public-sector CARE accounts, growing 70%. Neither has its revenue disclosed, so neither can be sized against the ₹1,822 crore trailing sales. The largest change is the partnership model with Emcure and Cipla, which already carries about 41% of domestic sales. It has cut operating costs, lifting the Q2 2026 pre-tax margin from 24% to 27%, but sales growth is only 2% and management no longer expects industry-level growth in 2026. On exports, the company is repositioning the Goa plant to supply new European and other markets to offset Australian losses, with only one product won so far. Compared with February, the August call gave a firmer picture of diabetes momentum but a weaker one for partnership growth. A later Q3 release headline cites 9% diabetes growth. The documents name no new products for 2026, no order wins and no capacity additions.",
+  "nothing_new_because": null
+ }
+}

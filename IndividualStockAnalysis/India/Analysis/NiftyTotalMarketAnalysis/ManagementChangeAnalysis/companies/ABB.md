@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## ABB — ABB India Ltd.
 
@@ -10,10 +10,10 @@
 |---|---|---|---|---|
 | **Managing Director** | Sanjeev Sharma (end of term; last day 2026-12-31) | TK Sridhar (internal; from 2027-01-01) | announced, not yet effective | 2026-05-08 |
 
-- **Why Sanjeev Sharma is leaving, in the filing's words:** “The term of Mr. Sanjeev Sharma (DIN: 07362344), Managing Director of the Company, will conclude on December 31, 2026.” Stays on as: Non-Executive, Non-Independent Director with effect from January 1, 2027, for a term of 2 years, subject to shareholders' approval.
-- In the documents: “Based on the recommendation of the Nomination and Remuneration Committee, the Board has unanimously approved the proposal to seek shareholders' approval for the appointment of Mr. TK Sridhar (DIN: 06960804) as the Managing Director of the Company, with effect from January 1, 2027, for a term of 5 consecutive years, subject to shareholders' approval.” — [2026-05-26 Shareholders meeting](https://nsearchives.nseindia.com/corporate/ABB_26052026170921_Postal_ballot_Notice.pdf) · [2026-05-08 Appointment](https://nsearchives.nseindia.com/corporate/ABB_08052026175432_Announcement_to_SEs_May82026.pdf) · [2026-05-08 Appointment](https://nsearchives.nseindia.com/corporate/ABB_08052026175903_Announcement_to_SEs_May82026.pdf) · +1 more
+- **Why Sanjeev Sharma is leaving, in the filing's words:** “The term of Mr. Sanjeev Sharma (DIN: 07362344), Managing Director of the Company, will conclude on December 31, 2026.” Stays on as: Non-Executive, Non-Independent Director for a term of 2 years from January 1, 2027, subject to shareholders' approval.
+- In the documents: “Based on the recommendation of the Nomination and Remuneration Committee, the Board has unanimously approved the proposal to seek shareholders’ approval for the appointment of Mr. TK Sridhar (DIN: 06960804) as the Managing Director of the Company, with effect from January 1, 2027, for a term of 5 consecutive years, subject to shareholders’ approval.” — [2026-05-26 Shareholders meeting](https://nsearchives.nseindia.com/corporate/ABB_26052026170921_Postal_ballot_Notice.pdf) · [2026-05-08 Appointment](https://nsearchives.nseindia.com/corporate/ABB_08052026175432_Announcement_to_SEs_May82026.pdf) · [2026-05-08 Appointment](https://nsearchives.nseindia.com/corporate/ABB_08052026175903_Announcement_to_SEs_May82026.pdf)
 
-*All 5 filing(s) read for the seats:* [2026-10-06 Appointment](https://nsearchives.nseindia.com/corporate/ABB_06102026205214_Reg30disclosure06102026.pdf) · [2026-05-26 Shareholders meeting](https://nsearchives.nseindia.com/corporate/ABB_26052026170921_Postal_ballot_Notice.pdf) · [2026-05-08 Appointment](https://nsearchives.nseindia.com/corporate/ABB_08052026175432_Announcement_to_SEs_May82026.pdf) · [2026-05-08 Appointment](https://nsearchives.nseindia.com/corporate/ABB_08052026175903_Announcement_to_SEs_May82026.pdf) · [2025-08-02 Press Release](https://nsearchives.nseindia.in/corporate/ABB_02082025163136_Press_Release.pdf)
+*All 4 filing(s) read for the seats:* [2026-10-06 Appointment](https://nsearchives.nseindia.com/corporate/ABB_06102026205214_Reg30disclosure06102026.pdf) · [2026-05-26 Shareholders meeting](https://nsearchives.nseindia.com/corporate/ABB_26052026170921_Postal_ballot_Notice.pdf) · [2026-05-08 Appointment](https://nsearchives.nseindia.com/corporate/ABB_08052026175432_Announcement_to_SEs_May82026.pdf) · [2026-05-08 Appointment](https://nsearchives.nseindia.com/corporate/ABB_08052026175903_Announcement_to_SEs_May82026.pdf)
 
 ### 2. Financials — the last three years
 
@@ -37,8 +37,6 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/ABB.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹7,188.00 on 2026-05-07 (the close before) → ₹6,960.50 on 2026-11-26: **-3.2%**; Nifty 500 +3.8% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 **Sanjeev Sharma** — Managing Director, date of taking the seat not on file.
@@ -49,7 +47,7 @@
 
 ### 4. Track record — the incoming management
 
-**TK Sridhar** — Managing Director. from: internal; experience: over three decades of professional experience; qualifications: He comes from a commerce background with a focus on finance and accounting and is a Certified Independent Director. He has also undertaken executive leadership programmes from reputed global institutions..
+**TK Sridhar** — Managing Director. from: internal; experience: over three decades; qualifications: He comes from a commerce background with a focus on finance and accounting and is a Certified Independent Director. He has also undertaken executive leadership programmes from reputed global institutions..
 
 The filing's own profile: “Mr. T K Sridhar is an experienced business and finance leader with over three decades of professional experience. He is currently serving as the Chief Financial Officer of ABB India Limited and has been associated with the ABB Group since 1994, having held multiple leadership roles across finance and business functions. He has extensive expertise in financial strategy, business operations, governance, investor relations, and transformation initiatives, and has been closely involved in supporting strategic decision-making and driving sustainable growth for the Company.”
 

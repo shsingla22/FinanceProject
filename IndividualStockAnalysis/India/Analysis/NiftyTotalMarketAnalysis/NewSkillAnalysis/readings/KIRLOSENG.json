@@ -1,0 +1,1079 @@
+{
+ "symbol": "KIRLOSENG",
+ "stamp": "dc41cca5405d3d6037cc48b2ada44f49",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:01:34",
+ "usage": {
+  "input": 129148,
+  "output": 15720,
+  "seconds": 119
+ },
+ "cost_usd": 0.8309920000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 8273.0,
+   "sales_prev_ttm_cr": 6916.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2284.0,
+   "sales_growth_latest_quarter": 0.17068170169144037,
+   "opm_pct": 15.0,
+   "industry": "Compressors, Pumps & Diesel Engines",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 282
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855482",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106743230",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106631461",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538530",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448691",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845746",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106729321",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Board meeting held on November 11, 2025.",
+    "doc_id": "106437617",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Kirloskar Oil Engines Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437645",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Press Release\".",
+    "doc_id": "106437763",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Appointment — Appointment of Mr Srikumar Vijayasekharan as Non- Executive Independent Director of the company w.e.f. November 11, 2025.",
+    "doc_id": "106437811",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106437819",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Updates — 'Fourth Report from MUFG Intime India Private Limited dated 28th November 2025 on re-lodgment of transfer requests of physical shares for the month ended 31st October 2025'.",
+    "doc_id": "106456985",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106464408",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106467234",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Updates — 'Fifth Report from MUFG Intime India Private Limited dated 30th December 2025 on re-lodgment of transfer requests of physical shares for the month ended 30th November 2025'.",
+    "doc_id": "106482933",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Updates — 'Update'.",
+    "doc_id": "106495171",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — ''.",
+    "doc_id": "106499488",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'Sixth Report from MUFG Intime India Private Limited dated 30th January 2026 on re-lodgment of transfer requests of physical shares for the month ended 31st December 2025'.",
+    "doc_id": "106513856",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Kirloskar Oil Engines Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530232",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Board meeting held on February 11, 2026.",
+    "doc_id": "106530246",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Press Release\".",
+    "doc_id": "106530377",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106530495",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106530538",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106530582",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 10, 2026.",
+    "doc_id": "106553818",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106553819",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Cessation — Cessation of Atul K as Chairman of the company w.e.f. March 31, 2026.",
+    "doc_id": "106553824",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Resignation — Resignation of Atul K as Non- Executive Director of the company w.e.f. March 31, 2026.",
+    "doc_id": "106553826",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Press Release — a press release dated March 10, 2026, titled \"Press Release\".",
+    "doc_id": "106553835",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106563003",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106563004",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106574297",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Kirloskar Oil Engines Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106622787",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Press Release\".",
+    "doc_id": "106622884",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106623114",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106623148",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106623162",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106629903",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106629928",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106651645",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Press Release — a press release dated Jun 19, 2026, titled \"Press Release\".",
+    "doc_id": "106667983",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Press Release (Revised) — a revised press release dated Jun 19, 2026, titled \"Press Release\".",
+    "doc_id": "106668270",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106682017",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106682031",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Annual General Meeting, Book Closure, Record Date, E-voting and Attendance through VC / OAVM facility'.",
+    "doc_id": "106684654",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — General Updates - Annual Report for FY 2025-26 including Notice of Annual General Meeting scheduled on 7th August 2026",
+    "doc_id": "106696167",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — General Updates - Please find enclosed the revised copy of the Annual Report for theFinancial Year 2025-26 including Notice of Annual General Meeting (AGM) of the Companyscheduled to be held on 7th August 2026. Please note that the only change made is to the image on the cover page; the text and content of the Annual Report 2025-26 remain entirely unchanged.",
+    "doc_id": "106698154",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Cessation — Cessation of Satish Jamdar as Non- Executive Independent Director of the company w.e.f. close of working hours of August 03, 2026.",
+    "doc_id": "106722608",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106722609",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Kirloskar Oil Engines Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106728983",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Press Release\".",
+    "doc_id": "106729009",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106729187",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106729216",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106729654",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106732404",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Updates — 'General announcement'.",
+    "doc_id": "106733518",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106766508",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106798509",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106803900",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106805292",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106805349",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Cessation — Cessation of Ms Farah Irani as Company Secretary & Compliance Officer of the company w.e.f. October 30, 2026.",
+    "doc_id": "106836890",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106837494",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Kirloskar Oil Engines Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844553",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Appointment — Appointment of Ms Amruta Thigale as Company Secretary & Compliance Officer of the company w.e.f. November 04, 2026.",
+    "doc_id": "106844607",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release\".",
+    "doc_id": "106844813",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Press Release\".",
+    "doc_id": "106851987",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Updates — 'Update'.",
+    "doc_id": "106851990",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 06, 2026.",
+    "doc_id": "106851991",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Updates — 'Please find attached herewith clear copy of Financial Results for the period ended 30th September 2026, based on email received from NEAPS. '.",
+    "doc_id": "106862716",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106877999",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Kirloskar Oil Engines makes diesel and gas engines, generator sets and power systems, industrial engines, spares and service, and pumps. It also runs an NBFC, Arka Fincap. In Q2 FY27 consolidated revenue from operations was ₹2,284 crore. Of that, the Power & Energy (B2B) segment was ₹1,745 crore (about 76%), Fluid Dynamics pumps (B2C) was ₹330 crore (about 14%) and Financial Services (Arka) was ₹209 crore (about 9%). Standalone B2B sales of ₹1,722 crore split into Powergen 48%, Industrial 22%, Distribution & Aftermarket 17% and International 13%, and 87% of standalone sales were domestic.",
+  "new": [
+   {
+    "name": "High-horsepower (HHP) gensets",
+    "kind": "product",
+    "what": "Large gensets of 1,000 kVA and above, a segment where the company had almost no share two years ago. It now offers HHP nodes from 1,010 kVA upward, has sold units up to 3,000 kVA, and says it has over 30% share in the 1,010 kVA node. HHP sales grew 235% year on year in Q3 FY26 and 132% over nine months. The company does not disclose HHP revenue.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Entered roughly two years ago; first mainstream HHP node (1,010 kVA) gaining share in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 235,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our intent is to continue to expand that presence across all the HHP nodes",
+     "market": null
+    },
+    "numbers_note": "The 235% growth is for Q3 FY26 year on year; nine-month growth was 132%. Management repeatedly declined to give HHP revenue or its share of Powergen.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No HHP revenue is disclosed. The new ₹1,400 crore Kagal capacity is mainly for HHP and is sized separately under the capacity item.",
+    "earnings_effect": "Management said gross margin should improve as more sales come from HHP.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Today, I mentioned 1010 kVA node where we are now at market shares of upwards of 30%."
+     },
+     {
+      "doc": "T4",
+      "quote": "The High Horsepower segment recorded substantial growth of 235% over the previous year."
+     },
+     {
+      "doc": "T3",
+      "quote": "In our high horsepower segment, where our market share was negligible a couple of years ago, we are now approaching double digits."
+     }
+    ],
+    "watch": "HHP revenue is never disclosed, the market is specification-driven against entrenched competitors, and share has been won in only the first node so far."
+   },
+   {
+    "name": "Optiprime power systems for data centres (HyperNext hyperscale order)",
+    "kind": "customer_class",
+    "what": "Optiprime is the company's modular multi-engine power platform. In June 2026 it won its first hyperscale data-centre order: 96 units of 2,500 kVA Optiprime Dual Core systems totalling 192 MW for HyperNext. Genset revenue was expected in FY27 and the contract also includes a 5–6 year O&M contract. First international data-centre steps were an order in Zambia and a dispatch to China, but the HyperNext project has been delayed at the customer's end.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Data-centre wins began earlier at edge and colocation sites; first hyperscale order announced 19 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we certainly sight for double digit as far as contribution is concerned (data centres as a share of Powergen revenue)",
+     "market": null
+    },
+    "numbers_note": "The value of the HyperNext order is not disclosed; it is stated only as 192 MW and 96 units.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management aims for a double-digit share of Powergen revenue from data centres. Powergen ran at ₹792 crore in Q2 FY27, about ₹3,170 crore a year, so 10% of that is roughly ₹320 crore, about 4% of trailing sales of ₹8,273 crore.",
+    "earnings_effect": "Not stated specifically. Management names advanced products such as HHP and Optiprime among its margin levers.",
+    "evidence": [
+     {
+      "doc": "F036",
+      "quote": "The order comprises 192 MW, 96 units of KOEL's 2500 kVA Optiprime™ Dual Core power systems, representing one of the largest deployments of high-capacity power systems for hyperscale data centres in India."
+     },
+     {
+      "doc": "T1",
+      "quote": "on the data center order that we have announced, as often happens in physical infrastructure projects, there has been a delay at the customer's end."
+     },
+     {
+      "doc": "T1",
+      "quote": "On Optiprime, we secured an order in Zambia and dispatched our first systems to China, early steps in our international data center and mission-critical journey."
+     }
+    ],
+    "watch": "The flagship order is delayed with no revised schedule, analysts questioned the customer's track record, and no further hyperscale orders have been announced."
+   },
+   {
+    "name": "International business pivot to Powergen exports",
+    "kind": "geography",
+    "what": "The company has restructured its overseas business from engines for Middle East firefighting OEMs and South African mining. It now appoints genset OEMs and distributors, opens local entities, and leads with power generation. Powergen is now over 45% of international sales. International grew 59% to ₹413 crore (gross consolidated) in Q2 FY27, about 20% of the sales mix, after an 11% fall in Q1 caused by the West Asia conflict.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Structure changed about two years ago; FY26 international gross sales crossed ₹1,000 crore",
+    "numbers": {
+     "revenue_cr": 413,
+     "revenue_period": "Q2 FY27 (gross consolidated)",
+     "share_of_sales_pct": 20,
+     "growth_pct": 59,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "to have international be 30% of our business (by fiscal year 2030)",
+     "market": null
+    },
+    "numbers_note": "₹413 crore is a gross consolidated figure. Standalone international was ₹257 crore, up 50%.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management's stated aim is international at 30% of the business by FY30, against about 20% in Q2 FY27.",
+    "earnings_effect": "Exports are named as one of the company's margin levers, alongside advanced products and aftermarket.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As for our operating view, the international business surged 59% year- on- year to INR413 crores on gross consolidated basis, now contributing approximately 20% of our total sales mix this quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "with PowerGen now becoming a key driver for growth, now contributing over 45% of the international business."
+     },
+     {
+      "doc": "T1",
+      "quote": "In terms of the next two to three years, and what we aspire to do, it remains the same, which is to have international be 30% of our business."
+     }
+    ],
+    "watch": "The business is uneven quarter to quarter and exposed to Middle East disruption, as Q1 FY27's 11% decline showed."
+   },
+   {
+    "name": "Kagal capacity expansion for HHP and international (₹1,400 crore + ₹700 crore)",
+    "kind": "capacity",
+    "what": "In May 2026 the board approved about ₹1,400 crore for a new building and lines at Kagal, adding about 20,000 engines a year. This capacity is focused mainly on HHP Powergen. An earlier ₹700 crore expansion of 50,000 engines is due online around April 2027. The CFO says total capex is ₹2,100 crore, with the first line running next financial year.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "₹700 crore approved August 2024; ₹1,400 crore approved 14 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2100,
+     "target": "So at the asset turn of 4, you can calculate it will be close to 5,000 crores, 6,000 crores. (peak revenue from the ₹1,400 crore capex)",
+     "market": null
+    },
+    "numbers_note": "Capex of ₹2,100 crore is ₹1,400 crore plus ₹700 crore. Existing capacity is about 1,35,000 engines a year at about 75% utilisation.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The CFO puts peak revenue from the ₹1,400 crore capex at ₹5,000–6,000 crore at an asset turn of 4. Production is expected only from FY28–29, so about three years out a partial ramp would plausibly be 10–25% of current sales of ₹8,273 crore.",
+    "earnings_effect": "Not stated directly. Management expects operating leverage gains from FY27 or FY28 as capability costs are already incurred, while depreciation is rising (up 23% year on year in Q2 FY27).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Teena, already we have announced that we will be doing INR2,100 crores of capex, and that work has started."
+     },
+     {
+      "doc": "T3",
+      "quote": "It's focused on HHP markets in Power Gen mostly."
+     },
+     {
+      "doc": "T3",
+      "quote": "So at the asset turn of 4, you can calculate it will be close to 5,000 crores, 6,000 crores."
+     }
+    ],
+    "watch": "The peak-revenue figure assumes full utilisation, and the HHP demand needed to fill the capacity is not yet proven."
+   },
+   {
+    "name": "Kirloskar Advanced Systems (defence and aerospace systems)",
+    "kind": "business_line",
+    "what": "A wholly owned subsidiary incorporated in March 2026 to do system integration and defence contracting. Its scope covers ground power units and ammunition-type programmes such as rocket launchers and shells. It completed its maiden commercial billing in Q2 FY27.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Incorporated 30 March 2026; first commercial billing in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹9 crore of initial subscription capital was received by the subsidiary; no revenue is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or target figures are given; management says only that it sees a large opportunity.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Also this quarter, our newly formed subsidiary, Kirloskar Advanced Systems, completed its maiden commercial billing, marking our entry into specialized high-precision defense and aerospace systems."
+     },
+     {
+      "doc": "T1",
+      "quote": "So look, the products span across system integration, ground powering units."
+     }
+    ],
+    "watch": "Defence revenue is lumpy and contract-driven, and nothing beyond a first billing has been shown."
+   },
+   {
+    "name": "DEUTZ co-operation on the 1.6-litre engine platform",
+    "kind": "partnership",
+    "what": "DEUTZ will distribute the company's 1.6-litre engine globally through its network. The engine meets EU Stage V and US Tier 4 standards and is rated 18–41.2 kW. The initial focus is the Americas, and management presents the deal as validation of its engineering for advanced-emission markets.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced 2 September 2026; formalised in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to estimate revenue from the account because it depends on end-customer demand.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F051",
+      "quote": "Through this co-operation, KOEL is expanding the global reach of its compact engine solutions into markets across Europe and North America, complementing international drive portfolios in the under-2-litre power segment."
+     },
+     {
+      "doc": "T1",
+      "quote": "There is not much I can say in terms of annual revenues from that account because that ultimately depends on the end customer, and I would not want to give a number that is wrong in that sense."
+     }
+    ],
+    "watch": "Volumes depend entirely on DEUTZ's customers, and US Tier 4 certification is still in progress."
+   },
+   {
+    "name": "Natural-gas gensets for oil and gas",
+    "kind": "product",
+    "what": "In Q1 FY27 the company won what it calls a landmark order from the oil and gas segment for natural-gas gensets up to 500 kVA. It says it has probably the largest CPCB IV-compliant range of gas gensets, running on biogas, wellhead gas, piped gas and LPG.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Order received in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value or target is given; management stressed capability rather than size.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We received a landmark order from the oil and gas segment for natural gas gensets across ratings up to 500 kVA."
+     },
+     {
+      "doc": "T2",
+      "quote": "Today, we have probably the largest range of gas engine gensets that are CPCB IV compliant."
+     }
+    ],
+    "watch": "Management told an analyst in May 2026 there was nothing meaningful yet in alternative-fuel enquiries."
+   },
+   {
+    "name": "Large nuclear (NPCIL) and marine gensets",
+    "kind": "order",
+    "what": "The company is executing orders for ten 6.3 MW gensets for Nuclear Power Corporation, together with a marine order, for a combined ₹798 crore basic value. These are the company's largest single-engine units. Execution runs to 2029, and no revenue had been recognised as of Q1 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Orders won before FY26 Q3; execution to 2029",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 798,
+     "capex_cr": null,
+     "target": "The NPCIL order execution is by 2029.",
+     "market": null
+    },
+    "numbers_note": "₹798 crore is the combined NPCIL and marine order in basic value.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹798 crore spread over roughly three years is about ₹270 crore a year, around 3% of trailing sales of ₹8,273 crore.",
+    "earnings_effect": "Management declined to give margins on these orders.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So the overall order value that we have spoken about earlier is INR798 crores in basic value."
+     },
+     {
+      "doc": "T3",
+      "quote": "The NPCIL order execution is by 2029."
+     },
+     {
+      "doc": "T2",
+      "quote": "Especially on this NPCIL order, there was no contribution in this quarter."
+     }
+    ],
+    "watch": "Revenue is milestone-based and had not started as of Q1 FY27."
+   },
+   {
+    "name": "Arka retail lending pivot (used-vehicle finance and small-ticket LAP)",
+    "kind": "business_line",
+    "what": "Arka is shifting from wholesale and prime loans against property to granular secured retail lending: used-vehicle finance and small-ticket loans against property. It has grown to 146 branches and over 2,000 staff, and TPG invested ₹525 crore in a first tranche in December 2026. Pure retail AUM was ₹328 crore at December 2025, against total AUM of ₹7,781 crore at September 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Retail lending started July 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we should start seeing higher margin business ... starting quarter one of next year",
+     "market": null
+    },
+    "numbers_note": "Retail AUM of ₹328 crore is as of 31 December 2025; no later figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No retail revenue is disclosed. Arka's whole segment revenue is about ₹209 crore a quarter, about 9% of consolidated revenue.",
+    "earnings_effect": "Investment phase: Arka segment PBT fell 82% year on year to ₹6.1 crore in Q2 FY27, with paybacks expected over 12–18 months and higher ROA from Q1 FY28.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This is a year of investment, and this is a year of switching away from prime LAP business into small ticket LAP and used vehicle financing, which is high yielding, that requires an investment in distribution and technology."
+     },
+     {
+      "doc": "F065",
+      "quote": "Pursuant to the aforesaid allotment, KOEL, through AFHPL, holds 68.587% of the equity shareholding in AFL on a fully diluted basis with effect from December 3, 2026, and AFL continues to be a step-down subsidiary of KOEL."
+     }
+    ],
+    "watch": "Profitability of the retail book is unproven and is currently depressing group profit."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-06-19",
+    "what": "96 units of 2,500 kVA Optiprime Dual Core power systems (192 MW) for a hyperscale data centre; customer-side delay reported in November 2026",
+    "customer": "HyperNext",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F036",
+    "quote": "The order comprises 192 MW, 96 units of KOEL's 2500 kVA Optiprime™ Dual Core power systems, representing one of the largest deployments of high-capacity power systems for hyperscale data centres in India."
+   },
+   {
+    "date": null,
+    "what": "NPCIL nuclear gensets (ten units of 6.3 MW) plus a marine order, execution to 2029",
+    "customer": "Nuclear Power Corporation of India (NPCIL) and a marine customer",
+    "value_cr": 798,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "So the overall order value that we have spoken about earlier is INR798 crores in basic value."
+   },
+   {
+    "date": null,
+    "what": "Natural-gas gensets up to 500 kVA for the oil and gas segment (Q1 FY27)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "We received a landmark order from the oil and gas segment for natural gas gensets across ratings up to 500 kVA."
+   },
+   {
+    "date": null,
+    "what": "Optiprime order in Zambia (Q2 FY27)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "On Optiprime, we secured an order in Zambia and dispatched our first systems to China, early steps in our international data center and mission-critical journey."
+   },
+   {
+    "date": null,
+    "what": "Multiple Optiprime orders of 1,500, 2,000 and 2,500 kVA (Q2 FY26)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "We are seeing encouraging momentum in the Optiprime initiative and the business secured several notable commercial wins, including multiple 1,500 kVA orders, 2,000 kVA and 2,500 kVA orders, underscoring the depth of customer confidence in our offering."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-06",
+    "kind": "partnership",
+    "with": "TPG SG Arca Pte. Ltd.",
+    "what": "Shareholders' agreement and investment by TPG in Arka Fincap; first tranche of ₹525 crore completed on 3 December 2026",
+    "opens": "External growth capital for Arka's retail lending; KOEL's fully diluted holding falls to 68.587%",
+    "value_cr": 525,
+    "doc": "F065",
+    "quote": "Pursuant to the aforesaid allotment, KOEL, through AFHPL, holds 68.587% of the equity shareholding in AFL on a fully diluted basis with effect from December 3, 2026, and AFL continues to be a step-down subsidiary of KOEL."
+   },
+   {
+    "date": "2026-09-02",
+    "kind": "partnership",
+    "with": "DEUTZ",
+    "what": "Strategic co-operation in which DEUTZ distributes KOEL's 1.6-litre EU Stage V / US Tier 4 engine platform",
+    "opens": "Europe and North America markets for compact engines under 2 litres",
+    "value_cr": null,
+    "doc": "F051",
+    "quote": "Through this co-operation, KOEL is expanding the global reach of its compact engine solutions into markets across Europe and North America, complementing international drive portfolios in the under-2-litre power segment."
+   },
+   {
+    "date": "2026-08-06",
+    "kind": "acquisition",
+    "with": "Engines LPG, LLC dba Wildcat Power Gen, USA",
+    "what": "Purchase by Kirloskar Americas of the remaining 49% (4,900 units at USD 31 per unit), making Wildcat wholly owned",
+    "opens": "Full control of the US genset step-down subsidiary used for Americas Powergen and Tier 4 products",
+    "value_cr": 1.3,
+    "doc": "F048",
+    "quote": "has approved the acquisition of 4900 units (49% stake) of Engines LPG, LLC dba Wildcat Power Gen, USA"
+   },
+   {
+    "date": "2026-02-11",
+    "kind": "acquisition",
+    "with": "Kirloskar Trading SA (PTY) Limited, Johannesburg (promoter-group company)",
+    "what": "Purchase of 100% by Kirloskar International ME FZE for about ₹5.5 crore subject to closing adjustments",
+    "opens": "An own entity and office in South Africa to build local capability",
+    "value_cr": 5.5,
+    "doc": "F018",
+    "quote": "out of which KIME will utilise Approx. INR 5.5 Crore subject to closing adjustments, towards investment for purchase of 100% equity shares of Kirloskar Trading SA (PTY) Limited, Johannesburg, South Africa"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Sharp inflation in crude oil, copper, aluminium and pig iron, passed on to customers with a lag; standalone EBITDA margin fell to 11% from 14%",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Sharp rise in prices of crude oil and commodities like copper, aluminium, and pig iron worked as primary headwinds."
+   },
+   {
+    "condition": "Strong domestic genset demand, with the market up 18% in FY26 while the company grew 41%",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "While the overall annual diesel generator market grew 18% to approximately 179,000 units, including telecom, KOEL grew by 41%, selling upwards of 50,000 units in FY26."
+   },
+   {
+    "condition": "Build-out of data centres creating demand for high-capacity standby power",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Yes, so we are getting a lot of acceptance from all the hyperscalers, colos, neoclouds."
+   },
+   {
+    "condition": "West Asia conflict choking logistics to the Middle East, the largest export market; recovered by Q2 FY27",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "And due to the conflict in West Asia, we had logistics queues that were choked."
+   },
+   {
+    "condition": "Container shortages and shipping delays holding back export revenue",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "and we delivered this growth despite container shortages and shipping delays."
+   }
+  ],
+  "summary": "The genuinely new elements at Kirloskar Oil Engines are its move into high-horsepower gensets and Optiprime data-centre power systems, and a rebuilt international business now led by Powergen. Smaller new elements are a defence systems subsidiary, natural-gas gensets for oil and gas, and a DEUTZ distribution deal for a 1.6-litre engine in Europe and the Americas. International is already significant: ₹413 crore in Q2 FY27, about 20% of sales, with a target of 30% by FY30. HHP is growing fast (235% in Q3 FY26, over 30% share in the 1,010 kVA node), but its revenue is undisclosed. The ₹1,400 crore HHP-focused Kagal capacity could support ₹5,000–6,000 crore of peak revenue at an asset turn of 4, against trailing sales of ₹8,273 crore, but production only starts around FY28–29. Management expects HHP, exports and aftermarket to lift margins. Today, however, earnings are falling: Q2 FY27 consolidated PAT fell 18% because of commodity inflation, people costs and Arka's retail investment phase. The flagship 192 MW HyperNext data-centre order has been delayed by the customer, no order book is disclosed, and the defence, DEUTZ and gas businesses have no stated revenue yet.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,625 @@
+{
+ "symbol": "STARCEMENT",
+ "stamp": "7c4830064b50e70d872ad839cfa48229",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:21:59",
+ "usage": {
+  "input": 93698,
+  "output": 10704,
+  "seconds": 83
+ },
+ "cost_usd": 0.5888720000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3828.0,
+   "sales_prev_ttm_cr": 3494.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 831.0,
+   "sales_growth_latest_quarter": 0.024660912453760897,
+   "opm_pct": 18.0,
+   "industry": "Cement & Cement Products",
+   "broad_industry": "Cement & Cement Products",
+   "market_value_rank": 665
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106858383",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106741156",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643558",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106529685",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-07",
+    "title": "Investor presentation",
+    "doc_id": "106880617",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-26",
+    "title": "Investor presentation",
+    "doc_id": "106757630",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "General Updates — participation in Kotak Midcap Conference- 2025.",
+    "doc_id": "106447423",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Star Cement Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523460",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106536828",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Commencement of commercial production/operations — Commencement of New Grinding Unit s Commercial Production by M/s Star Cement North East Limited, a Subsidiary Company.",
+    "doc_id": "106540854",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — intimation of Environment, Social and Governance ( ESG ) Rating by CFC Finlease Private Limited.",
+    "doc_id": "106563990",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Intimation pursuant to disclosure requirement under Regulation 31A(8)(c) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( LODR Regulations )",
+    "doc_id": "106573998",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106579378",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Agreements — Star Cement Limited has informed the Exchange that Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby inform you that, M/s Ri Pnar Cement Private Limited (RPCPL), a wholly owned subsidiary of the Company, have entered into a Share Purchase Agreement today with the shareholders of M/s Nitesh Minerals Private Li",
+    "doc_id": "106593407",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — Star Cement Limited has informed the Exchange that Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby inform you that, M/s Star Cement North East Limited (SCNEL), a subsidiary of the Company, has acquired 100% shareholding of M/s Jaitaran Renewable Power Private Limited (JRPPL) from the shareholders of JRPPL. ",
+    "doc_id": "106598416",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — Intimation of shareholders Communication regarding re-launch of Second 100 days Campaign of IEPF - Saksham Niveshak to reach out to the shareholders who have unclaimed dividends and have not yet updated their KYC details, bank mandates or contact details.",
+    "doc_id": "106599759",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Star Cement Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106635998",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106636012",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106636030",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — the Intimation of dissemination of Communication regarding re-launch of Second 100 days Campaign of IEPF - Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106658689",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106672058",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106700281",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Star Cement Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106730887",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — 25th Annual General Meeting.",
+    "doc_id": "106730908",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106730912",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106758925",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — the Communication to the Physical Shareholder regarding the Annual General Meeting for the FY 2025-26",
+    "doc_id": "106768683",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — the Company's participation in Investors & Analyst Meet in Mumbai.",
+    "doc_id": "106776434",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106789981",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106794049",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Star Cement Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106850083",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Re-appointment of Mr. Nirmalya Bhattacharyya (DIN: 09037566) in the Board Meeting held on November 06, 2026.",
+    "doc_id": "106850127",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106850151",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Announcement Under Reg 30 Of SEBI (LODR) Reg 2015'.",
+    "doc_id": "106857494",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106872777",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Announcement Under Reg 30 Of SEBI (LODR) Reg 2015'.",
+    "doc_id": "106881796",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106886580",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Star Cement makes and sells cement, mostly blended PPC with about 18% OPC, from a clinker plant at Lumshnong in Meghalaya and grinding units in Guwahati, Cachar (Silchar) and Siliguri. It has 6.1 MTPA of clinker and 9.7 MTPA of grinding capacity and about 24.5% of the North-East market. It sells mainly through dealers and retailers: trade was 77% of Q2 FY27 volume. In Q2 FY27 the North-East took 71% of cement volume and areas outside it (West Bengal and Bihar) took 29%. Of Q2 FY27 revenue of ₹831 crore, non-cement building materials (AAC blocks and ready-mix concrete) were ₹22 crore, and revenue includes ₹36 crore of state subsidy.",
+  "new": [
+   {
+    "name": "North India expansion: Nimbol (Rajasthan) integrated plant and Jhajjar (Haryana) grinding unit",
+    "kind": "geography",
+    "what": "This is the company's first move outside East and North-East India. It plans a 3.3 MTPA clinker and 3.0 MTPA cement integrated unit at Nimbol in Rajasthan, plus a 3.0 MTPA grinding unit at Jhajjar in Haryana. Together these add 6 MTPA of cement to today's 9.7 MTPA. Nimbol's plant land is acquired, its mines environmental clearance (EC) is received, its plant EC is expected in December 2026, equipment ordering has started and ground-breaking was targeted from 1 December 2026. Jhajjar's land is still being aggregated. A subsidiary has also been named preferred bidder for a further Jodhpur limestone block of 38.33 MT (F028).",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Plan firmed in the February 2026 call; ground-breaking targeted from December 2026; commissioning about July–August 2028 (Q2 FY29)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3170,
+     "target": "Commissioning in FY29; management wants to reach 80%-90% capacity utilisation in 3.5 to 4 years and price at INR5 to INR10 below the highest-priced seller",
+     "market": null
+    },
+    "numbers_note": "The capex has risen across documents: ₹2,400–2,500 crore for 5 MTPA (February 2026), then ₹3,080 crore (Q1 presentation), then ₹3,170 crore for 6 MTPA (Q2 presentation, December 2026). The planned phasing is ₹560 crore in FY27, ₹1,750 crore in FY28 and ₹860 crore in FY29. The CFO said spending can shift between years through buyer's credit.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The project lifts cement capacity from 9.7 to 15.7 MTPA, so North would hold about 38% of capacity. However, it starts only in Q2 FY29 and management expects 3.5 to 4 years to reach 80–90% utilisation. About three years out it would therefore still be ramping, which puts it at a likely 10–25% of sales.",
+    "earnings_effect": "Lower margin than the North-East business. Management models steady-state Rajasthan EBITDA at about ₹1,000 per ton, against ₹1,372–1,717 per ton for the company today. EBITDA per ton is expected to fall in the first year because of fixed costs and branding spend, and the blended figure is expected to settle at about ₹1,300–1,400 per ton. Rajasthan offers a choice of subsidy, including a capital subsidy of 23% of eligible fixed capital investment. Funding is from internal accruals and debt, with net debt to EBITDA kept below 2x.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yes, I think there must have been some increase in the overall capex because now we have actually decided to put 6 million tons rather than 5 million tons in North."
+     },
+     {
+      "doc": "P1",
+      "quote": "Ground breaking targeted to start from Dec, 2026."
+     },
+     {
+      "doc": "T3",
+      "quote": "And once we get the Rajasthan, of course, for the first 1 year, because we'll be absorbing fixed costs and because we'll be ramping up our sales, the EBITDA per ton may fall."
+     }
+    ],
+    "watch": "Several things are unproven: whether a new brand can win premium pricing in a crowded North market, whether Jhajjar's land and EC arrive on time, and whether the rising capex can be funded without a QIP."
+   },
+   {
+    "name": "Building solutions: AAC blocks and ready-mix concrete (RMC)",
+    "kind": "business_line",
+    "what": "The company has an 800 CBM AAC block plant and is adding RMC plants. Siliguri RMC has been operating since July 2026, there is also an RMC in Guwahati, and contract-model RMC in North India is planned to seed the brand before the new plants start. Non-cement revenue was ₹43 crore in FY26, ₹22 crore in Q2 FY27 and about ₹37–38 crore in H1 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "AAC plant commissioned in FY26 (Q2 FY26 per the February 2026 call); Siliguri RMC from July 2026",
+    "numbers": {
+     "revenue_cr": 43,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 2.6,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "around INR100 crores for the whole year (FY27); earlier target was INR150 crores",
+     "market": null
+    },
+    "numbers_note": "The 2.6% share is Q2 FY27 non-cement revenue of ₹22 crore against quarterly revenue of ₹831 crore. The FY27 target was cut from ₹150 crore (May 2026) to about ₹100 crore (November 2026). The February 2026 call said full AAC utilisation could yield ₹90–100 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The ₹100 crore FY27 target is about 2.6% of trailing sales of ₹3,828 crore, and ₹150 crore would be about 4%.",
+    "earnings_effect": "Lower margin than cement. Management guided 7%–8% EBITDA margin to start (May 2026), after earlier hoping for at least 20%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Full year we started target around INR100 crores. It will be around INR100 crores for the whole year."
+     },
+     {
+      "doc": "T3",
+      "quote": "We are targeting about INR150 crores. This includes AAC, RMC and allied products. And I think the margin that we're looking at is about 7% to 8% to start with."
+     },
+     {
+      "doc": "P1",
+      "quote": "Siliguri RMC operational from July’26."
+     }
+    ],
+    "watch": "The revenue target has already been cut by a third, and margins are thin."
+   },
+   {
+    "name": "Cachar (Silchar) 2.0 MTPA grinding unit",
+    "kind": "capacity",
+    "what": "This new 2.0 MTPA grinding unit in Cachar, Assam began commercial production on 20 February 2026 and took North-East grinding capacity to 7.7 MTPA. Its railway siding and full power connection are still pending. Management says these will cut fly ash and logistics costs, and that the unit's state subsidy benefit begins once input GST credit is used up.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commercial production from 20 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Railway siding expected January/February 2027; operational savings from Q4 FY27",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no separate revenue or volume for the unit. It is part of the existing North-East business.",
+    "earnings_effect": "Management expects cost savings from Q4 FY27 once the siding and power are in place. The subsidy benefit starts about 7–8 months after commissioning, once input GST credit is used.",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "that M/s Star Cement North East Limited, a subsidiary company has successfully commenced commercial production at it’s New Grinding Unit with a capacity of 2.0 MTPA today i.e., February 20, 2026, situated in Cachar, Assam."
+     },
+     {
+      "doc": "T1",
+      "quote": "Railway siding, power is partially connected, but the railway siding, I think, will come by January, and that is when we will start seeing savings in fly ash cost as well."
+     }
+    ],
+    "watch": "The siding has slipped from October–November 2026 to January–February 2027."
+   },
+   {
+    "name": "Second grinding unit in the East (Siliguri second line or Bihar)",
+    "kind": "capacity",
+    "what": "The company plans a 2 MTPA grinding unit outside the North-East by FY29, either as a second line at its existing Siliguri site or as a greenfield unit in Bihar. The choice depends on West Bengal's new industrial policy. An EC for the Siliguri second line has been applied for, and a Bihar plot is still being identified.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Discussed from February 2026; EC applied by November–December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 350,
+     "target": "2 million tons, in the next two years; decision by the next call",
+     "market": null
+    },
+    "numbers_note": "Capex is ₹350 crore for Siliguri or ₹550 crore for Bihar. The ₹350 crore figure shown assumes Siliguri.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or volume target is given beyond 2 MTPA of capacity, and the site is not yet chosen.",
+    "earnings_effect": "Management says the Siliguri option brings an SGST benefit from the first year on existing sales there. It also says a Bihar unit would not earn ₹1,300–1,400 per ton EBITDA but would help use North-East clinker.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I think Siliguri would be about INR350 crores of capex, whereas Bihar would be about INR550 crores of capex."
+     },
+     {
+      "doc": "P1",
+      "quote": "EC for 2nd line in Siliguri GU has been applied."
+     }
+    ],
+    "watch": "The site, the timing and the subsidy terms are all still undecided."
+   },
+   {
+    "name": "Umrangso limestone block and future North-East clinker plant",
+    "kind": "capacity",
+    "what": "The company was declared preferred bidder for the Boro Lakhindong limestone block near Umrangso in Assam, which holds 207.8 million tonnes of resource. Plant and mines land is acquired, the public hearing is done and the EC is expected in two to three months. Management has decided in principle to build a clinker plant there, but will time it to demand, since it says it has enough North-East clinker for about three and a half years.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Preferred bidder declared 24 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "about 18 to 20 months to build once decided; over 20 million tons company capacity by 2030-2031",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, capex or start date has been fixed for Umrangso.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "Assam over an area of 123 hectares with estimated limestone resource of 207.822 million tonnes."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think the decision to put Umrangso, we have already taken in principle that we will put up a plant in Umrangso. I think we are just looking at the demand situation and then trying to take a call."
+     }
+    ],
+    "watch": "The plant may be deferred if North-East demand stays weak or new competitors arrive."
+   },
+   {
+    "name": "Electric-vehicle clinker transport trials",
+    "kind": "technology",
+    "what": "The company is trialling clinker movement by electric vehicles on the route from Lumshnong to Silchar, and plans EVs on some routes to cut logistics cost.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Trials reported in the Q1 FY27 presentation (August 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a cost initiative, not a revenue line.",
+    "earnings_effect": "Management expects a cost saving and says 'significant value unlock', but gives no figure.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Trials for Clinker Movement through EV is ongoing in Lums - Silchar route. Expecting significant value unlock."
+     }
+    ],
+    "watch": "The trial results and the savings have not been reported."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-18",
+    "kind": "acquisition",
+    "with": "Shareholders of Nitesh Minerals Private Limited",
+    "what": "A wholly owned subsidiary, Ri Pnar Cement, agreed to buy all equity shares of Nitesh Minerals, which will become a step-down subsidiary.",
+    "opens": "The filing does not say what the acquisition opens.",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "have entered into a Share Purchase Agreement today with the shareholders of M/s Nitesh Minerals Private Limited (NMPL) for purchase of entire equity shares of NMPL."
+   },
+   {
+    "date": "2026-04-23",
+    "kind": "acquisition",
+    "with": "Shareholders of Jaitaran Renewable Power Private Limited",
+    "what": "The subsidiary Star Cement North East acquired 100% of Jaitaran Renewable Power, a company with paid-up capital of ₹0.20 lakh.",
+    "opens": "The filing does not say what the acquisition opens.",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "has acquired 100% shareholding of M/s Jaitaran Renewable Power Private Limited (JRPPL) from the shareholders of JRPPL."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Government of Rajasthan (and Haryana, at an advanced stage)",
+    "what": "An MoU was signed with the Rajasthan government for the North expansion, and one with Haryana is at an advanced stage.",
+    "opens": "Support for the Nimbol integrated unit and the Jhajjar grinding unit in North India.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "MoU signed with Rajasthan Govt and is at an advanced stages with Haryana Govt."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A new central law ended the state mineral cess on limestone and shale in Meghalaya. The company had paid ₹35.50 crore of this cess in FY26.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F020",
+    "quote": "The Company and its subsidiaries have been paying Mineral Cess on Shale at ₹25 per tonne, and Mineral Cess on limestone at ₹60 per tonne in the State of Meghalaya, and paid ₹35.50 Crore in FY26"
+   },
+   {
+    "condition": "The cement GST cut from 28% to 18% and Assam's change to spread subsidy payouts over 12 years have reduced the company's incentive income.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So what I expect for this year is not about INR145 crores, but about INR115 crores."
+   },
+   {
+    "condition": "A coal shortage from poor Coal India FSA deliveries pushed the company's fuel cost from ₹1.24–1.33 to ₹1.52–1.55 per kcal. Management says three months of stock will hold it near ₹1.5 while peers project above ₹2.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But because our book stock is good, I do not think we will have to face that kind of a fuel price increase."
+   },
+   {
+    "condition": "Ambuja (Adani), JK Lakshmi and Shree Cement have announced North-East plants, which management expects to arrive in about two to three years.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Though I am not taking away the fact that, of course, there will be some pricing pressure, but at the same time, I think in three years' time, market will be probably big enough to adjust some of the capacities, right?"
+   },
+   {
+    "condition": "After floods and elections weakened H1 demand, prices rose about ₹10 a bag in October. Management expects 12–13% volume growth in H2.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "In September, the prices were broadly flattish, but in October, we have seen that the prices have increased a bit."
+   }
+  ],
+  "summary": "Star Cement is still almost entirely a North-East and East India cement maker, and its results are under pressure. Q2 FY27 EBITDA fell 15% to ₹164 crore, and EBITDA per ton fell to ₹1,372, because of floods, a coal shortage and lower state subsidies. The genuinely new thing is the North India expansion: 6 MTPA of cement capacity at Nimbol in Rajasthan and Jhajjar in Haryana. It costs ₹3,170 crore, up from ₹2,400–2,500 crore earlier in the year, and would take capacity from 9.7 to 15.7 MTPA. Ground-breaking was targeted for December 2026 and commissioning around Q2 FY29. It earns nothing today and could be 10–25% of sales about three years out while still ramping. Management expects lower margins there (about ₹1,000 per ton at steady state) and a dip in group EBITDA per ton in the first year. The other new item, the AAC block and RMC business, is small: about 2.6% of sales, with its FY27 target cut from ₹150 crore to ₹100 crore at 7–8% margins. The new Cachar grinding unit, a possible second eastern grinding unit and the Umrangso clinker plan expand the existing business. Still unproven are branding and pricing in an unfamiliar North market, Jhajjar's land and approvals, funding of the larger capex, and pricing pressure as large rivals enter the North-East.",
+  "nothing_new_because": null
+ }
+}

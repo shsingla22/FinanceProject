@@ -1,0 +1,687 @@
+{
+ "symbol": "BLUESTONE",
+ "stamp": "e4ad5da120531eb0ea61f10edb06ec3a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:55:57",
+ "usage": {
+  "input": 142776,
+  "output": 8222,
+  "seconds": 69
+ },
+ "cost_usd": 0.735544,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2912.0,
+   "sales_prev_ttm_cr": 2054.7,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 745.03,
+   "sales_growth_latest_quarter": 0.4505188559858264,
+   "opm_pct": 12.55,
+   "industry": "Gems, Jewellery And Watches",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 534
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106836426",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106713781",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106603946",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106510994",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106438805",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-22",
+    "title": "Investor presentation",
+    "doc_id": "106825390",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-20",
+    "title": "Investor presentation",
+    "doc_id": "106704040",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106486679",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106499986",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106504929",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — BlueStone Jewellery and Lifestyle Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106504959",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Board meeting held on January 22, 2026.",
+    "doc_id": "106504981",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Press Release - Q3 Results\".",
+    "doc_id": "106505004",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Updates — 'Announcement Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 - Management Commentary'.",
+    "doc_id": "106505029",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Updates — 'Bluestone Jewelleryand Lifestyle Limited Employee Stock Option Plan 2014.'.",
+    "doc_id": "106505288",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — Update on investment by Bluestone Jewellery and Lifestyle Limited ( Company ) into EtherealHouse Private Limited ( Ethereal ) by acquiring its compulsorily convertible preference shares.",
+    "doc_id": "106517556",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Update on investment by Bluestone Jewellery and Lifestyle Limited ( Company ) into EtherealHouse Private Limited ( Ethereal ) by acquiring its compulsorily convertible preference shares.",
+    "doc_id": "106523004",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "General Updates — Intimation of Allotment of 65,494 Equity Shares under Bluestone Jewellery andLifestyle Limited Employee Stock Option Plan 2014.",
+    "doc_id": "106537117",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Resignation — Resignation of Mr Gaurav Sachdeva as Other of the company w.e.f. March 09, 2026.",
+    "doc_id": "106553856",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — Allotment of 426573 Equity Shares under Bluestone Jewellery and Lifestyle Limited - Employee Stock Option Plan.",
+    "doc_id": "106560640",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — BlueStone Jewellery and Lifestyle Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106598353",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — BlueStone Jewellery and Lifestyle Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106598372",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106598387",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106598432",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — a press release dated April 23, 2026, titled \"Intimation under Regulation 30 of the SEBI (Listing Obligations andDisclosure Requirements) Regulations, 2015 Press Release\".",
+    "doc_id": "106598572",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106598592",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106658854",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Cessation — Cessation of Mr Paras Shah as Company Secretary & Compliance Officer of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106682118",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Resignation — Resignation of Mr Paras Shah as Company Secretary & Compliance Officer of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106682124",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — BlueStone Jewellery and Lifestyle Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106704004",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 20, 2026.",
+    "doc_id": "106704010",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — Allotment of 4853 Equity Shares under the Bluestone Jewellery and Lifestyle Limited - Employee Stock Option Plan 2014",
+    "doc_id": "106704031",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — Management Commentary - Q1 FY 27",
+    "doc_id": "106704036",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Press Release — a press release dated July 20, 2026, titled \"Press Release for Q1 FY 2026-2027\".",
+    "doc_id": "106704046",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — Allotment of 342766 Equity Shares under the BlueStone Jewellery and Lifestyle Limited - Employee Stock Option Plan 2014",
+    "doc_id": "106727020",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 14, 2026.",
+    "doc_id": "106745153",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — 'Intimation of Book Closure'.",
+    "doc_id": "106747411",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 02, 2026.",
+    "doc_id": "106765693",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'Allotment of 29305 Equity shares under Employee Stock Option Plan 2014'.",
+    "doc_id": "106765746",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Appointment — Appointment of Mr Amit Jain as Non- Executive Director of the company w.e.f. September 14, 2026.",
+    "doc_id": "106780515",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Retirement — Retirement of Mr. Sameer Dileep Nath w.e.f. September 14, 2026",
+    "doc_id": "106780517",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106794015",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106800677",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'Allotment of 17,819 Equity shares under Employee Stock Option Plan 2014'.",
+    "doc_id": "106803026",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — BlueStone Jewellery and Lifestyle Limited has submitted to the Exchange, the financial results for the quarter ended September 30, 2026.",
+    "doc_id": "106825286",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Updates — 'Allotment of 77,079 Equity Shares under BlueStone Jewellery and Lifestyle Limited Employee Stock Option Plan 2014'.",
+    "doc_id": "106825334",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Updates — 'Fund Raising in accordance with the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"Listing Regulations\").'.",
+    "doc_id": "106825336",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Updates — 'Management Commentary - Q2 FY 27'.",
+    "doc_id": "106825337",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Press Release for Q2 FY 2026-2027\"\".",
+    "doc_id": "106825350",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106827418",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Updates — 'Business Update for the Festive Season'.",
+    "doc_id": "106852981",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Updates — 'Allotment of 93,650 Equity Shares under the BlueStone Jewellery and Lifestyle Limited- Employee Stock Option Plan 2014'.",
+    "doc_id": "106862572",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Updates — 'Change in Corporate office address of the Company's Registrar and Share Transfer Agent'.",
+    "doc_id": "106870514",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Updates — 'Allotment of 52,782 Equity Shares under BlueStone Jewellery and Lifestyle Limited Employee Stock Option Plan 2014'.",
+    "doc_id": "106880478",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "BlueStone is a design-led, 'digital first' jewellery brand. It designs and makes about 95% of its jewellery in-house and sells it online and through 379 stores in 146 cities (Sep 2026). It sells mainly everyday and non-wedding occasion jewellery, studded and plain gold, to buyers aged roughly 25 to 45. Management says more than 80% of its sales originate online. Studded jewellery was 57% of sales in Q1 FY27 and about 55.7% in Q2 FY27, against about 61-62% a year earlier. Repeat customers gave 58.1% of revenue in H1 FY27. Sales over the last four quarters to Sep 2026 were ₹2,912 crore, up from ₹2,055 crore in the four quarters before. The documents do not report formal segments.",
+  "new": [
+   {
+    "name": "Ethereal – lab-grown diamond jewellery subsidiary",
+    "kind": "business_line",
+    "what": "Ethereal House Private Limited is a 74%-owned subsidiary, run by its own founders, that sells lab-grown diamond jewellery under its own brand through a few stores. In February 2026 BlueStone put a further ₹25.2 crore into it through Series A2 preference shares. Management describes it as an early, discovery-phase business and says lab-grown demand comes mostly from solitaire buyers, a space where BlueStone's own share is under 1%.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "About five to six months in operation as of the January 2026 call (T4); the shareholders' agreement is dated January 6, 2025 (F003).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 25.2,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management says lab-grown is taking share mainly in solitaires, and that solitaires are a small part of the Indian jewellery market."
+    },
+    "numbers_note": "₹25,19,98,248 invested in Series A2 CCPS = ₹25.2 crore; this is an equity investment, not revenue. Ethereal's own revenue is not disclosed.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Consolidated Q2 FY27 revenue was ₹745.0 crore against standalone ₹738.1 crore, a gap of about ₹6.9 crore (about 0.9%) across all subsidiaries. Management calls lab-grown 'very early days', so no larger size is supported.",
+    "earnings_effect": "Loss-making for now. The non-controlling interest's share of consolidated loss was ₹2.1 crore in H1 FY27, and consolidated profit before tax was below standalone in Q2 FY27 (−₹4.4 crore against +₹1.7 crore). Management states no margin view.",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "investment in the Series A2 compulsorily convertible preference shares (“Series A2 CCPS”) of Ethereal"
+     },
+     {
+      "doc": "T4",
+      "quote": "I mean, they have been in the business for around five, six months"
+     },
+     {
+      "doc": "T1",
+      "quote": "Most of the people still prefer natural diamonds."
+     }
+    ],
+    "watch": "Management says it has no firm view on which products work in lab-grown, and the business is loss-making and minority-run, so scale and profitability are unproven."
+   },
+   {
+    "name": "Park Street, Kolkata flagship and handcrafted / Kundan antique range",
+    "kind": "product",
+    "what": "In Q2 FY27 BlueStone opened a 3,200+ sq ft flagship store on Park Street, Kolkata, in a new concept format. It launched a handcrafted antique collection with Kundan settings, made in-house, of more than 2,000 unique designs. This takes the company beyond its usual cast jewellery into handmade techniques for customer segments it did not serve before. Management calls it an experiment and may try one or two more stores.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in Q2 FY27 (July–September 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"We might try with one or two more stores.\"",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given. One store among 379, with possibly one or two more planned, offers nothing to size it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "A new concept format, built to deepen our presence in East India"
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, so this is this is a new experiment that we are trying."
+     },
+     {
+      "doc": "T1",
+      "quote": "to also try with, let's say, handmade, Kundan, and few other techniques which work very well for a certain customer segment."
+     }
+    ],
+    "watch": "Management has not decided whether to expand it, and handmade work may not have the same economics as its cast, design-led core."
+   },
+   {
+    "name": "Dedicated men's and kids' jewellery store",
+    "kind": "product",
+    "what": "BlueStone set up an exclusive store for men's and kids' jewellery, which it calls an industry first. It targets customer groups it describes as underserved: lifestyle accessories such as chains and bracelets for men, and milestone pieces for children.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Announced on the Q4 FY26 call (April 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, store count or target is disclosed for this format.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "An industry -first, dedicated store designed to capture high -potential, underserved market segments"
+     },
+     {
+      "doc": "T3",
+      "quote": "as we set up an exclusive store that focused on offering men’s and kids’ jewellery to our consumers."
+     }
+    ],
+    "watch": "It is not mentioned on the latest (Q2 FY27) call, so how it is progressing is unknown."
+   },
+   {
+    "name": "Redesigned entry-price range (lower gold content, alternative alloys, 14 karat)",
+    "kind": "product",
+    "what": "The sharp rise in gold prices left gaps at the low price points where BlueStone wins most new customers. It has refilled them with new designs that use less gold, alternative alloys and 14-karat pieces. Management says this range now takes more space in stores, has helped new-customer growth recover, and lowered average order value quarter on quarter.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Corrections began in Q3 FY26 (Oct–Dec 2025).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management declined to give this range's share of revenue, citing competitive reasons (T3).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue split is disclosed.",
+    "earnings_effect": "Management said in January 2026 that lower-priced products do not carry lower gross or contribution margins in its data.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Entry -level portfolio stayed relevant through duty increase and price volatility"
+     },
+     {
+      "doc": "T2",
+      "quote": "We have created designs using new techniques which actually give more strength to gold even while consuming lesser amount of gold."
+     }
+    ],
+    "watch": "If new-customer recruitment does not lift as growth from gold-price-driven order values fades, the growth story rests on repeat buying alone."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-06",
+    "kind": "acquisition",
+    "with": "Ethereal House Private Limited (subsidiary)",
+    "what": "Subscription to 92,172 Series A2 compulsorily convertible preference shares at ₹2,734 each.",
+    "opens": "Further funding for the lab-grown diamond jewellery brand.",
+    "value_cr": 25.2,
+    "doc": "F003",
+    "quote": "investment in the Series A2 compulsorily convertible preference shares (“Series A2 CCPS”) of Ethereal"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Unnamed associate",
+    "what": "The H1 FY27 cash flow shows a ₹3.0 crore payment to acquire an associate; consolidated results also book a share of loss from equity-accounted investments.",
+    "opens": "Not stated in the documents.",
+    "value_cr": 3.0,
+    "doc": "P1",
+    "quote": "Payment for acquisition of associate"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Gold prices stabilising after a rise of close to 100% over 15-18 months; management says stable gold suits its price-point-driven buyers.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "And stable gold prices actually are very, very good for the consumer demand."
+   },
+   {
+    "condition": "Customs duty on gold raised from 6% to 15%, which softened demand in May 2026 before it recovered in June.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "And it came against the backdrop of the custom duty on gold moving from 6% to 15%"
+   },
+   {
+    "condition": "Structural shift towards researching online first, lightweight jewellery, and organised jewellers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "third is move from unorganized to organized, and we are beneficiary of all these three tailwinds."
+   },
+   {
+    "condition": "Higher gold prices pushed sales towards plain gold, cutting the studded share from about 61-62% to about 55.7%; management calls the two additive and says returns on inventory are similar.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "In the context of overall growth across studded and plain, you should think of it as additive and not substitutive."
+   },
+   {
+    "condition": "Lab-grown diamonds are taking share mainly in large solitaires, where BlueStone has under 1% of sales.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Most of the people still prefer natural diamonds."
+   }
+  ],
+  "summary": "Little is genuinely new at BlueStone; most of its growth comes from more stores of the same kind, maturing stores and repeat customers. The newest pieces are four.\n\n- **Ethereal:** a 74%-owned lab-grown diamond subsidiary that received a further ₹25.2 crore in February 2026. It is still loss-making and small: all subsidiaries together add only about ₹6.9 crore (about 0.9%) to quarterly consolidated sales.\n- **Kolkata flagship:** a Park Street store launched in Q2 FY27 with a handcrafted Kundan and antique range, which management calls an experiment.\n- **Men's and kids' store:** a dedicated store opened in early 2026.\n- **Entry-price redesign:** a reworked lower-priced range using less gold, which is a refresh rather than a new business.\n\nNone has disclosed revenue or a target, so none can be shown to reach a meaningful share of the company's roughly ₹2,912 crore annual sales within three years. Earnings effects are not stated beyond Ethereal's small losses. The bigger near-term drivers are industry conditions: gold prices stabilising after a sharp rise, the customs duty increase to 15%, and the shift of buyers to organised, online-researched, lightweight jewellery. There are no large orders or order book, as this is a retail business.",
+  "nothing_new_because": null
+ }
+}

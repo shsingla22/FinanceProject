@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## POWERGRID — Power Grid Corporation of India Ltd.
 
@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | **Chairman & Managing Director (CMD)** | Ravindra Kumar Tyagi (retirement; last day 2026-03-31) | Burra Vamsi Rama Mohan (internal; from 2026-04-01) | effective | 2026-04-01 |
 
-- **Why Ravindra Kumar Tyagi is leaving, in the filing's words:** “consequent upon attaining the age of superannuation, Dr. Ravindra Kumar Tyagi, (DIN: 09632316) Chairman & Managing Director (CMD), POWERGRID, has ceased to be the CMD of POWERGRID w.e.f. 31st March, 2026”
+- **Why Ravindra Kumar Tyagi is leaving, in the filing's words:** “consequent upon attaining the age of superannuation”
 - In the documents: “Shri Vamsi has assumed the charge of the post of CMD of Power Grid Corporation of India Limited with effect from 01st April, 2026.” — [2026-04-06 Change in Director(s)](https://nsearchives.nseindia.com/corporate/POWERGRID1_06042026220329_BSENSEReg30AddCharge.pdf) · [2026-04-01 Change in Director(s)](https://nsearchives.nseindia.com/corporate/POWERGRID1_01042026102949_BSENSERKTyagi.pdf) · [2026-04-01 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/POWERGRID1_01042026103104_BSENSEVamsisir.pdf) · +1 more
 
 *All 22 filing(s) read for the seats:* [2026-09-30 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/POWERGRID1_30092026195726_BSENSEReg30dt30092026_Final.pdf) · [2026-09-30 Appointment](https://nsearchives.nseindia.com/corporate/POWERGRID1_30092026200406_BSENSEReg30dt30092026_Final.pdf) · [2026-08-20 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/POWERGRID1_20082026133050_BSENSEReg30dt20082026Outcome.pdf) · [2026-08-20 Cessation](https://nsearchives.nseindia.com/corporate/POWERGRID1_20082026134236_BSENSEReg30dt20082026Outcome.pdf) · [2026-08-18 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/POWERGRID1_18082026153656_BSENSEReg30dt18082026.pdf) · [2026-08-18 Appointment](https://nsearchives.nseindia.com/corporate/POWERGRID1_18082026154055_BSENSEReg30dt18082026.pdf) · +16 more
@@ -21,8 +21,8 @@
 |---|---:|---:|---:|
 | Sales (₹ cr) | 45,843 | 45,792 | 46,733 |
 | Sales growth (%) | 0.6 | -0.1 | 2.1 |
-| Operating profit (₹ cr) | 39,244 | 38,837 | 35,072 |
-| Operating profit margin (%) | 85.6 | 84.8 | 75.0 |
+| Operating profit (₹ cr) | 39,244 | 38,779 | 32,831 |
+| Operating profit margin (%) | 85.6 | 84.7 | 70.3 |
 | PAT (₹ cr) | 15,573 | 15,521 | 15,928 |
 | PAT growth (%) | 1.0 | -0.3 | 2.6 |
 | PAT margin (%) | 34.0 | 33.9 | 34.1 |
@@ -37,8 +37,6 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/POWERGRID.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹296.10 on 2026-03-30 (the close before) → ₹266.95 on 2026-11-26: **-9.8%**; Nifty 500 +17.3% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 **Ravindra Kumar Tyagi** — Chairman & Managing Director (CMD), in the seat since at least FY2024 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
@@ -48,9 +46,9 @@ The company's results over the part of the tenure the reports on file cover:
 | Mar 2023 → Mar 2026 | At the start | At the end | Change |
 |---|---:|---:|---|
 | Sales (₹ cr) | 45,581 | 46,733 | +0.8% a year over 3 years |
-| Operating profit (₹ cr) | 38,580 | 35,072 | -3.1% a year over 3 years |
+| Operating profit (₹ cr) | 38,580 | 32,831 | -5.2% a year over 3 years |
 | PAT (₹ cr) | 15,417 | 15,928 | +1.1% a year over 3 years |
-| Operating profit margin (%) | 84.6 | 75.0 | -9.6 pts |
+| Operating profit margin (%) | 84.6 | 70.3 | -14.3 pts |
 | ROCE (%) | 13.0 | 10.0 | -3.0 pts |
 | ROE (%) | 18.6 | 15.8 | -2.8 pts |
 | Borrowings (₹ cr) | 126,661 | 148,071 | +21,410 |
@@ -59,9 +57,9 @@ The company's results over the part of the tenure the reports on file cover:
 
 ### 4. Track record — the incoming management
 
-**Burra Vamsi Rama Mohan** — Chairman & Managing Director (CMD). from: internal; experience: over 33 years; qualifications: graduate in Engineering; Post Graduate Diploma in Planning & Project Management; Post Graduate Diploma in Management from the Management Development Institute (MDI, Gurugram); Harvard Manage Mentor (HMM) Program; advanced management programmes at the Indian School of Business (ISB), Hyderabad.
+**Burra Vamsi Rama Mohan** — Chairman & Managing Director (CMD). from: internal; experience: over 33 years; qualifications: a graduate in Engineering and holds a Post Graduate Diploma in Planning & Project Management along with a Post Graduate Diploma in Management from the Management Development Institute (MDI, Gurugram).
 
-The filing's own profile: “With over 33 years of rich and diverse experience in the power transmission and telecom sectors, Shri Vamsi has held several key leadership, policy-making, and strategic roles at both regional and corporate level in POWERGRID. His professional expertise spans a wide range of critical business domains, including Projects, Procurement, Commercial, Regulatory Affairs, Asset Management, and Telecom.”
+The filing's own profile: “An accomplished engineering professional, Shri Vamsi is a graduate in Engineering and holds a Post Graduate Diploma in Planning & Project Management along with a Post Graduate Diploma in Management from the Management Development Institute (MDI, Gurugram). He has further reinforced his leadership credentials through the Harvard Manage Mentor (HMM) Program and advanced management programmes at the Indian School of Business (ISB), Hyderabad. With over 33 years of rich and diverse experience in the power transmission and telecom sectors, Shri Vamsi has held several key leadership, policy-making, and strategic roles at both regional and corporate level in POWERGRID. His professional expertise spans a wide range of critical business domains, including Projects, Procurement, Commercial, Regulatory Affairs, Asset Management, and Telecom.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|

@@ -1,0 +1,562 @@
+{
+ "symbol": "FILATEX",
+ "stamp": "0cd21397a8e412ed3b7ff73dc8a0040d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:42:05",
+ "usage": {
+  "input": 114990,
+  "output": 12148,
+  "seconds": 94
+ },
+ "cost_usd": 0.70292,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4484.0,
+   "sales_prev_ttm_cr": 4274.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1304.0,
+   "sales_growth_latest_quarter": 0.21189591078066905,
+   "opm_pct": 7.0,
+   "industry": "Other Textile Products",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 859
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106866714",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106728232",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106612947",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106531988",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106435192",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106859231",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106717876",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Acquisition — Acquisition of 2,00,00,000 Equity Shares of Texfil Pvt Limited, wholly owned subsidiary Company",
+    "doc_id": "106444416",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company - Updates on ongoing GST litigations",
+    "doc_id": "106461157",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — General Updates - signing of Memorandun of Understanding of Texfil Private Limited, Wholly Owned Subsidiary with Indeca Sporting Good Pvt. Ltd, an entity of Decathlon Group, France.",
+    "doc_id": "106466290",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Acquisition — Acquisition of 1,50,00,000 Equity Shares of Texfil Private Limited, Wholly Owned Subsidiary Company",
+    "doc_id": "106499303",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — Filatex India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106524936",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — 'Signing Of Memorandum Of Understanding By Texfil Private Limited, Wholly Owned Subsidiary With American & Efird Global, LLC'.",
+    "doc_id": "106544617",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Updates — 'Name change of Wholly Owned Subsidiary Company, Texfil Private Limited to Ecosis Limited w.e.f. 12th March, 2026'.",
+    "doc_id": "106556062",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Outcome of Board Meeting — Filatex India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106606966",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Acquisition — Acquisition of 1,00,00,000 Equity Shares of Ecosis Limited, Wholly Owned Subsidiary Company",
+    "doc_id": "106618873",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Incorporation of Step-down Wholly Owned Subsidiary in Spain",
+    "doc_id": "106717040",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Filatex India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717706",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — '36th Annual General Meeting of the Company will be held onTuesday, 22nd September, 2026 at 4.00 P.M. through Video Conferencing'.",
+    "doc_id": "106758899",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'Dispatch of weblinks letter to shareholders, whose email-id not registered withCompany/RTA'.",
+    "doc_id": "106763270",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — Investment In Right Issue Of Ecosis Limited, Wholly Owned Subsidiary",
+    "doc_id": "106791197",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "General Updates — Minor Fire Incident Occurred at Dahej Plant.",
+    "doc_id": "106806405",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Acquisition — acquisition of 1,30,00,000 Equity Shares of Ecosis Limited (formerly known as Texfil Private Limited), Wholly Owned Subsidiary Company.",
+    "doc_id": "106852328",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Filatex India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106859083",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — allotment of 5,58,025 Equity shares under ESOP Scheme.",
+    "doc_id": "106878827",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Filatex India makes polyester filament yarn and sells it to domestic and export fabric and garment makers. Its end uses include apparel, women's wear and innerwear, athleisure, home textiles, industrial and healthcare. It runs an integrated melt-to-yarn chain with 417,240 tonnes a year of installed capacity at Dahej (Gujarat) and Dadra & Nagar Haveli. In FY26, sales were 40.39% drawn textured yarn (DTY), 30.63% fully drawn yarn (FDY), 27.92% partially oriented yarn (POY), and under 1% each for polyester chips, polypropylene yarn and narrow woven fabrics. In Q2 FY27, standalone revenue was ₹1,304 crore and the EBITDA margin was 6.98%; management says revenue growth came mainly from higher prices, with volumes 8.3% lower than a year earlier.",
+  "new": [
+   {
+    "name": "Ecosis textile-to-textile chemical recycling",
+    "kind": "business_line",
+    "what": "Ecosis Limited (formerly Texfil Private Limited) is a wholly owned subsidiary that has built a ₹300 crore greenfield plant of about 27,000 tonnes a year. It converts polyester textile waste into virgin-quality polyester chips using the company's own depolymerisation technology, developed over about seven years. Depolymerisation and purification trials started on 15 November 2026, and the first commercial product is expected by 10-15 December 2026. Brands including Decathlon, A&E, H&M and IKEA have approved its products, signed MoUs or shared projections, and bare-minimum volume commitments total about 7,000-8,000 tonnes. This takes the company out of pure virgin yarn into a higher-margin circular product aimed at EU-driven brand demand.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Pilot plant run for 2-3 years. Decathlon MoU signed December 2025. Commercial plant commissioning in Q3 FY27, which slipped from end-September (May 2026 call) to October-end (July call) to December 2026 (November presentation).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 300,
+     "target": "Around ₹350-400 crore top line at capacity (May 2026 call). Around minimum ₹85-90 crore EBITDA in FY28 (November 2026 call). Utilisation of about 40-50% in Q4 FY27 and full production by the middle of FY28.",
+     "market": "Demand of at least 3-5 million tonnes against operating capacity of about 1 lakh tonnes (July 2026 call). About 120,000-130,000 tonnes of textile-to-textile polyester already consumed, mainly from China (November 2026 call)."
+    },
+    "numbers_note": "The EBITDA guidance differs across documents: ₹80-85 crore in the July presentation, ~₹75-80 crore in the November presentation, and a minimum of ₹85-90 crore for FY28 on the latest call. Management also says some chips may be converted to yarn in-house, which would add margin but not much top line.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Stated full-capacity revenue of ₹350-400 crore equals about 8-9% of the trailing ₹4,484 crore sales, and somewhat less as the core business grows.",
+    "earnings_effect": "Higher margin than the core business. Management guides a minimum 30% EBITDA margin and about ₹30-35 per kg on chips, against roughly 7% for the core yarn business. It expects Ecosis to be EBITDA-positive in Q4 FY27, its first quarter of operation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our INR300 crores Ecosis project with an annual capacity of approximately 27,000 tons is progressing towards commercial operation."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have a volume commitment of around 7,000 to 8,000."
+     },
+     {
+      "doc": "T1",
+      "quote": "But yes, we should do around minimum INR90 crores of EBITDA, around INR85 crores to INR90 crores of EBITDA in FY '28."
+     }
+    ],
+    "watch": "Commercial-scale quality, yield and brand audits are not yet proven. Firm commitments cover only about a quarter to 30% of capacity, and timelines have already slipped by about three months."
+   },
+   {
+    "name": "Brownfield PFY expansion at Dahej (55,000 tonnes)",
+    "kind": "capacity",
+    "what": "A ₹235 crore expansion at Dahej adds about 55,000 tonnes a year of POY, FDY and DTY capacity, with an emphasis on higher-value products. The direct melt line and all seven POY lines, about 67% of the project, have been commissioned. The remaining FDY lines were due by 23-25 November 2026. Management says the added volumes will show clearly from Q4 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Originally targeted for September 2026. Partly commissioned by November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 235,
+     "target": "Top line increase of around ₹400 crore in a full year. FY27 contribution slightly below ₹150-200 crore and reduced further by the delay. EBITDA of ~₹60 crore a year at optimum capacity.",
+     "market": null
+    },
+    "numbers_note": "The May 2026 call put brownfield top line at around ₹500 crore, and the November 2025 call put its EBITDA at ₹70-75 crore. The later figures used here are ₹400 crore (July call) and ~₹60 crore (November presentation).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About ₹400 crore of added full-year revenue against ₹4,484 crore of trailing sales is about 9%.",
+    "earnings_effect": "Adds about ₹60 crore of EBITDA a year at optimum capacity. Management says added specialty products earn only ₹3-5 per kg more than general products.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our INR235 crores expansion at Dahej will add approximately 55,000 tons of annual capacity across POY, FDY and DTY with an emphasis on higher-value products."
+     },
+     {
+      "doc": "T2",
+      "quote": "So around INR400 crores, I think, top line should increase in the full year."
+     }
+    ],
+    "watch": "Demand is volatile. Management says margins could vary with the market, and the year's volumes have already been cut during price swings."
+   },
+   {
+    "name": "Steam distribution to nearby industries",
+    "kind": "business_line",
+    "what": "An ₹85 crore project changes the turbine and lays piping so that surplus low-pressure steam from the captive power plant can be sold to neighbouring industries. Management prices this steam at about ₹3/kg, against ₹6-7/kg for customers making steam from gas. Offtake of about 42 tonnes per hour is signed, of which 22-24 tonnes start from 20 November 2026. Management hopes to sell the full 65 tonnes per hour by end-January 2027.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First phase charged by 10 November 2026, with supply from 20 November 2026. Originally due June 2026 and delayed by turbine delivery issues.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 85,
+     "target": "EBITDA of ~₹60-65 crore a year at steady state, with full utilisation from mid-Q4 FY27.",
+     "market": null
+    },
+    "numbers_note": "No revenue figure is stated, only EBITDA.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give EBITDA of ₹60-65 crore but no revenue figure, so its share of sales cannot be sized from them.",
+    "earnings_effect": "Mostly margin-accretive. Management says the capex is largely already in place, and ₹60-65 crore of EBITDA is large against FY26 EBITDA of ₹346.5 crore.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have an agreement of roughly 42 tons is signed. And out of that, around 22 to 24 will start from 20th."
+     },
+     {
+      "doc": "T2",
+      "quote": "For them producing, for example, like steam from gas would be around INR6, INR7 a kg. We would be supplied them around INR3 a kg."
+     }
+    ],
+    "watch": "Only about 65% of the 65 tonnes per hour is contracted, and the full EBITDA depends on signing more customers."
+   },
+   {
+    "name": "Renewable power for captive use",
+    "kind": "technology",
+    "what": "A ₹30 crore equity participation in a hybrid wind-solar project with Torrent in Gujarat. It is meant to raise the renewable share of captive power consumption from about 26% to about 55%, cutting energy costs. Supply has slipped repeatedly because of state-level regulatory and evacuation issues.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "MoU with Torrent Power referenced in November 2025. Supply expected by mid-January 2027, after earlier targets of June-July and then October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 30,
+     "target": "Annual savings of ₹18-20 crore.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a cost saving, not a revenue line, so it adds nothing to sales.",
+    "earnings_effect": "Lower power cost, with stated annual savings of ₹18-20 crore.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our INR30 crores renewable energy program is intended to increase the renewable share of captive power consumption from approximately 26% to 55%."
+     },
+     {
+      "doc": "T4",
+      "quote": "Because we have tied up with Torrent that we are equity participant in that."
+     }
+    ],
+    "watch": "Delivery depends on a third party that is still facing state regulatory problems."
+   },
+   {
+    "name": "Large recycling plants in India and Vietnam (150,000 tonnes each)",
+    "kind": "geography",
+    "what": "If the first Ecosis plant succeeds, management plans two 150,000-tonne recycling plants, one in India and one in Vietnam, to be commissioned by Q1 of calendar 2029. The team has spoken with three large feedstock suppliers in Vietnam. A Spanish step-down subsidiary was incorporated to take part in EU policy forums.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Discussed from February 2026, and the India and Vietnam locations were stated in November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Two plants of 150,000 tonnes, commissioned by first quarter of calendar year 2029.",
+     "market": null
+    },
+    "numbers_note": "The February 2026 call mentioned capex of around ₹1,500 crore for a next plant about 5 times the first plant's size. This is not confirmed for the two-plant plan, so capex is left null.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given, and the plants would fall at or beyond the three-year horizon.",
+    "earnings_effect": "Not stated. It would require heavy investment funded by internal accruals, debt and possibly equity.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we plan to put 2 plants of 150,000 tons, one in India, one in Vietnam. And they should be commissioned by first quarter of calendar year 2029."
+     },
+     {
+      "doc": "T4",
+      "quote": "It should be in the vicinity of anything around INR1,500 crores."
+     }
+    ],
+    "watch": "The plan depends entirely on the first plant's success, and Vietnam's feedstock availability is still at an early research stage."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-16",
+    "what": "Bare-minimum volume commitments for Ecosis recycled polyester from brands including Decathlon, A&E, H&M and IKEA buyers",
+    "customer": "Decathlon, A&E, H&M, IKEA",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We have a volume commitment of around 7,000 to 8,000."
+   },
+   {
+    "date": "2026-11-16",
+    "what": "Six-month purchase projections from Decathlon for Ecosis output",
+    "customer": "Decathlon",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We already have projections from Decathlon for the next 6 months."
+   },
+   {
+    "date": "2026-11-16",
+    "what": "Approved global supplier status with H&M for recycled polyester",
+    "customer": "H&M",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "H&M, a leading brand after extensive trials have already cleared us on their approved vendor list."
+   },
+   {
+    "date": "2026-11-16",
+    "what": "Steam offtake agreements for about 42 tonnes per hour out of 65 tonnes per hour of capacity",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We have an agreement of roughly 42 tons is signed. And out of that, around 22 to 24 will start from 20th."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-11",
+    "kind": "mou",
+    "with": "Indeca Sporting Goods Pvt Ltd (Decathlon Group)",
+    "what": "MoU for Texfil (now Ecosis) to work with Decathlon on recycled polyester in sports apparel",
+    "opens": "A global sports brand as an early customer for textile-to-textile recycled polyester",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "an entity of Decathlon Group, France to work together on the use of high-quality recycled polyester in sports apparel."
+   },
+   {
+    "date": "2026-02-25",
+    "kind": "mou",
+    "with": "American & Efird Global, LLC (A&E Threads)",
+    "what": "MoU for trials of chemically recycled yarn in thread manufacturing, which A&E later sought as an exclusive co-branded relationship",
+    "opens": "The global industrial and consumer sewing-thread market",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "Texfil Private Limited will supply textile to textile chemically recycled yarn to American & Efird for testing in several end use applications."
+   },
+   {
+    "date": "2026-11-16",
+    "kind": "partnership",
+    "with": "H&M",
+    "what": "Approved global supplier status after extensive trials",
+    "opens": "A third large global apparel customer for Ecosis",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "H&M, a leading brand after extensive trials have already cleared us on their approved vendor list."
+   },
+   {
+    "date": "2026-11-16",
+    "kind": "partnership",
+    "with": "IKEA",
+    "what": "Product approval for a few products, with deliveries targeted from December 2026",
+    "opens": "A home-furnishing customer for recycled polyester",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We already have product approval for a few products for them."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Torrent Power",
+    "what": "Equity participation in a hybrid wind-solar project supplying captive power",
+    "opens": "A higher renewable share of captive power and lower energy cost",
+    "value_cr": 30,
+    "doc": "T4",
+    "quote": "Because we have tied up with Torrent that we are equity participant in that."
+   },
+   {
+    "date": "2026-11-16",
+    "kind": "partnership",
+    "with": "Ministry of Textile and GIZ",
+    "what": "Trials supporting pilot textile-waste collection programmes, especially for post-consumer waste",
+    "opens": "Post-consumer feedstock supply for recycling",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Yes, we are in touch with the Ministry of Textile and GIZ."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "New domestic PTA capacity: GAIL's 1.25 MTPA Mangalore plant has been commissioned and IOCL's Paradip plant is in commissioning, reducing import dependence. Management expects savings to be small until both plants run.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Subsequently, GAIL announced the commissioning of its 1.25 million tons per annum Mangalore PTA plant on 5th November."
+   },
+   {
+    "condition": "Trade agreements give Indian textiles duty-free access to the UK (from July 2026) and New Zealand. The EU agreement is pending and expected from early 2027.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The India-U.K. trade agreement came into force on 15th July 2026, providing duty-free access for Indian textiles and removing the tariff disadvantage against suppliers such as Bangladesh, Vietnam and Cambodia."
+   },
+   {
+    "condition": "EU textile EPR rules and brand circularity targets are pushing brands toward textile-to-textile recycled polyester.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So in anticipation of those requirements, a lot of the brands who are selling in Europe are already looking to adopt and introduce T2T in their supply chain."
+   },
+   {
+    "condition": "Sharp swings in crude and feedstock prices, plus logistics disruption from West Asia, keep buyers cautious and forced production cuts.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The second quarter was turbulent with sharp increases in crude oil prices and disruptions in logistics, keeping buyers cautious."
+   },
+   {
+    "condition": "Removal of quality control orders opened the market to Chinese yarn imports and pressured margins early in 2026. Management later said high Chinese prices had curbed new imports.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "Yes, after the QCO revocation there was a lot of imports from China, so that is why we also had some margin pressure in January and February."
+   }
+  ],
+  "summary": "The genuinely new thing at Filatex is Ecosis, a ₹300 crore, 27,000-tonne plant that chemically recycles polyester textile waste into virgin-quality chips. Trials began in mid-November 2026 and the first commercial product is due in mid-December, so it has no revenue yet. Brand commitments of about 7,000-8,000 tonnes are in place, with approvals or projections from Decathlon, A&E, H&M and IKEA. At capacity, management sees ₹350-400 crore of sales, about 8-9% of trailing sales, and at least ₹85-90 crore of EBITDA in FY28 at a margin of 30% or more, against about 7% in the core yarn business. Alongside it, the ₹690 crore capex programme also adds a 55,000-tonne brownfield yarn expansion (about ₹400 crore of revenue a year, mostly more of the same), steam sales to neighbours (₹60-65 crore EBITDA guided) and renewable power savings (₹18-20 crore). Management earlier put the programme's combined EBITDA at ₹218-230 crore, against FY26 EBITDA of ₹346.5 crore. Unproven are Ecosis's commercial-scale quality and yield, the conversion of brand interest into volumes well beyond the commitments, and timelines that have already slipped by about three months. Management's larger ambition of two 150,000-tonne plants by 2029 is still only a plan.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,326 @@
+{
+ "symbol": "VRLLOG",
+ "stamp": "ac6f8eb2f16a7e67952ca36b6fa5e3d5",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:51:26",
+ "usage": {
+  "input": 92814,
+  "output": 6584,
+  "seconds": 57
+ },
+ "cost_usd": 0.5029359999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3521.0,
+   "sales_prev_ttm_cr": 3175.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 962.0,
+   "sales_growth_latest_quarter": 0.20702634880803017,
+   "opm_pct": 23.0,
+   "industry": "Logistics Solution Provider",
+   "broad_industry": "Transport Services",
+   "market_value_rank": 822
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852235",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106733855",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106635624",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106527840",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106839909",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106724037",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — VRL Logistics Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521536",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — VRL Logistics Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106627370",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — VRL Logistics Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106723591",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 04, 2026, regarding buy back.",
+    "doc_id": "106723592",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Public Announcement - Buyback of Shares — public Announcement - Buyback of Shares",
+    "doc_id": "106811192",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Buyback — VRL Logistics Limited has filed the copies of Special resolution pursuant Regulation 5(v) of the SEBI (Buyback) Regulations 2018 for buyback of equity shares of the Company and same has been informed Exchange.",
+    "doc_id": "106811230",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Resignation — Resignation of Mr. Ashok Shettar(DIN:07038714) as Non- Executive Independent Director of the company w.e.f. October 07, 2026.",
+    "doc_id": "106811394",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Public Announcement - Buyback of Shares — corrigendum to the public Announcement filed on October 8, 2026- Buyback of Shares",
+    "doc_id": "106820959",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Buyback — VRL Logistics Limited has submitted Letter of Offer pertaining to buyback of 87,50,000 equity shares of Rs. 10 each at a price of Rs. 320/-",
+    "doc_id": "106827546",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Buyback — offer opening advertisement of the Buyback of 87,50,000 equity shares of face value of Rs.10/- each at price of Rs.320/- per share.",
+    "doc_id": "106828291",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — VRL Logistics Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106839760",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Post Buyback Public Announcement — post Buyback Public Announcement",
+    "doc_id": "106856621",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Appointment — Appointment of Mr Chandrashek as Non- Execut of the company w.e.f. November 02, 2026.",
+    "doc_id": "106862755",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106864061",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "VRL Logistics is a road-transport company that carries goods for business customers across India, mainly as less-than-truckload (LTL) parcel cargo moved through its own trucks, branches and hubs. In H1 FY27, LTL was 90.4% of revenue, full-truckload (FTL) 8.2% and others 1.4%. Within LTL revenue, 'To Pay' was 68%, 'Paid' 15% and contractual 'Account' customers 16%. It serves over 10 lakh customers in textiles (about 17-18% of tonnage), agriculture products (about 10-11%) and many other sectors, through 1,337 branches, 50 hubs and 5,941 owned goods vehicles as of September 2026; sales for the last four quarters were ₹3,521 crore.",
+  "new": [
+   {
+    "name": "Faster expansion into North, East and North-East India",
+    "kind": "geography",
+    "what": "VRL is concentrating its branch openings on regions where its presence is still thin, such as Uttar Pradesh, Bihar and West Bengal, and the Eastern and North-Eastern states. In H1 FY27 it opened 67 new branches and closed or merged 23, a net addition of 44. The East/North-East bucket is about 10% of tonnage and is growing about 22-25%, against roughly 9-10% for the company. This matters because management describes new geographies as the structural source of its volume growth.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Branch-led expansion in the North and North-East was already contributing volumes in 2023-24 (T4). The current push has been running since FY26, when about 110 branches were opened, and continues through FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 10,
+     "growth_pct": 23.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Net branches itself, we are expecting at least around 100 numbers in the coming year (T3, May 2026); 9%-10% volume growth is called an achievable target even for the medium term (T1)",
+     "market": "In its operating area, about 70% of the industry is unorganized operators and about 30% organized players (T2)"
+    },
+    "numbers_note": "The 10% is a share of tonnage, not revenue, and refers to 'remaining' regions, mainly East and North-East, in Q1 FY27 (T2). The growth figure is the midpoint of the stated 22-25%. Separately, new branches opened in the current year added about 2 percentage points of the 10% volume growth in H1 FY27 (T1).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "These regions are already about 10% of tonnage and growing at roughly 22-25%, more than twice the company rate of about 9-10%. Their share should therefore rise above 10% but stay well short of 25% within three years. No revenue figure is given for them.",
+    "earnings_effect": "Management says new branches now break even in five to six months instead of nine to twelve. It says margins are similar whether traffic is intrastate or interstate, and that new routes are not a significant driver of realization. It guides a company-wide EBITDA margin of 21-22%.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And remaining is around 10% contribution, which has grown almost around 22% to 25%, especially the Eastern and Northeastern sectors, where actually we focus more on new branches and all."
+     },
+     {
+      "doc": "T1",
+      "quote": "Say, for example, again, I would like to mention the state like U.P., Bihar, West Bengal. Our presence is not up to the mark even as of today."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, the 60 plus branches what we opened in the current year, those are contributing almost around 2% in the first half year, out of the overall 10% growth in volume."
+     }
+    ],
+    "watch": "The fast growth comes from a small base, and the company gives no revenue or margin figures for these regions, so it is unproven whether the owned-asset model earns the same returns there as in the South."
+   },
+   {
+    "name": "Buying its own hubs and branch properties instead of leasing",
+    "kind": "capacity",
+    "what": "VRL is spending a large part of its capex on buying land and buildings for sorting hubs and major branches it has used for years. FY26 included ₹165 crore of land and buildings, and FY27 purchases so far are Vijayawada, Nagpur, Chikkamagaluru, Aroor, Lucknow and Raipur. About 12-13 of its 50 transshipment hubs are now owned. This does not add a new service, but it changes the cost base by replacing rent and lease liabilities with owned assets.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Large property purchases have been under way since FY26; the Bengaluru facility was bought about one and a half years before the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 158,
+     "target": "the capital expenditure will be at least around INR250 crores-INR300 crores every year it will continue, considering our good cash flow (T1)",
+     "market": null
+    },
+    "numbers_note": "The ₹158 crore is total H1 FY27 capex, which covers both vehicles and properties. In Q1 FY27, ₹49 crore went to land and buildings and ₹18 crore to vehicles. Management expects ₹150-160 crore more capex in H2 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost and asset decision, not a revenue line, so the documents give nothing to size it as a share of sales.",
+    "earnings_effect": "Rent, lease liabilities and right-of-use depreciation fall, and depreciation does not rise much because land is not depreciated. The flip side is that the larger property deals have a payback of about 10-12 years.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "But in spite of that, what is happening because of investment in these own facilities, our -- higher levels -- the rental expenses are coming down and even the lease liability and right-of-uses in the balance sheets are coming down."
+     },
+     {
+      "doc": "T2",
+      "quote": "out of the 50 transshipments what we are having today, almost around 12-13 hubs are converted into own hubs, the own property."
+     },
+     {
+      "doc": "T1",
+      "quote": "So there actually the return payback period was in the range of around 10-12 years."
+     }
+    ],
+    "watch": "A 10-12 year payback ties up cash in low-return assets, which could weigh on return on capital if the spending keeps rising."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Geopolitical tension pushed diesel costs up, with VRL's average cost per litre rising from ₹85.44 to ₹97.05 year-on-year in Q2 FY27. Refinery bulk fuel also became dearer than retail, so VRL largely stopped buying bulk and lost that cost advantage.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Bulk Purchase from refineries down from 40.6% to 13.1%, as bulk prices were higher than the Retail prices."
+   },
+   {
+    "condition": "Operators across the industry are raising freight rates to cover fuel and other inflation. VRL raised rates about 5% in April and about 4% in May 2026, realization per ton rose 9%, and volumes still grew about 11%.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Now most of the operators in the industry actually, they are increasing the rates."
+   },
+   {
+    "condition": "During the October festival peak, competitors that rely on hired trucks ran short of vehicles. VRL, with its own fleet, kept booking and grew October tonnage by about 20% year-on-year.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Most of the textile goods which are booking from Ahmedabad to Surat, many of the competitor or many of the operators, they were unable to book the consignment because of non-availability of the vehicles."
+   },
+   {
+    "condition": "Business is gradually moving from unorganized operators, about 70% of the market, to organized players.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "And the unorganized market is converting into the organized industry."
+   },
+   {
+    "condition": "Dedicated freight corridors and the railways' plan to link with road transport are coming up. Management says freight corridors serve full-truckload cargo, so the impact on VRL's parcel traffic is small, and the railway talks are only at an early stage.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "DFC is directly related to the full truckload."
+   }
+  ],
+  "summary": "VRL is a mature, single-business company, and little about it is genuinely new: no new business line, product, order, partnership or acquisition appears in the documents. The main development is better pricing in its core business. Freight-rate hikes and exits from low-margin contracts lifted realization to ₹8,840 per ton, Q2 FY27 revenue rose 20% to ₹967 crore and EBITDA margin rose to 23.3%. The nearest thing to new is a faster branch push into North, East and North-East India. The East/North-East bucket is about 10% of tonnage, is growing about 22-25%, and could plausibly become 10-25% of the business in three years. The company is also buying hubs and branch properties it used to lease, which cuts rent but carries a 10-12 year payback. In the latest call (T1), management raised its guidance from the August call (T2). Volume guidance went from about 8% for FY27 and 7-8% for later years to 9-10%, including over the medium term. The sustainable EBITDA margin view went from 20-21% to 21-22%. Revenue growth of at least 10-12% is guided if realization holds. Still unproven are whether margins hold if diesel prices fall and rates are cut, which management estimates at about a 2.5% realization cut for a ₹5 fall in fuel, and whether the new regions earn returns similar to the South.",
+  "nothing_new_because": null
+ }
+}

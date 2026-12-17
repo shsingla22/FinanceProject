@@ -1,0 +1,309 @@
+{
+ "symbol": "GPPL",
+ "stamp": "a1ed56164e3c4d7a75d78493eb3b92ac",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:20:00",
+ "usage": {
+  "input": 14964,
+  "output": 4995,
+  "seconds": 40
+ },
+ "cost_usd": 0.159756,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1280.0,
+   "sales_prev_ttm_cr": 1064.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 339.0,
+   "sales_growth_latest_quarter": 0.13377926421404673,
+   "opm_pct": 62.0,
+   "industry": "Port & Port services",
+   "broad_industry": "Transport Infrastructure",
+   "market_value_rank": 658
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845517",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106739726",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical, manufacturing, or marketing tie up",
+    "doc_id": "106459973",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106491375",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Disclosure of material issue — Gujarat Pipavav Port Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106501556",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Gujarat Pipavav Port Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528374",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106581133",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106583424",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 28, 2026.",
+    "doc_id": "106645566",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Gujarat Pipavav Port Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645681",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Appointment — Appointment of Mrs. Harjeet Kaur Joshi as Independent Director as Non- Executive Independent Director of the company w.e.f. July 01, 2026.",
+    "doc_id": "106682361",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106695150",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106701138",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Gujarat Pipavav Port Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106739561",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Disclosure of material issue — Gujarat Pipavav Port Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106756855",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106809972",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Gujarat Pipavav Port Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845155",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106886288",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Gujarat Pipavav Port Ltd. runs the port at Pipavav in Gujarat, which it calls APM Terminals Pipavav. It handles four kinds of cargo: containers, dry bulk (fertilizer, minerals and others), liquid cargo such as LPG and fuel oil, and RoRo vehicles shipped by car makers. A large part of its container volume moves inland by rail: in Q2 FY27 it handled 452 container trains carrying 116 thousand TEUs. The documents give no split of revenue by cargo type. Revenue for Q2 FY27 was ₹339 crore (+13%) at a 62% EBITDA margin, and half-year revenue was ₹671 crore (+22%).",
+  "new": [
+   {
+    "name": "Dedicated RoRo vehicle-export infrastructure with NYK",
+    "kind": "partnership",
+    "what": "In December 2025 the company signed a non-binding MoU with NYK India to build specialised RoRo infrastructure at Pipavav for vehicle exports, including electric vehicles. The planned facility could handle 500,000 cars a year, with vessel and rail movements synchronised. That is about twice the 229 thousand RoRo units the port handled in FY26. The later presentations report no investment, capex figure or construction step.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "MoU signed 2025-12-03",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "specialised RoRo infrastructure capable of handling 500,000 cars annually",
+     "market": "India's growing vehicle exports and automotive logistics, including Electric Vehicles"
+    },
+    "numbers_note": "No revenue, capex or timeline is stated. The 500,000-car figure is planned capacity, not volume.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Planned capacity of 500,000 cars a year compares with 229 thousand RoRo units in FY26 and 123,926 units in H1 FY27. The documents give no revenue per unit, so the extra sales cannot be sized against the ₹1,280 crore of trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F001",
+      "quote": "Gujarat Pipavav Port Limited (‘the Company’) has today signed a non-binding Memorandum of Understanding with NYK India Private Limited (‘NYK’) to enhance the RoRo infrastructure at Pipavav Port, with high-quality facilities focused on enabling India's growing vehicle exports and automotive logistics, including Electric Vehicles."
+     },
+     {
+      "doc": "F001",
+      "quote": "This strategic partnership with NYK focuses on developing specialised RoRo infrastructure capable of handling 500,000 cars annually with an emphasis on reducing dwell time"
+     }
+    ],
+    "watch": "The MoU is non-binding, and no investment, timeline or revenue model has been disclosed since it was signed."
+   },
+   {
+    "name": "Fast growth in RoRo vehicle exports",
+    "kind": "customer_class",
+    "what": "RoRo volumes from car makers' exports are rising quickly. They grew from 164 thousand units in FY25 to 229 thousand in FY26, about 40% growth. In H1 FY27 they reached 123,926 units, up 24%. The company names RoRo, together with containers, as the driver of its revenue growth in both presentations.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Visible through FY26 and H1 FY27, per the operational filings",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 24,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 24% growth is in units for H1 FY27 against H1 FY26, as stated in P1. RoRo revenue is not disclosed separately.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Unit volumes are stated: 229 thousand in FY26 and 123,926 in H1 FY27. No RoRo revenue or share of the ₹1,280 crore trailing sales is given.",
+    "earnings_effect": "Not stated for RoRo alone. The company says higher container and RoRo revenue lifted H1 revenue by 16% (excluding one-offs) and the EBITDA margin to 62%, up 300 basis points.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "RORO: Higher exports from OEM’s"
+     },
+     {
+      "doc": "P1",
+      "quote": "Revenue higher by 13%; Higher Container & RORO revenue"
+     },
+     {
+      "doc": "P2",
+      "quote": "RORO: Higher exports driven by OEMs"
+     }
+    ],
+    "watch": "Growth depends on car makers' export volumes, which slowed in Q2 FY27 to 58,515 units from 65,411 in Q1."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-03",
+    "kind": "mou",
+    "with": "NYK India Private Limited",
+    "what": "Non-binding MoU to develop specialised RoRo infrastructure at Pipavav Port",
+    "opens": "Capacity for up to 500,000 cars a year in vehicle exports, including electric vehicles, with vessel and rail movements synchronised",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "This strategic partnership with NYK focuses on developing specialised RoRo infrastructure capable of handling 500,000 cars annually with an emphasis on reducing dwell time"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Middle East conflict has added container transhipment volume. Containers rose 18% to 192,944 TEUs in Q2 FY27.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Container: Additional Transhipment volume"
+   },
+   {
+    "condition": "The Middle East conflict has cut fertilizer and mineral imports. Dry bulk fell 10% in Q2 FY27 and 9% in H1.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Bulk: Lower fertilizer & Mineral imports"
+   },
+   {
+    "condition": "The Middle East conflict has cut LPG imports. Liquid volumes fell 15% in Q2 FY27 and 32% in H1.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Liquid: Lower LPG imports"
+   },
+   {
+    "condition": "The Gujarat Maritime Board has issued a comfort letter to process the company's request to extend its concession period. The company must submit its performance record and an investment and business plan within 90 days.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F013",
+    "quote": "Gujarat Pipavav Port Limited (‘the Company’) has today received Comfort Letter from Gujarat Maritime Board (‘GMB’) for processing of the Company’s proposal for extension of Concession Period."
+   }
+  ],
+  "summary": "Little at Gujarat Pipavav Port is truly new. It remains a multi-cargo port, and its growth comes from more volume in businesses it already runs. The one forward-looking step is a non-binding December 2025 MoU with NYK India to build RoRo infrastructure for 500,000 cars a year, about twice the 229 thousand units handled in FY26. Since then the documents state no capex, timeline or revenue for it. RoRo exports are already scaling, up about 40% in FY26 and 24% in H1 FY27, and together with containers they drove revenue up 22% in H1 to ₹671 crore at a 62% EBITDA margin. However, the documents do not give RoRo's share of sales, so its potential cannot be sized. The Middle East conflict cuts both ways: it adds container transhipment but has hurt bulk and LPG imports. The GMB comfort letter on extending the concession is a possible long-term support, but it is not yet granted. A litigation disclosure filed on 2026-12-14 carries no detail in the documents.",
+  "nothing_new_because": null
+ }
+}

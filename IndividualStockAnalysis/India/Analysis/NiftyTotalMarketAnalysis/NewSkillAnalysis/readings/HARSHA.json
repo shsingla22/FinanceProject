@@ -1,0 +1,573 @@
+{
+ "symbol": "HARSHA",
+ "stamp": "64c4bf8bd53f4f8355d07075ee758ff2",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:30:42",
+ "usage": {
+  "input": 105157,
+  "output": 15119,
+  "seconds": 120
+ },
+ "cost_usd": 0.723008,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1780.0,
+   "sales_prev_ttm_cr": 1455.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 440.0,
+   "sales_growth_latest_quarter": 0.16402116402116396,
+   "opm_pct": 17.0,
+   "industry": "Other Industrial Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 903
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850133",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106746804",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106618418",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106529540",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437430",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106841970",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106736418",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Harsha Engineers International Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521139",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106521142",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Harsha Engineers International Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106612564",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 07, 2026 - Approval of ESOP Scheme",
+    "doc_id": "106612592",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 07, 2026.",
+    "doc_id": "106612614",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 07, 2026. - Re-Appointment of Independent Directors st approval of the Shareholders",
+    "doc_id": "106612619",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — 'Intimation of 16th AGM of the Company '.",
+    "doc_id": "106612625",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Capacity addition — Capital Investment by M/s Harsha Engineers Advantek Limited, Wholly Owned Subsidiary of the Company.",
+    "doc_id": "106645054",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — Communication To Shareholders - Intimation On Tax Deduction On Dividend",
+    "doc_id": "106651338",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Retirement — Retirement",
+    "doc_id": "106720981",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Harsha Engineers International Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736369",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106750877",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106750895",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "General Updates — Grant Of Employee Stock Options Under Employee Stock Option Plan 2026",
+    "doc_id": "106795796",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Harsha Engineers International Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841886",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Harsha Engineers makes precision bearing cages in brass, steel and polyamide and sells them to the large global bearing makers. The customers named include Timken, Schaeffler, SKF, NSK, NTN and JTEKT, and the company says its top 10 customers make up almost 80% of revenue. It has three plants in India, including the new Bhayla plant in its subsidiary Harsha Advantek, one in China and one in Romania. Alongside cages it makes bronze bushings for wind-turbine gearboxes and stamped components, and it runs a solar EPC (project build) business. In FY26 the engineering business had sales of ₹1,444 crore and solar ₹183 crore, out of consolidated revenue from operations of ₹1,627 crore. About 60% of engineering sales are made outside India, with Europe at about 30% of total sales, China a little over 10%, the US about 6–7% and Japan about 2%.",
+  "new": [
+   {
+    "name": "Bronze bushings for wind-turbine gearboxes",
+    "kind": "product",
+    "what": "Bushings are replacing bearings in the planet gears of wind-turbine gearboxes, and Harsha supplies these bushings to the main wind gearbox makers. The company has added capacity for them at the Advantek plant in Bhayla and has developed newer bushing designs. It already supplies bushings to a 16-megawatt wind turbine application. This line has become the largest of the company's new growth drivers.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Already selling in FY25. FY26 sales were ₹127 crore, up about 25%.",
+    "numbers": {
+     "revenue_cr": 76,
+     "revenue_period": "H1 FY27 (₹42 crore in Q2 FY27; ₹127 crore in FY26)",
+     "share_of_sales_pct": null,
+     "growth_pct": 39,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 30% growth in FY27, and annual sales of about ₹300 crore within three to four years",
+     "market": null
+    },
+    "numbers_note": "The 39% is H1 FY27 growth on H1 FY26; Q2 FY27 grew 42.5%. In November 2025 the company cited a bushing new-orders pipeline of about ₹117 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The ₹300 crore target is about 17% of today's trailing sales of ₹1,780 crore, and would still be above 10% of a larger company in three to four years. FY26 bushing sales of ₹127 crore were about 8% of ₹1,627 crore revenue.",
+    "earnings_effect": "Margins for bushings alone are not stated. Management says the Bhayla products (bushings, large cages, stampings) earn margins 'somewhat similar or in line with' India standalone margins, which run at about 20–22% or more at EBITDA level.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Sales of Bushings stood at Rs. 42 crores and Rs. 76 crores in Q2 and H1 FY 2027 respectively showing 42.5% and 39% growth respectively on YOY basis, and we are on track for achieving the full year growth target of approx. 30%."
+     },
+     {
+      "doc": "T1",
+      "quote": "We remain very bullish about this segment going forward with our annual sales target of within three, four years to hit about INR300 crores in some time."
+     },
+     {
+      "doc": "T3",
+      "quote": "if you look at a planetary gearbox, the planets which were earlier using bearings are now using bushings and that is driving this drastic growth."
+     }
+    ],
+    "watch": "Growth depends on the design conversion continuing (management expects 'at least a couple of years'), and one announced bushing contract is already running late."
+   },
+   {
+    "name": "Precision stampings (AC compressor parts including the new accumulator, railway seal inserts, auto parts)",
+    "kind": "product",
+    "what": "Harsha uses its cage-stamping skills to make other stamped parts. These include AC compressor components, a newly introduced compressor 'accumulator', specialised railway seal inserts and automotive parts. Sales have accelerated sharply in FY27 as new varieties have been commercialised. Management has said it may reach its earlier medium-term targets ahead of schedule.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Already selling in FY25. Sales were flat in H1 FY26 and accelerated in FY27.",
+    "numbers": {
+     "revenue_cr": 42,
+     "revenue_period": "H1 FY27 (₹23 crore in Q2 FY27)",
+     "share_of_sales_pct": null,
+     "growth_pct": 65,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Over 30% growth in FY27, and target annual sales of about ₹300 crore over the next four years",
+     "market": null
+    },
+    "numbers_note": "The FY26 base is given inconsistently. T1 says about ₹72 crore; T2 and T3 say about ₹60 crore. T2's '₹90 crores in Quarter 1' conflicts with ₹19 crore stated by the CFO and in P2. Q2 FY27 growth was 109% year on year.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The ₹300 crore four-year target is about 17% of today's ₹1,780 crore trailing sales. Today's run-rate (₹42 crore in H1) is under 5% of sales, so reaching the band depends on the target being met.",
+    "earnings_effect": "The company does not disclose stamping margins. Its strategic advisor said it 'will not do business below 20%-21%' in stampings.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Sales of Stampings stood at Rs. 23 crores and Rs .42 crores in Q2 and H1 of FY 2027 respectively showing a strong 109% and 65% growth in Q2 and H1 FY 2027 on YOY basis"
+     },
+     {
+      "doc": "T1",
+      "quote": "And we have recently introduced a new category in AC air conditioning segment compressor, which is known as accumulator, which is having a very good demand potential."
+     },
+     {
+      "doc": "T1",
+      "quote": "We believe that new products that we are also in a process of developing this segment, the target annual sales again in this segment should reach about INR300 crores over the next four years."
+     }
+    ],
+    "watch": "Stamping demand is lumpy: a single AC customer pulled H1 FY26 sales flat, and margins on the fast-growing products are not disclosed."
+   },
+   {
+    "name": "Aerospace and defence stamped components",
+    "kind": "customer_class",
+    "what": "Harsha is developing stamped components for aerospace and defence. It is working with Tier-1 and Tier-2 Indian defence companies. Management describes the opportunity as small for now.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Described as in development in the August 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "About ₹20–30 crore opportunity as currently identified"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management sizes the current opportunity at ₹20–30 crore, which is under 2% of ₹1,780 crore trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Similarly, in aerospace defense, we are doing a lot of Stamping components which cater to that industry. And we are working with Tier-1, Tier-2 defense companies in India for those product developments."
+     },
+     {
+      "doc": "T1",
+      "quote": "Right now, you can say that without going into specific, this right now for us, opportunity is relatively small in the context of Stamping. I would say about INR20 crores, INR30 crores."
+     }
+    ],
+    "watch": "Products are still in development, with no stated commercialisation date."
+   },
+   {
+    "name": "Large-size cages for industrial bearings",
+    "kind": "product",
+    "what": "Harsha is pushing to win more of its customers' large-diameter cages, used in big industrial and wind bearings. Its wallet share here has been very low. Capacity for these cages was added at Bhayla, but Q1 FY27 was held back because that new capacity was slow to ramp up.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "A carved-out focus area for about five years. FY26 sales were about ₹49 crore, up 14%.",
+    "numbers": {
+     "revenue_cr": 24,
+     "revenue_period": "H1 FY27 (₹14 crore in Q2 FY27; ₹49 crore in FY26)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "At least 20% growth in FY27, and a wallet share target of 'at least 5% to 7%' from about 0.5–1%",
+     "market": null
+    },
+    "numbers_note": "The FY27 guidance has been cut over the year: 50% (T2 opening remarks), then over 30% (P2), now 'at least 20%' (T1).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹49 crore in FY26 growing at 15–20% a year would reach roughly ₹75–85 crore in three years, which is about 3–5% of sales.",
+    "earnings_effect": "Described as a value-added business. Its own margin is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Again, under the Cage category, we have a strong demand visibility for large-sized Cages, and we expect a significant ramp-up in sales in this segment in second half of financial year 2027, which should result into an overall annual growth of at least 20% in the current financial year in this segment."
+     },
+     {
+      "doc": "T4",
+      "quote": "Now we are targeting it maybe at least 5% to 7%, and that's one area which is growing very well."
+     }
+    ],
+    "watch": "H1 FY27 sales were flat, so the full-year target rests on a promised second-half ramp-up."
+   },
+   {
+    "name": "Japan-based bearing customers",
+    "kind": "customer_class",
+    "what": "Harsha is working to win cage business from Japanese bearing makers, where its wallet share is only about 1–2%. These customers are also supplied at their US plants. Progress was slow and stalled in FY26 because of programme delays, but sales picked up in FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Ongoing over several years. FY26 sales were about ₹72–73 crore.",
+    "numbers": {
+     "revenue_cr": 44,
+     "revenue_period": "H1 FY27 (₹24 crore in Q2 FY27)",
+     "share_of_sales_pct": null,
+     "growth_pct": 28,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "10–15% annual growth, and a wallet share of 'at least 5% to 10% in next 2, 3 years'",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹73 crore in FY26 growing at 10–15% a year would give roughly ₹100–110 crore in three years, which is about 4–5% of a larger company.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Sales to Japan based customers stood at Rs. 24 crores and Rs. 44 crores in Q2 and H1 FY 2027 respectively showing a growth of around 30% and 28% respectively on YOY basis, reflecting a pick up in the momentum in the sales in this segment."
+     },
+     {
+      "doc": "T4",
+      "quote": "our wallet share with them was 1% or 2%. We are targeting at least 5% to 10% in next 2, 3 years."
+     }
+    ],
+    "watch": "Management itself calls conversion with Japanese customers slow, and FY26 sales were nearly flat."
+   },
+   {
+    "name": "Cage resourcing/outsourcing project and follow-on projects",
+    "kind": "order",
+    "what": "A customer is moving cage production to Harsha under a contract announced in the previous year. Commercial sales are due to begin in Q3–Q4 FY27 and reach about ₹70–75 crore a year at peak. Harsha is also working on further cage outsourcing projects from Europe and North America worth another ₹75–100 crore, phased over the coming years.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Announced in FY26. Sales start in H2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Peak run-rate of about ₹70–75 crore a year, plus another ₹75–100 crore of opportunities in different phases",
+     "market": null
+    },
+    "numbers_note": "The ₹75 crore is a peak annual sales run-rate, not a stated contract value. The customer is not named.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹75 crore at peak is about 4% of ₹1,780 crore trailing sales. If the follow-on ₹75–100 crore is won, the combined total could approach 8–9% of today's sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Again, as announced earlier, the progress on the new resourcing outsourcing project that we had announced last year is quite good, and we expect the commercial sales under this project to commence sometime in quarter 3 and quarter 4 in the current financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Although the sales relating to this project will start in a gradual way. At peak level, the sales can reach a run rate of around INR75 crores per year."
+     }
+    ],
+    "watch": "The ramp-up is gradual and depends on customer approvals; the follow-on projects are still in development, with one only just started."
+   },
+   {
+    "name": "Harsha Advantek Bhayla plant, Phase 1 and Phase 2",
+    "kind": "capacity",
+    "what": "Harsha Advantek is a new greenfield plant at Bhayla, commissioned in FY26, that houses the added capacity for bushings, large-size cages and stampings. In May 2026 the company announced a ₹110 crore Phase 2 to add about 12 million pieces to the existing 38 million, which runs at about 54% utilisation. Total spend at Advantek is guided at about ₹350 crore or more. Management has said Bhayla could give ₹300–400 crore of revenue by about its third year.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Production began in Q1 FY26. Phase 2 was announced on 28 May 2026.",
+    "numbers": {
+     "revenue_cr": 43,
+     "revenue_period": "FY26 (Q1 FY27: about ₹30 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 110,
+     "target": "FY27 sales of about ₹140 crore or more; PAT positive in H2 FY27; Bhayla revenue of about ₹300–400 crore by the third year",
+     "market": null
+    },
+    "numbers_note": "₹110 crore is the Phase 2 capex. Total Advantek capex is guided at about ₹350 crore or more, including about ₹250 crore of loans. Advantek revenue overlaps with the bushing, stamping and large-cage figures above.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹300–400 crore is about 17–22% of ₹1,780 crore trailing sales, against FY27 guidance of ₹140 crore. This is the plant through which the bushing, stamping and large-cage growth flows.",
+    "earnings_effect": "Currently a drag on profit. FY26 loss was about ₹11.4 crore and H1 FY27 loss about ₹7 crore, because of depreciation and interest. Q1 FY27 EBITDA margin was 9%. Interest plus depreciation is about ₹7.5–8 crore a quarter, rising to about ₹10 crore. The plant is expected to be PAT positive in H2 FY27 and to match India margins from next year, but the full year may still show a small loss.",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "Harsha Advantek will undertake a Phase 2 strategic capital investment of approximately Rs. 110 crores at its plant situated at Survey No: 376 TO 379, TA: Bavla, Bhayla, Ahmedabad, Gujarat, 382220."
+     },
+     {
+      "doc": "T2",
+      "quote": "But in the past, we have shared that Bhayla, we are expecting that it should give revenue by the third year, roughly about Rs. 300 crores to Rs. 400 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "we expect capex of around INR350 crores plus at an overall Advantek level, out of which building and infrastructure would be around INR100 crores plus spend."
+     }
+    ],
+    "watch": "The PAT-positive target has already slipped from 'within next 1 year' (Nov 2025) to H2 FY27 only, and ramp-up depends on customer approvals."
+   },
+   {
+    "name": "China brownfield steel-cage capacity",
+    "kind": "capacity",
+    "what": "Harsha China currently makes mainly brass cages. It is adding steel-cage capacity for industrial and auto bearings so it can serve multinational customers locally and, for the first time, local Chinese bearing makers. The plan adds 5.84 million pieces to the existing 8.45 million, which runs at 55.6% utilisation. The capex is being accelerated; production is due in Q3 FY28 and the full impact in FY29.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced on 5 February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "About 2x China revenue at full maturity, from about ₹120 crore in FY26",
+     "market": null
+    },
+    "numbers_note": "The filing gives USD 9.94 million, which is about ₹84.5 crore at 85 per US$. The latest call (T1) puts it at 'around INR100 crores', and that figure is used here.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Doubling China's ₹120 crore adds about ₹120 crore, roughly 5–7% of sales at full maturity. Production starts only in Q3 FY28, so about three years out the addition is likely nearer the lower end.",
+    "earnings_effect": "China's EBITDA margin is currently single-digit, down from 11–14%. Management expects the added scale to lift margins; debt-funded at what it calls attractive rates.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And similarly, China brownfield expansion where we are creating capacities for manufacturing of steel Cages for industrial and auto sector, that should commence production somewhere in quarter 3 FY 2028."
+     },
+     {
+      "doc": "T4",
+      "quote": "We are looking at the 2x overall revenue in China when the full maturity of all this capacity takes place."
+     },
+     {
+      "doc": "F002",
+      "quote": "Total Capex approx. USD 9.94 Mio"
+     }
+    ],
+    "watch": "Management states no firm customer commitments for the new capacity, and China growth on the existing portfolio has slowed to about 5–7%."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "A cage resourcing/outsourcing contract, announced the previous year, with commercial sales starting in Q3–Q4 FY27 and a peak run-rate of about ₹75 crore a year",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Although the sales relating to this project will start in a gradual way. At peak level, the sales can reach a run rate of around INR75 crores per year."
+   },
+   {
+    "date": null,
+    "what": "An announced bushing contract whose commercialisation was expected in H2 FY27 and is now delayed",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "So on the Bushing, I think that what we had announced one contract, we were expecting second half commercialization to begin."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "In wind-turbine gearboxes, bushings are replacing bearings in the planet gears, and this design conversion is driving bushing demand.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "if you look at a planetary gearbox, the planets which were earlier using bearings are now using bushings and that is driving this drastic growth."
+   },
+   {
+    "condition": "Bearing makers are expanding capacity and localising production in India, which adds cage demand where Harsha has a large share.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "There our customers have, you know, significantly ramped up their demand and capacity in India, responding to probably all the signals from automotive as well as industrial market."
+   },
+   {
+    "condition": "Brass, copper, zinc, steel and polymer prices have risen. Costs are passed on with a lag of about four months, which squeezed Q1 FY27 margins and lifted Q2 revenue, while indirect costs such as oil and packing material that are not passed on are also rising.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "In Quarter 1 of this year, our average raw material costs have gone up by around 8%."
+   },
+   {
+    "condition": "The US cut its additional import tariff on cages to zero, which helps Harsha's exports to the US.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "Our export to US have also started picking up duly encouraged by fact that recently additional import tariff on cages has been reduced to zero in US."
+   },
+   {
+    "condition": "Heavy cost inflation in Europe and a still-weak European wind market keep Harsha Romania loss-making, and the unit is now being downsized.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "We are continuing to face massive inflationary pressure in Europe, which is also adding to this whole challenge."
+   }
+  ],
+  "summary": "Harsha remains mainly a bearing-cage maker, but several adjacent lines are now visibly scaling. Bushings sold ₹76 crore in H1 FY27, up 39%, and stampings ₹42 crore, up 65% (helped by new products such as an AC-compressor accumulator); together they are already about 13% of revenue. Management targets about ₹300 crore a year for each within three to four years, which would make each 10–25% of today's ₹1,780 crore sales. These lines, plus large-size cages (₹24 crore in H1, guided to grow at least 20% in FY27), are carried by the new Advantek plant at Bhayla, guided to ₹140 crore of sales in FY27 and ₹300–400 crore in about three years, with Phase 2 capex of ₹110 crore. Smaller additions are Japanese customers (₹44 crore in H1, up 28%), a cage resourcing contract worth up to about ₹75 crore a year from H2 FY27, a China steel-cage expansion due in Q3 FY28 that could double China's ₹120 crore sales, and a small ₹20–30 crore aerospace/defence stamping opportunity. On earnings, Advantek is still loss-making from depreciation and interest (about ₹7 crore lost in H1) and is expected to turn PAT positive only in H2 FY27. Management says the new products earn margins in line with India's roughly 20–22% EBITDA, and the planned downsizing of loss-making Romania should cut subsidiary losses. Still unproven: the ₹300 crore targets, the large-cage second-half ramp-up, a delayed bushing contract, China demand for the new capacity, and how much FY27 growth is metal pass-through rather than volume (management puts the price-led part at about 4–5 percentage points).",
+  "nothing_new_because": null
+ }
+}

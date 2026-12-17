@@ -1,0 +1,977 @@
+{
+ "symbol": "POONAWALLA",
+ "stamp": "7bb3f4323863056bd0fd8ab182f26930",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:50:34",
+ "usage": {
+  "input": 142035,
+  "output": 14404,
+  "seconds": 114
+ },
+ "cost_usd": 0.85622,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 8887.0,
+   "sales_prev_ttm_cr": 5079.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2624.0,
+   "sales_growth_latest_quarter": 0.7016861219195849,
+   "opm_pct": 20.0,
+   "industry": "Non Banking Financial Company (NBFC)",
+   "broad_industry": "Finance",
+   "market_value_rank": 231
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106817447",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106708642",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106617535",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106504001",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-09",
+    "title": "Investor presentation",
+    "doc_id": "106812659",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-17",
+    "title": "Investor presentation",
+    "doc_id": "106701642",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106447356",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106464371",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Press Release — a press release dated December 10, 2025, titled \"Poonawalla Fincorp s Credit AI Achieves full Adoption in Personal Loans Business\".",
+    "doc_id": "106464735",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106466413",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106472250",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106487072",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Intimation under Regulation 6(1) & 7(1) of the SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015'.",
+    "doc_id": "106487473",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — Poonawalla Fincorp Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106499096",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 16, 2026.",
+    "doc_id": "106499104",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106499117",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Qualified Institutional Placement — raising of funds by way of issuance of equity shares of the Company on qualified institutions placement.",
+    "doc_id": "106499121",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Press Release — a press release dated January 16, 2026, titled \" Unaudited Financial Results and Performance of the Company for the quarter and nine months ended December 31, 2025. \".",
+    "doc_id": "106499161",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Poonawalla Fincorp Deepens AI-First Transformation with Five New EnterpriseAI Solutions\".",
+    "doc_id": "106509000",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106515869",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106518525",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106536668",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — ' Intimation under Regulation 6(1) & 7(1) of the SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015'.",
+    "doc_id": "106578313",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106579814",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'Condensed consolidated interim unaudited financial statements of our Company as at and for the nine months ended December 31, 2025 and the special purpose condensed consolidated interim unaudited financial statements of our Company as at and for the nine months ended December 31, 2024'.",
+    "doc_id": "106585435",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement - Issue closing and approval and adoption of placement document",
+    "doc_id": "106588833",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement - Allotment",
+    "doc_id": "106588990",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Press Release — a press release dated April 13, 2026, titled \"Poonawalla Fincorp Successfully Raises &#8377;2,500 crore via QIP\".",
+    "doc_id": "106588991",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Press Release — a press release dated April 20, 2026, titled \"Poonawalla Fincorp strengthens AI-First vision with unified customer experience platform\".",
+    "doc_id": "106593702",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106595384",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Poonawalla Fincorp Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106609689",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"Audited Financial Results and Performance of the Company for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106609740",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'Annual General Meeting'.",
+    "doc_id": "106609781",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'Appointment of Joint Statutory Auditors of the Company'.",
+    "doc_id": "106609796",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106609873",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106611128",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — General Updates - Notice to debenture holders",
+    "doc_id": "106617548",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106642435",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — General Updates - Notice to debenture holders",
+    "doc_id": "106651662",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — General Updates - Notice to debenture holders",
+    "doc_id": "106678030",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106681511",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Register of Members & Share Transfer Books of the Company will remain closed from Saturday, July 18, 2026 to Friday, July 24, 2026 for the purpose of Annual General Meeting'.",
+    "doc_id": "106683927",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the financial year 2025-26'.",
+    "doc_id": "106683930",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Notice of Annual General Meeting and Annual Report for the Financial Year 2025-26. '.",
+    "doc_id": "106683958",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106684528",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106684611",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106687002",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106689055",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106695652",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Outcome of Board Meeting — Poonawalla Fincorp Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106701585",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Press Release — a press release dated July 17, 2026, titled \"Unaudited Financial Results and Performance of the Company for the quarter ended June 30, 2026. \".",
+    "doc_id": "106701617",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — 'Intimation Under Regulation 8(2) Of SEBI (Prohibition Of Insider Trading) Regulations , 2015'.",
+    "doc_id": "106701973",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — General Updates - Notice to debenture holders",
+    "doc_id": "106725022",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106739139",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106748366",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106777667",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106801049",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Intimation under Regulation 6(1) & 7(1) of the SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015'.",
+    "doc_id": "106804748",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106806516",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Outcome of Board Meeting — Poonawalla Fincorp Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106812650",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Press Release — a press release dated October 09, 2026, titled \" Unaudited Financial Results and Performance of the Company for the quarter ended September 30, 2026.\"",
+    "doc_id": "106812670",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106812712",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 09, 2026.",
+    "doc_id": "106812898",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106828408",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106850142",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106858653",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106866155",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 01, 2026.",
+    "doc_id": "106875807",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Preferential issue — Preferential issue",
+    "doc_id": "106875814",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement - Issue closing and approval and adoption of placement document",
+    "doc_id": "106879343",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement - Allotment",
+    "doc_id": "106879394",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Poonawalla Fincorp is a non-deposit-taking NBFC that lends to retail consumers, self-employed borrowers, MSMEs and mid-sized corporates and NBFCs. AUM was ₹74,008 crore at 30 September 2026, up 55.1% year on year, and the secured share of the on-book loans was 52%. The documents give segment shares only as a share of AUM, not of sales. By AUM: loan against property 27%, instant consumer loans 20%, mid-market 15%, business loans 10%, Prime personal loans 9%, pre-owned car loans 7%, gold loans 3%, education loans 3%, commercial vehicle loans 2%, and consumer durable, machinery/medical equipment and professional loans about 1% each. Almost all income is interest income: ₹2,416 crore in Q2FY27, against ₹118 crore of cross-sell income and ₹91 crore of servicing income.",
+  "new": [
+   {
+    "name": "Prime Personal Loans (salaried, top-corporate personal loans, with a 24x7 digital journey)",
+    "kind": "product",
+    "what": "These are personal loans to salaried employees of top corporates, launched in August 2024. Most customers have bureau scores of 750+ and net take-home pay above ₹75,000. The product has become the largest of the new products, with AUM of ₹6,662 crore (9% of AUM). The fully digital, straight-through share of disbursements keeps rising, and management presents this as a source of operating leverage.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Introduced in August 2024 (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Digital share of disbursements: 'We will move towards 35% to 40% over the next few quarters' (T3); already 42% per T1.",
+     "market": null
+    },
+    "numbers_note": "AUM of ₹6,662 crore (Sep-26) against ₹5,793 crore (Jun-26) is from the presentations (P1, P2). Average monthly disbursement was about ₹577 crore in Q2FY27. Revenue for the product is not disclosed, and the 9% figure is a share of AUM, not of sales.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The product is already 9% of AUM. Its lending rate of 13–16% is close to the 14.08% portfolio yield, so its share of interest income should be similar. AUM grew about 15% QoQ (₹5,793 to ₹6,662 crore) against about 10% for the company, so it could edge above 10%, but nothing stated sizes it beyond that.",
+    "earnings_effect": "Management says the rising digital share gives 'significant operating leverage'. Shriram Iyer described the salaried segment as low risk. No product-level margin is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Prime Personal Loans, our digital prime PL, 24x7, a first of its kind, now contributes to 42% of the PL disbursements compared to 38% the previous quarter, providing us significant operating leverage."
+     },
+     {
+      "doc": "P1",
+      "quote": "Healthy average monthly disbursement of ~₹577 crore in Q2FY27 compared to ~537 crore"
+     }
+    ],
+    "watch": "This is unsecured lending to salaried staff. An analyst raised peer reports of rising bounces among IT-sector salaried borrowers, and the product has not yet been through a credit downturn."
+   },
+   {
+    "name": "Gold loans through a dedicated branch network",
+    "kind": "business_line",
+    "what": "The company has built gold lending from scratch through dedicated gold-loan branches, mostly in Tier 2 and Tier 3 towns. It reached 400 branches by March 2026 and 550 by Q2FY27, across ten states. AUM is ₹2,355 crore (3% of AUM), and quarterly disbursements rose to ₹1,066 crore from ₹875 crore. Management pitches gold as a low-credit-cost, counter-cyclical product and as a hub for cross-selling other loans.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Launched among the six new businesses over roughly the last two years. There were about 190 branches around Q3FY26 and 400 by March 2026 (T3, T4).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'We remain on track to add a total of approximately 200 new branches in this financial year' (T1). The earlier call (T2) said 'approximately 400-odd branches during FY27'.",
+     "market": null
+    },
+    "numbers_note": "AUM is ₹2,355 crore at Sep-26 against ₹1,825 crore at Jun-26 (P1, P2). Quarterly disbursements were ₹1,066 crore (T1), about ₹355 crore a month (P1). The latest call cut the stated FY27 branch addition from about 400 to about 200, while also saying 'we are investing in 300-400 branches every year'.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Gold is 3% of AUM today. AUM grew about 29% QoQ (₹1,825 to ₹2,355 crore), faster than the company's 10%. Lending rates are 11–28%. With slower stated branch additions, a move into the 3–5% range is what the stated numbers support.",
+    "earnings_effect": "The business is still in an investment phase: branch rollouts raised opex in Q2FY27, and branches are said to break even in about 13 months. Credit cost is described as much lower than for other products, and PCR falls as gold's share rises.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We launched 90 new gold loan branches this quarter alone, bringing our gold loan network to 550 branches from 460 at the end of Q1FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "New products is a combination of some which probably break even in a year's time, like gold branches for us probably break even in 13 months."
+     },
+     {
+      "doc": "P1",
+      "quote": "Q2FY27 delivered average monthly disbursements of ~₹355 crore compared to ~₹292 crore in Q1FY27"
+     }
+    ],
+    "watch": "The branch-addition target was halved from about 400 to about 200 between calls, and the business depends on gold prices and on branch-level supervision and control."
+   },
+   {
+    "name": "Education loans for students going abroad",
+    "kind": "business_line",
+    "what": "These loans fund Indian students taking undergraduate and postgraduate courses abroad, sourced through education consultants. The partner network is now 700, with a 300+ sales team in 50 locations. AUM reached ₹1,915 crore (3% of AUM), and monthly disbursements averaged ₹218 crore in Q2FY27. Management says the company is roughly the second name in the market.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Launched around early 2025: 'nine months since launch' at the January 2026 call (T4), and '1 year since our launch' in May 2026 (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "AUM is ₹1,915 crore at Sep-26 against ₹1,295 crore at Jun-26 (P1, P2). About 35% of sanctions are processed fully digitally.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Education loans are 3% of AUM, and AUM grew about 48% in one quarter (₹1,295 to ₹1,915 crore). However, the 10.5–13% lending rate is below the 14.08% portfolio yield, so the share of income will trail the share of AUM.",
+    "earnings_effect": "Management describes the product as lower risk with a long, stable tenure. It sits in the group of products (with gold, salaried PL and LAP) that management expects to lower overall credit cost. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "If I take education loans, average monthly disbursements have grown to ₹218 crore."
+     },
+     {
+      "doc": "P1",
+      "quote": "Disbursements averaged ~₹218 crore per month in Q2FY27, peaking at ₹263 crore in August 2026"
+     }
+    ],
+    "watch": "The loans have long tenors and the book is barely two years old, so repayment performance is largely unseasoned, and demand depends on students going abroad."
+   },
+   {
+    "name": "Consumer durable loans and the PFIN EMI card",
+    "kind": "product",
+    "what": "These are point-of-sale loans for household durables through a dealer network that has grown to 20,000+ outlets in 360 locations. A PFIN EMI card is offered alongside. Quarterly disbursements rose to ₹606 crore from ₹433 crore, while AUM is only ₹859 crore because the loans are short. Management treats the product as the entry funnel for cross-selling other loans to new households.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched about 18 months before October 2026 ('CD, as Arvind spoke about, we had launched 18 months back', T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'we aim to at least double the consumer durable customer count over FY27' (T3)",
+     "market": null
+    },
+    "numbers_note": "AUM is ₹859 crore at Sep-26 against ₹580 crore at Jun-26 (P1, P2). Loans run 3–36 months at rates of up to 35%.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "AUM is only about 1.2% of the total (₹859 of ₹74,008 crore), but it grew about 48% QoQ. Rates of up to 35% mean its income share is higher than its AUM share. Short tenors cap how large the book itself can grow.",
+    "earnings_effect": "Management calls it 'one of the most relatively riskier ones' in its product set and an investment in building a customer franchise. The payoff is expected through later cross-sell rather than stated product margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our consumer durable franchise has successfully scaled to 20,000 dealers across 360 locations, resulting in a total quarterly disbursement of ₹606 crore over the ₹433 crore in the previous quarter."
+     },
+     {
+      "doc": "T3",
+      "quote": "Based on these beliefs, we aim to at least double the consumer durable customer count over FY27"
+     }
+    ],
+    "watch": "This is a higher-risk product by management's own ranking, and its value depends on a cross-sell model that has only just started."
+   },
+   {
+    "name": "Commercial vehicle loans (mainly used CVs)",
+    "kind": "business_line",
+    "what": "These are loans to small fleet operators in Tier 2 and Tier 3 cities, more than 70% for used vehicles, sourced through 1,250+ channel partners in 90+ locations across 13 states. AUM is ₹1,459 crore (2% of AUM). Average monthly disbursement rose to ₹127 crore in Q2FY27 from about ₹97–104 crore in Q1, when growth was held back during the energy crisis.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Among the six businesses launched since 2024. FY26 disbursements were ₹1,000 crore (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "AUM is ₹1,459 crore at Sep-26 against ₹1,171 crore at Jun-26 (P1, P2). The Q1 call transcript said '30 states', but both presentations say 13 states.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "CV loans are 2% of AUM and grew about 25% QoQ (₹1,171 to ₹1,459 crore), at lending rates of 10–20%. That growth rate points to a low single-digit share in three years.",
+    "earnings_effect": "Not stated, beyond management's remark that early credit trends are better than historical industry data.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "If I take commercial vehicles, despite the background of the global fuel prices uncertainty, we ended Q2FY27 with an average monthly disbursement of ₹127 crore."
+     },
+     {
+      "doc": "P1",
+      "quote": "CV business expands to 90+ strategic locations across 13 states as of September 2026"
+     }
+    ],
+    "watch": "Borrowers' cash flows depend on freight demand and fuel prices, and fuel-price uncertainty is already flagged."
+   },
+   {
+    "name": "Cross-sell engine and fee income",
+    "kind": "product",
+    "what": "Management says the multi-product cross-sell engine, which sells further products to existing customers (especially from consumer durable and gold branches), was set up and has started to work. Cross-sell income in the P&L was ₹118 crore in Q2FY27, against ₹91 crore in Q1FY27 and ₹68 crore in Q2FY26. Products per customer are not yet disclosed.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as just starting in the October 2026 call (T1).",
+    "numbers": {
+     "revenue_cr": 118,
+     "revenue_period": "Q2FY27 (cross-sell income line)",
+     "share_of_sales_pct": 4.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 4.5% share is ₹118 crore divided by the latest-quarter sales of ₹2,624 crore. The cross-sell income line likely also includes earlier fee streams such as insurance; the documents do not split it.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The line is about 4.5% of quarterly sales today and grew about 74% year on year (₹68 to ₹118 crore). However, the proposed insurance commission rules could compress part of this fee pool.",
+    "earnings_effect": "Management says each extra product sold spreads the one-time customer acquisition cost and lifts operating leverage. Fee income is said to be an important part of ROA.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yes, our cross-sell engine has been set up, and is now beginning to fire."
+     }
+    ],
+    "watch": "Products per customer is not disclosed, and part of the fee pool is exposed to the proposed insurance commission regulation."
+   },
+   {
+    "name": "Enterprise AI platform (credit, collections, sales agents, marketing)",
+    "kind": "technology",
+    "what": "The company runs a large in-house AI programme: 143 projects, 84 live. It covers credit underwriting (Credit AI, built with IIT Bombay), collections bots, AI chat, voice and video agents in the digital loan funnels, and an AI marketing content factory. Management says AI-led channels now generate rising disbursements and that AI is lowering cost-to-serve and acquisition costs.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Credit AI was launched in March 2025 (F003). The programme grew from 57 projects (Jan 2026) to 76 (May 2026), 101 (Jul 2026) and 143 (Oct 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No spending or revenue figure is given for AI. The stated effects are cost savings, such as 15% and 27% collection cost savings (T2) and more than 60% lower marketing cost (T1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an internal capability, not a revenue line. The documents give no revenue attributable to AI-led channels.",
+    "earnings_effect": "It is meant to lower opex-to-AUM and credit cost. Opex-to-AUM rose to 4.15% in Q2FY27 partly because of AI investment, and management says annual opex-to-AUM should fall.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We've identified 42 new AI use cases this quarter, taking our total AI projects count to 143, of which 84 have been successfully implemented."
+     },
+     {
+      "doc": "T1",
+      "quote": "AI generated campaigns are delivering 1.5 to 2 times higher click-through rates, supporting outreach to more than 15 lakhs customer leads every month at more than 60% lower cost than traditional agency models."
+     }
+    ],
+    "watch": "The benefits are mostly described qualitatively, and there is model and governance risk in using AI for credit decisions."
+   },
+   {
+    "name": "Factoring business (RBI approval)",
+    "kind": "business_line",
+    "what": "In February 2026 the company received RBI approval to commence and carry on factoring, which is financing against trade receivables. None of the later calls or presentations mentions any factoring operations or numbers.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "RBI approval disclosed on 2026-02-03 (F015).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no plan, target or figure for factoring.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "we wish to inform that the Company has received approval from the Reserve Bank of India (“RBI”) to commence and carry on the factoring business."
+     }
+    ],
+    "watch": "No business activity has been disclosed since the approval."
+   },
+   {
+    "name": "Shopkeeper loans",
+    "kind": "product",
+    "what": "Shopkeeper loans were one of the six new products. Management chose not to scale them on credit-cost and ROA grounds, and AUM is about ₹1 crore.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched with the other new products in 2024–25.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "AUM is ₹1 crore at Sep-26 (P1).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "AUM is ₹1 crore and management says it is not accelerating the product.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "I think the only one which we probably did not accelerate is the Shopkeeper loans"
+     }
+    ],
+    "watch": "The product is effectively on hold."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-10",
+    "kind": "technology_tie_up",
+    "with": "IIT Bombay",
+    "what": "Credit AI, an underwriting intelligence platform, built in collaboration with IIT Bombay. It is fully adopted in personal loans and being extended to business loans, pre-owned car loans, professional loans, LAP and equipment finance.",
+    "opens": "AI-assisted underwriting productivity and credit decisions across products.",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "Credit AI was originally launched in March 2025 in collaboration with IIT Bombay to simplify and strengthen retail underwriting by reducing manual effort, improving decision quality and speeding up credit evaluation."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "ServiceNow",
+    "what": "Generative AI solutions deployed for audit and governance.",
+    "opens": "Automation of audit and compliance work.",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Collaborated with ServiceNow to deploy Generative AI solutions for audit and governance."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Interest rates are rising, and the company's cost of borrowing went from 7.63% to 7.72% to 7.76% over three quarters. Management says about 30% of borrowings are fixed-rate NCDs and that it has already passed on a 25 bp rate increase.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "in a rising interest rate scenario, obviously there can be a upward movement in our cost of borrowing"
+   },
+   {
+    "condition": "A proposed regulation on insurance commissions could compress the fee income that lenders earn from selling insurance.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I think insurance, we all saw the possibility of that fee compression, if I can use that word, if that framework comes alive."
+   },
+   {
+    "condition": "Industry retail credit is growing quickly, led by gold loans, unsecured personal loans and consumer durable finance. These are the segments the company has entered.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Retail loan exposure at the industry level expanded by more than 16% year-on-year as of March 2026, primarily driven by growth in gold loans, unsecured personal loans and consumer durable financing."
+   },
+   {
+    "condition": "An energy crisis and fuel-price uncertainty slowed commercial vehicle lending in Q1FY27.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P2",
+    "quote": "Disbursements were maintained at a steady state with monthly run rate of ~₹97 crores in Q1FY27, while keeping a close watch on the current energy crisis"
+   },
+   {
+    "condition": "Peers have reported early stress among salaried IT-sector borrowers. Management says it sees no such trend in its own book.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "only yesterday, one of the peer NBFC shared that they have started seeing some early trends of higher bounces coming from salaried customers, salaried customers in the IT sector in Southern India."
+   }
+  ],
+  "summary": "What is new at Poonawalla Fincorp is a group of six retail lending products launched since 2024: Prime personal loans, gold loans, education loans, consumer durable loans, commercial vehicle loans and shopkeeper loans. Together they are 18% of AUM and 28% of Q2FY27 disbursements, with over ₹4,400 crore disbursed in the quarter. Prime personal loans are the largest at 9% of AUM. Gold loans (550 branches, 3% of AUM), education loans (3%), CV loans (2%) and consumer durables (1%) are smaller but growing 25–48% a quarter, against about 10% for the whole book. On stated growth, the new products as a group could plausibly reach a quarter or more of the book in three years. Individually, only Prime personal loans looks set to exceed about 5% of sales. Management says gold and education loans carry lower credit costs, but gold branches are still in an investment phase, breaking even in about 13 months, and the targeted gold branch addition for FY27 was cut from about 400 to about 200. Two smaller items are also new: a cross-sell engine (cross-sell income of ₹118 crore, about 4.5% of quarterly sales) and an RBI factoring licence with no activity yet. Still unproven are how the new books behave through a credit downturn, since most are under two years old, and how much fee income survives the proposed insurance commission rules and rising funding costs. The company also filed a new QIP and preferential issue in December 2026, with no details given in these documents.",
+  "nothing_new_because": null
+ }
+}

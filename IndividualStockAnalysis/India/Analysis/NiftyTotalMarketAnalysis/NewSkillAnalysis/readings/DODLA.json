@@ -1,0 +1,617 @@
+{
+ "symbol": "DODLA",
+ "stamp": "c3b374db08bc7e4f22087d94204f4925",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:10:43",
+ "usage": {
+  "input": 130995,
+  "output": 12918,
+  "seconds": 104
+ },
+ "cost_usd": 0.78234,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4493.0,
+   "sales_prev_ttm_cr": 3837.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1196.0,
+   "sales_growth_latest_quarter": 0.17369970559371928,
+   "opm_pct": 5.0,
+   "industry": "Dairy Products",
+   "broad_industry": "Food Products",
+   "market_value_rank": 751
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106845054",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106720528",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106638589",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106514709",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106833295",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-25",
+    "title": "Investor presentation",
+    "doc_id": "106710799",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106457522",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106484042",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Dodla Dairy Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106508452",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"Press Release on the Unaudited Financial Results of the Company for the quarter and ninemonths ended 31 December 2025\".",
+    "doc_id": "106508484",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106517426",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Awards received at LACP Vision Awards FY 2024-25'.",
+    "doc_id": "106537777",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106543200",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106558390",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106575837",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106591762",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 24, 2026.",
+    "doc_id": "106599168",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106599170",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Appointment — Appointment of Ms. Dodla Silpa Reddy as Senior Management Personnel (SMP) - Strategy and Transformation of the Company with effect from 01 May 2026.",
+    "doc_id": "106599173",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Appointment — reappointment of M/s. KPMG Assurance and Consulting Service LLP as the Internal Auditors of the Company for the F.Y 2026-27.",
+    "doc_id": "106599216",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Appointment — reappointment of M/s. J K & Co, Cost Accountants , as the Cost Auditors of the Company for the financial year 2026-27.",
+    "doc_id": "106599230",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — Dodla Dairy Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106626741",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Updates — 'Intimation Of Date Of 31St Annual General Meeting Scheduled To Be Held On Tuesday, 14 July 2026 At 11:00 A.M. (IST)'.",
+    "doc_id": "106626760",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Press Release — a press release dated May 16, 2026, titled \"Press Release on the Audited Financial Results of the Company for the quarter and year ended 31 March 2026\".",
+    "doc_id": "106626776",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the Financial Year 2025 26",
+    "doc_id": "106668792",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106669009",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Outcome of Board Meeting — Dodla Dairy Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106710786",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 25, 2026.",
+    "doc_id": "106710793",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Press Release — a press release dated July 25, 2026, titled \"Dodla Dairy Limited Reports Q1 FY27 Results\".",
+    "doc_id": "106710796",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Completion of Acquisitionof 2% Equity Share Capital of M/s. Sids Farm Private Limited",
+    "doc_id": "106804480",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-18",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106821435",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Dodla Dairy Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106833252",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — Approved the proposal to establish a Joint Venture company in India",
+    "doc_id": "106833271",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Press Release on the Unaudited Financial Results of the Company for the quarter and half year ended 30 September 2026\".",
+    "doc_id": "106833291",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106854972",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Updates — change in the address of the Corporate Office of KFin Technologies Limited, Registrar and Share Transfer Agent ( RTA ) of the Company",
+    "doc_id": "106873578",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Dodla Dairy is an integrated dairy company. It buys raw milk directly from about 1.4 lakh farmers and sells packaged milk, curd and other value-added products (buttermilk, lassi, paneer, ghee, ice cream, flavoured milk, sweets) mainly in South India. It also sells in Bihar and Jharkhand through the acquired OSAM brand, in Uganda and Kenya through its Africa subsidiaries, and sells cattle feed to its farmers through Orgafeed. In FY26 consolidated revenue was ₹4,125 crore. The standalone India business reported ₹3,421.7 crore, Africa ₹504.2 crore, OSAM ₹214.8 crore (from August 2025) and Orgafeed ₹164.4 crore; these segment figures are before eliminations. In Q2 FY27 value-added products were ₹327 crore, or 27.3% of sales, and Africa was ₹179 crore of the ₹1,196 crore quarter.",
+  "new": [
+   {
+    "name": "Maharashtra greenfield dairy plant (Solapur area)",
+    "kind": "capacity",
+    "what": "This is a new integrated processing plant in Maharashtra with 10 LLPD of capacity. It will first focus on SMP and butter processing and later add value-added products and cattle feed, and it will also take Dodla into southern Maharashtra. The company has already been building milk procurement in the state ahead of commissioning. Liquid milk operations are now due to start in March–April 2027 and powder in September 2027. It is the single largest capacity addition in the plan.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Land bought in 2024-25; ₹20 crore spent in FY25 and ₹86 crore in FY26; ₹143 crore spent as of September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 320,
+     "target": "INR500 crores to INR600 crores of revenue in the first year (Q3 FY26 call); commercial operations by end-FY27",
+     "market": null
+    },
+    "numbers_note": "The project capex was ₹280 crore in the May and July 2026 documents and was raised to ₹320 crore in the October 2026 presentation. The first-year revenue figure comes from the January 2026 call and was not repeated in the latest call.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management said ₹500–600 crore of first-year revenue. Against last-four-quarter sales of ₹4,493 crore that is about 11–13%.",
+    "earnings_effect": "Management gave a range. If the output is sold as pure commodity it earns a 3–5% EBITDA margin. With local consumer sales it could move to 6–8%. Both are below the company's historical 8–10% band, so the plant dilutes margins at first.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "From March, we'll be -- March to April, we'll start our -- the liquid milk operations will start. And by September, we will -- September we'll start our powder operations."
+     },
+     {
+      "doc": "T4",
+      "quote": "So roughly, we can look at a INR500 crores to INR600 crores of revenue in the first year coming in because I look at it very simply as BVK said, even INR3 lakh increase with INR200 crores per lakh liter, even if I consider it to be base commodity kind of a business also"
+     }
+    ],
+    "watch": "The timing has already slipped from 'end of FY27' toward a March–September 2027 phased start, capex has risen by ₹40 crore, and early output may be low-margin commodity powder and butter."
+   },
+   {
+    "name": "OSAM Dairy – entry into Bihar and Jharkhand",
+    "kind": "acquisition",
+    "what": "In August 2025 Dodla bought HR Food Processing (the OSAM brand) for ₹247.2 crore. This gave it two plants and a premium brand in Bihar and Jharkhand, a new eastern market for the company. Since the purchase it has upgraded the plants, installed SAP and begun moving procurement from an agent model to direct farmer payment. Revenue is growing on milk volumes, but margins have fallen. A 7-acre BIADA land plot in Bihar has also been allotted for a possible future unit and is under evaluation.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Acquired with effect from 01 August 2025",
+    "numbers": {
+     "revenue_cr": 82.37,
+     "revenue_period": "Q2 FY27 (July–September 2026)",
+     "share_of_sales_pct": 6.9,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 247.2,
+     "target": "OSAM also now we are seeing that third and fourth quarter, they also do around 4% to 5% EBITDA",
+     "market": "Almost 70% of the market share is Sudha (the cooperative) in Bihar and Jharkhand, per management"
+    },
+    "numbers_note": "The share of 6.9% is ₹82.37 crore divided by Q2 consolidated sales of ₹1,196 crore. FY26 OSAM revenue was ₹214.8 crore for about eight months. The Q2 FY27 presentation says 'Acquired OSAM Dairy in Jul'26', which conflicts with the August 2025 date given everywhere else and looks like a typo.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management said OSAM 'can be a revenue of INR250 crores or INR300 crores'. The current run-rate is about ₹82 crore a quarter. Either way that is roughly 6–7% of ₹4,493 crore.",
+    "earnings_effect": "Lower margin than the core business. EBITDA margin was 1% in Q2 FY27, against 2.6% the previous quarter. The target is only 4–5%, and the deal added about ₹100 crore of goodwill and ₹150 crore of brand intangibles that are being amortised.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So OSAM, INR1.33 lakh is the LPD and the total revenue for the quarter is INR82.37 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Margins are -- for the quarter, EBITDA margins are 1% this year -- this quarter. Last quarter, we had 2.6%."
+     },
+     {
+      "doc": "T1",
+      "quote": "See, originally, what we projected OSAM is only 4% to 5% EBITDA margin only."
+     }
+    ],
+    "watch": "Margins have moved down, not up, since the acquisition, and Amul, ITC and other brands are now competing in the region."
+   },
+   {
+    "name": "Kenya market build-out",
+    "kind": "geography",
+    "what": "Dodla used to supply Kenya from Uganda. It now runs its own Kenyan processing plant and is pricing aggressively to win market share. Kenya is the main driver of the Africa segment's 56% revenue growth in Q2 FY27, which came on a 68.5% jump in milk sales. Kenya's procurement rose 46% year on year in Q1 FY27. The plant was running at about 80% of its 1.5 lakh litre capacity.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Countryside Dairy Kenya acquired in 2022-23; Kenya processing plant commissioned in 2023-24",
+    "numbers": {
+     "revenue_cr": 142,
+     "revenue_period": "Nine months to December 2025 (Kenya entity, before intercompany eliminations)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We see Africa scaling towards 15% to 18% of consolidated revenue by FY28 (whole Africa segment)",
+     "market": "We think of it as a 40 lakh to 50 lakh liter kind of a market that is there in Kenya"
+    },
+    "numbers_note": "No Kenya-only figure is given for FY27. Africa as a whole had revenue of ₹179 crore in Q2 FY27, up 56% year on year, with EBITDA of ₹18.9 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Kenya had ₹142 crore of revenue in nine months of FY26, about 4% of sales at that run-rate, and is growing fastest within Africa. Africa as a whole is guided to 15–18% of consolidated revenue by FY28 and was already about 15% of Q2 FY27 sales.",
+    "earnings_effect": "Management says Kenya earns about 2–3 percentage points less margin than Uganda and is being priced competitively for share. Africa overall earns well above the India business: ₹18.9 crore of EBITDA on ₹179 crore of revenue in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our Africa business delivered very strong revenue growth of 56% year-on-year, largely driven by a 68.5% increase in milk sales."
+     },
+     {
+      "doc": "T3",
+      "quote": "We see Africa scaling towards 15% to 18% of consolidated revenue by FY28, supported by a Phase 2 expansion in Uganda, which will include pasteurized milk and milk products that will be sold in Uganda."
+     }
+    ],
+    "watch": "Growth is being bought with lower prices, and the Kenya plant is close to full capacity."
+   },
+   {
+    "name": "Uganda greenfield fresh-milk plant near Kampala",
+    "kind": "capacity",
+    "what": "Dodla bought about 70 acres near Kampala to build a second Ugandan plant of about 2–3 lakh litres. The plant takes the company into pasteurised fresh milk, a category it was not in; it currently sells long-life milk and yogurt from a site more than 300 km from the city. Phase 1 covers fresh milk, yogurt, paneer, cheese, ghee and packaged water. Phase 2 adds long-life milk, ice cream and milk powder. Civil work began in about September 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Land acquired in 2025-26; ₹4.4 crore spent in FY26; civil work commenced around September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "adding at least INR100 crores of revenue within a year of operations commencement; operations targeted by FY '28 beginning",
+     "market": "3 to 5 lakh liters as the market that we are targeting as in this fresh and pasteurized milk segment along with the yogurt"
+    },
+    "numbers_note": "Planned capex was ₹60 crore in the July 2026 presentation and approximately ₹100 crore in the October 2026 presentation. On the latest call management spoke of ₹60–70 crore, possibly up 5–10%. The presentation gives execution by end of FY29.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management guides at least ₹100 crore of revenue in the first year of operation. That is about 2% of ₹4,493 crore of sales, and the plant could grow beyond that.",
+    "earnings_effect": "Higher margin than the group: management spoke of about a 15% EBITDA margin in year 1, against a consolidated 5.4% in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So our civil work already commenced a month back. So that we are targeting by FY '28 beginning running the operations."
+     },
+     {
+      "doc": "T4",
+      "quote": "But we are going at it now, at least to start within a year of operations commencement, adding at least INR100 crores of revenue."
+     }
+    ],
+    "watch": "The capex figure has moved from ₹60 crore to about ₹100 crore across documents, and the timeline is given variously as FY28 start and end of FY29."
+   },
+   {
+    "name": "Scaling paneer and other year-round value-added products",
+    "kind": "product",
+    "what": "Dodla is pushing paneer and ghee, which sell steadily through the year, to reduce its reliance on summer products such as curd and buttermilk. Paneer volume rose 64% in Q2 FY27, an increase of about 2.5 tonnes a day. Lassi volumes roughly doubled over the same period. Paneer sales were ₹21 crore in the quarter and ghee and butter ₹22.1 crore, within India VAP of ₹327 crore.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Paneer daily sales grew from about 1 tonne to 3.5–4 tonnes during FY26",
+    "numbers": {
+     "revenue_cr": 21,
+     "revenue_period": "Q2 FY27 (paneer, India)",
+     "share_of_sales_pct": 1.8,
+     "growth_pct": 64,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "broadly we are targeting closer to 32% to 34% in terms of VAP contribution (whole VAP portfolio)",
+     "market": null
+    },
+    "numbers_note": "The 64% growth is in volume, not revenue. The share of 1.8% is ₹21 crore divided by ₹1,196 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Paneer runs at about ₹21 crore a quarter, or about ₹84 crore a year (roughly 1.9% of ₹4,493 crore). Volumes are growing over 60%, so it could exceed 2% of sales within three years.",
+    "earnings_effect": "No margin is stated for paneer. The company says value-added products carry a superior margin profile; curd earns about 12% EBITDA and buttermilk and lassi 20–23% margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For example, paneer has improved by 64%, if I take it as a volume, although the volume is smaller, it is roughly -- it has improved by 2.5 tons per day for us in terms of increase in volume."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are focused on strengthening our existing VAP portfolio and expand into well-established categories like paneer and ghee, where the demand is stable throughout the year, and there is potential to build scale over time."
+     }
+    ],
+    "watch": "Paneer is still a small base, and the overall VAP share of sales fell to 27.3% from 28.7% a year earlier."
+   },
+   {
+    "name": "Joint venture with Meadow for B2B dairy ingredients",
+    "kind": "partnership",
+    "what": "The board approved a joint venture in India with Meadow India Holdings, a UK-linked global ingredient supplier. Dodla will hold 40% and Meadow 60%. The venture will market tailored dairy ingredients to food companies, starting with low-heat and high-heat skim milk powder and later moving to inclusions such as caramels for ice cream. Management calls it exploratory: a way to sell surplus milk at higher realisations once the new capacity comes on.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval on 28 October 2026; agreement not yet executed",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹1 crore is Dodla's investment for its 40% stake, as stated on the call. As a minority holding, the joint venture's own sales would likely not be consolidated into Dodla's sales; the documents do not say how it will be accounted for.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The stated investment is ₹1 crore, management calls it 'a small venture' and 'exploratory', and no revenue target is given.",
+    "earnings_effect": "Management hopes it will allow ingredient sales at a higher realisation than commodity powder; no figures are given.",
+    "evidence": [
+     {
+      "doc": "F027",
+      "quote": "Approved the proposal to establish a Joint Venture company in India in collaboration with Meadow India Holdings Limited (MIHL), with a proposed equity participation of 40% by the Company and 60% by Meadow India Holdings Limited (MIHL), respectively"
+     },
+     {
+      "doc": "T1",
+      "quote": "So it's just an exploratory JV that we are doing from both the sides."
+     }
+    ],
+    "watch": "The agreement is not yet signed and still needs approvals, and there is no stated plan or revenue for it."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-28",
+    "kind": "joint_venture",
+    "with": "Meadow India Holdings Limited",
+    "what": "A 40:60 joint venture to market and sell high-quality dairy ingredients to B2B customers",
+    "opens": "Entry into the B2B dairy-ingredient business (specialised SMP and food inclusions)",
+    "value_cr": 1,
+    "doc": "F027",
+    "quote": "Approved the proposal to establish a Joint Venture company in India in collaboration with Meadow India Holdings Limited (MIHL), with a proposed equity participation of 40% by the Company and 60% by Meadow India Holdings Limited (MIHL), respectively"
+   },
+   {
+    "date": "2026-09-30",
+    "kind": "acquisition",
+    "with": "Sids Farm Private Limited",
+    "what": "A primary investment for a 2% equity stake in a premium D2C dairy brand",
+    "opens": "A window into premium, direct-to-consumer and e-commerce dairy; management describes it as a learning investment",
+    "value_cr": 11.65,
+    "doc": "F024",
+    "quote": "we are pleased to inform you that 27,708 equity shares of M/s. Sids Farm Private Limited, aggregating to ₹11,64,56,724/-, have been allotted to Dodla Dairy Limited on 30 September 2026."
+   },
+   {
+    "date": "2025-08-01",
+    "kind": "acquisition",
+    "with": "HR Food Processing Private Limited (OSAM)",
+    "what": "Full acquisition of a regional dairy brand with two plants in Bihar and Jharkhand",
+    "opens": "The East India market (Bihar and Jharkhand)",
+    "value_cr": 247.2,
+    "doc": "P1",
+    "quote": "Acquired HR Food Processing Private Limited (OSAM) in August 2025 for ₹"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw milk procurement costs rose sharply, by 15.7% year on year in Q2 FY27, faster than selling prices, which narrowed the milk spread.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Average milk procurement cost increased to INR43.2 per liter in Q2 FY '27 compared to INR41 per liter in previous quarter and INR37.3 per liter in Q2 of FY '26."
+   },
+   {
+    "condition": "Dodla raised milk prices by about ₹2.5 a litre in September 2026. With procurement costs seen at their peak, management expects EBITDA margin to return to 7.5–8% in Q3 FY27, with more increases possible if cooperatives raise prices.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So I think the next quarter that we are looking at, at the current price increase levels that we have done itself, we should come back to a 7.5%, 8% kind of an EBITDA level."
+   },
+   {
+    "condition": "Packaging and other overhead costs are inflating, which management ties to geopolitical tensions and the shift in product mix.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In addition, packing material costs rose 41.6% year-on-year for the quarter owing to macro factors and change in product mix."
+   },
+   {
+    "condition": "Milk supply has recovered and is becoming steadier as farming gets more organised, which management says has front-loaded this year's procurement price increases.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In fact, the milk volumes are maintaining a steady state. So that is the reason we think prices have already been front loaded."
+   },
+   {
+    "condition": "Maize is being diverted to ethanol and compressed biogas, which is expected to raise cattle-feed input costs for Orgafeed and for farmers.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The price increase will get inflation a little more going ahead because I think it is not only going to be for us, but for the industry as a whole because of ethanol coming into play, compressed biogas coming into play."
+   }
+  ],
+  "summary": "Most of what is new at Dodla Dairy is expansion of its existing dairy business into new places and formats, not new businesses. The largest item is the Maharashtra plant (₹320 crore capex, 10 LLPD), which management said could add ₹500–600 crore of first-year revenue, about 11–13% of today's ₹4,493 crore sales. Its liquid milk line is now due in March–April 2027 and powder in September 2027. The OSAM acquisition in Bihar and Jharkhand already adds about ₹82 crore a quarter (about 7% of sales), but only at a 1% EBITDA margin. Africa, led by Kenya, grew 56% to ₹179 crore in Q2 FY27, and a new Uganda fresh-milk plant is targeted to add at least ₹100 crore at about 15% EBITDA from around FY28. The Meadow ingredients joint venture (₹1 crore for 40%) and the 2% Sids Farm stake are small, exploratory steps. In the near term, margins are driven by industry conditions: milk costs up 15.7% and packaging up 41.6% pushed EBITDA margin down to 5.4%. Management expects 7.5–8% from Q3 FY27 after the September price increase. That recovery, the execution of the Maharashtra and Uganda plants, and OSAM's margin turnaround are all still unproven.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,925 @@
+{
+ "symbol": "WABAG",
+ "stamp": "03678a28bedc10ebdc849d40cfc83c14",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:56:25",
+ "usage": {
+  "input": 171106,
+  "output": 17801,
+  "seconds": 142
+ },
+ "cost_usd": 1.040444,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4262.0,
+   "sales_prev_ttm_cr": 3535.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1000.0,
+   "sales_growth_latest_quarter": 0.19904076738609122,
+   "opm_pct": 12.0,
+   "industry": "Water Supply & Management",
+   "broad_industry": "Other Utilities",
+   "market_value_rank": 528
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106861629",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106760152",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106750183",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-06-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106651513",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106532201",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848826",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106740334",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — \"WABAG commits its first investment under BLUE SEED, Backs Bengaluru based Nimble Vision to Advance Indigenous DeepTech Solutions for Water Conservation and Automation\".",
+    "doc_id": "106438573",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Bagging/Receiving of orders/contracts — WABAG secures ADB funded Large DBO Order from Melamchi Water Supply Development Board, Government of Nepal",
+    "doc_id": "106450502",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Press Release — \"Announcement of Preferred Bidder for Hadda ISTP Project in the Kingdom of Saudi Arabia\".",
+    "doc_id": "106475843",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Bagging/Receiving of orders/contracts — Bagging of order/contract - WABAG secures Letter of Award for a Large Order from SWA,towards a technologically advanced 50 MLD BWRO Plant at Aljouf, Kingdom of Saudi Arabia",
+    "doc_id": "106480108",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106484020",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106484440",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Awarding of order(s)/contract(s) — WABAG secures a Large Order from BPCL towards Industrial Water Treatment Facilities",
+    "doc_id": "106495413",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts - WABAG secures a Large Order from BPCL towards Industrial Water Treatment Facilities",
+    "doc_id": "106495487",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting - Unaudited Financial Results (both Standalone and Consolidated) of the Company for the quarter and nine months period ended December 31, 2025",
+    "doc_id": "106521894",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"WABAG declares 9M FY 25 - 26 results Consolidated Revenue of Rs.25,298 Million with YoY PAT growth of 24%\".",
+    "doc_id": "106521926",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — Updates on GST related matters of the Company",
+    "doc_id": "106531055",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Incorporation — Intimation for incorporation of a Subsidiary Company in India",
+    "doc_id": "106537100",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Action(s) initiated or orders passed — Intimation for receipt of Order from GST Authorities",
+    "doc_id": "106551801",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Bagging/Receiving of orders/contracts — WABAG bags Mega PPP order from CMWSSB, towards 45 MLD TTRO Plant in Chennai, reinforcing Water Reuse Leadership",
+    "doc_id": "106555425",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Bagging/Receiving of orders/contracts — WABAG JV secures ADB funded Mega order from CMWSSB to Build Chennai s City-Wide Looped Water Grid",
+    "doc_id": "106557492",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Bagging/Receiving of orders/contracts — WABAG strengthens Global Presence with Consortium Award of EIB-Funded Advanced Technology WWTP Project in Georgia",
+    "doc_id": "106561850",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Memorandum of Understanding/Agreements — Intimation for execution of Shareholders Agreement",
+    "doc_id": "106585530",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "News Verification — The Exchange has sought clarification from VA Tech Wabag Limited with respect to recent news item captioned VA Tech Wabag shares surge on the back of this CNBC-TV18 exclusive. The response from the Company is awaited.",
+    "doc_id": "106591556",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Rumour Verification - Regulation 30(11) — Clarification on news the item appearing in \"https://www.cnbctv18.com/\" dated 16th April, 2026 captioned \"VA Tech Wabag shares surge on the back of this CNBC-TV18 exclusive\"",
+    "doc_id": "106591768",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "News Verification — The Exchange has sought clarification from VA Tech Wabag Limited with respect to recent news item captioned VA Tech Wabag shares surge on the back of this CNBC-TV18 exclusive. The response from the Company is attached.",
+    "doc_id": "106592441",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Memorandum of Understanding/Agreements — Intimation for execution of Shareholders Agreement",
+    "doc_id": "106592864",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Acquisition — Intimation for incorporation of a Wholly Owned Subsidiary Company in India",
+    "doc_id": "106597170",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — Updates regarding Second 100-day Campaign Saksham Niveshak .",
+    "doc_id": "106606516",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"WABAG and PEAK Announce First Bio-CNG Project in Ghaziabad\".",
+    "doc_id": "106620524",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting - Audited Financial Results (both standalone and consolidated) of the Company for the quarter and financial year ended March 31, 2026",
+    "doc_id": "106633938",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"WABAG continues Profitable Growth journey in FY 2025 26, Consolidated Total Income at Rs. 40,385 Million, up 21% YoY. PAT at Rs. 3,705 Million, up 26% YoY. Board recommends Final Dividend of Rs. 5 per share (250% of Face Value)\".",
+    "doc_id": "106634029",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Appointment — Appointment of Mr. Bhupesh Chowdary Nagineni as the Key Managerial Personnel & Senior Management personnel, in the capacity of Deputy Managing Director of the Company w.e.f. May 21, 2026.",
+    "doc_id": "106634071",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Appointment — Appointment of Mr. Rohan Mittal as the Key Managerial Personnel & Senior Management personnel of the Company, in the capacity of Head - Strategy & Business Growth - GCC w.e.f. May 21, 2026.",
+    "doc_id": "106634072",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — the 31st AGM of the Company, scheduled to be held on Wednesday, August 12, 2026.",
+    "doc_id": "106634129",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Bagging/Receiving of orders/contracts — Bagging of order/contract - WABAG secures Design, Build and Operation Order for theState-of-the-Art Wastewater Treatment Plant in Delhi",
+    "doc_id": "106635194",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Appointment of Key Managerial Personnel & Senior Management personnel",
+    "doc_id": "106635508",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Bagging/Receiving of orders/contracts — WABAG Consortium secures a \"Large\" Order towards Ajman Sewage Biorefinery Plant, Strengthening GCC presence",
+    "doc_id": "106658143",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Bagging/Receiving of orders/contracts — WABAG breaks new ground in Kuwait, with a Mega SWRO Project",
+    "doc_id": "106667476",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Action(s) initiated or orders passed — Intimation for receipt of Order from GST Authorities",
+    "doc_id": "106668378",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Action(s) taken or orders passed — Intimation for receipt of Rectification Order from GST Authorities",
+    "doc_id": "106668400",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — Intimation for Book Closure for the 31st Annual General Meeting",
+    "doc_id": "106672224",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — Intimation regarding Tax Deduction at Source (TDS) on the proposed Final Dividend",
+    "doc_id": "106673156",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 26, 2026 - Approval for appointment of Mr. Samaresh Parida (DIN: 01853823) as an Additional Director in the capacity of Non-Executive Independent Director of the Company",
+    "doc_id": "106677141",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Bagging/Receiving of orders/contracts — WABAG wins Large Order towards expansion of the Donauinsel Water Works in Vienna, Austria",
+    "doc_id": "106682644",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Bagging/Receiving of orders/contracts — WABAG Secures Large Order Inflow from BWSSB for Two Energy-Efficient Wastewater Treatment Facilities",
+    "doc_id": "106702897",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting - Unaudited Financial Results (both Standalone and Consolidated) of the Company for the quarter ended June 30, 2026.",
+    "doc_id": "106739092",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"WABAG records all-time high Rs. 194 Bn order book in Q1 FY 2026-27 Historic High results with Consolidated Revenues at Rs. 8,868 Mn, up 21% YoY; PAT at Rs. 901 Mn, up 37% YoY\".",
+    "doc_id": "106739176",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — From Award to Action: WABAG Inks the Mega Doha SWRO II Contract, Launching Its Kuwait Debut",
+    "doc_id": "106755124",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Updates — Transcript of the 31st Annual General Meeting of the Company",
+    "doc_id": "106760152",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Outcome of Board Meeting — Change in designation of Mr. Rohan Mittal as the \"Chief Commercial & Development Officer MEA\"",
+    "doc_id": "106761975",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Bagging/Receiving of orders/contracts — WABAG secures repeat order from RIL to deliver state-of-the-art ETP at Jamnagar",
+    "doc_id": "106772172",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging of Order/Contract - WABAG secures order from RIL to deliver Mega Desalination Plant and Remineralisation Plant at Jamnagar",
+    "doc_id": "106829506",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Unaudited Financial Results (both Standalone and Consolidated) of the Company for the quarter and half year ended September 30, 2026",
+    "doc_id": "106847411",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Order book surges past Rs. 200 Bn; Net cash position over Rs. 10 Bn; Consolidated Revenues at Rs. 18,870 Mn, up 20% YoY; PAT at Rs. 1,947 Mn, up 29% YoY in H1 FY27\".",
+    "doc_id": "106847655",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Bagging/Receiving of orders/contracts — Update on our earlier intimation dated July 24, 2025 titled WABAG receives a Letter of Award for a 300 MLD Mega Sea Water Desalination Plant in the Kingdom of Saudi Arabia, worth about USD 272 Million (SAR 1,019 Million / INR 2,332 Crores)",
+    "doc_id": "106860228",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-15",
+    "title": "General Updates — Request to the Shareholders of the Company for registering PAN, valid KYC details or changes / updation thereof",
+    "doc_id": "106861458",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-15",
+    "title": "General Updates — Request to the Physical Shareholders of the Company for conversion of Shareholding into Dematerialised mode",
+    "doc_id": "106861459",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Acquisition — Approval for acquisition of further 50% equity stake in WABAG Belhasa JV W.L.L, Bahrain, a Joint Venture Company",
+    "doc_id": "106880677",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Acquisition — Approval for establishment of Municipal Water Infrastructure Investment Platform, Equity Investment and execution of Definitive Agreements",
+    "doc_id": "106880687",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Agreements — Execution of Shareholders' Agreement for establishment of Municipal Water Infrastructure Investment Platform",
+    "doc_id": "106882919",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Press Release — a press release dated December 09, 2026, titled \"WABAG, IFC, Norfund and WaterEquity Formally Launch a $100M+ Water Platform to Invest in India's Municipal Water PPP Projects\".",
+    "doc_id": "106882927",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "VA Tech Wabag is a water-technology company. It designs, engineers and procures water and wastewater treatment, desalination, water reuse and industrial effluent plants, and then operates and maintains many of them. Its customers are mainly municipal and government water authorities, many funded by multilateral lenders or sovereign budgets, together with industrial clients in oil & gas, refineries and power. In H1 FY27 consolidated revenue was ₹1,887 crore. By business, EPC construction was 82% and O&M 18%. By customer, municipal was 79% and industrial 21%. By geography, international was 54% and India 46%. Sales for the four quarters to September 2026 were ₹4,262 crore, up from ₹3,535 crore in the year before.",
+  "new": [
+   {
+    "name": "Entry into Kuwait with a Mega desalination contract",
+    "kind": "geography",
+    "what": "WABAG won its first ever project in Kuwait, with local partner HEISCO. The project is a 60 MIGD (about 272 MLD) seawater reverse-osmosis plant for the Ministry of Electricity, Water & Renewable Energy, followed by five years of operation and maintenance. The contract was signed and work commenced in H1 FY27. It opens a new GCC market and gives WABAG a large-scale desalination reference there.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Order intimated 19 June 2026; contract signed and work commenced as announced on 25 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management called the whole consortium project 'almost about USD 400 million', about ₹3,400 crore at 85 per US$. WABAG's own share is not stated. The order is classified 'Mega', which the company defines as orders above ₹1,000 crore. It sits within Q1 FY27 international order intake of ₹2,641 crore, which also includes Ajman and Vienna.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "WABAG's share is at least ₹1,000 crore (Mega definition) and at most the ₹2,641 crore of Q1 international intake. International EPC jobs run 24 to 30 months. That implies at least about ₹400 crore a year during execution, against trailing sales of ₹4,262 crore.",
+    "earnings_effect": "Management says international orders are better on margins, cash flow and working capital. It also says design-build work earns better margins because construction is a pass-through, and the O&M tail is margin-accretive. No project-specific margin is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During H1, we signed and commenced the contract with the Ministry of Electricity, Water and Renewable Energy, Kuwait in partnership with HEISCO for a 60 MIGD or approximately 272 million liters per day of seawater reverse osmosis desalination facility."
+     },
+     {
+      "doc": "T1",
+      "quote": "we just signed in last quarter a large, almost about USD 400 million project with our consortium partner or a joint venture partner."
+     },
+     {
+      "doc": "T4",
+      "quote": "When we say mega, these are 1,000+ crore projects."
+     }
+    ],
+    "watch": "Middle East shipping delays and commodity costs are already raising execution risk for projects not yet at site. The cancellation of the Saudi Yanbu Mega award shows that Gulf awards can be withdrawn."
+   },
+   {
+    "name": "Entry into the UAE (Ajman sewage biorefinery)",
+    "kind": "geography",
+    "what": "WABAG leads a consortium that won the third phase of the 60 MLD Ajman sewage treatment plant. It is a design-build job that includes sludge digestion, gas handling and power generation. This is WABAG's first order in the UAE, after holding a branch there for years without a win. Execution has started.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Order intimated 9 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order is classified 'Large'. Its value is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value is given for the Ajman order or for any UAE pipeline, so its size against ₹4,262 crore of sales cannot be measured.",
+    "earnings_effect": "Management says design-build orders such as Ajman are tilted toward EP (engineering and procurement) and are generally better in margin. No figure is given.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We were awarded the third phase of the 60 MLD Ajman Sewage Treatment Plant being developed as a sewage biorefinery."
+     },
+     {
+      "doc": "T1",
+      "quote": "You have seen in UAE, we have signed and the execution has started for Ajman project."
+     }
+    ],
+    "watch": "It is a single first order. Follow-on UAE wins are only hoped for."
+   },
+   {
+    "name": "Water for 'future energy' industries: solar PV, semiconductors, data centres, green hydrogen",
+    "kind": "business_line",
+    "what": "WABAG has set up a separate team and vertical to supply ultra-pure water, desalination and effluent/ZLD systems to new industries. These include solar cell manufacturing, semiconductors, data centres and green hydrogen. Orders so far are an ultra-pure water/ETP/ZLD order from RenewSys, a 100 MLD desalination plant for Indosol Solar, and a repeat ETP order from RIL at its green-energy giga complex. Data centres, semiconductors and hydrogen are still at the stage of talks and bids.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Management said in August 2026 the field 'just picked up over the last one year'; the RenewSys order was won in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "over the next 12 to 18 months, I say one or two orders selectively... over a three to five year period, this is expected to be a more meaningful number",
+     "market": "Future energy solutions is $4 billion to $6 billion over the next five to seven years"
+    },
+    "numbers_note": "The market figure is in US dollars as stated: about ₹34,000–51,000 crore at 85 per US$. No order values are disclosed. Indosol is shown as a 'Major' project in the backlog, and the presentation calls it a mega desalination order from the PV solar sector.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management expects only one or two orders in the next 12 to 18 months. It says single orders will be much smaller than ₹1,000 crore and gestate in 12 to 15 months. The largest existing order, Indosol, is held up by the customer's land issues. Together these point to a small share of ₹4,262 crore of sales over three years.",
+    "earnings_effect": "Not stated in margin terms. Management describes the work as high-technology and modular, with a chance of repeat orders.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "These order sizes are never going to be INR 5,000 crores or INR 1,000 crores, a single order. They are going to be much smaller."
+     },
+     {
+      "doc": "T3",
+      "quote": "So I would say look at it more from a three to five year scale over the next 12 to 18 months, I say one or two orders selectively, we like to pick high technology."
+     },
+     {
+      "doc": "T4",
+      "quote": "Then future energy solutions is $4 billion to $6 billion."
+     }
+    ],
+    "watch": "Indosol's project is waiting on its last 100 acres of land. Semiconductor fabs and hydrogen are still described as needing to 'physically take a shape'."
+   },
+   {
+    "name": "Bio-CNG (compressed biogas) from sewage, with PEAK",
+    "kind": "business_line",
+    "what": "WABAG and PEAK Sustainability formed Ghaziabad Bioenergy Pvt Ltd, owned 51% by WABAG and 49% by PEAK. The venture will build and operate a Bio-CNG plant at the 70 MLD Dundaheda STP in Ghaziabad on a build-operate-transfer basis. The gas will be sold into a gas pipeline. This is the first step of a shared aim to set up 100 Bio-CNG plants at sewage treatment sites.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Tie-up announced 29 January 2024; joint venture incorporated 16 February 2026; shareholders' agreement signed 9 April 2026; project announced 13 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "establish 100 Bio-CNG plants at sewage treatment facilities across India and other markets",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says the first project 'may not be very lucrative' in investment or revenue terms. The plant will serve about 3,500 homes or 400 vehicles a day, which is small against ₹4,262 crore of sales. Scale depends on replicating it many times.",
+    "earnings_effect": "Investment phase, with equity put into a BOT asset. Management describes revenue from the first plant as modest. It points to an attractive fixed rate under the GOBARdhan scheme.",
+    "evidence": [
+     {
+      "doc": "F024",
+      "quote": "This Project marks the first milestone under their waste-to-energy initiative announced on January 29, 2024, with a shared vision to establish 100 Bio-CNG plants at sewage treatment facilities across India and other markets."
+     },
+     {
+      "doc": "T4",
+      "quote": "In terms of investment, in terms of revenue, it may not be very lucrative, but this is only one project what we have started and we intend to multiply at many other locations."
+     }
+    ],
+    "watch": "Only one plant is under way. The 100-plant goal has no funding or timeline in the documents, and the BOT model ties up capital in an otherwise asset-light company."
+   },
+   {
+    "name": "Municipal Water Platform with IFC, Norfund and WaterEquity",
+    "kind": "partnership",
+    "what": "WABAG signed a shareholders' agreement with IFC, Norfund and WaterEquity on 9 December 2026. The partners create a platform that will put more than US$100 million of equity into municipal water and wastewater PPP projects in India and selected overseas markets. WABAG is the exclusive technical partner for EPC and long-term operations and takes a minority equity stake. The platform targets up to 800 MLD of capacity over five years.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Non-binding term sheet 21 March 2025; Board approval 7 December 2026; shareholders' agreement signed 9 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a targeted combined capacity of up to 800 million litres per day over the next five years; expected to enable projects worth over US$ 700 million",
+     "market": null
+    },
+    "numbers_note": "US$700 million is about ₹5,950 crore at 85 per US$, as the document gives no rate. The US$100 million+ is the platform's total equity. WABAG's minority share is not stated in the excerpts.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Over US$700 million (about ₹5,950 crore) of projects over five years is about ₹1,190 crore a year of project value, against ₹4,262 crore of sales. The documents do not say how much of that would be WABAG's own EPC and O&M revenue, so the band cannot be fixed.",
+    "earnings_effect": "Requires WABAG equity from its cash. Management calls O&M margin-accretive and cash-accretive. No platform-level economics are stated.",
+    "evidence": [
+     {
+      "doc": "F054",
+      "quote": "with WABAG acting as the exclusive technical partner for EPC and long-term operations of the projects, while co-investing a minority share in the said Platform."
+     },
+     {
+      "doc": "F056",
+      "quote": "to build and operate water and wastewater treatment projects with a targeted combined capacity of up to 800 million litres per day over the next five years."
+     }
+    ],
+    "watch": "No project has been awarded through the platform yet. Municipal PPPs in India depend on state and city counterparties, which WABAG otherwise avoids for payment-security reasons."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-14",
+    "what": "300 MLD Yanbu seawater desalination plant, Saudi Arabia. The award was received in July 2025, but the customer has now cancelled the tender.",
+    "customer": "Saudi Water Authority",
+    "value_cr": 2332,
+    "new_segment": false,
+    "doc": "F050",
+    "quote": "the Customer has now notified all tender participants through the Etimad portal (Electronic Government Procurement and Tendering Platform of the Kingdom of Saudi Arabia), that the said tender has been cancelled due to internal reasons attributable to the Customer."
+   },
+   {
+    "date": "2026-06-19",
+    "what": "Mega DBO contract for the 60 MIGD (~272 MLD) Doha SWRO Stage II plant in Kuwait, with five years of O&M (WABAG's first Kuwait order).",
+    "customer": "Ministry of Electricity, Water & Renewable Energy, Kuwait",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F033",
+    "quote": "Design, engineering, procurement, construction and commissioning of a 60 MIGD (approximately 272 MLD) Seawater Reverse Osmosis (SWRO) Desalination Plant, followed by five years of Operation & Maintenance"
+   },
+   {
+    "date": "2026-10-27",
+    "what": "Mega EP order for a 201 MLD seawater desalination plant (expandable to 302 MLD) and a remineralisation plant at Jamnagar.",
+    "customer": "Reliance Industries Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F047",
+    "quote": "Desalination Plant with a capacity of 8,400 m3/hr. SWRO expandable to 12,600 m3/hr (302 MLD) and a 3,000 m³/hr Remineralization Plant with a limestone-based process system at Jamnagar, Gujarat"
+   },
+   {
+    "date": "2026-03-14",
+    "what": "ADB-funded Mega order, through a WABAG joint venture, to build Chennai's city-wide looped water grid, with 10 years of O&M.",
+    "customer": "Chennai Metropolitan Water Supply and Sewerage Board",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F015",
+    "quote": "WABAG JV secures ADB funded ‘Mega’ order from CMWSSB to Build Chennai’s City-Wide Looped Water Grid"
+   },
+   {
+    "date": "2026-03-12",
+    "what": "Mega PPP refurbish-finance-operate-maintain-transfer order for the 45 MLD Kodungaiyur tertiary-treatment reuse plant.",
+    "customer": "Chennai Metropolitan Water Supply and Sewerage Board",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "WABAG bags a ‘Mega’ PPP order from CMWSSB towards 45 MLD TTRO Plant in Chennai, reinforcing Water Reuse Leadership"
+   },
+   {
+    "date": "2026-06-09",
+    "what": "Large design-build order, as consortium leader, for the 60 MLD Ajman sewage biorefinery (WABAG's UAE entry).",
+    "customer": "Ajman Sewerage (Private) Company Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F032",
+    "quote": "Design, engineering, procurement, and construction of a 60 MLD Sewage Treatment Plant, along with inlet works, primary and secondary treatment systems, and comprehensive sludge management facilities comprising digesters, gas holders, scrubbers, and power generation systems"
+   },
+   {
+    "date": "2026-07-20",
+    "what": "Large DBO order for two Bengaluru wastewater plants: 100 MLD STP plus 25 MLD tertiary plant at Byramangala, and 60 MLD STP at Bellandur.",
+    "customer": "Bangalore Water Supply and Sewerage Board",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F040",
+    "quote": "Design, Build and Operate (DBO) of 60 MLD Sewage Treatment Plant (STP) at Bellandur, Bengaluru"
+   },
+   {
+    "date": "2026-07-01",
+    "what": "Large technology-package order for the expansion of the Donauinsel Water Works (86 MLD water treatment plant) in Vienna.",
+    "customer": "City of Vienna, MA 31 – Wiener Wasser",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F039",
+    "quote": "Complete technology package towards the expansion of the Donauinsel Water Works in Vienna, Austria"
+   },
+   {
+    "date": "2026-01-13",
+    "what": "Large EPC water block package (raw water treatment, RO demineralisation, zero liquid discharge) for the Bina refinery.",
+    "customer": "Bharat Petroleum Corporation Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "WABAG secures a ‘Large’ Order from BPCL towards Industrial Water Treatment Facilities"
+   },
+   {
+    "date": "2025-11-20",
+    "what": "ADB-funded Large DBO order for a 255 MLD water treatment plant in Nepal.",
+    "customer": "Melamchi Water Supply Development Board, Government of Nepal",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F002",
+    "quote": "Design, Build and Operate (‘DBO’) of a state-of-theart Water Treatment Plant (‘WTP’) with a capacity of 255 Million Liter per Day (‘MLD’)"
+   }
+  ],
+  "order_book": {
+   "value_cr": 20207,
+   "as_of": "2026-09-30 (end of H1 FY27). The Yanbu tender, worth about ₹2,332 crore and listed first among key projects in the backlog, was reported cancelled on 14 November 2026 (F050). The documents do not say whether it has been removed from the backlog.",
+   "doc": "T1",
+   "quote": "Our order book reaches a lifetime high of INR 20,207 crore at the end of H1 FY2027, supported by order intake of INR 5,200 crore during the first half."
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-09",
+    "kind": "joint_venture",
+    "with": "IFC, Norfund and WaterEquity (Water & Climate Resilience Fund LP)",
+    "what": "Shareholders' agreement creating a Municipal Water Platform with more than US$100 million of equity for municipal water PPPs.",
+    "opens": "A steady pipeline of PPP projects in which WABAG is the exclusive EPC and O&M partner, without having to find new partners for each bid.",
+    "value_cr": null,
+    "doc": "F054",
+    "quote": "with WABAG acting as the exclusive technical partner for EPC and long-term operations of the projects, while co-investing a minority share in the said Platform."
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "acquisition",
+    "with": "Belhasa Projects LLC (seller), for WABAG Belhasa JV W.L.L, Bahrain",
+    "what": "Board approved buying a further 50% of the Bahrain joint venture, taking WABAG's holding to 99%.",
+    "opens": "Not stated in the documents.",
+    "value_cr": null,
+    "doc": "F053",
+    "quote": "Upon completion of the said acquisition of further 50% Shareholding from Belhasa Projects LLC (“the Seller”), WABAG Belhasa will become a Subsidiary of the Company with 99% Shareholding."
+   },
+   {
+    "date": "2026-04-09",
+    "kind": "joint_venture",
+    "with": "PEAK Sustainability Venture Fund I / PEAK Sustainability Partners LLP",
+    "what": "Ghaziabad Bioenergy Pvt Ltd, owned 51:49, to build a compressed biogas plant on a BOT basis at Dundaheda, Ghaziabad.",
+    "opens": "Entry into selling compressed biogas made from sewage sludge, with a stated aim of 100 plants.",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "the ratio of 51:49 (i.e. 51% by WABAG and 49% by PEAK)"
+   },
+   {
+    "date": "2026-04-17",
+    "kind": "acquisition",
+    "with": "Nimble Vision Private Limited",
+    "what": "A 10% equity stake, the first investment under WABAG's BLUE SEED start-up programme.",
+    "opens": "Access to AI- and IoT-based smart water monitoring and automation technology.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "we had taken a 10% equity stake during April 2026 in a company called Nimble Vision Private Limited, which is Bengaluru-based startup, which is into the AI and IoT smart water monitoring and automation"
+   },
+   {
+    "date": "2026-06-19",
+    "kind": "partnership",
+    "with": "HEISCO",
+    "what": "Consortium partner for the Kuwait Doha SWRO II desalination project.",
+    "opens": "Local execution capacity for WABAG's first Kuwait project.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "This project is being delivered in partnership with HEISCO, a leading Kuwaiti engineering and construction company."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Pani Energy",
+    "what": "An AI-driven operational intelligence platform piloted at a WABAG plant (Koyambedu TTRO, Coimbatore mentioned).",
+    "opens": "Digital and AI-based plant operations to cut chemical use, with plans to extend it to other plants.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Rightly pointed out, we started with our AI journey with Pani when some time six-eight months back."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Funding for water infrastructure is at record levels, across India's schemes, the GCC, Africa and multilateral lenders.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "See the capital which is allocated for water is all-time high."
+   },
+   {
+    "condition": "The Gulf conflict is disrupting supply chains. It is causing large shipment delays and commodity price pressure for Middle East projects.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But what we are facing, other than the commodity price pressures, is a huge delay in shipments."
+   },
+   {
+    "condition": "New Middle East projects, especially in Saudi Arabia, are slower to be awarded. The AGM cited delays of 6 to 8 months, and the Yanbu tender was later cancelled.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Yes, Saudi has been a little slow and a little cautious"
+   },
+   {
+    "condition": "Solar cell, semiconductor, data-centre and green-hydrogen projects are creating new demand for ultra-pure water and cooling water.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So, there is a huge demand for this ultra-pure water."
+   },
+   {
+    "condition": "A national GOBARdhan scheme for compressed biogas, which management describes as offering an attractive rate.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "government has announced a GOBARdhan scheme as a national unified scheme for compressed biogas."
+   }
+  ],
+  "summary": "WABAG's core business is municipal and industrial water EPC and O&M, and it is growing about 20% a year. The new elements are mostly new geographies and new end-markets rather than new technology. The largest near-term change is the entry into Kuwait with a Mega desalination contract (above ₹1,000 crore for WABAG; about US$400 million for the whole consortium). On execution over 24 to 30 months, that could reach roughly 5–10% of sales of ₹4,262 crore. A first UAE order (Ajman) and wider Europe wins add further diversification, but their values are not disclosed. Two newer business lines are still small. Water for solar, semiconductors, data centres and hydrogen has a few orders, and management expects only one or two more in 12 to 18 months with sub-₹1,000 crore ticket sizes. Bio-CNG from sewage has one plant in development with PEAK, which management admits is not very lucrative yet. A municipal PPP platform with IFC, Norfund and WaterEquity was signed in December 2026; it targets more than US$700 million of projects over five years, but WABAG's share of that revenue is not stated. Management guides margins to stay in the 13–15% EBITDA band. The main risks are on the negative side: Gulf shipping and funding delays, and the November 2026 cancellation of the ₹2,332 crore Yanbu award, which was the largest project in the reported ₹20,207 crore order book.",
+  "nothing_new_because": null
+ }
+}

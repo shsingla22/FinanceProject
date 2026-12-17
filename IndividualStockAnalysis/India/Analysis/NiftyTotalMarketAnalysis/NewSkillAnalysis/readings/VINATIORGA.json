@@ -1,0 +1,474 @@
+{
+ "symbol": "VINATIORGA",
+ "stamp": "ce7ec8e130b6a90742fd2ede04fbed24",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:55:30",
+ "usage": {
+  "input": 33696,
+  "output": 9944,
+  "seconds": 79
+ },
+ "cost_usd": 0.33366399999999996,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2511.0,
+   "sales_prev_ttm_cr": 2262.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 680.0,
+   "sales_growth_latest_quarter": 0.23636363636363633,
+   "opm_pct": 18.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 529
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853450",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106646956",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — General Updates Under Regulation 30 of The SEBI (LODR) Regulations, 2015, Regarding Additional Investment In Veeral Organics Pvt. Ltd., Wholly Owned Subsidiary .",
+    "doc_id": "106434413",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Updates — 'Interview Of Ms. Vinati Saraf Mutreja, MD & CEO With CNBC - TV18.'.",
+    "doc_id": "106449731",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Updates — 'Interview Of Ms. Vinati Saraf Mutreja, MD & CEO With ET Now'.",
+    "doc_id": "106453044",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — Additional investment in Veeral Organics Pvt. Ltd., Wholly Owned Subsidiary",
+    "doc_id": "106492710",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Board meeting held on January 31, 2026.",
+    "doc_id": "106514406",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Vinati Organics Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106514412",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106562028",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Intimation Regarding Second 100 Days Campaign - ''Saksham Niveshak''.'.",
+    "doc_id": "106583397",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Vinati Organics Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106618503",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — 'Interview of Ms. Vinati Saraf Mutreja, Managing Director & CEO, on CNBC-TV18'.",
+    "doc_id": "106622116",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — Additional investment in Veeral Organics Pvt. Ltd., Wholly Owned Subsidiary",
+    "doc_id": "106627483",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Updates — 'Annual Secretarial Compliance Report for the Financial year ended March 31, 2026'.",
+    "doc_id": "106639182",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — General Updates on Communication To Shareholders - Intimation On Dividend Taxation Provisions",
+    "doc_id": "106663318",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106698583",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Vinati Organics Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715124",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — ''.",
+    "doc_id": "106716852",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — 37th Annual General Meeting of the Company is scheduled on Wednesday, September 2026 at 11 a.m. (IST) through VC",
+    "doc_id": "106756816",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'BRSR for FY 2025-26'.",
+    "doc_id": "106762033",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — 'Intimation Under Regulation 30 - Web Link Of The Annual Report For The Financial Year 2025-26'.",
+    "doc_id": "106763659",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106786118",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Updates — 'Interview Of Ms. Vinati Saraf Mutreja, Managing Director & CEO, On CNBC-TV18'.",
+    "doc_id": "106799968",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Vinati Organics Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836247",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 30, 2026.",
+    "doc_id": "106836252",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — General Updates on Capital Expenditure Plan",
+    "doc_id": "106836258",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Updates — 'clarification on Disclosure under Regulation 7(1) and 7(2) read with Regulation 6(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106862236",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Vinati Organics makes specialty chemicals that are sold mainly to other manufacturers. Its main products are ATBS, a monomer that goes into polymers for oil recovery, water treatment, personal care and similar uses; butyl phenols; antioxidants (AO); IBB; and isobutylene (IB). For the first half of FY2027, management said ATBS was about 27%-28% of sales, butyl phenols about 16%-20% (later restated on the call as 15%-18%), AO about 15%-17% and IBB about 12%-15%. For FY2026 it put ATBS at about a third of sales, AO at 15%-20%, IB at 10%-12% and IBB at 10%-12%. Sales for the four quarters to September 2026 were ₹2,511 crore. Management expects FY2027 sales to grow 20%-25%, with the EBITDA margin cut to about 24%-25% because of higher energy and logistics costs linked to the Middle East war.",
+  "new": [
+   {
+    "name": "₹500 crore greenfield specialty chemicals capex (new products)",
+    "kind": "capacity",
+    "what": "In October 2026 the Board approved ₹500 crore of capital spending across the company and its subsidiary VOPL. The money goes to new specialty chemicals for resins, fragrances, personal care, water treatment and oil fields. All the projects are greenfield, will be funded from internal accruals and are due to be commissioned within two years. Management says the products are related to its existing chemistries and have been tested in pilot trials over the past year. For some of them it expects to be the only producer in India, and it expects 65%-70% of the sales to be exports.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval on 2026-10-30 (F024); products in pilot testing over the year before",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": "Asset turnover of 1:1, possibly 1.2 to 1.5; ROI in the range of 15%-20%; commissioned within the next two years",
+     "market": "Applications in resins, fragrances and personal care, water treatment, oil field and others; average realisation of about $3 per kg (range $2 to $4.5); 65%-70% exports"
+    },
+    "numbers_note": "No revenue target is stated. The revenue range below comes only from management's stated asset turnover of 1x to 1.5x applied to the ₹500 crore capex.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹500 crore of capex at the stated asset turnover of 1x to 1.5x implies about ₹500-750 crore of revenue. That is roughly 12%-25% of the ₹3,000-4,000 crore of sales management says it will reach in two to three years, or 20%-30% of today's ₹2,511 crore.",
+    "earnings_effect": "Management expects an ROI of 15%-20% and agreed the products could hold an EBITDA margin of around 25%, similar to the company's guided level, because most are 'slightly more specialty products'. The project is funded from internal accruals.",
+    "evidence": [
+     {
+      "doc": "F024",
+      "quote": "All the proposed projects are greenfield projects. The capital expenditure will be funded through internal accruals and is expected to be commissioned within the next two years."
+     },
+     {
+      "doc": "T1",
+      "quote": "Usually, the asset turnover one can expect is 1:1 or maybe slightly higher, maybe 1.2, 1.5, since they are related to our chemistries."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes. They are all slightly more specialty products, most of them, not all, but yes."
+     }
+    ],
+    "watch": "Management itself refers to past project-execution mistakes, and the VOPL plant is still being re-engineered, so commissioning on time and reaching the stated turnover is unproven."
+   },
+   {
+    "name": "Possible second ₹500 crore capex",
+    "kind": "capacity",
+    "what": "Beyond the approved ₹500 crore, management said it is planning another ₹500 crore of capex and is working on buying land for it. It said there would be more clarity within about six months, once the land purchase and pilot trials are complete. The managing director said it is not fully announced and 'may not happen either'.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Mentioned on the Q2 FY2027 call, 2026-11-05 (T1)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": "Similar. 15%-20% ROI, asset turnover maybe slightly higher, 1.5 x.",
+     "market": null
+    },
+    "numbers_note": "Not approved by the Board. Management says it may not go ahead.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "If it goes ahead, a turnover of 1.5x on ₹500 crore would mean about ₹750 crore of revenue. However, the project is unconfirmed, no products are named and no timeline is given, so it cannot be sized three years out.",
+    "earnings_effect": "Management expects economics similar to the first ₹500 crore: 15%-20% ROI, funded from internal accruals.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In addition to this, we are also planning for additional capex of INR500 crores. We are currently working on a land acquisition for the same and will be able to provide more clarity in the next couple of months."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are still not fully announcing the next 500. It may not happen either."
+     }
+    ],
+    "watch": "This may not happen at all; the decision depends on the land purchase and pilot trials over the next six months."
+   },
+   {
+    "name": "Veeral Organics (VOPL): MEHQ, guaiacol, anisole, 4-MAP, TAA, PTAP",
+    "kind": "product",
+    "what": "VOPL is a wholly owned subsidiary building a new range of products: MEHQ, guaiacol, anisole, 4-methoxyacetophenone, tertiary amyl alcohol and PTAP. It currently makes MEHQ in small volumes and uses it internally to make BHA. Some products need process re-engineering, which has pushed back commercial sales. During the year the parent kept putting equity into VOPL through rights issues.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "VOPL was incorporated on 2020-10-05. It had about ₹10 crore of sales in FY2026, and commercial MEHQ sales are now expected from April 2027.",
+    "numbers": {
+     "revenue_cr": 10,
+     "revenue_period": "FY2026",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "2026/2027, it will be in the range of around INR75 crores-INR100 crores, not more than that.",
+     "market": "MEHQ is used as an inhibitor in polymers; management says MEHQ is about ₹100 crore of a planned ₹3,000-4,000 crore company."
+    },
+    "numbers_note": "The ₹10 crore is from the CFO in T2. F020 shows VOPL 'Turnover: 21.94 Cro' but the period is cut off. The parent subscribed ₹31.19 crore (F004), ₹22.95 crore (F007), ₹19.88 crore (F011), ₹17.11 crore (F014) and ₹9.03 crore (F020) of VOPL rights shares, about ₹100 crore in total. Planned FY2027 capex in VOPL is ₹40-50 crore (T2). Guidance has been cut: FY2027 VOPL revenue was ₹100-120 crore in T2 and is ₹75-100 crore in T1. T2 said isoamylene derivatives had been dropped, but T1 lists TAA and PTAP as just started.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "FY2027 guidance is ₹75-100 crore, which is 3%-4% of ₹2,511 crore. MEHQ is described as about ₹100 crore out of a planned ₹3,000-4,000 crore, which is 2.5%-3.3%.",
+    "earnings_effect": "Management says MEHQ has a high gross margin and expects VOPL to contribute meaningfully to profit once re-engineering is done. It gives no figure for VOPL's own profit or loss. In H1 FY2027, consolidated EBITDA was ₹318 crore against standalone EBITDA of ₹333 crore.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have actually started manufacturing MEHQ at a lower volume, which we are self-consuming to make BHA."
+     },
+     {
+      "doc": "T1",
+      "quote": "2026/2027, it will be in the range of around INR75 crores-INR100 crores, not more than that. It will not cross INR100 crores in this financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Having said that, our whole plan, out of INR3,000 crores or INR4,000 crores that we will be at in the next two to three years, MEHQ is just INR100 crores of it."
+     }
+    ],
+    "watch": "The timeline has already slipped from Q3 FY2027 to April 2027, and analysts on the call pointed to heavy Chinese competition and capacity additions in MEHQ."
+   },
+   {
+    "name": "Antioxidants (AO) business",
+    "kind": "business_line",
+    "what": "Antioxidants have become a meaningful part of sales at about 15%-17% of H1 FY2027 revenue. AO revenue grew 15% in FY2026, and the plan is to use the company's own butyl phenols to grow it. Management targets ₹800-900 crore from AO and butyl phenols together within about two years. Chinese undercutting is holding back growth, and the company has reapplied for an anti-dumping duty.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Not dated in the documents; AO revenue grew 15% in FY2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 15,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "It's on track, both AO and butyl phenol means in the range of INR800 crores to INR900 crores. We will see that in the next 2 years.",
+     "market": null
+    },
+    "numbers_note": "Share of sales is 15%-17% for H1 FY2027 (T1). Growth of 15% is FY2026 revenue growth (T2). The managing director separately described FY2026 as similar to FY2025, 'maybe 5% growth', when asked about AO capacity utilisation.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "AO is already 15%-17% of sales. The combined AO and butyl phenol target of ₹800-900 crore is 20%-30% of a ₹3,000-4,000 crore company, and AO is only part of that.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our antioxidant business delivered strong performance in H1 despite a challenging market environment. We expect this segment to maintain momentum in H2, supported by market expansion."
+     },
+     {
+      "doc": "T2",
+      "quote": "It's on track, both AO and butyl phenol means in the range of INR800 crores to INR900 crores. We will see that in the next 2 years."
+     }
+    ],
+    "watch": "Chinese undercutting continues, and the anti-dumping duty application was rejected and has been refiled, with an outcome at least 6-9 months away."
+   },
+   {
+    "name": "ATBS capacity expansion (phases 1 and 2)",
+    "kind": "capacity",
+    "what": "The company completed the first phase of its ATBS expansion in FY2026, and the second phase was due to come into effect by October 2026. Each phase adds 10,000 tonnes. Utilisation was about 75%-80% after the first phase. ATBS is the company's largest product, and management expects about 15% volume growth a year for three years to fill the added capacity.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Phase 1 completed in FY2026; phase 2 by October 2026 (T2)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I would personally expect, say, 15% volume growth year-on-year, at least for the next 3 years",
+     "market": "ATBS sees double-digit annual industry growth, according to management"
+    },
+    "numbers_note": "Capex for the two phases was given as ₹250-300 crore (T2). ATBS was 27%-28% of H1 FY2027 sales.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "ATBS is already 27%-28% of H1 FY2027 sales and about a third of FY2026 sales.",
+    "earnings_effect": "Management blamed the low Q2 FY2027 margin partly on ATBS sales shifting into Q3 and Q4, and says 'the worst is behind us'. It guides an FY2028 EBITDA margin of 25%-26%.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We successfully completed our ATBS capacity expansion during the year, significantly enhancing our ability to meet growing demand."
+     },
+     {
+      "doc": "T2",
+      "quote": "Well, actually, it will come into effect by October. But yes, I think more utilization will happen next financial year, more in FY28."
+     }
+    ],
+    "watch": "ATBS demand fell short in H1 FY2027 because customers were destocking, so filling the new capacity depends on the promised volume recovery."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The Middle East war has raised raw material, energy and logistics costs. Raw material increases were largely passed on to customers, but energy and logistics were not, which cut Q2 FY2027 consolidated EBITDA by 24% year on year.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Even though the increase in raw material prices has largely been passed on to our customers, the logistics and energy costs could not be passed through entirely."
+   },
+   {
+    "condition": "Logistics rates began easing in Q3 FY2027, and management expects further declines in Q4.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The logistics rates have started cooling in Q3, and we expect further reduction in Q4, which will positively impact the Q3 and Q4 profitability."
+   },
+   {
+    "condition": "Customers destocked ATBS in H1 FY2027, so demand fell short of the plan. Management says Q3 is looking strong.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "demand for ATBS did not pick up as anticipated at the beginning of FY, owing to destocking by customers, which impacted our ability to meet the half-year target."
+   },
+   {
+    "condition": "Chinese producers are undercutting on antioxidants. The company's anti-dumping duty application was not accepted and has been refiled.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "There is contribution from China in antioxidants and hence, the application for the ADD and that situation hasn't changed. They are undercutting and selling quite aggressively."
+   }
+  ],
+  "summary": "The main new development is the Board-approved ₹500 crore greenfield capex, announced in October 2026, for new specialty chemicals used in resins, fragrances, personal care, water treatment and oil fields. It is due within two years and is aimed mostly at exports. At the stated asset turnover of 1x to 1.5x it could add about ₹500-750 crore of revenue, roughly 12%-25% of the ₹3,000-4,000 crore company management is aiming for, at a margin near the company's 25% level. A second ₹500 crore capex is being explored but management says it may not happen. The VOPL subsidiary, making MEHQ and related products, is small: about ₹10 crore of sales in FY2026 and guidance of ₹75-100 crore for FY2027, down from ₹100-120 crore. Its full commercial ramp has slipped to April 2027 because of process re-engineering. Antioxidants, now 15%-17% of sales, and the larger ATBS capacity are extensions of the existing business rather than new ones. Meanwhile war-related energy and logistics costs, ATBS destocking and Chinese antioxidant competition have pushed FY2027 margin guidance down to 24%-25%. None of the new products has yet shown in the reported numbers, and execution is the main risk.",
+  "nothing_new_because": null
+ }
+}

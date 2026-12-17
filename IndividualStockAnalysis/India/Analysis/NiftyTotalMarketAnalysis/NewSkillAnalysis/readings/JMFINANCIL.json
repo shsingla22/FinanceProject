@@ -1,0 +1,670 @@
+{
+ "symbol": "JMFINANCIL",
+ "stamp": "90c6b2d7673f46402af0074014b537d1",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:58:03",
+ "usage": {
+  "input": 137115,
+  "output": 12026,
+  "seconds": 97
+ },
+ "cost_usd": 0.78898,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4181.0,
+   "sales_prev_ttm_cr": 4252.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1032.0,
+   "sales_growth_latest_quarter": 0.0009699321047527132,
+   "opm_pct": 56.0,
+   "industry": "Holding Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 541
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853601",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734423",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106655226",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106530738",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106435827",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845651",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106722893",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — JM Financial Limited has informed the Exchange that JM Financial Private Wealth, Inc has been incorporated on November 10, 2025 in the State of Delaware, United States of America, which shall be operating as a step-down subsidiary of the Company.",
+    "doc_id": "106438162",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Action(s) taken or orders passed — JM Financial Limited has informed the Exchange that in reference to our letter dated February 20, 2025, wherein we had intimated about receipt of the refund order from the Tax Authorities for an amount aggregating Rs. 230 Crore (Copy enclosed for your ready reference).Pursuant to the above order, please be informed that the Company has now received an amount of Rs. 223.32 Crore, as and by way of i",
+    "doc_id": "106446503",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI LODR.",
+    "doc_id": "106464450",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI LODR.",
+    "doc_id": "106485370",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Please find enclosed Outcome of the Board Meeting held today i.e. February 5, 2026.",
+    "doc_id": "106521899",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Consolidated PAT for Q3FY26 of Rs. 313 crore, YoY increase of 50%; Consolidated PAT for 9MFY26 of Rs. 1,037 crore, YoY increase of 69%\".",
+    "doc_id": "106522503",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — JM Financial Limited has informed the Exchange that the Company has subscribed to 24,25,000 ordinary shares of USD 1 each of JM Financial Overseas Holdings Private Limited, a wholly owned subsidiary of the Company. The aforesaid subscription is at a premium of USD 0.48 per ordinary share at an aggregate consideration of USS 3.59 million (approx. Rs. 33.70 crore)",
+    "doc_id": "106566839",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Allotment of equity shares upon the exercise of Stock Options by the Eligible Employees'.",
+    "doc_id": "106575735",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — the ESG rating provided by NSE Sustainability Ratings and Analytics Limited",
+    "doc_id": "106581067",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Cessation — Cessation of Mr. Gagan Kothari as Senior Management Person of the Company w.e.f. May 1, 2026, consequent upon internal transfer to JM Financial Services Limited, a wholly owned subsidiary of the Company",
+    "doc_id": "106606758",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — JM Financial Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106647749",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106647964",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Change in Management — Senior Management Persons",
+    "doc_id": "106647972",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Press Release — a press release dated May 29, 2026, titled \"JM Financial reported its highest ever annual consolidated PAT of Rs. 1,202 crore for FY26, YoY increase of 46%; Final dividend proposed at Rs. 1.75 per share.\".",
+    "doc_id": "106648001",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — the Forty-first (41st) Annual General Meeting of the Company is scheduled to be held on Monday, August 3, 2026.",
+    "doc_id": "106648024",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — the Business Responsibility and Sustainability Report of the Company for the financial year 2025-26, which also forms part of the Company's Forty First (41st) Annual Report.",
+    "doc_id": "106694409",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — Letter to Members providing weblink and QR code of Annual Report for the FY 2025-26 and Notice of the 41st Annual General Meeting.",
+    "doc_id": "106694498",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Resignation — JM Financial Limited has informed the Exchange that Mr. Chirag Negandhi has ceased to be a Senior Management Person of the Company, with effect from the close of business hours on July 23, 2026, consequent upon his resignation letter dated July 22, 2026.",
+    "doc_id": "106708754",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106708780",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — JM Financial Limited has submitted to the Exchange the Outcome of Board meeting held on August 3, 2026.",
+    "doc_id": "106721859",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Consolidated Net Revenue of Rs. 883 crores for Q1FY27, YoY increase of 13%; Pre-provision operating profit of Rs. 469 crores for Q1FY27, YoY increase of 21%\".",
+    "doc_id": "106721877",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — the ESG Rating provided by ESG Risk Assessments & Insights Limited",
+    "doc_id": "106751526",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — the ESG Rating provided by Crisil ESG Ratings & Analytics Limited",
+    "doc_id": "106756362",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — the ESG Rating provided by NSE Sustainability Ratings & Analytics Limited",
+    "doc_id": "106767770",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — disclosure Under Regulation 30 of the SEBI Listing Regulations",
+    "doc_id": "106778141",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — JM Financial Limited has informed the Exchange that the Company has received an intimation today from JM Financial Credit Solutions Limited (the JMFCSL ), a wholly owned subsidiary of the Company that JM Financial Asset Reconstruction Company Limited (the JMFARC ), a subsidiary of JMFCSL and a step down subsidiary of the Company, has allotted 16,25,85,928 equity shares of face value of &#8377; 10/",
+    "doc_id": "106799159",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — JM Financial Limited has informed the Exchange that JM Financial (Middle East) Limited has been incorporated today i.e., October 12, 2026, in Abu Dhabi Global Market, as a wholly owned subsidiary of JM Financial Overseas Holdings Private Limited and a wholly owned step-down subsidiary of the Company.",
+    "doc_id": "106815077",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — JM Financial Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844833",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 4, 2026, titled \"JM Financial Limited reports consolidated revenue of Rs. 1,056 crores and PAT of Rs. 240 crores for Q2FY27; Ranked #1 by deal value in IPOs and QIPs for H1FY27; Growth in loan book across private markets (22% YoY), wealth management (30% YoY) and affordablehome loans (30% YoY).\"",
+    "doc_id": "106844999",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — JM Financial Limited has informed the Exchange that the Company has subscribed to 30,00,000 ordinary shares of USD 1 each of JM Financial Overseas Holdings Private Limited, wholly owned subsidiary of the Company.",
+    "doc_id": "106868509",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — the change in corporate office address of its Registrar and Transfer Agent, effective December 1, 2026.",
+    "doc_id": "106870863",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — the ESG Rating provided by SES ESG Research Private Limited",
+    "doc_id": "106881885",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "General Updates — the ESG Rating assigned by CFC Finlease Private Limited",
+    "doc_id": "106885670",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "JM Financial is a Mumbai-based financial services group. It runs investment banking and institutional equities (Corporate Advisory and Capital Markets), private credit, asset reconstruction and principal investments (Private Markets), wealth management and broking, a small mutual fund and alternative-fund manager (Asset Management), and an affordable housing finance company. Its clients are corporates, promoters, institutions, wealthy families and retail investors. In FY26 segment revenue (before inter-segment eliminations) of ₹4,421 crore split as follows: Wealth Management ₹1,403 crore (about 32%), Private Markets ₹1,298 crore (about 29%), Corporate Advisory and Capital Markets ₹946 crore (about 21%), Affordable Home Loans ₹455 crore (about 10%), Asset Management ₹56 crore (about 1%), and treasury and others ₹263 crore (about 6%). Consolidated operating revenue was ₹4,148 crore.",
+  "new": [
+   {
+    "name": "Alternative investment funds (Pre-IPO Fund and performing credit funds)",
+    "kind": "product",
+    "what": "The asset management arm is building an AIF platform alongside its mutual funds. The first performing credit fund has about ₹347 crore of commitments and is fully drawn down. The maiden Pre-IPO Fund reached a first close of over ₹700 crore in Q2 FY27. A second performing credit fund is being roadshowed, and a SIF platform is planned for early next year. Management says alternatives will break even faster than mutual funds and will be sold through the group's wealth distribution.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Pre-IPO Fund approval was received in the week of the February 2026 call; first close was announced in the November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 700,
+     "capex_cr": null,
+     "target": "Total Pre-IPO Fund raise 'north of INR1,000 crores' (June 2026 call); final close 'in the next few months' (November 2026 call); asset management growth of 15%-20%",
+     "market": null
+    },
+    "numbers_note": "₹700 crore is fund commitments, not company revenue. AIF AUM including commitments is ₹1,063 crore. Total Asset Management segment revenue was ₹37 crore in H1 FY27.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The whole Asset Management segment earned ₹56 crore in FY26, about 1.3% of ₹4,181 crore of sales. Guided growth of 15%-20% a year would keep it under 2% three years out.",
+    "earnings_effect": "Investment phase. Asset Management lost ₹14 crore after minority interest in H1 FY27, and ₹150 crore more is to be invested over two years. Management expects alternatives to break even sooner than mutual funds.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In asset management, we achieved the first close of our maiden Pre-IPO Fund. In the first close itself, we have raised over INR700 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "AIF AUM, including commitments across performing credit and Pre-IPO strategies, now stands at INR1,063 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "we think the point of break-even for alternatives is going to be a lot faster than the point of break-even for the mutual fund assets."
+     }
+    ],
+    "watch": "Fee income from these funds is not disclosed, the earlier ₹1,000 crore total-raise goal was voiced by an executive who has since resigned, and the segment remains loss-making."
+   },
+   {
+    "name": "Syndication-led bespoke corporate and promoter lending",
+    "kind": "business_line",
+    "what": "After shrinking its real estate loan book from about ₹10,000 crore, Private Markets is pivoting to bespoke corporate and promoter loans of two to three years, originated largely through investment banking clients and partly syndicated. Bespoke loans grew from ₹2,251 crore in Q2 FY26 to ₹3,769 crore in Q2 FY27. Q2 disbursements doubled to ₹977 crore. Debt to equity has bottomed at 0.8x, and management will borrow again to grow.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Growth focus began about six months before the June 2026 call; syndication efforts began 9-12 months before November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 22,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Loan book growth of around 20% a year; 'roughly INR5,000 crores of book target for March 27'; debt to equity back to about 2x within three years",
+     "market": null
+    },
+    "numbers_note": "The 22% growth is for all standard loans (₹4,748 crore); the bespoke portion is ₹3,769 crore. Syndication income was about ₹20 crore in Q1 FY27. Yield on standard loans was about 13% in Q2 FY27.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The bespoke book of ₹3,769 crore at the stated ~13% yield implies about ₹490 crore of yearly interest, roughly 12% of ₹4,181 crore of sales. Growing it 20% a year keeps it in the 10-25% band.",
+    "earnings_effect": "Management targets 13%-14% returns on standard loans and expects ROE to rise as leverage returns. The segment's annualised ROE was 10.7% in H1 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Disbursements in the private markets for the second quarter doubled to INR977 crores, primarily in the bespoke category."
+     },
+     {
+      "doc": "T3",
+      "quote": "So our business model will evolve to be more fee-based, more fee generative and syndication led."
+     },
+     {
+      "doc": "T1",
+      "quote": "But as I mentioned last time as well, our endeavors to grow this business at 20% year-on-year, which I think we should be able to do."
+     }
+    ],
+    "watch": "Management calls this growth lumpy and dependent on risk-adjusted pricing, and Q2 FY27 segment net revenue fell 3% year on year despite loan growth."
+   },
+   {
+    "name": "ARC push into granular retail NPA portfolios",
+    "kind": "business_line",
+    "what": "The asset reconstruction company is moving from large wholesale turnaround cases to buying retail bad-loan portfolios from NBFCs. Management says these earn 15%-18% returns and should reduce earnings lumpiness. The ARC received a ₹162.59 crore rights issue from its parent in September 2026. After large resolutions it is becoming debt-free and plans to invest more in security receipts.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Discussed from the February 2026 call; retail transactions were being closed by the August 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 162.59,
+     "target": "Distressed credit book growth of about 15% a year with 16%-18% returns",
+     "market": null
+    },
+    "numbers_note": "₹162.59 crore is an equity infusion into the ARC, not capex. Distressed credit investments stood at ₹2,825 crore in Q2 FY27, with no wholesale/retail split given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not split retail from wholesale ARC assets or report ARC revenue on its own, so the retail piece cannot be sized.",
+    "earnings_effect": "Retail returns are stated at 15%-18%, below the 18%-22% on wholesale, but expected to be steadier.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are seeing a lot of interesting retail portfolios from a number of NBFCs, so I think we will see good growth on a granular basis on the ARC side as well."
+     },
+     {
+      "doc": "T2",
+      "quote": "And at the retail asset levels, the returns are around 15% to 18%."
+     },
+     {
+      "doc": "F026",
+      "quote": "has allotted 16,25,85,928 equity shares of face value of ₹ 10/- each for an amount aggregating ₹ 162.59 crore on rights basis to JMFCSL."
+     }
+    ],
+    "watch": "No volumes or revenue are disclosed for retail ARC deals, and returns depend on recoveries."
+   },
+   {
+    "name": "Recurring-revenue wealth management (fee-based AUM and loans)",
+    "kind": "business_line",
+    "what": "Beyond its traditional broking, the group has hired heavily to build a fee-based wealth business. Recurring revenue reached ₹216 crore in Q2 FY27, up 20% a year. Recurring AUM including loans is ₹39,596 crore, up 17%. After the hiring phase, the focus is now on productivity, and the standalone wealth business broke even in September 2026.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Build-out over roughly the last three years; RM base went from about 40 to 220 (February 2026 call)",
+    "numbers": {
+     "revenue_cr": 420,
+     "revenue_period": "H1 FY27 recurring revenue",
+     "share_of_sales_pct": null,
+     "growth_pct": 20,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "20%-25% growth in AUM; full year of profitability in FY28; long-term ROE of 15%-18%",
+     "market": null
+    },
+    "numbers_note": "Recurring revenue includes interest on the ₹2,558 crore wealth loan book and on client margin and fixed-deposit balances.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "H1 FY27 recurring revenue of ₹420 crore annualises to about ₹840 crore, about 20% of ₹4,181 crore of sales, and is growing about 20% a year.",
+    "earnings_effect": "Hiring costs have depressed margins: Wealth segment PAT was ₹49 crore in H1 FY27 against ₹73 crore a year earlier. Breakeven came in September, full-year profit is expected in FY28 (three to four quarters later than planned), and new assets yield over 60 bps against 51 bps on the book.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On a year-on-year basis, recurring revenues grew by 20% to INR216 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "For the wealth business, we broke even in the month of September."
+     }
+    ],
+    "watch": "RM headcount is being cut for productivity and another hiring round is planned from next year, so profitability could again be pushed out."
+   },
+   {
+    "name": "Affordable home loans scaling toward a separate listing",
+    "kind": "business_line",
+    "what": "The housing finance subsidiary, which serves salaried and self-employed borrowers with average tickets of about ₹10.5 lakh, has reached about ₹3,929 crore of AUM. AUM grew 30% and disbursements 48% year on year. Gross NPA is 1.1%. Management intends to list it separately in two to three years.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "About eight years of operating history; an IPO is targeted after ten years (FY28 or later)",
+    "numbers": {
+     "revenue_cr": 256,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": 22,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "25%-30% growth in AUM",
+     "market": null
+    },
+    "numbers_note": "FY26 revenue was ₹455 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "FY26 revenue of ₹455 crore is about 11% of ₹4,181 crore of sales. Revenue growth of 22% against guided AUM growth of 25%-30% keeps it in the 10-25% band.",
+    "earnings_effect": "Profit is growing faster than revenue: H1 FY27 PAT of ₹35 crore was up 28%, and ROA is 2.3%. Management expects ROE to reach the early teens as leverage is added.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our affordable housing finance business reported a 30% year-on-year growth in AUM and a 48% year-on-year growth in disbursements."
+     },
+     {
+      "doc": "T2",
+      "quote": "That business is now on a solid footing. And again, we focus on listing that separately in a span of 2 to 3 years."
+     }
+    ],
+    "watch": "Tier 2 and Tier 3 borrower credit quality, with an industry EMI bounce rate of around 20%, could raise credit costs."
+   },
+   {
+    "name": "Offshore wealth and asset management (GIFT City, Singapore VCC, Abu Dhabi)",
+    "kind": "geography",
+    "what": "The group serves clients offshore through a Singapore variable capital company and GIFT City. Offshore AUM has grown from zero 18 months ago to over $225 million, adding $30-40 million a quarter. It incorporated JM Financial (Middle East) Limited in Abu Dhabi in October 2026 and put about ₹75 crore into its overseas holding company over the year. A US wealth subsidiary formed in November 2025 was dissolved in September 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "About 18 months before November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 74.71,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "$225 million is about ₹1,912 crore at 85 per US$ and is AUM, not revenue. The 'capex' figure is the two equity subscriptions into JM Financial Overseas Holdings (₹33.70 crore in March 2026 and ₹41.01 crore in November 2026), not plant capex.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹1,900 crore of AUM is under 2% of the ₹1.13 lakh crore total wealth AUM, and no revenue is disclosed, so the fee income is likely small against ₹4,181 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "That business actually has scaled in AUM from literally zero 18 months ago to over $225 million today."
+     },
+     {
+      "doc": "T1",
+      "quote": "Also, we have a setup in Singapore through a variable capital company structure, which actually serves as an alternative to GIFT City and a quite effective and efficient one as well."
+     },
+     {
+      "doc": "F027",
+      "quote": "has been incorporated today i.e., October 12, 2026, in Abu Dhabi Global Market, as a wholly owned subsidiary of JM Financial Overseas Holdings Private Limited"
+     }
+    ],
+    "watch": "The US subsidiary was dissolved within a year, which shows overseas ventures may not stick."
+   },
+   {
+    "name": "Institutional equity derivatives business",
+    "kind": "product",
+    "what": "Over FY26 the institutional equities platform added a derivatives business, one of six revenue lines in the Corporate Advisory and Capital Markets segment. It required significant hiring.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY26 ('last year' per the June 2026 call)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Derivatives revenue is not split out from the ₹946 crore segment revenue.",
+    "earnings_effect": "It added to employee costs; the segment's employee costs rose from ₹165 crore in FY24 to ₹265 crore in FY26.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Second, we, of course, introduced the entire derivative business, which has got built on the institutional equity platform last year, which required a lot of people to join us."
+     }
+    ],
+    "watch": "No revenue or profit figure is disclosed for this line."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Large bond issue structured and placed with institutional investors on a syndication basis in Q3 FY26 (October-December 2025). About ₹3,300 crore is the transaction size, not JM's fee.",
+    "customer": "Vodafone (Birla Group)",
+    "value_cr": 3300,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "During the quarter, we successfully closed a large transaction of approximately INR3,300 crores on a syndication basis."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Primary equity issuance revived from June 2026 after months of FPI selling and volatility, supporting the ₹1,30,000 crore filed IPO pipeline.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "we saw a revival of the business coming pretty strongly somewhere in the month of June on the primary side, and July, August, September has been very good."
+   },
+   {
+    "condition": "Issuers are cutting deal sizes at launch, which management estimates cost ₹40-50 crore of fees.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "in the last quarter itself, we had a INR10,000 crores reduction in deal size, which actually got launched compared to where they were filed with the regulator."
+   },
+   {
+    "condition": "Regulatory changes have reduced industry broking revenue.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Because of certain changes in the regulation, which we are all aware of, the broking revenues were lower."
+   },
+   {
+    "condition": "RBI's cap on NBFC dividend payouts limits how much capital the group can return from its lending subsidiaries.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "You can't pay more than 50% of your profit in the NBFCs."
+   },
+   {
+    "condition": "Real estate lending is priced too low for JM's risk appetite, so that book is not growing.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Everybody wants real estate to be priced at the same level as corporate, and that does not work for us."
+   }
+  ],
+  "summary": "Most of JM Financial's growth comes from scaling businesses it already runs, not from new industries. The most material shift is in Private Markets, which is pivoting from real estate lending to syndication-led bespoke corporate and promoter lending. That book is ₹3,769 crore and growing about 20% a year, roughly 12% of sales at its ~13% yield. The second is the fee-based wealth business, which had about ₹840 crore of annualised recurring revenue (about 20% of the ₹4,181 crore sales figure) and only broke even in September 2026 after heavy hiring. Affordable home loans (₹455 crore of FY26 revenue, AUM up 30%) is heading for a separate listing. Genuinely newer products are small: the AIF platform (₹1,063 crore of commitments including the ₹700 crore Pre-IPO Fund first close), retail ARC portfolios, and offshore wealth of about $225 million in AUM. Each is likely under 2% of sales or unsized, and asset management is still loss-making. No order book or partnerships are disclosed; the ₹1,30,000 crore filed IPO pipeline is client issue size, not JM revenue. Still unproven: whether wealth profits hold, whether loan growth lifts Private Markets returns that are now lumpy, and what management does with the NSE shares it can sell after the lockup ends in March 2027.",
+  "nothing_new_because": null
+ }
+}

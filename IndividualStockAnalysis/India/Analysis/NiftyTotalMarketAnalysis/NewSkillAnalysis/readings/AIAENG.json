@@ -1,0 +1,471 @@
+{
+ "symbol": "AIAENG",
+ "stamp": "baf66be69ff061bdb77edd69a2a2a8c6",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:52:20",
+ "usage": {
+  "input": 100561,
+  "output": 7626,
+  "seconds": 62
+ },
+ "cost_usd": 0.554764,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4614.0,
+   "sales_prev_ttm_cr": 4310.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1113.0,
+   "sales_growth_latest_quarter": 0.06202290076335881,
+   "opm_pct": 25.0,
+   "industry": "Castings & Forgings",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 246
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106849328",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106743773",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106647443",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106515991",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106434607",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106841675",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106738892",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — General Updates on acquisition of Shares by Wholly Owned Subsidiary Vega Industries (Middle East) FZC (Vega ME)",
+    "doc_id": "106465048",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — AIA Engineering Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106512854",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Appointment — Appointment of Mr. Nitin Chandrashanker Shukla as an Additional (Non- Executive Independent) Director of the company w.e.f. January 30, 2026.",
+    "doc_id": "106512875",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting and submission of Unaudited Financial Results for the Quarter/Nine Months ended December 31, 2025 and appointment of Mr. Nitin Chandrashanker Shukla as an Additional Director (Non-Executive- Independent) of the Company.",
+    "doc_id": "106512880",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Resignation — Resignation of Mr. B. F. Shah as Senior Management Personnel of the company w.e.f. March 17, 2026.",
+    "doc_id": "106560217",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Updates — 'Clarification under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106570246",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 20, 2026. - Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby inform you that based on the recommendations of the Nomination and Remuneration Committee, the Board of Directors of the Company has appointed Mr. Malay Jayendra Dalal (DIN: 01896746) as an Additional Director (Non-Executive, Indepe",
+    "doc_id": "106594011",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Appointment — Appointment of Mr. Malay Jayendra Dalal as Non- Executive Independent Director of the company w.e.f. April 20, 2026.",
+    "doc_id": "106594012",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Resignation — Resignation of Rajendra Shantilal Shah as the Chairman and Non-Executive and Non-Independent Director of the company with effect from the close of the business hours on April 20, 2026.",
+    "doc_id": "106594013",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106594253",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106594269",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — AIA Engineering Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641210",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Re-appointment of Mr. Bhadresh K. Shah as a Managing Director for a period of 5 years.",
+    "doc_id": "106641212",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — Date of Payment of Dividend i.e. on or before 14th October, 2026.",
+    "doc_id": "106641240",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — the 36th Annual General Meeting of the Company scheduled to be held on Tuesday, 15th September, 2026.",
+    "doc_id": "106641241",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — AIA Engineering Limited has submitted to the Exchange, the financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106738734",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106780814",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — ESG Ratings.",
+    "doc_id": "106802180",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — AIA Engineering Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841509",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106875358",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106876902",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106876922",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "AIA Engineering makes high-chrome wear parts for grinding and crushing: grinding media (balls), mill liners and other castings. It sells them as engineered solutions to mines (gold, copper, iron ore) and to cement and thermal power plants, mostly as exports from its plants in India. Mining was 159,813 of the 258,002 tonnes sold in FY26, about 62%, and 78,956 of 126,152 tonnes in H1 FY27. Non-mining (cement, power and others) was the rest. FY26 sales were about ₹4,355 crore. Installed capacity is 4,36,000 tonnes a year, with utilisation around 55-60%.",
+  "new": [
+   {
+    "name": "New Generation Discharge System (NGDS) liner-plus-grinding-media solution for large mining ball mills",
+    "kind": "technology",
+    "what": "AIA has designed a new discharge-end lining system (NGDS). It sells this only as a package with its mill liners and high-chrome grinding media. The aim is to raise mill throughput and cut power use at gold and copper mines facing falling ore grades. In May 2026 management reported a successful trial at a large South American mine, after which the customer ordered a second mill conversion. By November 2026 two other large-mine trials were slower than hoped: one was delayed and one had gone back for redesign. This matters because management wants to sell solutions rather than compete on price and face duties.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "The discharge system was developed within about the last 18 months (stated May 2026); first large-mill success was reported in April-May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No guidance. Management said FY28 and FY29 could each add 25,000-30,000 tonnes (not called a guidance), and NGDS volumes could be treated 'as a top-up'.",
+     "market": "800,000 to 1 million tonnes for gold and copper; 1-1.5 million tonnes across gold, copper and iron ore including grinding media and liners; South America could become a 300,000-400,000-tonne market for AIA."
+    },
+    "numbers_note": "The documents give no revenue, order value or tonnage for NGDS. It is not sold on its own, so sales show up as liners and grinding media.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gives a large addressable market (800,000-1 million tonnes, against AIA's 258,002 tonnes sold in FY26) but no revenue, tonnage or timeline for conversions. It says it cannot say whether results will take 2 years or 20 years.",
+    "earnings_effect": "Management says the package keeps a similar price per kg and margin profile to the existing business, with benefits in stickiness rather than margin. Trial costs are currently booked in other expenses and raw material.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "But we had a big breakthrough last month where one of a very marquee customer we implemented our solution of the discharge system which is the linings and the solution linked to the discharge system."
+     },
+     {
+      "doc": "T3",
+      "quote": "after the successful trial in one of their mines, they have immediately also given us the order for the second mine conversion."
+     },
+     {
+      "doc": "T1",
+      "quote": "At one mine the trials have been delayed and the other has gone in for a reiteration, they went for a redesign."
+     }
+    ],
+    "watch": "Large-mine trials keep slipping, and management now declines to give any timing, so the volume uplift is unproven."
+   },
+   {
+    "name": "Entry into South American copper mining with high-chrome grinding media (Chile customer)",
+    "kind": "geography",
+    "what": "In late 2025 AIA won its first major high-chrome grinding media contract in South America, from a Chilean copper miner. It is an 18-month order for about 22,000-23,000 tonnes worth about US$33 million. Management called it the first high-chrome customer in that region's copper market, where forged media dominates. Supplies started in Q3 FY26 at about 3,000-3,500 tonnes a quarter. However, the mine stopped production for almost two months in Q2 FY27, which cut dispatches.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Order announced in the November 2025 call; dispatches from October 2025 and invoicing from early 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 280.5,
+     "capex_cr": null,
+     "target": "About 12,000-15,000 tonnes a year from this customer; 'we are pretty confident that it should continue on a recurring basis'.",
+     "market": "Forged players sell close to 700,000-800,000 tonnes in the region."
+    },
+    "numbers_note": "US$33 million converted at 85 per US$ (no rate given in the document) = ₹280.5 crore. A questioner in T2 put it at around ₹300 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "US$33 million over 18 months is about US$22 million (about ₹187 crore) a year, or roughly 4% of trailing sales of ₹4,614 crore. Alternatively, 12,000-15,000 tonnes a year at the stated grinding-media realisation of ₹100-110/kg is roughly ₹130-165 crore.",
+    "earnings_effect": "Grinding media sells at the low end of AIA's ₹100-350/kg realisation range. Management says more grinding media in the mix would lower operating margin as a percentage, to around 24-26%, while raising absolute profit.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "One Chile, very important customer, where the order size is 18 months is about 22,000 to 23,000 tons and about $33 million order."
+     },
+     {
+      "doc": "T2",
+      "quote": "That is adding to I think about 3,000 tons."
+     },
+     {
+      "doc": "T1",
+      "quote": "because in this particular quarter for almost 2 months, that mine had stopped production."
+     }
+    ],
+    "watch": "This is still one customer, and no further South American grinding-media conversions have been announced."
+   },
+   {
+    "name": "First manufacturing plants outside India (Ghana and China)",
+    "kind": "capacity",
+    "what": "AIA plans modular plants in Ghana and China to shorten shipping times to customers. Together they are about 100,000 tonnes of planned capacity. Land has been procured and the site developed in Ghana, pending government clearances, and a small lab has been set up in China. In November 2026 both projects remained on hold for at least one more quarter.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Intention announced before November 2025; Ghana land procured by January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In January 2026: both facilities in place over the next 1.5 to 2 years. Now on hold, with reconsideration 'hopefully by end of next quarter'.",
+     "market": null
+    },
+    "numbers_note": "No capex figure is given for these plants.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These plants add capacity rather than new demand. Indian capacity is only about 55-60% used, and no sales are tied to them.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So right now, for one more quarter we are still maintaining the position of putting this Ghana, China right now on hold, though very honestly, we are going to reconsider this very soon."
+     },
+     {
+      "doc": "T3",
+      "quote": "Simultaneously, 100,000 tons capacity which we were planning between Ghana and China."
+     }
+    ],
+    "watch": "The projects have been slowed and then paused, and may not proceed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-11-07",
+    "what": "18-month contract for about 22,000-23,000 tonnes of high-chrome grinding media",
+    "customer": "Unnamed Chilean copper mine",
+    "value_cr": 280.5,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "One Chile, very important customer, where the order size is 18 months is about 22,000 to 23,000 tons and about $33 million order."
+   },
+   {
+    "date": "2026-05-26",
+    "what": "Order for a second mill conversion after a successful liner/NGDS trial",
+    "customer": "Unnamed large South American mine",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "after the successful trial in one of their mines, they have immediately also given us the order for the second mine conversion."
+   },
+   {
+    "date": "2026-11-03",
+    "what": "Reasonably large orders received in the last month of Q2 FY27, under long-term contracts",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "And therefore, the order book has really actually gone up a little bit."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1071,
+   "as_of": "2026-10-01",
+   "doc": "P1",
+   "quote": "Order book as at 1st October 2026: Rs. 1071 Crores."
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-10",
+    "kind": "acquisition",
+    "with": "Vega MPS Pty Limited, Australia (via wholly owned subsidiary Vega Industries (Middle East) FZC)",
+    "what": "Acquired a further 14% stake, completing the planned 70% holding",
+    "opens": "A small design-focused subsidiary in Australia, which management describes as a design-focused company",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "Vega ME has further acquired additional 14% stake in VMPS, Australia at a total consideration of AUD 5,639,184."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Export freight costs rose steeply, to about 10% of sales in Q2 FY27 against a normal 7-8%. This was driven by Red Sea and Hormuz disruptions and partly not passed through to customers.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The primary reason for this decline on an operating EBITDA level basis is a steep increase in the cost of export freight, which has grown by over 3.5% in Q2 and H1 of this year on a Y-o-Y basis."
+   },
+   {
+    "condition": "Mexico imposed a 50% import duty on most countries including India, costing some volume (peak under about 7,000-10,000 tonnes a year).",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I think there's a 50% duty on imports from most countries into Mexico, including from India."
+   },
+   {
+    "condition": "US imports face Section 232 duties plus anti-dumping duties; customers are still paying the duty.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Secondly, the duty structure currently is under Section 232 plus the antidumping part."
+   },
+   {
+    "condition": "Copper supply is tight and ore grades are falling, which raises miners' interest in throughput-improving solutions.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "Copper looks to be in a structural bull run."
+   },
+   {
+    "condition": "Rupee depreciation, from about 80 toward 95 per US$, lets the company keep part of the gain for a quarter or two before prices reset.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "So, for us, a depreciating currency is better than an appreciating currency because we get to keep some."
+   }
+  ],
+  "summary": "AIA's core business is unchanged: volumes are flat at about 250,000-260,000 tonnes a year, and the latest quarter showed a margin squeeze from freight. What is new is a push to sell a liner, discharge-system (NGDS) and grinding-media package to large gold and copper mines, especially in South America. The first concrete result is a Chilean high-chrome grinding media order of about US$33 million (about ₹280 crore at 85/US$) over 18 months, adding about 3,000-3,500 tonnes a quarter, worth roughly 4% of sales a year. Separately, a successful NGDS trial at one large South American mine led to a second-mill order, but its value is not disclosed. Management cites a market of 800,000 to 1 million tonnes. In November 2026, however, it said other large-mine trials were delayed or redesigned and declined to give timing, offering only an internal (non-guidance) hope of 25,000-30,000 extra tonnes a year in FY28 and FY29. Management says the solution sales carry a margin profile similar to today's. A heavier grinding-media mix could lower operating margin percentage toward 24-26% while raising absolute profit. Planned plants in Ghana and China remain on hold, and the order book stands at ₹1,071 crore.",
+  "nothing_new_because": null
+ }
+}

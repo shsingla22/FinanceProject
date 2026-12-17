@@ -1,0 +1,841 @@
+{
+ "symbol": "NH",
+ "stamp": "3534c55ca646a11ed1cad6421f055abd",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:51:38",
+ "usage": {
+  "input": 145061,
+  "output": 13722,
+  "seconds": 112
+ },
+ "cost_usd": 0.854684,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 10273.0,
+   "sales_prev_ttm_cr": 5961.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2844.0,
+   "sales_growth_latest_quarter": 0.7299270072992701,
+   "opm_pct": 19.0,
+   "industry": "Hospital",
+   "broad_industry": "Healthcare Services",
+   "market_value_rank": 237
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852295",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106735299",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652553",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106543774",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106453168",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106839373",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106837224",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — the approval of the unaudited financial results for the quarter and half year ended September 30, 2025 at the Board meeting held on November 14, 2025.",
+    "doc_id": "106445465",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"Press Release for the quarter and half year ended September 30, 2025\".",
+    "doc_id": "106445498",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Narayana Hrudayalaya Ltd. has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106445521",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Action(s) initiated or orders passed — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 -Imposition of GST Penalty",
+    "doc_id": "106459301",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Outcome of Board Meeting — Board meeting held on December 12, 2025 regarding Approval of the Scheme of Arrangement between NH Integrated Care Private Limited( Demerged Company/NHIC ), Narayana Hrudayalaya Limited ( ResultingCompany/NHL ) and their respective Shareholders and Creditors under Sections 230 to232 and other applicable provisions of the Companies Act, 2013 ( Scheme )",
+    "doc_id": "106467393",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Demerger — Approval of the Scheme of Arrangement between NH Integrated Care Private Limited ( Demerged Company/NHIC ), Narayana Hrudayalaya Limited ( Resulting Company/NHL ) and their respective Shareholders and Creditors under Sections 230 to 232 and other applicable provisions of the Companies Act, 2013 ( Scheme )",
+    "doc_id": "106467399",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — the notice of a meeting of Secured creditors of the Company, proposed to be held on January 19, 2026, pursuant to the directions of the Hon ble National Company Law Tribunal, Bengaluru Bench",
+    "doc_id": "106471675",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — the notice of a meeting of Unsecured Loan Creditors of the Company, proposed to be held on January 19, 2026, pursuant to the directions of the Hon ble National Company Law Tribunal, Bengaluru Bench",
+    "doc_id": "106471678",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — the notice of a meeting of Unsecured Trade Creditors of the Company, proposed to be held on January 19, 2026, pursuant to the directions of the Hon ble National Company Law Tribunal, Bengaluru Bench",
+    "doc_id": "106471682",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Acquisition — Incorporation of a Wholly Owned Subsidiary (WOS)",
+    "doc_id": "106499614",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — Summary of proceedings of the General Meeting of the Equity Shareholders, Secured Creditors, Unsecured Loan Creditors and Unsecured Trade Creditors of the Company held on Jan 19, 2026 pursuant to the Order dated Dec 2, 2025 by the Hon'ble NCLT, Bengaluru",
+    "doc_id": "106501195",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — submission of the Scrutinizer s Report for the General Meeting of the Equity Shareholders, Secured Creditors, Unsecured Loan Creditors and Unsecured Trade Creditors of the Company held on January 19, 2026, convened pursuant to the Order dated December 2, 2025 of the Hon ble NCLT, Bengaluru, along with the voting results",
+    "doc_id": "106503664",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Narayana Hrudayalaya Ltd. has submitted to the Exchange, the unaudited Standalone and Consolidated financial results for the quarter and period ended December 31, 2025 approved by the Board at its meeting held on February 13, 2026.",
+    "doc_id": "106534436",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — the approval of the Unaudited Standalone and Consolidated Financial Results for the quarter and period ended December 31, 2025 at its Board meeting held on February 13, 2026.",
+    "doc_id": "106534447",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Press Release for the quarter ended December 31, 2025.\".",
+    "doc_id": "106534600",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — purchase of Immovable Property at Bengaluru",
+    "doc_id": "106541294",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — notice of a meeting of Secured creditors of the Company, proposed to be held on April 02, 2026, pursuant to the directions of the Hon'ble National Company Law Tribunal, Bengaluru Bench",
+    "doc_id": "106545850",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — notice of a meeting of Unsecured creditors of the Company, proposed to be held on April 02, 2026, pursuant to the directions of the Hon'ble National Company Law Tribunal, Bengaluru Bench",
+    "doc_id": "106545852",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — Incorporation of a wholly-owned subsidiary by a step-down subsidiary of the company in the United Kingdom",
+    "doc_id": "106557251",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)- Clarification on news articles published in mainstream media",
+    "doc_id": "106571986",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — Summary of proceedings of the General Meeting of the Equity Shareholders, Secured Creditors, Unsecured Creditors of the Company held on April 02 2026 pursuant to the Order dated February 13, 2026 by the Hon'ble NCLT, Bengaluru",
+    "doc_id": "106578419",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — submission of the Scrutinizer's Report for the General Meeting of the Equity Shareholders, Secured Creditors, Unsecured Creditors of the Company held on April 02, 2026, convened pursuant to the Order dated Feb 13, 2026 of the Hon ble NCLT, Bengaluru, along with the voting results",
+    "doc_id": "106579433",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — submission of the revised Scrutinizer's Report for the General Meeting of the Equity Shareholders, held on April 02, 2026, convened pursuant to the Order dated Feb 13, 2026 of the Hon'ble NCLT, Bengaluru, along with Scrutinizer's report of Secured Creditors, Unsecured Creditors of the Company.",
+    "doc_id": "106580762",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Narayana Hrudayalaya Ltd. has submitted to the Exchange, the financial results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106637181",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"Press Release for the year ended March 31, 2026\".",
+    "doc_id": "106637211",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106637214",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Annual General Meeting Scheduled to be held on August 14, 2026'.",
+    "doc_id": "106637240",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — the approval by the Board of directors and recommending to the shareholders for issuance of Debt Securities (secured or unsecured) including Non-Convertible Debentures (NCDs) not exceeding &#8377;1500 Crores.",
+    "doc_id": "106637248",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — the Annual General Meeting of the company scheduled to be held on August 14, 2026.",
+    "doc_id": "106637250",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Board comments on NSE Notice'.",
+    "doc_id": "106637268",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — Newspaper Advertisement for the notice to the shareholders for the Transfer of equity shares to Investor Education and Protection Fund (IEPF).",
+    "doc_id": "106662145",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — Communication sent to the Shareholders for Intimation of Tax Deduction at Source on Dividend",
+    "doc_id": "106672564",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106708996",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — disptach of Letter to Shareholders regarding Weblink of 26th AGM Notice and Annual Report for FY 2025-26.",
+    "doc_id": "106717358",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Narayana Hrudayalaya Ltd. has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106719984",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"PRESS RELEASE Q1 FY27 Results\".",
+    "doc_id": "106720037",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — Intimation under Regulation 30 read with Para A of Part A of Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106798863",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Agreements — Intimation about execution of Operation and Management Agreement - Regulation 30 read with Schedule III Part A Para B of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106807165",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Commencement of commercial production/operations — Commencement of commercial operations of KS-Narayana Hospital, Banashankari, Bengaluru",
+    "doc_id": "106807251",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Narayana Hrudayalaya Ltd. has submitted to the Exchange, the financial results for the quarter and half-year ended September 30, 2026.",
+    "doc_id": "106837195",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Narayana Hrudayalaya Limited announces Q2 FY27 results\".",
+    "doc_id": "106837217",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — the appointment of the Statutory Auditors.",
+    "doc_id": "106837237",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Demerger — Filing of the Orderof the Hon ble National Company Law Tribunal, Bengaluru Bench sanctioning the Scheme ofArrangement between NH Integrated Care Private Limited (WOS) and NarayanaHrudayalaya Limited",
+    "doc_id": "106845914",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Conferment of the French National Order of Merit on Dr. Devi Prasad Shetty, Founder and Chairman'.",
+    "doc_id": "106848764",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Rumour Verification - Regulation 30(11) — Verification of market rumour under Regulation 30(11) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( LODR Regulations )",
+    "doc_id": "106867597",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Rumour Verification - Regulation 30(11) — Clarification on news item appearing in The Economic Times on November 24, 2026, and on movement in the price of the Company's equity shares- Regulation 30(11) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106870908",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — 'Intimation of Change in Address of the Corporate Office of the Registrar and Share Transfer Agent'.",
+    "doc_id": "106872653",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Demerger — Effective Date of the Scheme of Arrangement between NH Integrated Care Private Limited (WOS) and Narayana Hrudayalaya Limited and their respective Shareholders and Creditors",
+    "doc_id": "106874239",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Amalgamation/Merger — Amalgamation/Merger - Filing of the Order of the Hon ble National Company Law Tribunal, Bengaluru Bench sanctioning the Scheme of Arrangement between Meridian Medical Research and Hospital Limited and NarayanaHrudayalaya Limited and their respective shareholders and creditors.",
+    "doc_id": "106876827",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Narayana Hrudayalaya runs multi-specialty and tertiary-care hospitals. Most of its revenue comes from cardiac sciences, oncology and other high-end procedures, and its India network has about 5,600 operational beds, mainly in Bengaluru and Kolkata. Outside India it runs two hospitals and a health insurer in the Cayman Islands, and since November 2025 it owns Practice Plus Group, 13 UK facilities doing elective surgery mostly for the NHS. In Q1 FY27 India revenue was ₹1,324.7 crore, Cayman ₹551.4 crore and UK ₹825.7 crore, against consolidated revenue of ₹2,683.6 crore, which is after inter-company eliminations. That is roughly 49%, 21% and 31% of the total. Smaller lines are a hospital-promoted health insurer in India and integrated-care clinics, which are now being merged into the hospital business.",
+  "new": [
+   {
+    "name": "UK acquisition: Practice Plus Group",
+    "kind": "acquisition",
+    "what": "In November 2025 the company bought the hospital division of Practice Plus Group in the UK as a leveraged buyout: £150 million of debt sits in the target and the company put in £45 million of equity. The business is about 95% NHS-funded. Its EBITDA margin is low and has been falling: post-IFRS margin went from 10.5% in Q4 FY26 to 7.2% in Q2 FY27, and the unit made a net loss of £2.7 million in Q2 FY27. This is the main reason consolidated sales rose about 73% year on year.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Acquisition completed a few weeks before the 17 November 2025 call; first consolidated in Q3 FY26",
+    "numbers": {
+     "revenue_cr": 825.7,
+     "revenue_period": "Q1 FY27",
+     "share_of_sales_pct": 30.8,
+     "growth_pct": -0.9,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Shift the payer mix away from the NHS toward the closest peer's roughly 70% NHS share, which management expects to take 4 to 5 years. Evaluate returns over a 5 to 7-year horizon. UK margins will 'try to catch up more closer to where the market is than where the group is'.",
+     "market": null
+    },
+    "numbers_note": "Revenue of ₹825.7 crore is the Q1 FY27 UK figure from the press release (F036). Share of sales is that figure divided by Q1 FY27 consolidated revenue of ₹2,683.6 crore. Growth of -0.9% is the Q2 FY27 quarter-on-quarter change in GBP revenue (£64.4 million versus £65.0 million). No rupee value of the purchase price is given at a stated rate.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The UK already contributed ₹825.7 crore of ₹2,683.6 crore consolidated revenue in Q1 FY27, about 31%. Management expects GBP revenue to recover rather than shrink.",
+    "earnings_effect": "This is lower margin than the rest of the group, and the unit is loss-making at PAT level after interest and amortisation. The CFO says it dilutes group ROCE by about 4 to 5 percentage points, which she wants to bridge over about 5 years. Cost synergies are not yet showing in earnings because revenue has dipped.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And we saw in the U.K. and in the Caribbean an opportunity to expand our skill set and capabilities into a market where for the same amount of work, the realization is much, much larger than what is available in India."
+     },
+     {
+      "doc": "T2",
+      "quote": "Yes, the business we acquired was 95% NHS. That's definitely not good and not where we want it to be."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are still wrapping our hands around that and hope to get the revenue trajectory back to where it was just a few quarters ago."
+     }
+    ],
+    "watch": "Several risks are unproven: whether NHS contracting recovers, whether private (non-NHS) revenue can grow meaningfully, and whether margins can rise enough to service the £150 million debt."
+   },
+   {
+    "name": "Cayman Islands health insurance (CIHL)",
+    "kind": "business_line",
+    "what": "The company began selling employer-sponsored health insurance in the Cayman Islands in January 2025, alongside its two hospitals there, as an integrated payer-provider model. The book grew faster than planned, to about US$60 million of annualised premium. It then ran losses, which have since narrowed sharply through repricing and exiting poorly performing accounts.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "January 2025",
+    "numbers": {
+     "revenue_cr": 568.3,
+     "revenue_period": "annualised book of business as stated in August 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'Hopefully, even before that, we'll see negligible losses, and from July onwards we will have exited almost all unprofitable books.' The July referred to is the July 2027 repricing.",
+     "market": "Approximately USD 300-350 million including the government insurance (T5)"
+    },
+    "numbers_note": "US$60 million annualised converted at ₹94.71 per US$, the YTD FY27 rate used in the Q1 FY27 press release (F036). This is a run-rate, not reported revenue.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About ₹568 crore annualised against trailing four-quarter sales of ₹10,273 crore is roughly 5.5%. Management says it is not focusing on growth until losses come down.",
+    "earnings_effect": "Loss-making but improving. Quarterly losses fell from $5.4 million to $3.7 million to $1.1 million. The latest quarter was helped by seasonal deferral of elective care during summer school holidays, which management describes as a one-off.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "If you look at the quarterly trend of insurance losses, approximately, it was $5.4 million 2 quarters ago, $3.7 million in the previous quarter and $1.1 million this quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "The insurance company is not small anymore. I mean, it's looking at a USD60 million annualized book of business."
+     },
+     {
+      "doc": "T1",
+      "quote": "The big reset will happen in July 2027."
+     }
+    ],
+    "watch": "Claims volatility on a small island book could reverse the loss trend before the July 2027 repricing takes effect."
+   },
+   {
+    "name": "India health insurance (Narayana Health Insurance)",
+    "kind": "business_line",
+    "what": "Management describes this as the first health insurer in India promoted by a hospital group. It sells retail policies, largely to people who already have a relationship with NH, and group policies to small and medium employers. It started in Bengaluru and has extended to Kolkata, Raipur and Mysore. It is very small and loss-making, with a combined operating ratio of 282% in Q2 FY27.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "About 2.5 to 3 years before the latest call, according to an analyst on the call",
+    "numbers": {
+     "revenue_cr": 7.8,
+     "revenue_period": "Q2 FY27 gross written premium",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Gross written premium was ₹78 million in Q2 FY27 against ₹70 million in Q2 FY26. PAT was a loss of ₹151 million, about ₹15.1 crore; management separately put the quarterly loss at about ₹14 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Quarterly premium of ₹7.8 crore against quarterly sales of ₹2,844 crore is about 0.3%. No growth target is given.",
+    "earnings_effect": "Loss-making. The quarterly loss fell from about ₹19 crore to ₹14 crore. Management gives no breakeven date.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Health insurance is around INR14 crores and clinics around INR8 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "It is still too early to give you a time line in terms of what -- when it will break even, etcetera, but it is trending in the right direction when we look at claims ratios."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are the first health insurer that is promoted by a hospital."
+     }
+    ],
+    "watch": "The business has no breakeven timeline, its claims ratio was 159% in Q2 FY27, and an analyst noted that earlier timelines have already slipped."
+   },
+   {
+    "name": "Integrated-care clinics (NHIC)",
+    "kind": "business_line",
+    "what": "The company runs neighbourhood primary-care clinics with pharmacies and subscription plans, mainly in Bengaluru, and is expanding to Kolkata in FY27. Management says the clinics feed outpatient footfalls and high-end referrals to its hospitals. The clinic subsidiary has been demerged into the listed company; the scheme became effective in November 2026. Clinic results will no longer be reported separately.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "About 2.5 to 3 years ago, per the analyst on T1. Demerger approved by the board in December 2025 and effective November 2026.",
+    "numbers": {
+     "revenue_cr": 18.6,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'We have a plan to double the number of clinics that we currently have'",
+     "market": null
+    },
+    "numbers_note": "Clinic revenue of ₹186 million is read from the India revenue chart in P1, against ₹156 million in Q2 FY26. The quarterly loss was about ₹8 crore, down from ₹14 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹18.6 crore a quarter is under 1% of quarterly sales of ₹2,844 crore. Even if the clinic count doubles, direct revenue stays small; most of the value is in hospital referrals.",
+    "earnings_effect": "Loss-making, mainly from corporate overheads and new clinics. Each new clinic takes about 18 months to break even. The losses will now be absorbed into hospital margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are merging the clinic business into the hospital business, so going forward it will be useful to only look at the insurance number."
+     },
+     {
+      "doc": "T2",
+      "quote": "If you look at the data of clinics, clinics we do more or less, the total footfalls of patients in clinics is approximately 30% of the total OPD footfalls in the hospital."
+     },
+     {
+      "doc": "T3",
+      "quote": "Yes. The clinics, we are 11 clinics in Bangalore. We will be expanding in Bangalore. And this year, meaning FY27, we will also be expanding to Calcutta."
+     }
+    ],
+    "watch": "Once merged into the hospital business, the clinics' economics will no longer be visible."
+   },
+   {
+    "name": "First India bed additions since listing (₹3,000 crore programme)",
+    "kind": "capacity",
+    "what": "Management says the company has not added a single bed since listing. It is now running a roughly ₹3,000 crore programme to take bed capacity from 5,879 to about 7,834 by FY30. The projects are HSR Bangalore, Raipur expansion, Park Street Kolkata, Rajarhat Kolkata, and Central and South Bangalore. The first step, the 110-bed KS-Narayana Hospital at Banashankari in Bengaluru, began operations in October 2026.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Capex plan stated from FY26. Banashankari commenced 5 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3000,
+     "target": "Bed capacity target of 7,800+ (7,834) by FY30, with HSR, Raipur and Park Street due in FY28, Rajarhat and Central Bangalore in FY29, and South Bangalore in FY30",
+     "market": null
+    },
+    "numbers_note": "The P1 project table sums to ₹29,900 million, about ₹2,990 crore. Management describes it as about ₹3,000 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Beds rise by about 33%, from 5,879 to 7,834, but the documents give no revenue target for the new beds.",
+    "earnings_effect": "New-centre losses begin as hospitals open. Management says ROCE will be diluted during the expansion phase and that the new capacity should be ROCE-accretive in the long run.",
+    "evidence": [
+     {
+      "doc": "F039",
+      "quote": "The hospital has a capacity of 110 beds and is operated and managed by the Company under the said Agreement."
+     },
+     {
+      "doc": "T2",
+      "quote": "We've committed INR 3,000 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "One is just naturally construction cost today is 60% higher than it was 5 years ago."
+     }
+    ],
+    "watch": "Some partner projects have already slipped, and higher construction costs per bed may weaken returns."
+   },
+   {
+    "name": "Robotic and quaternary procedures lifting realisations",
+    "kind": "technology",
+    "what": "The company has scaled robotic cardiac surgery to about 100 cases a month in Bengaluru, along with TAVIs, transplants and bone marrow transplants. It plans four Da Vinci robots so that all its hospitals can do robotic surgery. Management credits this case mix for higher ARPOB and India hospital margins of about 26%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ramped up over the last several quarters, with about 97 robotic cardiac surgeries in September 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "ARPOB rose from ₹17.5 million to ₹19.5 million (annualised) year on year in Q2 FY27. This is not a separate revenue line.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is embedded in hospital revenue. The documents give no separate revenue for robotic or quaternary work.",
+    "earnings_effect": "Management says robotic surgery is done near break-even or at a loss at first, but the high-end case mix has lifted India hospital margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "ARPOB, as you said, has increased from INR17.5 million to INR19.5 million (annualised) year-on-year, as we focus more on high-end procedures and greater use of robotics."
+     },
+     {
+      "doc": "T3",
+      "quote": "So if you see that we have gone very high in the robotic cardiac surgery, we do almost 100 cases per month."
+     },
+     {
+      "doc": "T4",
+      "quote": "We plan for four Davinci robots so that all our hospitals become robotic surgery equipped."
+     }
+    ],
+    "watch": "Management itself does not target higher margins, and caps on oncology drug prices could offset some of the gains."
+   },
+   {
+    "name": "External sales of ATHMA / Medha hospital software",
+    "kind": "product",
+    "what": "The company set up two subsidiaries, Medha AI and Athma Health Tech, to sell its in-house hospital software to outside hospitals. It has won small contracts in Kenya and Saudi Arabia.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Mentioned in the November 2025 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says the revenue is not material and will grow very slowly.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "We created two SPVs called Medha AI and Athma Health Tech."
+     },
+     {
+      "doc": "T5",
+      "quote": "But I wouldn't say that this would be a massive and significant contributor to the overall top line."
+     }
+    ],
+    "watch": "This is a side business and may never become material."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Practice Plus Group (hospital division)",
+    "what": "A leveraged buyout of 13 UK elective-surgery facilities, funded with £150 million of debt and £45 million of equity",
+    "opens": "Entry to the UK market, with NHS and private elective surgery",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "So, GBP 150 million debt and GBP 45 million equity is what we have put in."
+   },
+   {
+    "date": "2026-10-05",
+    "kind": "partnership",
+    "with": "Mission of Mercy Hospital and Research Centre, and The Assemblies of God of North India",
+    "what": "An operation and management agreement for a hospital on Park Street, Kolkata (120 beds, ₹1,000 million project cost per P1)",
+    "opens": "More capacity in Kolkata without owning the asset",
+    "value_cr": 100,
+    "doc": "F038",
+    "quote": "the Company has entered into an Operation and Management Agreement with the Mission of Mercy Hospital and Research Centre"
+   },
+   {
+    "date": "2026-10-05",
+    "kind": "partnership",
+    "with": "Kammavari Sangham",
+    "what": "An operation and management agreement under which the 110-bed KS-Narayana Hospital at Banashankari, Bengaluru, began operating",
+    "opens": "The first new India beds in years",
+    "value_cr": null,
+    "doc": "F039",
+    "quote": "The hospital has a capacity of 110 beds and is operated and managed by the Company under the said Agreement."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Everhope Oncology",
+    "what": "A minority investment in a chain of chemotherapy day-care centres, which has in turn invested in SSO Oncology in Mumbai",
+    "opens": "Exposure to standalone oncology day-care",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "This is an investment we made in Everhope Oncology, where focus areas are creating chemo centers in Delhi."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Government price caps on some oncology drugs, effective 9 November",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Oncology is about 15% of India hospital revenue, and the drugs that have come under the cap are only a part of it."
+   },
+   {
+    "condition": "Slower NHS contracting for all private providers in the UK",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Separately, the NHS did slow down contracting for all providers in the market."
+   },
+   {
+    "condition": "Proposed IRDAI regulations allowing hospitals to act as an insurance distribution channel and lowering distribution costs",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "But based on what we are seeing at the moment, we think that the regulations will actually support our current strategy."
+   },
+   {
+    "condition": "New competing hospitals opening in Bengaluru",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "There is enhanced competition. A lot of new hospitals are coming out in Sarjapur area and in North Bangalore."
+   },
+   {
+    "condition": "Revision of CGHS reimbursement rates",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T5",
+    "quote": "But for us, for now, the ballpark number is INR 2.5 crore per month increase in pure revenues."
+   }
+  ],
+  "summary": "The biggest new thing is the UK acquisition of Practice Plus Group in November 2025. It already accounts for about 31% of consolidated revenue (₹825.7 crore in Q1 FY27) and explains most of the 73% year-on-year jump in sales. It is a low-margin, NHS-dependent business that is loss-making after interest, and its revenue and margins fell in the last two quarters. The second new thing is the Cayman health insurer started in January 2025. Its annualised book is about US$60 million, roughly ₹568 crore or about 5–6% of trailing sales, and its quarterly loss has narrowed from $5.4 million to $1.1 million, with a major repricing due in July 2027. India health insurance and the integrated-care clinics are each well under 1% of sales and together lose about ₹22 crore a quarter. The clinics are now merged into the hospital business, and the insurer has no breakeven date. At home, the company is starting its first bed additions since listing, a roughly ₹3,000 crore programme that lifts beds about a third by FY30, beginning with Banashankari in October 2026. This will bring new-centre losses and ROCE dilution before any payoff. Still unproven are whether the UK can shift its payer mix and lift margins, and whether both insurers can reach breakeven.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,719 @@
+{
+ "symbol": "MIDWESTLTD",
+ "stamp": "bce0ce9e595de88dcf0ccc67710faf4e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:12:15",
+ "usage": {
+  "input": 128827,
+  "output": 21726,
+  "seconds": 169
+ },
+ "cost_usd": 0.9498279999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 720.0,
+   "sales_prev_ttm_cr": 648.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 183.0,
+   "sales_growth_latest_quarter": 0.15094339622641506,
+   "opm_pct": 26.0,
+   "industry": "Granites & Marbles",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 978
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106863698",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106750859",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106649634",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539264",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450134",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-11",
+    "title": "Investor presentation",
+    "doc_id": "106855077",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106741579",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Midwest Limited has submitted to the Exchange, the unaudited financial results (standalone and consolidated) for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106440469",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Outcome of the Board Meeting - Financial Results'",
+    "doc_id": "106440856",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting - Incorporation of Wholly-Owned Subsidiary Company in Sierra Leone.",
+    "doc_id": "106490553",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Bagging/Receiving of orders/contracts — receiving a Quarry Lease Work Order from the Department of Mines & Geology, Government of Andhra Pradesh for extraction of Coloured Quartzite Blocks for a period of 30 years.",
+    "doc_id": "106490669",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting",
+    "doc_id": "106531735",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Awarding of order(s)/contract(s) — The Company has been selected as Lead Consortium Partner by Kerala Minerals and Metals Ltd. (KMML) for Strategic Rare Earth Elements Pilot Project.",
+    "doc_id": "106611583",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Press Release — Midwest Limited Selected as Lead Consortium Partner by Kerala Minerals and Metals Ltd. (KMML) for Strategic Rare Earth Elements Pilot Project",
+    "doc_id": "106611700",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Midwest Limited has submitted to the Exchange, the standalone and consolidated financial results for the period ended March 31, 2026.",
+    "doc_id": "106642314",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — Copy of Newspaper Publication with respect to unaudited financial results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106644868",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Press Release — a press release dated July 07, 2026, titled \"Midwest Limited along with Midwest Energy Limited and Non-Ferrous Materials Technology Development Technology Centre (NFTDC) has signed a Memorandum of Understanding with PT Perushaan Mineral Nasional (Persero), Indonesia''s state-owned strategic minerals enterprise\".",
+    "doc_id": "106689427",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Midwest Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106738866",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Bagging/Receiving of orders/contracts — the acceptance of the Letter(s) of Intent (LOI) for working of quarry leases in Andhra Pradesh on Raising-Cum-Sale Contract basis issued by The Andhra Pradesh Mineral Development Corporation Ltd. (APMDC).",
+    "doc_id": "106762821",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — '' Compliance with Regulation 36(1)(b) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106774983",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106801005",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Disruption of Operations — Disruption of Operations",
+    "doc_id": "106809786",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 15, 2026.",
+    "doc_id": "106819178",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Outcome of Board Meeting — Midwest Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106854437",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Midwest Limited mines and sells granite blocks, chiefly Black Galaxy and Absolute Black, from Andhra Pradesh and neighbouring states. Most of this goes to export markets led by China, and a growing share goes to domestic cutter factories. Since FY26 it also processes quartz into grit and powder for engineered-stone slab makers and solar-glass makers, and it makes diamond wire for its own use and for third parties (about ₹25 crore of sales in FY26). The company says 96% of revenue over FY23–FY26 came from granite blocks. In Q2 FY27 quartz was about ₹13.5 crore of ₹182.54 crore of consolidated sales and granite was the balance.",
+  "new": [
+   {
+    "name": "Quartz processing, Phase I (grit and powder for engineered stone and solar glass)",
+    "kind": "business_line",
+    "what": "This is a 303,600 tonne-a-year quartz processing plant in Andhra Pradesh, fed from the company's own quartz mines. It sells to engineered-stone slab makers and to solar-glass makers; the named solar-glass customers are Triveni and Gold Plus. After teething problems in FY26, volumes rose from roughly 4,000–5,000 tonnes in Q1 FY27 to about 16,000 tonnes in Q2 FY27, and management targets 25,000–30,000 tonnes in Q3 and 35,000–40,000 tonnes in Q4. The segment turned EBIT-positive in Q2 FY27.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Phase I commissioned in September 2025; full production from about April 2026",
+    "numbers": {
+     "revenue_cr": 13.5,
+     "revenue_period": "Q2 FY27 (quarter to September 2026)",
+     "share_of_sales_pct": 7.4,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 130,
+     "target": "around INR90 crores for this year on a comfort basis (FY27); Phase 1 approximately INR180 to INR200 crores in FY28",
+     "market": "Quartz demand for solar glass is expected to grow at a CAGR of 30.7-31.4%, reaching 1,840-2,000 KT by FY 2030 (CRISIL, cited in P1)"
+    },
+    "numbers_note": "The share of sales is 13.5 / 182.54 for Q2 FY27, calculated from the stated figures. The Phase I capex of about ₹130 crore is from T5. FY27 guidance was cut from ₹100–120 crore and 150,000 tonnes (T3/T2) to about 120,000 tonnes (T2) and then to about ₹90 crore (T1). Q1 FY27 quartz revenue is given as about ₹5 crore in T2 but about ₹3 crore in T1.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management expects about ₹180–200 crore from Phase I in FY28, against FY28 company revenue it puts at close to ₹950 crore, which is roughly 19–21%. Against the trailing ₹720 crore of sales it would be about 25–28%.",
+    "earnings_effect": "The segment was a drag in FY26, costing about ₹6 crore of profit, and earned about 12% EBITDA in H1 FY27. Management says margins will exceed granite's once volumes reach 15,000–18,000 tonnes a month, with quartz EBITDA a little above 30% in FY28 and a blended company margin of about 29–30%. It expects quartz to be PAT-positive for FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "INR13.5 crores to be specific, and balance is granite."
+     },
+     {
+      "doc": "P1",
+      "quote": "The Quartz business achieved EBIT profitability in Q2 FY27, with PAT profitability expected by the end of FY27."
+     },
+     {
+      "doc": "T2",
+      "quote": "By FY28 there will be full-fledged revenue which is coming from the quartz Phase 1, that will be approximately INR200 crores, INR180 to INR200."
+     }
+    ],
+    "watch": "Volume guidance has been cut twice, and the Q2 margin was helped by a one-off sale of contaminated material written off in Q1, so the profitable ramp to 15,000 tonnes a month is still unproven."
+   },
+   {
+    "name": "Quartz Phase II expansion with a High Purity Quartz (HPQ) line",
+    "kind": "capacity",
+    "what": "A second plant of about 300,000 tonnes a year will double quartz capacity to about 606,000 tonnes, with the product mix flipped towards solar grade (70% solar, 30% engineered stone). The company has also pulled an HPQ line of about 20,000 tonnes forward from a planned Phase III; HPQ serves solar crucibles, optical glass and semiconductors. Building work has started and machinery orders are being placed, funded from IPO proceeds. HPQ would be a new, higher-value product that management says few companies globally can make.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Construction started April 2026; HPQ added to the Phase II plan in early 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 120,
+     "target": "first phase by Q2 next year and maybe HPQ by Q3/Q4 next year; Phase 1 Phase 2 including HPQ close to around INR500 core to INR550 crores",
+     "market": null
+    },
+    "numbers_note": "Stated capex has moved between ₹120 crore (T1), ₹125 crore (T2) and ₹125–130 crore (T3). The ₹500–550 crore revenue figure is for Phases I and II plus HPQ together (T4); T4 also said Phases I and II alone would bring about ₹400 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Taking the stated ₹500–550 crore for all quartz and subtracting the ₹180–200 crore expected from Phase I leaves roughly ₹300–350 crore for Phase II and HPQ. That is about 14–17% of the roughly ₹2,100 crore of total sales management sketches for 3–4 years out. T2 expects only about four months of Phase II output in FY28.",
+    "earnings_effect": "Management expects quartz margins above granite's and describes HPQ as high value, but gives no separate margin for Phase II or HPQ.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, I think we are in line to commission this plant by next -- first phase by Q2 next year and maybe HPQ by Q3/Q4 next year, in between that."
+     },
+     {
+      "doc": "T1",
+      "quote": "And in reference of quartz, I think in the next four quarters, we'll be spending the entire INR120 crores to commission the Phase 2."
+     },
+     {
+      "doc": "T4",
+      "quote": "But overall you can look at the total size of this Phase 1 Phase 2 including HPQ close to around INR500 core to INR550 crores would be the tentative range on the top line."
+     }
+    ],
+    "watch": "Commissioning has slipped from Q4 FY27 (T3) to Q2 FY28 for the base plant and late FY28 for HPQ, and HPQ customer qualification is not yet proven."
+   },
+   {
+    "name": "Heavy mineral sands (ilmenite, rutile, zircon, monazite) in Sri Lanka",
+    "kind": "business_line",
+    "what": "The company holds four heavy-mineral-sand exploration licences in Sri Lanka. It plans a Phase I plant of about 150,000 tonnes a year producing titanium feedstock (ilmenite, rutile) plus zircon and garnet, and later rare earth oxides from by-product monazite. Sri Lanka finalised a new mining policy in 2026. The company is supplying final data for its mining licence and says it will get all permissions this quarter and start work next quarter.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Exploration licences held before the IPO; the start has been delayed through 2025–26 by Sri Lanka's policy reset",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 120,
+     "target": "Sri Lanka will contribute to around INR350 crores to INR400 crores of top line in Phase 1; monazite oxides another INR150 crores to INR180 crores; revenue expected in FY29",
+     "market": "Global consumption of titanium minerals ~8.5 MT, CAGR 3.1-3.5% (CRISIL, cited in P1)"
+    },
+    "numbers_note": "The capex was stated as about ₹120 crore in T2 and as ₹150–160 crore in T4, to be funded from internal accruals.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹350–400 crore of Phase I revenue is about 17–19% of the roughly ₹2,100 crore total management sketches for 3–4 years out (T3). Oxides could add ₹150–180 crore. Revenue is not expected before FY29.",
+    "earnings_effect": "Management says the project will be cash-flow positive from Phase I and points to a listed peer's EBITDA margin of 41–42%, suggesting it would lift group margins. No specific margin is guided.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Sri Lanka will contribute to around INR350 crores to INR400 crores of top line in Phase 1."
+     },
+     {
+      "doc": "T2",
+      "quote": "And we are estimating this in FY29, not in FY28."
+     },
+     {
+      "doc": "T1",
+      "quote": "We'll be getting all the permissions this quarter and start the work next quarter."
+     }
+    ],
+    "watch": "The mining licence is still not granted, and the timeline has repeatedly slipped (operations were said to be expected in FY2027 at the November 2025 call, now FY29)."
+   },
+   {
+    "name": "Rare earth oxide pilot plant with KMML (Kerala)",
+    "kind": "partnership",
+    "what": "The company was selected as lead consortium partner by Kerala Minerals and Metals Ltd, a Kerala government undertaking, to build a pilot plant that turns monazite-rich tailings into rare earth oxides. The company funds the plant, with about ₹20 crore budgeted. Management calls it the first private-sector project of its kind in India. A successful pilot could lead to a commercial plant. Progress has stalled because KMML has had no new management team since a change of state government.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Expression of interest in November 2025; selection announced 6 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 20,
+     "target": "KMML project once it's commercialized, I think there also we're looking at a revenue of close to INR200 crores",
+     "market": null
+    },
+    "numbers_note": "The ₹20 crore is the pilot budget. The capex for a commercial plant is not stated.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About ₹200 crore of commercial revenue is roughly 9–10% of the roughly ₹2,100 crore total management sketches for 3–4 years out. It depends on a commercial award that has not been made.",
+    "earnings_effect": "This is an investment phase with pilot spending only. Management says the pilot plant is mobile and could later move to Sri Lanka. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "F006",
+      "quote": "The Company has been selected as Lead Consortium Partner by Kerala Minerals and Metals Ltd. (KMML) for Strategic Rare Earth Elements Pilot Project."
+     },
+     {
+      "doc": "T3",
+      "quote": "KMML project once it's commercialized, I think there also we're looking at a revenue of close to INR200 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "So it's a government thing, we will not be able to give a time on that, but hopefully this quarter that thing should be resolved from their side, so we can move forward."
+     }
+    ],
+    "watch": "The project is on hold until KMML's new team is appointed, and moving to a commercial plant is not contracted."
+   },
+   {
+    "name": "Indonesia rare earths joint venture with PERMINAS",
+    "kind": "partnership",
+    "what": "In July 2026 Midwest, a promoter group company (Midwest Energy) and the technology centre NFTDC signed an MoU with Indonesia's state-owned minerals company PERMINAS. Midwest's planned joint venture would take ionic-clay deposits through to light and heavy rare earth oxides. Heavy rare earths are not available from Indian monazite, and management says they sell at four to five times the price of light rare earths. A Singapore holding subsidiary has been formed for the project, and management says it is on track to sign the definitive agreement this quarter.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "MoU signed July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY29 we should practicing in some numbers; plant build-out 12 to 15 months after JV formation",
+     "market": null
+    },
+    "numbers_note": "Capex is said to be higher than the Kerala project but is not quantified. Equity shares in the joint venture are undecided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says Indonesia could be much bigger than its other projects but gives no revenue, capacity or capex figure.",
+    "earnings_effect": "Management says heavy rare earth projects carry a significant margin profile, but there is no figure. Capex would be shared with PERMINAS.",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "Midwest Limited is pleased to announce that it has, together with Midwest Energy Limited and the Non-Ferrous Materials Technology Development Centre (\"NFTDC\"), signed a Memorandum of Understanding (\"MoU\") with PT Perusahaan Mineral Nasional (Persero) (\"PERMINAS\"), Indonesia's state-owned strategic minerals enterprise."
+     },
+     {
+      "doc": "T2",
+      "quote": "So this MOU is giving us access to not only light rare earths, but also heavy rare earths."
+     },
+     {
+      "doc": "T1",
+      "quote": "The -- on the PERMINAS, Indonesia, we are on track to sign the definitive agreement this quarter."
+     }
+    ],
+    "watch": "Only an MoU exists so far. The definitive agreement has already slipped a quarter from the T2 plan, and a promoter company sits alongside in the downstream magnet venture."
+   },
+   {
+    "name": "Branded Grey (coloured) quartzite from a new 30-year lease",
+    "kind": "product",
+    "what": "In January 2026 the company won a 30-year quarry lease over 21 hectares in Prakasam District for coloured quartzite blocks, aimed at replacing quartzite imported from Brazil. It is building an asset-light model in which it holds the brand and the exclusive mining rights. A job-working partner converts the stone into slabs and tiles, and the company's own dealers sell nationwide. Management says it will know within 9–12 months whether to push the model harder.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Lease commencing 6 January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "In T3 management answered a question about the 30-year lease won in January with a figure of ₹70–80 crore of revenue from 10,000–12,000 CBM. However, the answer describes a neighbouring block, which fits the new Black Galaxy mine better, so the figure is not attributed here.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or volume is clearly stated for the quartzite brand.",
+    "earnings_effect": "Not stated; management describes the model as asset-light, with control over the end price.",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "receiving a Quarry Lease Work Order from the Department of Mines & Geology, Government of Andhra Pradesh for extraction of Coloured Quartzite Blocks for a period of 30 years."
+     },
+     {
+      "doc": "T4",
+      "quote": "And this is to supplement the quartzite stone coming from Brazil into India today."
+     },
+     {
+      "doc": "T4",
+      "quote": "It's a Grey Quartzite, which is a unique material, unique like your Absolute Black and Black Galaxy."
+     }
+    ],
+    "watch": "A consumer-facing branded model is untested for the company, and no sales have been reported."
+   },
+   {
+    "name": "New granite customer classes: domestic cutter factories and North African block buyers",
+    "kind": "customer_class",
+    "what": "After India cut GST on natural stone, the company began selling to domestic cutter factories, which needed extra credit. The domestic share of sales has risen from about 40% (FY25). Algeria and Egypt have started buying blocks directly instead of slabs. This shifts a historically export-led, advance-backed business towards domestic, credit-based sales.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY26, following the GST cut",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "About ₹25 crore of additional receivables is attributed to the domestic credit push (T1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue split for these customers is given beyond the FY25 export/domestic split of 60/40.",
+    "earnings_effect": "Working capital rose to 127 days in H1 FY27 from 104 days and operating cash flow turned negative. Management says it will extend no further extra credit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So the domestic market, we have extended little credit, additional credit period that led to additional receivables."
+     },
+     {
+      "doc": "T3",
+      "quote": "And specifically, countries like Algeria and Egypt have started importing blocks which were otherwise importing slabs previously."
+     }
+    ],
+    "watch": "Domestic credit sales weaken the advance- and LC-backed cash profile the company has highlighted."
+   },
+   {
+    "name": "Electrification of the mining fleet and captive renewable power",
+    "kind": "technology",
+    "what": "The company has deployed 10 electric dump trucks and plans to convert the rest of its 50–60 truck fleet within 24 months. It is prototyping an electric excavator and has tied up group-captive renewable power for its mines at about ₹2 a unit below grid. This is a cost lever against diesel, which is about 13% of costs.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Funded from IPO proceeds (late 2025); trucks deployed by Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 27,
+     "target": "convert the entire fleet to electric trucks ... in the next 24 months",
+     "market": null
+    },
+    "numbers_note": "The ₹27 crore is the IPO allocation for EV dump trucks (T4). The stated savings are ₹2–2.5 crore a year from 10 trucks plus about ₹2 crore from captive power, giving about ₹4–5 crore a year.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This adds no sales. The stated savings of about ₹4–5 crore a year are under 1% of ₹720 crore of sales.",
+    "earnings_effect": "It lowers operating costs. Savings of about ₹4–5 crore a year so far, against trailing EBITDA of roughly ₹180 crore, would grow as the fleet converts.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have deployed 10 electric trucks, and which is expected to generate annual savings of INR2 crores to INR2.5 crores, while a group captive renewable energy arrangement is delivering savings of approximately INR2 per unit."
+     },
+     {
+      "doc": "T1",
+      "quote": "So this is for a 10-truck thing. So obviously we have a long way to go. I think we are at we operate around 60, around 50 to 60 trucks in just the granite mines."
+     }
+    ],
+    "watch": "The electric excavator is still a prototype, and heavy equipment such as wheel loaders will stay on diesel."
+   },
+   {
+    "name": "Sierra Leone heavy-mineral-sand exploration subsidiary",
+    "kind": "geography",
+    "what": "The company incorporated a wholly owned subsidiary in Sierra Leone in January 2026 to scout heavy-mineral-sand concessions with by-product monazite. Nothing has been acquired and spending is minimal.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "in the next two years we are looking at a good possibility of a asset there",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No concession, volume or revenue figure is stated.",
+    "earnings_effect": "Not stated; spending so far is minimal.",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "Outcome of Board Meeting - Incorporation of Wholly-Owned Subsidiary Company in Sierra Leone."
+     },
+     {
+      "doc": "T2",
+      "quote": "So this quarter there is no update and there is -- we have looked at a couple of concessions which had local issues, so we are still actively looking for there."
+     }
+    ],
+    "watch": "No concession has been secured, and the concessions examined so far had local issues."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-31",
+    "what": "Letters of intent to work three granite quarries (about 15.4 hectares in Chittoor and Srikakulam districts) on a raising-cum-sale contract basis",
+    "customer": "Andhra Pradesh Mineral Development Corporation (APMDC)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F012",
+    "quote": "Company has accepted the Letter(s) of Intent (LOI) for working of quarry leases in Andhra Pradesh on RaisingCum-Sale Contract basis issued by The Andhra Pradesh Mineral Development Corporation Ltd."
+   },
+   {
+    "date": "2026-05-06",
+    "what": "Selection as lead consortium partner for a rare earth elements pilot plant processing monazite-rich tailings",
+    "customer": "Kerala Minerals and Metals Ltd (KMML)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F006",
+    "quote": "The Company has been selected as Lead Consortium Partner by Kerala Minerals and Metals Ltd. (KMML) for Strategic Rare Earth Elements Pilot Project."
+   },
+   {
+    "date": "2026-01-07",
+    "what": "30-year quarry lease work order for coloured quartzite blocks over 21.012 hectares in Prakasam District",
+    "customer": "Department of Mines & Geology, Government of Andhra Pradesh",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "receiving a Quarry Lease Work Order from the Department of Mines & Geology, Government of Andhra Pradesh for extraction of Coloured Quartzite Blocks for a period of 30 years."
+   },
+   {
+    "date": null,
+    "what": "New 10.9-hectare Black Galaxy granite mine next to the existing operation, at a lower consideration than paid to APMDC",
+    "customer": "Government of Andhra Pradesh",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Another key update related to this: we got a new mine of 10.9-hectare Black Galaxy mine."
+   },
+   {
+    "date": null,
+    "what": "Second solar-glass customer for quartz, supplies starting in Q3 FY27, alongside Triveni",
+    "customer": "Gold Plus (Bellary)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We're already in talks and we already, I think, starting supplying this quarter also the second customer, which is Gold Plus in Bellary."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-07",
+    "kind": "mou",
+    "with": "PT Perusahaan Mineral Nasional (Persero) (PERMINAS), Indonesia, with Midwest Energy Limited and NFTDC",
+    "what": "MoU to develop critical minerals and rare earth resources in Indonesia; Midwest's planned joint venture covers mine to oxide",
+    "opens": "Access to Indonesian ionic-clay deposits carrying heavy rare earths (dysprosium, terbium) not available in India",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "Midwest Limited is pleased to announce that it has, together with Midwest Energy Limited and the Non-Ferrous Materials Technology Development Centre (\"NFTDC\"), signed a Memorandum of Understanding (\"MoU\") with PT Perusahaan Mineral Nasional (Persero) (\"PERMINAS\"), Indonesia's state-owned strategic minerals enterprise."
+   },
+   {
+    "date": "2026-05-06",
+    "kind": "partnership",
+    "with": "Kerala Minerals and Metals Ltd (KMML)",
+    "what": "Lead consortium partner for a rare earth elements pilot plant, with capital invested by Midwest",
+    "opens": "Entry into monazite-to-rare-earth-oxide processing in India, and a possible commercial plant",
+    "value_cr": 20,
+    "doc": "F006",
+    "quote": "The Company has been selected as Lead Consortium Partner by Kerala Minerals and Metals Ltd. (KMML) for Strategic Rare Earth Elements Pilot Project."
+   },
+   {
+    "date": "2026-07-07",
+    "kind": "technology_tie_up",
+    "with": "Non-Ferrous Materials Technology Development Centre (NFTDC)",
+    "what": "Technology partner in the Indonesia rare earth venture, without equity or capital",
+    "opens": "Rare earth processing know-how",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "NFTDC is just a technology partner, they will not be equity partners nor they will be contributing in terms of the capital."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Unnamed renewable energy supplier (group captive)",
+    "what": "Group-captive renewable power supply for mine electricity, about 6 MW tied up",
+    "opens": "Cheaper power for electrified mining, at about ₹2 a unit below grid",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "The electricity requirement for the mines has been tied up with a renewable energy supplier under a group captive arrangement, enabling the Company to achieve savings of approximately Rs. 2 per unit."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Unnamed equipment partner",
+    "what": "Prototyping an electric excavator in the mine",
+    "opens": "Electrification of the largest diesel user after trucks",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "And we have already found a partner and we are prototyping the first electric excavator in the mine as early as this quarter itself."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Unnamed job-working partner",
+    "what": "Converts the company's Grey Quartzite into slabs and tiles for sale through the company's own dealers",
+    "opens": "An asset-light branded stone model for the Indian market",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We have a job-working partner who will convert this into different products: slabs, tiles, any form, any shape and form, and then we actually have our own dealers nationwide distributing this product."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Diesel prices rose about 40%, from roughly ₹85–90 to ₹120–130 a litre. Diesel is about 13% of costs and the rise cut Q1 FY27 margin by 190 basis points. Management says the hit has been passed on through price increases that will not be rolled back.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In essence, the entire hit that we had because of the fuel increase, the cost increase from INR90 all the way to INR120, INR130 also, the 40% increase in fuel is completely passed on to the customers."
+   },
+   {
+    "condition": "The GST rate on natural stone was cut, which opened up domestic demand from cutter factories. T1 says the cut was from 12% to 5%; the November 2025 call (T5) said 18% to 5%.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So from 12% to 5%, the rate has been reduced."
+   },
+   {
+    "condition": "Rare earth oxides produced outside China command a premium because China is restricting supply and magnet production lines are being set up elsewhere.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So I think premium pricing in this space will keep continuing for 2 primary reasons."
+   },
+   {
+    "condition": "India's PLI scheme for permanent magnets will create domestic demand for 2,000–2,500 tonnes of oxides, against about 400–500 tonnes produced by IREL today.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "Because the PLI scheme is for five companies for 6,000 tons of permanent magnets, and 6,000 tons of permanent magnets will need around 2,000 to 2,500 tons of oxides."
+   },
+   {
+    "condition": "Solar-glass making is being localised in India, which lifts domestic demand for quartz grit.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "India currently imports 65% of its solar glass needs, but domestic supply is expected to rise to 70-80% by FY 2030"
+   }
+  ],
+  "summary": "Midwest is still overwhelmingly a granite-block miner; granite has been about 96% of revenue historically and about ₹169 crore of ₹182.5 crore in Q2 FY27. The one new business already in the numbers is quartz processing. It made ₹13.5 crore in Q2 FY27 (about 7% of sales), turned EBIT-positive and is guided to about ₹90 crore in FY27 and ₹180–200 crore in FY28, although guidance has been cut twice. Behind it sit Quartz Phase II with a High Purity Quartz line (₹120 crore capex, now due Q2–Q4 FY28) and three rare-earth and heavy-mineral-sand projects: Sri Lanka, KMML in Kerala and Indonesia with PERMINAS. Management sizes these at ₹350–400 crore for Sri Lanka Phase I, about ₹200 crore for a commercial KMML plant and an unquantified amount for Indonesia. Management's 3–4 year picture of about ₹1,000 crore from granite plus about ₹1,100 crore from new verticals would make the new businesses roughly half of sales. Management says each carries higher margins than granite, with quartz EBITDA above 30% and a blended 29–30% expected in FY28. None of the rare-earth or heavy-mineral-sand projects has a licence, a definitive agreement or revenue. Each has slipped repeatedly on government timelines, with Sri Lanka revenue moved from FY27 to FY29 and KMML stalled. Meanwhile, the domestic credit push has stretched working capital to 127 days and turned operating cash flow negative.",
+  "nothing_new_because": null
+ }
+}

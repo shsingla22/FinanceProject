@@ -177,17 +177,18 @@ From the documents:
 - *call of 28 Jul 2026* — “approximately 0.75% to 1% impact from shift towards offshore.”
 - *call of 28 Jul 2026* — “it is a $700 mn of net new business that we have won”
 
-**Across the industry** (Computers - Software & Consulting): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Computers - Software & Consulting): of the 25 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
+| 30 Apr 2026 | ownership: promoter exit | Shreyas Shibulal and his wife Bhairavi Madhusudhan Shibulal, son and daughter-in-law of co-founder S. D. Shibulal, were reclassified from promoter group to public. Together they held about 0.56%. Shareholders approved this at the June 23, 2026 AGM. No new promoter came in. | 50 |
 | 23 Jul 2026 | MD & CEO: announced, not yet effective | Ashiss Kumar Dash takes over from Salil Parekh (internal); Chief Executive Officer and Managing Director. end of term | 80 |
 
-From the filings: “Further, the Board approved its intention to appoint Ashiss Kumar Dash as the Chief Executive Officer and Managing Director of the Company with effect from April 1, 2027, upon fulfilment of all statutory requirements.”
+From the filings: “Therefore , the Applicants stand reclassified to ‘Public’ category with immediate effect.”
 
 ## A newer company
 

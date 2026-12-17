@@ -1,0 +1,810 @@
+{
+ "symbol": "SHADOWFAX",
+ "stamp": "5d25af5243f6bd35e1063b8a67731707",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:30:58",
+ "usage": {
+  "input": 108499,
+  "output": 16502,
+  "seconds": 127
+ },
+ "cost_usd": 0.7640359999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5293.0,
+   "sales_prev_ttm_cr": 3219.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1538.0,
+   "sales_growth_latest_quarter": 0.5661914460285133,
+   "opm_pct": 7.0,
+   "industry": "Logistics Solution Provider",
+   "broad_industry": "Transport Services",
+   "market_value_rank": 419
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106841839",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106727157",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106631266",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539595",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834179",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-31",
+    "title": "Investor presentation",
+    "doc_id": "106718846",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Intimation under Regulation 6(1) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106509969",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'Intimation under Regulation 8(2) of the Securities Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015-Code of Practices and Procedures for fair disclosure of Unpublished Price Sensitive Information",
+    "doc_id": "106512959",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — Intimation under Regulation 7(1) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106513614",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — Intimation under Regulation 30(5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements Regulations), 2015.",
+    "doc_id": "106513641",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Shadowfax Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106531537",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"Shadowfax Q3 FY26 Revenue Surges 65.5% YoY to &#8377;1,160 Cr; Adjusted EBITDA Expands to &#8377;49.4 Cr at 4.3% Margin with a 175% YoY growth, recording exceptional Market Share Gains\".",
+    "doc_id": "106531583",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Press Release — a press release dated February 26, 2026, titled \"Shadowfax Strengthens National Network with OneNCR Its Largest Automated Sortation Mega-Hub\".",
+    "doc_id": "106545472",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Approval of Postal Ballot Notice for amendment and ratification of ESOP Scheme'.",
+    "doc_id": "106577638",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Acquisition — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106592605",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Product launch — Launch of Shadowfax 360",
+    "doc_id": "106595220",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Press Release — a press release dated April 21, 2026, titled \"Press Release titled \"Shadowfax Launches 'Shadowfax 360' Digital Shipping Platform for SMEs and D2C Brands\".",
+    "doc_id": "106595223",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Shadowfax Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106622474",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Shadowfax Crosses &#8377;100 Cr Annual PAT Milestone; FY26, Revenue at &#8377;4,202 Cr (+69% YoY), Q4 Revenue Surges 74% YoY to &#8377;1,237 Cr with Adj. EBITDA Margin Expanding to 4.7%\".",
+    "doc_id": "106622542",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "News Verification — The Exchange has sought clarification from Shadowfax Technologies Limited with respect to recent news item captioned Flipkart likely to sell stake worth Rs 700 crore in Shadowfax Technologies. The response from the Company is awaited.",
+    "doc_id": "106696782",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Rumour Verification - Regulation 30(11) — Clarification/Confirmation on news item appearing in https://www.moneycontrol.com",
+    "doc_id": "106697015",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "News Verification — The Exchange has sought clarification from Shadowfax Technologies Limited with respect to recent news item captioned Flipkart likely to sell stake worth Rs 700 crore in Shadowfax Technologies. The response from the Company is attached.",
+    "doc_id": "106697183",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Shadowfax Technologies Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026",
+    "doc_id": "106718723",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Shadowfax Powers Ahead with 65% YoY Revenue Growth in Q1 FY27 - Revenue Surges to Rs. 1,358 Cr, Adj. EBITDA Margin Expands to 4.9% and PAT Hits an All-Time High of Rs. 65 Cr\".",
+    "doc_id": "106718786",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Resignation — Resignation of Mr. Nitesh Lohiya, Chief Product Officer who is categorized as Senior Management Personnel, of the Company w.e.f. the close of business hours on August 07, 2026",
+    "doc_id": "106719192",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106719567",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — letter providing a web link of the Annual Report for the Financial year 2025-26, is being sent to those shareholders who have not registered their email address with the Depositories.",
+    "doc_id": "106754869",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Press Release — a press release dated September 03, 2026, titled \"Shadowfax Expands Shadowfax 360 with Channel Partner Network; Targets 1,000 Partners over Three Years\".",
+    "doc_id": "106767406",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — 'Intimation regarding change of Corporate Identification Number (\"CIN\") of the Company'.",
+    "doc_id": "106817322",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — intimation on incorporation of Wholly Owned Subsidiary Company",
+    "doc_id": "106820060",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Shadowfax Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834074",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Shadowfax Crosses &#8377;1,500 Cr Quarterly Revenue in Q2 FY27 Revenue Grows 57% YoY to &#8377;1,538 Cr, Adj. EBITDA Margin, Expands to 5.0% and PAT at &#8377;68 Cr\".",
+    "doc_id": "106834117",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Appointment — Appointment of Mr. Abhinav Agarwal as Chief Product Officer of the Company w.e.f. November 23, 2026.",
+    "doc_id": "106868795",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Press Release — a press release dated November 23, 2026, titled \"Shadowfax Appoints Former Amazon Leader Abhinav Agarwal as Chief Product Officer to Drive AI and Platform Growth\".",
+    "doc_id": "106868893",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Acquisition — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106869897",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Press Release — a press release dated November 24, 2026, titled \" Shadowfax to Acquire WeFast, Marking Its Entry into India's Fast-Growing On-Demand Intra-City Logistics\".",
+    "doc_id": "106869899",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Updates — 'FAQs on proposed transaction for the purchase of Assets and Intellectual Property Rights from Incrin and Wefast'.",
+    "doc_id": "106870925",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Shadowfax is a technology-led third-party logistics company. It delivers parcels and orders for e-commerce marketplaces, quick-commerce and food-delivery platforms, D2C brands and small sellers across India, using a crowdsourced network of delivery partners (3.8 lakh in Q2 FY27) and leased sort centres. In Q2 FY27 revenue was ₹1,538 crore, up 57% year on year. Express Parcel (intercity e-commerce, including reverse pickups and same-day/next-day 'Prime') brought in ₹1,096 crore, about 71% of revenue. Hyperlocal (quick commerce, food, on-demand) brought in ₹341 crore, about 22%. Other Logistics Services (CriticaLog critical logistics, dark stores, insourced services) brought in ₹100 crore, about 6.5%. Adjusted EBITDA margin was 5.0% and PAT was ₹68 crore.",
+  "new": [
+   {
+    "name": "Amazon as a customer (Amazon Now quick commerce and Express)",
+    "kind": "customer_class",
+    "what": "Amazon had not been a customer because a competitor of Amazon was Shadowfax's strategic investor. That investor partly exited at the January 2026 IPO, and Amazon was then onboarded for both quick commerce (Amazon Now) and express parcels. Within about a year Amazon became one of Shadowfax's top five customers, and wallet share with Amazon Now rose 1.5x quarter on quarter in Q2 FY27. Management says the meaningful e-commerce ramp-up comes only in FY28.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Integrations completed around Q3 FY26 (call of 12 February 2026); operations with Amazon Now began in Q4 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "on the e-commerce side, one should expect a meaningful jump only to come in the next financial year",
+     "market": null
+    },
+    "numbers_note": "No revenue figure for Amazon is disclosed. The documents say only that it is a top-five customer.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Amazon is stated to be a top-five customer, but its revenue is not disclosed, so its share of sales cannot be sized from the documents.",
+    "earnings_effect": "Not stated for Amazon specifically.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our partnership with Amazon Now is also deeply strategic and continues to outperform our own expectations. Today, Amazon has entered into our top five customers."
+     },
+     {
+      "doc": "T1",
+      "quote": "As we have communicated earlier, on the e-commerce side, one should expect a meaningful jump only to come in the next financial year and not to build anything right now, because we are still in the ramp-up phase with Amazon."
+     },
+     {
+      "doc": "T4",
+      "quote": "The good news is that across both quick commerce as well as e-commerce, the integrations are done."
+     }
+    ],
+    "watch": "The express-parcel ramp with Amazon depends on integrations that are still pending, and management itself tells investors not to build anything in for now."
+   },
+   {
+    "name": "Dark stores for vertical quick commerce",
+    "kind": "business_line",
+    "what": "Shadowfax runs dark stores (in-store operations plus last-mile delivery) for category-specific quick-commerce brands such as fashion and beauty. It piloted about 15 stores, mostly in one city, before committing capital. It reached 47 stores by June 2026 and 70 by September 2026, across 9 cities, against a target of 100 in FY27. The business is reported within Other Logistics Services.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "First ventured about two years before May 2026; the 100-store plan was announced on 14 May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are going to set up about 100 dark stores in this financial year specifically for vertical quick commerce",
+     "market": "We believe vertical quick commerce can grow to 20%-25% of the overall quick commerce market"
+    },
+    "numbers_note": "In Q1 FY27, dark stores made up 10–12% of Other Logistics revenue of ₹89 crore. Management gives a range of ₹8–15 lakh of revenue per store per month. Dark stores are stated to be less than 10% of capex, against FY27 capex guidance of about ₹180–190 crore given in May.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "100 stores at the stated ₹8–15 lakh per store per month gives roughly ₹96–180 crore a year. That is about 2–3% of trailing sales of ₹5,293 crore.",
+    "earnings_effect": "Top stores run at about 20%+ gross margin, and a store takes 3–4 months to start making money. Management says the incremental margin it adds is good.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Good news is we have already opened 70 by the end of Q2 FY '27. This is across 9 cities, and this continues to exceed our expectations."
+     },
+     {
+      "doc": "T3",
+      "quote": "Today, our top stores, would be running at about 20% plus gross margins with a further space to expand as the dark store volumes go up."
+     },
+     {
+      "doc": "T2",
+      "quote": "Broadly, I can say about, all the stores put together would be contributing to about 10% to 12% of our other logistics services revenues."
+     }
+    ],
+    "watch": "The customers are young, venture-funded vertical brands, and management says it is too early to state an ROIC."
+   },
+   {
+    "name": "Micro-fulfillment centres (MFCs)",
+    "kind": "business_line",
+    "what": "This is a new business announced in October 2026. Shadowfax will run 40,000–50,000 sq ft warehouses close to demand, where 5–10 brands hold inventory together, and promise 8–12 hour delivery across a city using the existing Prime network. Management sees room for MFCs in 50 cities. It says 15–20% of the new footprint added in Q2 FY27 was dedicated to MFCs.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced on the Q2 FY27 call, 29 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We see room to open MFCs across 50 cities over the next few years.",
+     "market": null
+    },
+    "numbers_note": "MFC capex is included in the full-year capex guidance of 3.8–4.0% of revenue. No separate figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says only that revenue this year will be small. No revenue target or per-site economics are given.",
+    "earnings_effect": "An investment phase. Management will 'put capital behind it' while revenue stays small this year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We will be building the MFC business, over the next 6 to 12 months. Revenue this year is going to be small, but we will put capital behind it because our customers want it."
+     },
+     {
+      "doc": "P1",
+      "quote": "15-20% of new footprint this quarter dedicated to Micro-fulfillment Centers for D2C Brands and Vertical Platforms"
+     }
+    ],
+    "watch": "This is a warehousing model the company has not run before; brand demand and site utilisation are unproven."
+   },
+   {
+    "name": "Prime same-day/next-day delivery for D2C brands",
+    "kind": "product",
+    "what": "Prime offers same-day intracity and next-day intercity delivery across 120+ cities. The company says it is the only national-scale third-party network doing this. It has driven Shadowfax into D2C brands, a segment that was 'virtually non-existent' two years ago. D2C revenue grew 2.1x year on year in Q2 FY27 and D2C market share rose above 14%. Prime revenue grew 36% sequentially.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Started as an experiment a couple of years before 2026; D2C share was single digits in FY25.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 110,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "D2C is 25–30% of the 3PL revenue opportunity (company estimate)"
+    },
+    "numbers_note": "The 110% is year-on-year D2C revenue growth in Q2 FY27. In May 2026 management called D2C and SME 'a meaningful double digit' share of revenue but gave no exact split.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "D2C and SME are already described as a meaningful double-digit share of revenue and are growing at 2.1x year on year. D2C is put at 25–30% of the 3PL revenue opportunity.",
+    "earnings_effect": "Higher margin than enterprise work. D2C and SME pricing is 15–20% higher (20–25% according to the February 2026 call), and same-day realization is 15–20% higher on the same network.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our D2C business has more than doubled year-on-year. Our share of the D2C market rose 2 percentage points quarter-on-quarter to above 14% right now."
+     },
+     {
+      "doc": "T1",
+      "quote": "And this shows up in our realization, which is 15% to 20% higher for same-day delivery on the same network."
+     },
+     {
+      "doc": "T1",
+      "quote": "Within Express, Prime is scaling the fastest with Prime revenue growing 36% sequentially."
+     }
+    ],
+    "watch": "Express revenue per order has stayed flat because short-distance Prime orders carry lower realization, so the mix benefit to margins is not yet visible in revenue per order."
+   },
+   {
+    "name": "Shadowfax 360 self-serve platform for SMEs, with channel partners",
+    "kind": "product",
+    "what": "Shadowfax 360 is a self-serve shipping portal launched in April 2026, through which small sellers and D2C brands can onboard in minutes. It reached 6,700+ transacting sellers within about 200 days, two-thirds of them organic. In Q2 FY27 it added the ability to pick up from a seller's own location and still deliver same day or next day on marketplaces. A franchise-led channel partner network for offline SMEs was added in September 2026 and has 500+ partners, with a target of 1,000.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched April 2026 (F010); channel partner programme on 3 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Targets 1,000 Partners over Three Years",
+     "market": "India has 15 lakh+ sellers selling online today"
+    },
+    "numbers_note": "No revenue is disclosed for Shadowfax 360.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only seller counts are given (6,700+ of a stated 15 lakh+ online sellers). No revenue figure is given for the platform.",
+    "earnings_effect": "Customers outside the top 10 'pay higher realization', which management says lifts revenue quality.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Within just 200 days of launch, we now have more than 6,700 sellers ordering through the platform, and two-thirds of these came without any sales effort."
+     },
+     {
+      "doc": "T1",
+      "quote": "We now pick from a small seller's own location and still deliver same day or next day on those marketplaces."
+     },
+     {
+      "doc": "F022",
+      "quote": "Shadowfax Expands Shadowfax 360 with Channel Partner Network; Targets 1,000 Partners over Three Years"
+     }
+    ],
+    "watch": "The seller count is growing, but revenue per seller and the overall revenue contribution are not disclosed."
+   },
+   {
+    "name": "Prime Large (bulky and volumetric shipments, white goods)",
+    "kind": "product",
+    "what": "Prime Large delivers heavy and volumetric items such as furniture, luggage, mattresses and kitchen appliances using light commercial vehicles on the same network. It reached 10,000 pin codes in Q1 FY27 and the target was raised to 12,000. It crossed ₹100 crore of annualized revenue in Q2 FY27, up 33% quarter on quarter. White goods and value-added services are in pilot.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Volumetric supply chain launched about three quarters before February 2026; Prime Large was incubated in FY26.",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "annualized run rate, Q2 FY27",
+     "share_of_sales_pct": 1.9,
+     "growth_pct": 33,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We are now raising our FY27 target for Prime Large to 12,000 pin codes.",
+     "market": "Revenue TAM of ₹ 1,500-2,000 Cr"
+    },
+    "numbers_note": "The 1.9% share is ₹100 crore annualized run rate divided by trailing sales of ₹5,293 crore. The 33% growth is quarter on quarter. The company states a 6% market share.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The run rate is ₹100 crore (about 1.9% of sales) and growing 33% a quarter, against a stated TAM of ₹1,500–2,000 crore.",
+    "earnings_effect": "Higher realizations. Early on, large shipments raised lost-shipment costs, which management says it has since fixed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Prime Large, which is our business into bulky deliveries, has now crossed INR100 crores of annualized run rate. This has also grown 33% sequentially with white goods and value-added services entering into the pilot phase now."
+     },
+     {
+      "doc": "P1",
+      "quote": "Revenue TAM of ₹ 1,500-2,000 Cr"
+     }
+    ],
+    "watch": "Damage and loss rates in bulky categories pushed costs up when the line was launched, and white goods is still a pilot."
+   },
+   {
+    "name": "CriticaLog critical / high-value logistics",
+    "kind": "acquisition",
+    "what": "CriticaLog handles time-sensitive, high-value deliveries such as jewellery, luxury apparel and electronics, and serves 550+ customers. Shadowfax bought most of it in FY25 and took up the final equity tranche in April 2026, making it wholly owned. Management says cross-selling starts after about 12 months of integration, and one active customer conversation could lift CriticaLog revenue by mid-teen percentage points.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Acquired in Q4 FY25; became wholly owned from April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 48.155,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹48.155 crore (₹481.55 million) is the consideration for the first two tranches. CriticaLog revenue is not reported separately; it sits inside Other Logistics revenue of ₹100 crore in Q2 FY27, together with dark stores and insourced services.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The whole Other Logistics segment, which includes CriticaLog, was ₹100 crore of ₹1,538 crore (about 6.5%) in Q2 FY27, of which dark stores are a part. Management expects CriticaLog to grow faster than the core business after about 12 months.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This is also the reason we acquired CriticaLog, where we service time-critical requirements of more than 550 customers today."
+     },
+     {
+      "doc": "F009",
+      "quote": "In accordance with the said SPA the Company is now acquiring the remaining and last tranche of Equity shares of CIPL from the Founder of CIPL."
+     },
+     {
+      "doc": "T2",
+      "quote": "There is an active conversation, which can potentially increase the revenue of CriticaLog as an organization by mid-teen percentage points"
+     }
+    ],
+    "watch": "Sales cycles are 'phenomenally longer' and the faster growth depends on cross-selling that management places 12 months out."
+   },
+   {
+    "name": "WeFast / Borzo on-demand intra-city logistics",
+    "kind": "acquisition",
+    "what": "In November 2026 the board approved buying the India technology, software, IP and the BORZO trademark from Incrin (Cyprus), and the WeFast trademark from Wefast India, for USD 2.05 million. The company describes this as its entry into on-demand intra-city goods transportation.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval on 24 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 17.4,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "USD 2.05 million converted at 85 per US$ (no rate given in the document), giving about ₹17.4 crore. This is an asset and IP purchase; no revenue of the acquired business is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or target for the acquired business is given in the documents.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F030",
+      "quote": "Shadowfax to Acquire WeFast, Marking Its Entry into India’s Fast-Growing On-Demand Intra-City Logistics"
+     },
+     {
+      "doc": "F029",
+      "quote": "for a total consideration of USD 2,050,000 (US Dollars Two Million and Fifty Thousand only)"
+     }
+    ],
+    "watch": "Only technology and trademarks are being bought, so building a customer base and volume from them is unproven."
+   },
+   {
+    "name": "In-house AI for network routing and pickup quality control",
+    "kind": "technology",
+    "what": "Shadowfax built and deployed an AI engine that replans freight movement across the national network every day, ahead of the 2026 festive season. In reverse pickups, a Vision AI model checks items at the doorstep. A multilingual rider-support agent resolves about 97% of rider queries without a human. These tools target cost lines rather than new revenue.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Vision AI and the rider assistant were reported in Q1 FY27; the routing engine was deployed nationwide in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Historically, this cost used to be around 4.5% to 5%, and then our target was to bring it down to about 3.5% to 4% in the long run.",
+     "market": null
+    },
+    "numbers_note": "Lost-shipment and quality-check cost fell to 5.0% of revenue in Q2 FY27, from 8.6% a year earlier and 5.5% in Q1 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost-saving technology, not a revenue line.",
+    "earnings_effect": "Margin-positive. Management credits it for lower lost-shipment costs and expects lower cost per shipment and fuller vehicles from the routing engine over time.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So ahead of the season, we deployed an AI optimization engine across our network, completely built in-house and trained on our own operating history."
+     },
+     {
+      "doc": "T2",
+      "quote": "It is catching roughly 40% of bad pickups before they become losses, and all this is done at about 35 times lower inference cost than what a frontier model would charge us."
+     }
+    ],
+    "watch": "Management says the fast fall in lost-shipment cost will not repeat in the next two quarters, and the routing engine's savings are not yet shown in the numbers."
+   },
+   {
+    "name": "Large-format automated sort centres and capacity build-out",
+    "kind": "capacity",
+    "what": "Operations space grew from 47 lakh sq ft in March 2026 to 69 lakh sq ft in September 2026, and middle-mile space went from 24 to 34 lakh sq ft in Q2 alone. Large-format sort centres opened in NCR, Bengaluru and Surat, and OneNCR (₹50 crore, 48,000 shipments an hour) went live in February 2026. Two more mega sorters go live in Q4 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "OneNCR operational in February 2026; the largest-ever capacity addition was in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 108,
+     "target": "Full-year Capex likely to be 3.8-4.0% of Revenue.",
+     "market": null
+    },
+    "numbers_note": "₹108 crore is H1 FY27 total capex per the presentation; the cash-flow statement shows ₹146 crore of capex outflow including capital advances. OneNCR alone was about ₹50 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is capacity for the existing business, not a separate revenue line.",
+    "earnings_effect": "Near-term cost. Rent rose from 3.2% to 3.5% of revenue and depreciation increased. Management expects operating leverage later and margin gains of only 100–120 bps a year until FY28.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our total operating space expanded from 53 lakh square feet to 69 lakh square feet."
+     },
+     {
+      "doc": "T1",
+      "quote": "There are also two mega sorters and volume profilers, which are under completion, which will go live in quarter 4."
+     },
+     {
+      "doc": "F007",
+      "quote": "investment of approximately INR 50 Crore, this 2.1 lakh sq. ft. facility located in the NCR region"
+     }
+    ],
+    "watch": "The capacity was added ahead of festive volume, so it will weigh on margins if volume after the peak disappoints."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-02-12",
+    "what": "Onboarding of a large marketplace not previously served, for both quick commerce and e-commerce; later identified as Amazon, which became a top-five customer.",
+    "customer": "Amazon (Amazon Now and Express)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "The good news is that across both quick commerce as well as e-commerce, the integrations are done."
+   },
+   {
+    "date": "2026-07-31",
+    "what": "A large horizontal e-commerce customer onboarded for Prime Large bulky deliveries.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Onboarded one of India’s largest horizontal E-com"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-24",
+    "kind": "acquisition",
+    "with": "Incrin Limited (Cyprus) and Wefast India Private Limited",
+    "what": "Purchase of the India technology, software, IP and BORZO and WeFast trademarks.",
+    "opens": "Entry into on-demand intra-city goods logistics.",
+    "value_cr": 17.4,
+    "doc": "F029",
+    "quote": "for a total consideration of USD 2,050,000 (US Dollars Two Million and Fifty Thousand only)"
+   },
+   {
+    "date": "2026-04-17",
+    "kind": "acquisition",
+    "with": "Criticalog India Private Limited and its founders",
+    "what": "Acquisition of the final equity tranche, making CriticaLog wholly owned (₹48.155 crore was paid for the earlier tranches).",
+    "opens": "Full ownership of critical and high-value logistics serving 550+ customers.",
+    "value_cr": 48.155,
+    "doc": "F009",
+    "quote": "In accordance with the said SPA the Company is now acquiring the remaining and last tranche of Equity shares of CIPL from the Founder of CIPL."
+   },
+   {
+    "date": "2026-10-29",
+    "kind": "partnership",
+    "with": "Amazon (Amazon Now)",
+    "what": "Last-mile delivery partner for Amazon's quick-commerce business, alongside express parcels.",
+    "opens": "A large new customer in both hyperlocal and express.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Our partnership with Amazon Now is also deeply strategic and continues to outperform our own expectations."
+   },
+   {
+    "date": "2026-09-03",
+    "kind": "partnership",
+    "with": "Franchise channel partners",
+    "what": "An asset-light, franchise-led channel partner network attached to Shadowfax 360, with 500+ partners within 90 days of launch.",
+    "opens": "Access to offline small businesses.",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "Shadowfax Expands Shadowfax 360 with Channel Partner Network; Targets 1,000 Partners over Three Years"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Express parcel volumes are consolidating towards the two large national 3PLs as weaker players lose share; Shadowfax estimates its share at 29–31%.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "We have been seeing quarter-on-quarter, that the volumes are getting more and more consolidated between the two large 3PL networks that have held service levels at a national scale."
+   },
+   {
+    "condition": "Quick commerce keeps growing across all platforms, including e-commerce majors that outsource a significant share of deliveries to 3PLs.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "India's Quick Commerce continues to surprise and amaze us. Despite increasing competition, every single player continues to grow fast."
+   },
+   {
+    "condition": "Zero-commission, low-value food delivery models are lifting food order growth, and these orders carry longer distances and higher realization.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "with the advent of the 0% commission model in food delivery, we have seen a higher than before growth in our food delivery business"
+   },
+   {
+    "condition": "Diesel price increases and state minimum-wage hikes in Q1 FY27 raised costs; fuel is mostly passed through to customers.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "we have roughly taken about between INR2 crores to INR2.5 crores a month impact because of minimum wage impact coming from various states."
+   },
+   {
+    "condition": "AI shopping agents are emerging; management argues they favour sellers who can deliver fastest.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Today, in Bellandur, where we are all sitting, people now order through simple WhatsApp agents that search across platforms and websites to get them the best deal."
+   }
+  ],
+  "summary": "Shadowfax's core express and hyperlocal delivery business is growing about 57% a year, and several newer engines are now visible.\n\n- **Prime and D2C:** D2C revenue grew 2.1x year on year and D2C market share is above 14%. Management calls D2C and SME a meaningful double-digit share of revenue, at 15–20% higher realization.\n- **Prime Large:** bulky deliveries have reached a ₹100 crore annualized run rate (about 2% of sales), growing 33% a quarter against a stated TAM of ₹1,500–2,000 crore.\n- **Dark stores:** 70 stores are open, heading to 100. At the stated ₹8–15 lakh per store per month, 100 stores would be roughly 2–3% of sales, with top stores at 20%+ gross margin.\n- **Amazon:** a newly won customer, already in the top five. The express ramp is guided only for FY28.\n- **Shadowfax 360:** 6,700+ sellers, but no disclosed revenue.\n- **Still being built:** micro-fulfillment centres (announced October 2026, small revenue this year) and the WeFast/Borzo intra-city platform (about ₹17 crore, announced November 2026).\n\nThe main customer's share of revenue fell at least 3–4 percentage points in Q2. Earnings benefit from the higher-priced D2C and SME mix and from AI-led cuts in lost-shipment costs (5.0% of revenue versus 8.6% a year ago). Heavy capacity investment raised rent and depreciation, and management guides only 100–120 bps of yearly margin gain until FY28.\n\nOn guidance, the latest call keeps the long-term 27–30% growth guidance. It defers any change to the 38–40% FY27 guidance raised in July until after Q3. MFCs, WeFast, Shadowfax 360 economics and the Amazon express ramp all remain unproven.",
+  "nothing_new_because": null
+ }
+}

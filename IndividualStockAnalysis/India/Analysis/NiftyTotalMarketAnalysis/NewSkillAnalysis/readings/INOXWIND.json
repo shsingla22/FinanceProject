@@ -1,0 +1,693 @@
+{
+ "symbol": "INOXWIND",
+ "stamp": "57f503ad115c60df130893a6afe76ff3",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:52:41",
+ "usage": {
+  "input": 122252,
+  "output": 16031,
+  "seconds": 126
+ },
+ "cost_usd": 0.809628,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4619.0,
+   "sales_prev_ttm_cr": 4131.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1354.0,
+   "sales_growth_latest_quarter": 0.21000893655049158,
+   "opm_pct": 15.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 513
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106865318",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106739797",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652712",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540418",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451220",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106859296",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106731401",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Inox Wind secures a 100 MW order\".",
+    "doc_id": "106440907",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Inox Wind Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444402",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"IWL reports its strongest ever second quarter performance\".",
+    "doc_id": "106444491",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Appointment — Appointment of Mr Manoj Dixit as Whole-time Director of the company w.e.f. December 03, 2025.",
+    "doc_id": "106444816",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106447988",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Press Release — a press release dated November 19, 2025, titled \"Inox Wind & KP Energy to jointly develop 2.5 GW of wind projects across India\".",
+    "doc_id": "106449463",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Press Release (Revised) — a revised press release dated November 19, 2025, titled \"Inox Wind & KP Energy to jointly develop 2.5 GW of wind projects across India\".",
+    "doc_id": "106449465",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Press Release — a press release dated December 15, 2025, titled \"Inox Wind receives a 102.3 MW order from Aditya Birla Renewables\".",
+    "doc_id": "106467960",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Press Release — a press release dated December 16, 2025, titled \"Inox Wind secures a repeat 100 MW order from Jakson Green\".",
+    "doc_id": "106468947",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Press Release — a press release dated December 18, 2025, titled \"Hon ble Dy Chief Minister of Gujarat Inaugurates INOXGFL Group s Advanced Solar and Wind Manufacturing Facilities near Ahmedabad\".",
+    "doc_id": "106471881",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Inox Wind Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106533953",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"IWL delivers one of the strongest ever quarterly performance\".",
+    "doc_id": "106534039",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — grant of Stock Options under the Inox Wind - Employee Stock Option Scheme 2024",
+    "doc_id": "106534090",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — transmission of shares inter-se amongst the Promoter Group Members",
+    "doc_id": "106539413",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Press Release — a press release dated February 19, 2026, titled \"INOXGFL Group Companies Emerge as Successful Bidders for Wind World India s IPP and O&M Arms\".",
+    "doc_id": "106539756",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Inox Wind Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106647227",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Press Release — a press release dated Jun 16, 2026, titled \"Inox Wind Signs MoU with Inox Clean for the Supply of 1,500 MW of Wind Turbines\".",
+    "doc_id": "106664268",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Diversification/Disinvestment — Diversification/Disinvestment",
+    "doc_id": "106680130",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Inox Wind secures a 200 MW turnkey order from NLC India Limited\".",
+    "doc_id": "106714633",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Inox Wind Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106731350",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106731366",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — Disclosure under Regulation 7(2)(b) of the SEBI (Prohibition of Insider Trading) Regulations, 2015",
+    "doc_id": "106763033",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Press Release — a press release dated September 03, 2026, titled \"Press Release- Inox Wind secures repeat turnkey order from Indian Oil Corporation Limited.\"\".",
+    "doc_id": "106767282",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Press Release — Clarification on Press Release dated 3rd September, 2026 regarding 100 MW Order",
+    "doc_id": "106773706",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Inox Wind Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106859268",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 13, 2026.",
+    "doc_id": "106859310",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106860538",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Inox Wind makes and sells wind turbine generators, currently 2 MW and 3 MW class machines, with a 4.X MW class turbine in development. It sells them to PSUs, independent power producers, commercial and industrial buyers, retail customers and its group company Inox Clean, either as plain equipment supply or as end-to-end turnkey projects. EPC work and transformer manufacturing sit in its subsidiary Inox Renewable Solutions (IRSL). Renewable operation and maintenance (O&M) sits in its listed subsidiary Inox Green. Management said in May 2026 that revenue was 'about 10%' O&M and '90%' Inox Wind. In October 2026 the third-party order book was about 61% equipment supply and 39% turnkey, after a deliberate move away from turnkey work.",
+  "new": [
+   {
+    "name": "Wind World India O&M acquisition (4.5 GW) by Inox Green",
+    "kind": "acquisition",
+    "what": "Inox Green won the NCLT process for the O&M business of Wind World India (formerly Enercon India) and completed payment and transfer in Q2 FY27, through its subsidiary Vibhav Energy, which owns 75% of it. Part of the funding came from a ₹300 crore QIP in October 2026. The business earned ₹580 crore of revenue in FY26 and will be consolidated line by line from Q3 FY27. Management expects it to roughly double Inox Green's quarterly top line, adding about ₹120 crore in Q3.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Bid won in February 2026; NCLT approval by August 2026; payment completed and consolidation from Q3 FY27 (October–December 2026)",
+    "numbers": {
+     "revenue_cr": 580,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "margins upwards of 45% post-integration (opening remarks); 'that margins can go up to a 40% odd' within 'three to four quarters' (Q&A)",
+     "market": null
+    },
+    "numbers_note": "Inox Green owns 75% of the acquired business, so 25% goes to minority interest. Inox Wind itself held about 56% of Inox Green as of November 2025, before the October 2026 QIP. The ₹580 crore is the acquired business's own FY26 revenue, not yet in Inox Wind's reported sales.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹580 crore is about 12.6% of trailing sales of ₹4,619 crore. It would be about 7.7% of the ~₹7,500 crore FY28 revenue target, which three years out is the more relevant base. In May 2026 management said O&M as a whole could move to '18% to 20%' of revenue once both acquisitions are consolidated.",
+    "earnings_effect": "Margins are higher than the turbine business. The acquired portfolio currently earns about 25–30% EBITDA margin, against a target of 40–45%+ through cost cuts and value-added services, and Inox Green's EBITDA is close to its PBT. Management said consolidated Q2 FY27 EBITDA margin would have been ~20% instead of ~17% had this income been in the P&L.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Wind World did an annual revenue of INR580 crores in FY26."
+     },
+     {
+      "doc": "T1",
+      "quote": "In terms of Wind World, the margins which we expect currently is in the range of broadly 25%30% odd."
+     },
+     {
+      "doc": "T1",
+      "quote": "It owns 75% of the same."
+     }
+    ],
+    "watch": "The margin uplift from 25–30% to 40%+ is still a plan. The earlier Inox Green FY27 EBITDA guidance of ₹600 crore assumed both acquisitions from April 2026, and that guidance was not repeated in the latest call."
+   },
+   {
+    "name": "Second ~2 GW wind O&M portfolio acquisition",
+    "kind": "acquisition",
+    "what": "Inox Green has made an investment to acquire a further ~2 GW wind O&M portfolio, which management calls 'the other investment'. Completion depends on NCLT and other regulatory approvals. Management says these acquired portfolios come with owned substations, which makes customers sticky.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Investment made before FY26; completion now expected by March 2027 (earlier expected within 60–90 days of May 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expected to be consolidated post the receipt of regulatory approvals by Q4 FY27",
+     "market": null
+    },
+    "numbers_note": "No revenue figure is given for this portfolio alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue for this portfolio. Management only says the two acquired portfolios earn more per MW than Inox Green's organic wind book of ₹9–10 lakh per MW.",
+    "earnings_effect": "Management expects consolidated Inox Green EBITDA 'to increase further' once this is consolidated. In May 2026 it said both acquired portfolios earn roughly 50% EBITDA margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This includes the 4.5 GW Wind World India O&M portfolio, and additionally, approximately 2 GW wind O&M portfolio investment expected to be completed by March 2027."
+     },
+     {
+      "doc": "T1",
+      "quote": "The other investment is also expected to be consolidated post the receipt of regulatory approvals by Q4 FY27."
+     }
+    ],
+    "watch": "The timeline has already slipped from mid-2026 to March 2027 and still depends on NCLT approval."
+   },
+   {
+    "name": "Inox Clean (group IPP) as a large recurring customer",
+    "kind": "customer_class",
+    "what": "Inox Clean is the group's renewable power producer, controlled at promoter level. It plans 3 GW+ of capacity a year, of which 20–30% is expected to be wind. In June 2026 Inox Wind signed an MoU with it for 1.5 GW of turbines, and 500 MW of that is a firm order worth up to ₹3,500 crore. Management expects group demand to fill about a third of annual execution, with better payment discipline than some third parties.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Earlier ~500 MW orders were already in the book by May 2026; the 1.5 GW MoU was signed in June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 3500,
+     "capex_cr": null,
+     "target": "This would translate into almost 1/3 of our annual execution targets",
+     "market": "Inox Clean targets 14 GW of hybrid RE capacity by FY29, adding 3 GW+ annually, of which ~20–30% is wind"
+    },
+    "numbers_note": "₹3,500 crore is the stated upper value of the firm 500 MW tranche only. No value is stated for the remaining 1 GW of the MoU.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The firm tranche alone, up to ₹3,500 crore, equals about 76% of trailing sales of ₹4,619 crore, though it will be executed over more than a year. Management states group orders will be almost one third of annual execution.",
+    "earnings_effect": "Management says pricing is at arm's length with 'no preferential pricing'. The main benefit it cites is faster payment and a better working capital cycle rather than higher margin.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "IWL has signed an MOU for 1.5 GW with Inox Clean for supply of wind turbines, out of which a firm agreement has been signed for the first tranche of 500 MW for an amount of upto Rs. 3,500 crs"
+     },
+     {
+      "doc": "T3",
+      "quote": "This would translate into almost 1/3 of our annual execution targets, also helping to improve the working capital cycle."
+     },
+     {
+      "doc": "T2",
+      "quote": "So there's no preferential pricing for any customer, be it INOX Clean or any third party."
+     }
+    ],
+    "watch": "This is a related-party customer. Only 500 MW of the 1.5 GW is firm, and the business depends on Inox Clean's own funding and its IPO plans, which management declined to discuss."
+   },
+   {
+    "name": "4.X MW (4.45 MW) wind turbine platform",
+    "kind": "product",
+    "what": "This is a next-generation, larger turbine of 4.45 MW, a step up from the current 2 MW and 3 MW platforms. The prototype has been installed in Gujarat. The Rohika blade facility is geared to make its blades, and transformer capacity has been enhanced for it. Management expects it to help the company penetrate deeper into the market and improve margins.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Prototype installation planned for August 2026; installed by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "commercial launch is targeted by the end of financial year 2027",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order, revenue or volume figure is given for the 4.X platform specifically. Commercial sales are listed as a driver of the ~₹7,500 crore FY28 target.",
+    "earnings_effect": "Management says it should 'lead to margin improvements'; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The prototype has been installed, commissioning is expected shortly, and commercial launch is targeted by the end of financial year 2027."
+     },
+     {
+      "doc": "T3",
+      "quote": "This is expected to help us penetrate deeper, as well as lead to margin improvements."
+     }
+    ],
+    "watch": "The launch has slipped. In May 2026 it was due 'within this calendar year', and in August 2026 commercial activity was expected a month after the prototype; the target is now end-FY27, while peers already offer 5 MW-class machines."
+   },
+   {
+    "name": "IRSL power electronics and larger transformers",
+    "kind": "business_line",
+    "what": "Inox Renewable Solutions, the EPC subsidiary, already makes small transformers in Jaipur and has started commercial production of 4.9 MVA units. It plans to expand into 8–20 MVA and 100 MVA+ transformers, and into inverters, unit substations (USS) and electronic/energy control systems. IRSL is also heading for a separate listing after the demerger from Inox Green. This would take the group into power-equipment products sold beyond its own wind needs.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Transformer manufacturing began in FY26; power electronics plans announced in FY26–FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our USS is expected to be commercially launched in FY27.",
+     "market": null
+    },
+    "numbers_note": "The only capex figure given is about ₹200 crore for FY27 for the whole company, not for this line.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity value or order figures are stated for transformers or power electronics.",
+    "earnings_effect": "Management describes these as 'high value-added and high-margin' products with 'relatively short payback periods'. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Beyond transformers, we are also progressing with plans to manufacture high-value-added products such as inverters, unit substations, and electronic control systems."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have enhanced operational transformer manufacturing capacity to cater to the 4.X series and plan to expand into medium-sized transformers in the 8-20 MVA range and larger transformers."
+     },
+     {
+      "doc": "T2",
+      "quote": "Our USS is expected to be commercially launched in FY27."
+     }
+    ],
+    "watch": "Apart from small transformers, nothing has been sold yet, and there is no stated technology partner or order for inverters or USS."
+   },
+   {
+    "name": "Multi-brand O&M and life-extension services at Inox Green",
+    "kind": "product",
+    "what": "Inox Green is moving beyond servicing Inox turbines into servicing other makers' turbines, helped by an acquisition called I-Fox. It is also billing separately for turbine overhaul and life-extension packages aimed at taking turbine life to 35 years. These services are being rolled out across the acquired Wind World fleet, along with repowering opportunities.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Overhaul and life-extension offered from FY26; multi-brand and I-Fox mentioned in November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "In Q2 FY27, Inox Green's other income of ₹24 crore was roughly ₹10 crore treasury, with the balance from value-added services.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order figures are stated beyond the ~₹14 crore of quarterly value-added services income inside Inox Green's other income.",
+    "earnings_effect": "Management names value-added services as a lever for lifting O&M margins. No figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Just adding to that, other than organic growth, we are also getting into multi-brand. You know that we have acquired I-Fox, and we have a lot of multi-brand opportunities."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are also seeing good traction in value-added services, particularly wind turbine overhauling and life extension solutions."
+     }
+    ],
+    "watch": "No terms or size are disclosed for the I-Fox acquisition, and the first multi-brand order mentioned came from group company Inox Clean."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-06-16",
+    "what": "Firm first tranche of 500 MW wind turbines under a 1.5 GW MoU",
+    "customer": "Inox Clean (group company)",
+    "value_cr": 3500,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "IWL has signed an MOU for 1.5 GW with Inox Clean for supply of wind turbines, out of which a firm agreement has been signed for the first tranche of 500 MW for an amount of upto Rs. 3,500 crs"
+   },
+   {
+    "date": "2026-07-29",
+    "what": "200 MW turnkey wind project with post-commissioning O&M, to be commissioned in 24 months (repeat order)",
+    "customer": "NLC India Limited",
+    "value_cr": 1600,
+    "new_segment": false,
+    "doc": "F019",
+    "quote": "The order, with an approximate contract value of ₹1,600 crore, will be executed on a turnkey basis."
+   },
+   {
+    "date": null,
+    "what": "About 350 MW of orders in Q2 FY27 from NLC India, Terra Clean and an IPP, taking H1 FY27 inflows to ~1.85 GW",
+    "customer": "NLC India, Terra Clean, an IPP",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Inox Wind received approximately 350 MW of orders during Q2, taking H1 FY27 order inflows to approximately 1.85 GW."
+   },
+   {
+    "date": "2025-12-15",
+    "what": "102.3 MW supply of 3.3 MW turbines for projects in Karnataka (first order from this customer)",
+    "customer": "ABREL EPC Ltd. (Aditya Birla Renewables)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F008",
+    "quote": "today announced that it has secured a 102.3 MW order from ABREL EPC Ltd., a subsidiary of Aditya Birla Renewables Limited (ABReL)."
+   },
+   {
+    "date": "2026-09-03",
+    "what": "100 MW turnkey order (repeat)",
+    "customer": "Terra Clean Limited (wholly-owned subsidiary of Indian Oil Corporation)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F024",
+    "quote": "MW turnkey order has been received from Terra Clean Limited, a wholly-owned subsidiary of Indian Oil Corporation Limited (IOCL)"
+   },
+   {
+    "date": "2025-12-16",
+    "what": "Repeat 100 MW supply with limited-scope EPC and multi-year O&M in Gujarat",
+    "customer": "Jakson Green Ltd.",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F009",
+    "quote": "today announced that it has secured a repeat order from Jakson Green Ltd. (Jakson) for"
+   },
+   {
+    "date": "2025-11-13",
+    "what": "100 MW equipment supply of 3.3 MW turbines with limited-scope EPC and O&M in Gujarat",
+    "customer": "a leading green energy transition platform (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F001",
+    "quote": "today announced that it has secured a 100 MW equipment supply order from a leading"
+   }
+  ],
+  "order_book": {
+   "value_cr": 20000,
+   "as_of": "October 2026 (about 3.8 GW)",
+   "doc": "T1",
+   "quote": "So this INR20,000 plus kind of order book."
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-13",
+    "kind": "acquisition",
+    "with": "Wind World India (erstwhile Enercon India), O&M business",
+    "what": "Inox Green, through its 75%-owned subsidiary Vibhav Energy, completed payment for the ~4.5 GW Wind World O&M business under an NCLT-approved process.",
+    "opens": "A large third-party, non-Inox fleet that roughly doubles Inox Green's revenue, along with overhaul and repowering opportunities across that fleet.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Moving to Inox Green, we are pleased to announce that the NCLT-approved acquisition of Wind World India's approximately 4.5 gigawatt O&M portfolio has progressed to completion of the payment and transfer process during the quarter."
+   },
+   {
+    "date": "2026-06-16",
+    "kind": "mou",
+    "with": "Inox Clean Energy (group company)",
+    "what": "MoU for the supply of 1,500 MW of wind turbines, of which 500 MW is firm.",
+    "opens": "Recurring, multi-year captive demand from the group's IPP platform.",
+    "value_cr": 3500,
+    "doc": "F017",
+    "quote": "Inox Wind Signs MoU with Inox Clean for the Supply of 1,500 MW of Wind Turbines"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "A second ~2 GW wind O&M portfolio (unnamed)",
+    "what": "An investment to acquire a further ~2 GW of wind O&M assets, pending NCLT and regulatory approvals.",
+    "opens": "Further scale in third-party wind O&M for Inox Green.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "This includes the 4.5 GW Wind World India O&M portfolio, and additionally, approximately 2 GW wind O&M portfolio investment expected to be completed by March 2027."
+   },
+   {
+    "date": "2025-11-19",
+    "kind": "mou",
+    "with": "KP Energy Limited",
+    "what": "Exclusive MoU to jointly develop 2.5 GW of wind and hybrid projects. Inox Wind supplies turbines, IRSL does limited-scope EPC and Inox Green does O&M.",
+    "opens": "A framework pipeline of equipment-supply orders through a balance-of-plant partner.",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "Inox Wind & KP Energy enter into MoU to jointly develop 2.5 GW of wind projects"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "I-Fox",
+    "what": "An acquisition by the Inox Green side to enter multi-brand O&M.",
+    "opens": "O&M of turbines made by other manufacturers.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Just adding to that, other than organic growth, we are also getting into multi-brand. You know that we have acquired I-Fox, and we have a lot of multi-brand opportunities."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Commodity and raw material cost inflation from the West Asia war pulled Q2 FY27 EBITDA margin down to ~17%.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "It may be noted that we have seen an impact on margins this quarter, largely due to commodity and raw material price inflation on account of the West Asia war, creating temporary cost headwinds across the supply chain."
+   },
+   {
+    "condition": "Wind installations are rising: 3.2 GW in H1 FY27 and 7.5–8 GW expected in FY27, helped by FDRE, round-the-clock and hybrid tenders.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "As per the MNRE, approximately 7.5 gigawatt to 8 gigawatt of wind capacity addition is expected to take place in India in FY27."
+   },
+   {
+    "condition": "Power demand is at a multi-year high, up 15% year on year in Q2 FY27.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Power demand has remained extremely strong during the quarter, registering a 15% rise year-on-year."
+   },
+   {
+    "condition": "ALMM (domestic-content listing) rules for wind turbines and components favour the company's 80–90% indigenised supply chain.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The ALMM will bring the story for people who do not do this in India. But for us, this was an advantage to start with, and it will remain."
+   },
+   {
+    "condition": "New entrants into the third-party turbine market, such as Adani Wind, were raised by analysts; management says it sees no pricing pressure so far.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "But currently, just to speak to from that point of view, just by adding one or two players, what you mentioned, I do not see so much of pressure on the pricing as such."
+   }
+  ],
+  "summary": "The biggest new element is in O&M. Inox Green has completed the acquisition of Wind World India's 4.5 GW O&M business, consolidated from Q3 FY27, which had FY26 revenue of ₹580 crore, about 12.6% of Inox Wind's trailing sales of ₹4,619 crore. A further ~2 GW portfolio is pending NCLT approval, targeted for March 2027. The acquired business earns 25–30% EBITDA margin now, against a 40–45% target, well above the turbine business. Management says Q2 FY27 consolidated margin would have been ~20% rather than ~17% with it included, but 25% of its profit belongs to minority holders. On the turbine side, the group IPP Inox Clean is becoming an anchor customer: of a 1.5 GW MoU, 500 MW worth up to ₹3,500 crore is firm, and management expects group orders to be about a third of execution. Still in development are the 4.X MW turbine, whose commercial launch has slipped to end-FY27, and IRSL's move into larger transformers, inverters and unit substations. The core business has been reset rather than accelerated: the FY27 guidance of 75% growth with a 20–22% margin was withdrawn in November 2026, the order book was cut to ~3.8 GW (about ₹20,000 crore) after dropping turnkey orders, and the new target is ~₹7,500 crore of revenue in FY28 at ~20% margin. Unproven are the O&M margin uplift, the timing of the second acquisition, and the company's ability to hit guidance after repeated misses.",
+  "nothing_new_because": null
+ }
+}

@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## FINCABLES — Finolex Cables Ltd.
 
@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chief Executive Officer ("CEO")** | — (new seat) | Mahesh Viswanathan (internal; from 2026-06-01) | effective | 2026-05-28 |
+| **Chief Executive Officer ("CEO") of the Company** | — (new seat) | Mahesh Viswanathan (internal; from 2026-06-01) | effective | 2026-05-28 |
 
 - **Why the holder is leaving, in the filing's words:** “not stated”
-- In the documents: “Elevation of Mr. Mahesh Viswanathan currently designated as Dy. CEO & Chief Financial Officer (CFO) as Chief Executive Officer (“CEO”) of the Company with effect from 1st June 2026.” — [2026-05-28 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/FINCABLES_28052026173205_BM_Quick_Results_Signed_final.pdf) · [2026-05-28 Change in Management](https://nsearchives.nseindia.com/corporate/FINCABLES_28052026181724_BM_Intimation_Final_signed.pdf) · [2026-05-28 General Updates](https://nsearchives.nseindia.com/corporate/FINCABLES_28052026185207_BMIntimation-_Naik_signed.pdf)
+- In the documents: “Elevation of Mr. Mahesh Viswanathan currently designated as Dy. CEO & Chief Financial Officer (CFO) as Chief Executive Officer ("CEO") of the Company with effect from 1st June 2026.” — [2026-05-28 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/FINCABLES_28052026173205_BM_Quick_Results_Signed_final.pdf) · [2026-05-28 Change in Management](https://nsearchives.nseindia.com/corporate/FINCABLES_28052026181724_BM_Intimation_Final_signed.pdf) · [2026-05-28 General Updates](https://nsearchives.nseindia.com/corporate/FINCABLES_28052026185207_BMIntimation-_Naik_signed.pdf)
 
 *All 3 filing(s) read for the seats:* [2026-05-28 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/FINCABLES_28052026173205_BM_Quick_Results_Signed_final.pdf) · [2026-05-28 Change in Management](https://nsearchives.nseindia.com/corporate/FINCABLES_28052026181724_BM_Intimation_Final_signed.pdf) · [2026-05-28 General Updates](https://nsearchives.nseindia.com/corporate/FINCABLES_28052026185207_BMIntimation-_Naik_signed.pdf)
 
@@ -37,15 +37,13 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/FINCABLES.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹1,177.25 on 2026-05-27 (the close before) → ₹1,152.60 on 2026-11-26: **-2.1%**; Nifty 500 +4.9% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 No outgoing person or owner is named (a new seat, or the documents do not say).
 
 ### 4. Track record — the incoming management
 
-**Mahesh Viswanathan** — Chief Executive Officer ("CEO"). from: internal; experience: 43 years of post-qualification experience; qualifications: qualified Chartered Accountant.
+**Mahesh Viswanathan** — Chief Executive Officer ("CEO") of the Company. from: internal; experience: 43 years of post-qualification experience; qualifications: qualified Chartered Accountant.
 
 The filing's own profile: “Mr. Mahesh Viswanathan is a qualified Chartered Accountant and has 43 years of post-qualification experience. He has been working with the Company since last 18 years in various capacities including as Dy. CEO and CFO. His prior experience includes stints at Union Carbide India Ltd and Philips Electronics both in India and Overseas. During his earlier stints, he has handled internal audit, treasury, controllership function, mergers and acquisition. He is a proven business partner with ability to manage and engage with stakeholders in a multicultural environment.”
 

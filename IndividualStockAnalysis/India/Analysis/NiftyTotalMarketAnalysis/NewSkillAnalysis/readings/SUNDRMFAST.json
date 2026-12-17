@@ -1,0 +1,622 @@
+{
+ "symbol": "SUNDRMFAST",
+ "stamp": "28d5853a704274717219c17403ed22d4",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:07:40",
+ "usage": {
+  "input": 58861,
+  "output": 11892,
+  "seconds": 94
+ },
+ "cost_usd": 0.473284,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7064.0,
+   "sales_prev_ttm_cr": 6026.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1984.0,
+   "sales_growth_latest_quarter": 0.30440499671268895,
+   "opm_pct": 15.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 315
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847773",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734669",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106618861",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106519630",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — the receipt of order from Additional Commissioner of Central Tax and Central Exercise",
+    "doc_id": "106442455",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — outcome of the investors conference.",
+    "doc_id": "106448978",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Updates — 'Re-Lodgement Of Transfer Requests Of Physical Shares-Monthly Update'.",
+    "doc_id": "106460770",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Sundram Fasteners Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106510216",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — the outcome of the Board meeting held on January 28, 2026.",
+    "doc_id": "106510218",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Appointment — Appointment of Mr Suresh Krishna as Non- Executive Director of the company w.e.f. July 01, 2026.",
+    "doc_id": "106510231",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Appointment — Appointment of Ms Arathi Krishna as Managing Director of the company w.e.f. May 03, 2026.",
+    "doc_id": "106510236",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Appointment — Appointment of Mr K Balasubramaniam, Senior General Manager-Information Technology desginated as Senior Management Personnel of the company.",
+    "doc_id": "106510244",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106513335",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Updates — 'Intimation under Regulation 30 Read with Regulations 31(A)(8) of the SEBI (Lisitng Obligations and Disclosure Requirements) Regulations, 2015-Receipt of requests for reclassificaton from the Promoter Group category'.",
+    "doc_id": "106597345",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Sundram Fasteners Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106606412",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — the date of the 63rd Annual General Meeting of the Company",
+    "doc_id": "106606427",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — the approval of the Board of Directors for reclassificaiton of certain Promoter Group members into Public Category.",
+    "doc_id": "106606445",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — submission of application under Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106609991",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — Communication to shareholders on deduction of tax at source on dividend.",
+    "doc_id": "106612916",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — the communication being shared with the shareholders who have not registered their email addresses",
+    "doc_id": "106652238",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Sundram Fasteners Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106724782",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Updates — 'Intimation of receipt of approval for reclassification application of Promoter Group under Regulation 31A of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106790365",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — the proposed Board meeting to consider and declare the Interim Dividend for the financial year ending March 31, 2027.",
+    "doc_id": "106823925",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Sundram Fasteners Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106833049",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — Communication to the shareholders on deduction of tax at source on dividend.",
+    "doc_id": "106836945",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — receipt of order from Additional Commissioner of CGST and Central Excise.",
+    "doc_id": "106885085",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sundram Fasteners makes high-tensile fasteners, pumps and assemblies, cast and machined parts, cold-extruded and sintered (powder metal) parts, and hot-forged components. It sells mainly to vehicle and engine makers in India and abroad, and also to the aftermarket and to non-auto users. For FY26 management put fasteners at 40% to 42% of revenue, pumps and assemblies with cast and machined assemblies at 25% to 27%, cold-extruded and sinter metal parts at about 15%, and hot-forged and machined components at 12%. In the Q2 FY27 call, exports were said to be back to almost 30% of revenue, up from about 25%; the rest is domestic OE and aftermarket, and non-auto business makes up 35% to 37% of sales.",
+  "new": [
+   {
+    "name": "Wind energy fasteners (third phase of expansion)",
+    "kind": "business_line",
+    "what": "The company supplies fasteners to the wind energy industry. One expansion phase took this business from about ₹200 crore to about ₹350 crore a year. A third phase of investment is now under way and is meant to take annual revenue past ₹500 crore. Wind is the largest part of the company's push to raise non-auto business, which management aspires to take to 50% of sales.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Already running before FY26; the first expansion phase was completed by early 2026 and the third phase is ongoing as of October 2026.",
+    "numbers": {
+     "revenue_cr": 350,
+     "revenue_period": "annualised run rate stated in January and August 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "cross about INR500 crores of annual revenue with respect to wind energy",
+     "market": null
+    },
+    "numbers_note": "The latest call (T1) puts the investment at ₹70 to 80 crore; the August call (T2) said close to ₹100 crore. Because the documents give only ranges, capex is left null. The 30% growth figure comes from the January 2026 call.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A ₹500 crore target against trailing sales of ₹7,064 crore is about 7% of sales, and the current ₹350 crore run rate is about 5%.",
+    "earnings_effect": "Management says wind has been quite profitable in operations and returns, with operating leverage kicking in. It says non-auto business earns 100 to 200 basis points more than the automotive business.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "See, I think with respect to the investments in wind energy, I think the third phase of investment is ongoing. So that should see us cross about INR500 crores of annual revenue with respect to wind energy."
+     },
+     {
+      "doc": "T2",
+      "quote": "Today, we are having a further expansion of close to INR100 crores of investments. That should help us move from INR350 crores level on an annualized basis to INR500 crores level."
+     },
+     {
+      "doc": "T4",
+      "quote": "It is scaled up nicely and the operating leverage is kicking in there."
+     }
+    ],
+    "watch": "The ₹500 crore level depends on the new capacity being commissioned on time and on wind-industry demand holding up."
+   },
+   {
+    "name": "Aerospace fasteners",
+    "kind": "business_line",
+    "what": "The company makes fasteners from exotic materials for aerospace customers. It holds NADCAP and AS9100 approvals and supplies Hindustan Aeronautics, ISRO, General Electric's aviation business and a recent new customer, Skyroot Aerospace. Revenue was about ₹50 crore last year and management expects more than ₹100 crore this year. It is investing ₹30 to 40 crore in testing and other equipment to reach the next level.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built over the last few years; monthly revenue rose from about ₹2.5 to 3 crore towards ₹5 crore by January 2026.",
+    "numbers": {
+     "revenue_cr": 50,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "taking it to the next level of INR200 crores in the coming years (T1); earlier, in August 2026, INR500 crores level in 2-3 years",
+     "market": null
+    },
+    "numbers_note": "The capex is stated as a range of ₹30 to 40 crore, so it is left null. The latest call (T1) cut the multi-year aim to ₹200 crore from the ₹500 crore given in T2.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹200 crore against trailing sales of ₹7,064 crore is about 2.8%. Even the earlier ₹500 crore aim would be about 7%.",
+    "earnings_effect": "Management calls aerospace a high-margin business for the company, though it is still a small part of the total.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "With respect to aerospace, I think last year, whatever we have clocked at INR50 crores, and this year, we are looking at INR100 crores plus."
+     },
+     {
+      "doc": "T1",
+      "quote": "There, again, we have looked at investments for taking it to the next level of INR200 crores in the coming years."
+     },
+     {
+      "doc": "T4",
+      "quote": "One is the aerospace business, which is high margin business for us."
+     }
+    ],
+    "watch": "The target was cut from ₹500 crore to ₹200 crore between the August and October calls, and growth depends on approvals and on adding new aerospace customers."
+   },
+   {
+    "name": "US EV, plug-in hybrid and ICE programmes for General Motors and Stellantis",
+    "kind": "order",
+    "what": "The company won contracts covering EV, plug-in hybrid (PHEV) and ICE parts for North American carmakers General Motors and Stellantis, and it has the capacity in place. EV volumes have been cut back by these customers and are in a lull, but billing on the PHEV and ICE parts has started. Stellantis business is expected to rise from about ₹50 crore last year to ₹150 to 175 crore this year.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Capacity was completed before FY26. Billing picked up during FY27, while EV volumes were postponed.",
+    "numbers": {
+     "revenue_cr": 50,
+     "revenue_period": "FY26 (Stellantis business)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 4000,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "this year, we are looking at between INR150 crores to INR175 crores (Stellantis); earlier INR200-250 crores this year from GM and Stellantis combined; initial projections of INR750 crores at its peak",
+     "market": null
+    },
+    "numbers_note": "The ₹4,000 crore order book figure was stated by analysts on the calls and was not contradicted by management. Management said EV as a whole is 4% to 5% of company revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹150 to 250 crore this year is about 2% to 3.5% of ₹7,064 crore. The original ₹750 crore peak would be about 10%, but management now says EV is in a lull and the peak picture will be clearer only by the second half of next year.",
+    "earnings_effect": "Export products are said to earn more than 20% EBITDA, above the company average. With EV volumes delayed, the EV/powertrain lines were running at under 50% utilisation in January 2026.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So since this business is towards Stellantis, which was last year about INR50 crores or so, I think this year, we are looking at between INR150 crores to INR175 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "Yeah, we will take one year at a time, but in the initial projections we had even talked about INR750 crores at its peak, but we are happy to take this at this point in time."
+     },
+     {
+      "doc": "T3",
+      "quote": "So they have downsized their EV projections by 50%."
+     }
+    ],
+    "watch": "The EV portion of the contracts has been downsized and postponed by the customers, so the full order value may never be realised."
+   },
+   {
+    "name": "European customers (Garrett Motion turbocharger parts, ZF at Sri City)",
+    "kind": "geography",
+    "what": "To reduce its dependence on North America, the company has won European business. This includes machined turbocharger parts for Garrett Motion, won in at least two divisions, and supplies from its Sri City plant to ZF. It is also receiving RFQs (requests for quotation) from customers in Poland, Romania and Sweden. Europe's share of exports was put at about 25% in January 2026 and at under 20% in August 2026.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Recent business acquisitions mentioned in the January and August 2026 calls.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are working to increase the European presence",
+     "market": null
+    },
+    "numbers_note": "Europe's share of exports is stated inconsistently: about 25% in January 2026 (T4) and under 20% in August 2026 (T2).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Exports are almost 30% of sales and Europe is under 20% to 25% of exports, which makes Europe roughly 5% to 7.5% of total sales today.",
+    "earnings_effect": "Management says export margins are comparable whether the customer is in America or Europe, and that export products earn more than 20% EBITDA.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "One is on the machined parts for turbochargers from Garrett Motion. Also we are already, as you said, the Sri City is working with ZF."
+     },
+     {
+      "doc": "T2",
+      "quote": "Mukesh, it's sub 20%, and we are working to increase the European presence."
+     }
+    ],
+    "watch": "No values are given for the European wins, and many of the RFQs are not yet concluded."
+   },
+   {
+    "name": "Railway fasteners sold directly to the railways",
+    "kind": "customer_class",
+    "what": "Railway fasteners used to be sold through the company's retail and dealer network. The company is now qualifying to bid for railway tenders directly, helped by high-speed train and track modernisation programmes. Its tender hit rate is about 20%, and it is serving the orders it wins from existing capacity.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Direct tender participation was described in May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "That is INR 100 crores per annum",
+     "market": null
+    },
+    "numbers_note": "The current run rate is stated as ₹2 to 3 crore per month; management expects ₹8 to 10 crore per month by Q3/Q4.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹100 crore a year against ₹7,064 crore of sales is about 1.4%.",
+    "earnings_effect": "No new capex is needed. Management says non-auto business in general earns 100 to 200 basis points more than auto.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And the visibility where we are doing roughly about INR 2 crores to INR 3 crores per month. And I think we see a visibility of it taking up to INR 100 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "With respect to railways, I think for the tenders and orders which we are winning, we have been able to service with the existing capacity."
+     }
+    ],
+    "watch": "Growth depends on winning tenders at a hit rate of only about 20%."
+   },
+   {
+    "name": "Fasteners for Hyundai and Kia, helped by quality control orders",
+    "kind": "customer_class",
+    "what": "The government's BIS standards and quality control orders (QCOs) on fasteners have pushed OEMs that used to import fasteners to buy locally. Hyundai and Kia have given the company its first fastener orders; until now it supplied them only sintered metal components. Management sees more than ₹100 crore from this customer over two to three years.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Orders were mentioned in August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We should be looking at, say, INR100 crores plus from this customer.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹100 crore against ₹7,064 crore of sales is about 1.4%.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Thanks to the BIS and QCO, we have been working with the OEMs like Hyundai for getting entry into the fasteners, where they have been importing earlier from their existing supply chain community."
+     },
+     {
+      "doc": "T2",
+      "quote": "We should be looking at, say, INR100 crores plus from this customer."
+     }
+    ],
+    "watch": "Some imports are still allowed after OEMs lobbied the government, so the shift to local sourcing may be slow."
+   },
+   {
+    "name": "Defence components",
+    "kind": "business_line",
+    "what": "The company is pursuing defence business in pumps and machined castings through start-up programmes. Management describes it as nascent, with a long validation and approval cycle.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Described as nascent in May and August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or target figure for defence.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "With respect to defense, while we are pursuing the business, it's more on a startup, and we also understand that the defense business goes through a long cycle with respect to validation and approval."
+     },
+     {
+      "doc": "T3",
+      "quote": "currently, we are in the areas of pumps and machine castings, but we find a lot of scope for our other verticals as well."
+     }
+    ],
+    "watch": "Defence approvals take a long time, and no revenue has been disclosed."
+   },
+   {
+    "name": "Consumer durables customers (Daikin)",
+    "kind": "customer_class",
+    "what": "The company is onboarding consumer durables makers such as Daikin as non-auto customers. Its powder metal parts already go to some consumer durables applications.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Mentioned in May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figures for this business.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "See, in terms of new customers, while we are onboarding some on the nonauto, especially on the consumer durable like Daikin and we are working with a few others."
+     }
+    ],
+    "watch": "There is no indication of size, so the business may stay immaterial."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-29",
+    "what": "EV, PHEV and ICE parts programmes for US carmakers; an analyst cited an order book of ₹4,000 crore and management did not dispute it",
+    "customer": "General Motors and Stellantis",
+    "value_cr": 4000,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "any sense of timelines of the INR4,000 crores order book, which we have, as to when it will be recorded in revenues?"
+   },
+   {
+    "date": "2026-08-06",
+    "what": "Machined turbocharger parts, won in at least two divisions",
+    "customer": "Garrett Motion",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "At least 2 of our divisions have acquired business from Garrett Motion."
+   },
+   {
+    "date": "2026-08-06",
+    "what": "First fastener orders following the quality control orders",
+    "customer": "Hyundai and Kia",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We have already got a few orders, and we have been meeting their requirements, and they're also happy to work with us."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Railway fastener tenders won directly",
+    "customer": "Indian railways",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "With respect to railways, I think for the tenders and orders which we are winning, we have been able to service with the existing capacity."
+   },
+   {
+    "date": "2026-08-06",
+    "what": "New aerospace customer",
+    "customer": "Skyroot Aerospace",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We are also adding new customers like the recent one, Skyroot Aerospace."
+   }
+  ],
+  "order_book": {
+   "value_cr": 4000,
+   "as_of": "2026-10-29",
+   "doc": "T1",
+   "quote": "any sense of timelines of the INR4,000 crores order book, which we have, as to when it will be recorded in revenues?"
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Steel, aluminium and indirect material costs rose after the West Asia conflict. Domestic OE customers pass these costs through, but exports and the aftermarket absorb part of them, which cut contribution margin by close to 3%.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But having said all this, the steep increase in RM prices have had an impact, notwithstanding the recovery as they had an impact at the contribution level compared to the corresponding quarter, almost 3%."
+   },
+   {
+    "condition": "North American Class 8 truck order backlogs are well above historical levels, helped by clarity on the EPA '27 emission norms and some pre-buying ahead of them.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "In fact, in the past 12 months, the cumulative preliminary orders have summed up to 353,000 numbers."
+   },
+   {
+    "condition": "Demand for power generation from AI compute and data centres is driving high-horsepower engine demand at customers such as Cummins.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "On the high horsepower side, if I may say so, these are mainly driven by the power generation because of the AI compute loads as well as the data center loads."
+   },
+   {
+    "condition": "BIS standards and quality control orders on fastener imports are pushing OEMs to buy fasteners locally.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Thanks to the BIS and QCO, we have been working with the OEMs like Hyundai for getting entry into the fasteners, where they have been importing earlier from their existing supply chain community."
+   },
+   {
+    "condition": "A weaker rupee lifted export revenue; about 10 points of the 57% export growth in the quarter came from currency.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And of course, to some extent, about 10% is helped by dollar-rupee, and because of rupee weakness, the balance of 47% has come in the volume terms and dollar terms"
+   }
+  ],
+  "summary": "Most of what is new at Sundram Fasteners is a push into non-auto markets. Wind energy fasteners already run at about ₹350 crore a year (about 5% of sales), with a third expansion phase aimed at more than ₹500 crore (about 7%). Aerospace fasteners are smaller and more profitable: about ₹50 crore last year, more than ₹100 crore this year and ₹200 crore targeted, though that target was cut in October from ₹500 crore. Direct railway tenders (aimed at ₹100 crore a year), Hyundai/Kia fasteners won thanks to import-substitution rules (aimed at more than ₹100 crore), and defence and consumer durables are each under 2% of sales or unsized. The US EV/PHEV/ICE programmes with General Motors and Stellantis carry a ₹4,000 crore order book cited by analysts, but EV demand is in a lull. Stellantis billing is guided at only ₹150 to 175 crore this year, against an original ₹750 crore peak projection. Management says non-auto and export business earn higher margins than the core auto business, so growth in these lines should help margins. The near-term story, however, is a cyclical recovery in exports (Class 8 trucks and data-centre engines) and raw material inflation, rather than any single new business large enough to transform sales.",
+  "nothing_new_because": null
+ }
+}

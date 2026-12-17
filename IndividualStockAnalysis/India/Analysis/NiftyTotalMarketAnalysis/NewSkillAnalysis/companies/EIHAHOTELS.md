@@ -114,7 +114,7 @@ From the documents:
 - *presentation of 21 Nov 2026* — “expected revival in foreign tourists for the rest of”
 - *presentation of 17 Aug 2026* — “Domestic demand, limited supply additions, and MICE”
 
-**Across the industry** (Hotels & Resorts): of the 5 other companies read, 80% have a condition working for them that is at least moderate.
+**Across the industry** (Hotels & Resorts): of the 16 other companies read, 94% have a condition working for them that is at least moderate.
 
 ## Management
 

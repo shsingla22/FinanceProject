@@ -1,0 +1,343 @@
+{
+ "symbol": "LGBBROSLTD",
+ "stamp": "6b252fe7bc9dede5f8d3ecd270282912",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:59:06",
+ "usage": {
+  "input": 97638,
+  "output": 5025,
+  "seconds": 42
+ },
+ "cost_usd": 0.49105200000000004,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3379.0,
+   "sales_prev_ttm_cr": 2790.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 948.0,
+   "sales_growth_latest_quarter": 0.204574332909784,
+   "opm_pct": 15.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 794
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Appointment — Appointment of Mr SURESH SIVALINGAM as Vice President of the company w.e.f. November 20, 2025.",
+    "doc_id": "106442553",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Updates — 'Intimation regarding Memorandum of Understanding with Government of Tamil Nadu (GoTN)'.",
+    "doc_id": "106455047",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — LG Balakrishnan & Bros Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106525258",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — Board meeting held on February 07, 2026.",
+    "doc_id": "106525269",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106525273",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106607505",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Change in Management — continuation of directorship of Sri S Sivakumar beyond the age of 75 years",
+    "doc_id": "106607535",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Appointment — re-appointment of Mr G L Sankaran as Cost Auditor of the company w.e.f. May 02, 2026.",
+    "doc_id": "106607537",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Appointment — re-appointment of Mr G Jawaharlal as Internal Auditor of the company w.e.f. May 02, 2026.",
+    "doc_id": "106607538",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Appointment — re-appointment of Mr Vikas Tapadiya as Internal Auditor of the company w.e.f. May 02, 2026.",
+    "doc_id": "106607539",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Resignation — Resignation of Mr Suresh Sivalingam from the position of Senior Management Personnel of the company w.e.f. January 31, 2026.",
+    "doc_id": "106607540",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Outcome of Board Meeting — Financial Results 31.03.2026",
+    "doc_id": "106607545",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — LG Balakrishnan & Bros Limited has submitted to the Exchange, the revised financial results due to Typographical Error in the Exceptional item for the period ended March 31, 2026.",
+    "doc_id": "106608301",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106717434",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106717996",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — LG Balakrishnan & Bros Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106720076",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Financial Results & Outcome'.",
+    "doc_id": "106720139",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — LG Balakrishnan & Bros Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106838524",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Updates — 'Audited Financial Results'. for the half year ended 30.09.2026",
+    "doc_id": "106838532",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "L.G. Balakrishnan & Bros makes chains, sprockets, tensioners and belts for automotive and industrial use, sold under its brand ROLON, along with fine-blanked precision sheet-metal parts, machined components and wire-drawing products. It has two segments. In FY2025-26 consolidated sales were ₹2,309.75 crore from Transmission (about 75%) and ₹765.87 crore from Metal Forming (about 25%), out of ₹3,075.63 crore in total; at the standalone level the split is 83.30% and 16.70%. It supplies most Indian states and exports to about 30 countries, and exports are around 11.58% of standalone turnover. Sales for the four quarters to September 2026 were ₹3,379 crore, up from ₹2,790 crore.",
+  "new": [
+   {
+    "name": "LGB Steel Private Limited (formerly RSAL Steel)",
+    "kind": "acquisition",
+    "what": "LGB Steel is a wholly owned Indian subsidiary, formerly RSAL Steel Private Limited, that the company acquired on February 13, 2024. In FY2025-26 it reported turnover and other income of ₹207.28 crore and a profit after tax of ₹12.05 crore. That makes it the largest subsidiary and part of the reason consolidated income grew faster (19.39%) than standalone income (15.82%). The documents shown do not describe what it makes or how it fits with the chain business.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Acquired February 13, 2024",
+    "numbers": {
+     "revenue_cr": 207.28,
+     "revenue_period": "FY2025-26 (turnover and other income, AOC-1)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Converted from ₹20,727.94 lakh of turnover and other income and ₹1,205.39 lakh of PAT. The AOC-1 figure may include sales to the parent; the documents do not say how much of it shows up in consolidated sales. The 'adjacent' label is inferred from the steel name only, because the documents do not state its products.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹207 crore is about 6% of the trailing four-quarter sales of ₹3,379 crore. No target or expansion plan is stated for it, so this rests on the current size alone.",
+    "earnings_effect": "From the stated figures, PAT of ₹12.05 crore on ₹207 crore is roughly a 6% net margin. That is below the parent's standalone PAT margin of 11.05%, so it dilutes margins. The documents give no comment on this.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "one wholly owned subsidiary Company M/s. LGB Steel Private Limited (formerly known as RSAL Steel Private Limited) registered in India"
+     }
+    ],
+    "watch": "The documents do not say what the subsidiary makes, how much of its turnover is sold within the group, or whether its lower margin will improve."
+   },
+   {
+    "name": "Overseas subsidiaries (LGB USA, GFM LLC, LGB Mexico)",
+    "kind": "geography",
+    "what": "The company added equity to LGB USA Inc during the year. LGB USA consolidates step-down subsidiaries GFM Acquisition LLC and GFM LLC in the USA and LGB Mexico. In calendar 2025 the group reported turnover and other income of about ₹128 crore and a small loss. LGB USA has been a subsidiary since 2012, so this is an existing overseas foothold being funded rather than a new market.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "LGB USA acquired October 01, 2012; additional equity subscribed in FY2025-26",
+    "numbers": {
+     "revenue_cr": 128.25,
+     "revenue_period": "January–December 2025 (turnover and other income, AOC-1)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Converted from ₹12,824.91 lakh in the INR column of AOC-1. The loss before tax was ₹19.86 lakh (about ₹0.2 crore). The amount of new equity invested is not stated in the shown text.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹128 crore is about 3.8% of trailing sales of ₹3,379 crore. No growth target is stated.",
+    "earnings_effect": "It is roughly breakeven, with a loss before tax of about ₹0.2 crore in 2025. It currently adds nothing to profit.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the year under review, the Company has made investments in M/s. LGB USA Inc, an overseas subsidiary by way of subscription in the Equity Shares of the said subsidiary"
+     }
+    ],
+    "watch": "The business is loss-making and the purpose of the fresh equity is not explained, and the documents mention tariff wars as a risk."
+   },
+   {
+    "name": "Tamil Nadu investment MoU",
+    "kind": "capacity",
+    "what": "The company signed a non-binding MoU with the Government of Tamil Nadu through its agency Guidance for infrastructural support and regulatory facilitation. The company describes it as a commitment to invest in the state. No project, product, size or timeline is disclosed.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "November 26, 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No investment amount, capacity or product is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "This reiterates our Company's commitment to invest in the State"
+     }
+    ],
+    "watch": "The MoU is non-binding and nothing has been disclosed about what will be built."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-26",
+    "kind": "mou",
+    "with": "Government of Tamil Nadu (through its nodal agency Guidance)",
+    "what": "Non-binding MoU for infrastructural support and regulatory facilitation",
+    "opens": "Help in obtaining permissions, approvals, allotments, clearances and incentives for investment in Tamil Nadu",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "the Company has signed a non-binding Memorandum of"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Trade and tariff wars and geopolitical tension may make demand unstable",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "the ongoing geopolitical tension including trade and tariff wars which may lead to instability and volatile consumption in the markets"
+   },
+   {
+    "condition": "Raw material prices are fluctuating",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "uncertainty related to the current global economic environment, fluctuations in raw material prices, and evolving geopolitical landscape"
+   },
+   {
+    "condition": "GST rate cuts and the PLI scheme are supporting manufacturing",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "short-term cuts in GST rates, and the Government of India’s Production Linked Incentive (PLI) scheme are seen as key enablers"
+   },
+   {
+    "condition": "India and the European Union have finalised a free trade agreement",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "India and the European Union have finalised a long-pending free trade agreement which will strengthen economic activity"
+   }
+  ],
+  "summary": "Little at L.G. Balakrishnan is genuinely new. It remains a chain, sprocket and metal-forming supplier, about three-quarters transmission, and its growth (sales up about 21% to ₹3,379 crore over four quarters) comes from the existing business. The most material recent change is the February 2024 acquisition of LGB Steel (formerly RSAL Steel). It earned about ₹207 crore of turnover and ₹12 crore of profit in FY2025-26, roughly 6% of company sales, at a net margin about half the parent's. The overseas subsidiaries (LGB USA, GFM, Mexico) received fresh equity but are only about ₹128 crore in size and near breakeven. A non-binding November 2025 MoU with Tamil Nadu signals further investment, but no project is disclosed. Plant and machinery rose from about ₹688 crore to ₹929 crore, which points to capacity growth in existing products. The documents contain no call transcripts, order book, new product lines or targets that would let any new venture be sized beyond its current figures.",
+  "nothing_new_because": null
+ }
+}

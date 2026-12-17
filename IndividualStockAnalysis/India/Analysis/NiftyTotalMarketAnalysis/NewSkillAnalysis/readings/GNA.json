@@ -1,0 +1,276 @@
+{
+ "symbol": "GNA",
+ "stamp": "a044599c3777044c5d182269f9a063e9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:48:16",
+ "usage": {
+  "input": 92406,
+  "output": 5812,
+  "seconds": 47
+ },
+ "cost_usd": 0.485864,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1777.0,
+   "sales_prev_ttm_cr": 1445.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 521.0,
+   "sales_growth_latest_quarter": 0.4971264367816093,
+   "opm_pct": 16.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 1071
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — Board Comments on fine levied by Exchange",
+    "doc_id": "106450919",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — GNA Axles Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523528",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 06, 2026.",
+    "doc_id": "106523554",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — GNA Axles Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106614524",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 08, 2026.",
+    "doc_id": "106614549",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Updates — 'DiscsloureReceived from Mr. Maninder Singh Part of Promoter Group and Executive Director of the Company'.",
+    "doc_id": "106678205",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — GNA Axles Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106700068",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — GNA Axles Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106826203",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Resignation — Resignation of Mr MANINDER SINGH SEEHRA as Executive Director of the company w.e.f. November 30, 2026.",
+    "doc_id": "106874151",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-12-06",
+    "title": "Updates — Death of S. Gursaran Singh - Executive Chairman of the Company on December 6, 2026",
+    "doc_id": "106879804",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "GNA Axles makes forged and machined driveline parts, chiefly rear axle shafts, spindles and drive or other shafts. It sells them to tractor, off-highway and commercial-vehicle OEMs in India and abroad; customers named include Dana, John Deere, Kubota, Meritor, Mahindra & Mahindra, TAFE and Escorts. In FY2025-26 net revenue was ₹1,478.42 crore. Axle shafts were 77.16% of turnover, spindles 16.49% and other shafts 6.35%, and exports were 45.91% of turnover. By volume, off-highway parts were 22.82 lakh pieces and commercial-vehicle parts 32.13 lakh pieces.",
+  "new": [
+   {
+    "name": "GNA Mobility Limited (LV, PV and EV components subsidiary)",
+    "kind": "business_line",
+    "what": "GNA Mobility is a wholly owned subsidiary incorporated in 2025. It is meant to make a broader range of automotive components beyond axles, shafts and spindles, aimed at light vehicles, passenger vehicles and electric vehicles. In 2026 it approved an investment plan of ₹800 crore, which is about 45% of the last four quarters' sales of ₹1,777 crore. As of the annual report it had not started operations.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Incorporated in 2025; the ₹800 crore investment plan was approved in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 800,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹800 crore is a stated investment plan, not money already spent. The AOC-1 shows FY26 capital of ₹5 lakh and a loss of ₹10,547.89 (rupees), with no turnover.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give an ₹800 crore investment plan but no products, customers, revenue target or timeline, so revenue cannot be sized from them. The plan is large against ₹1,777 crore of trailing sales, which shows intent but not revenue.",
+    "earnings_effect": "Investment phase. FY26 loss was negligible (about ₹10,548), but ₹800 crore of spending ahead of revenue would add depreciation and possibly interest before any sales arrive. No margin guidance is given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Through this platform, we will be building capabilities in advanced components for light vehicles, passenger vehicles and electric vehicles, ensuring that we remain relevant as the automotive space evolves."
+     },
+     {
+      "doc": "R1",
+      "quote": "Both the subsidiaries are yet to start their business operations."
+     }
+    ],
+    "watch": "There are no named products, customers or timelines yet, so whether the ₹800 crore earns a return is entirely unproven."
+   },
+   {
+    "name": "SUV / light and passenger vehicle axle shafts",
+    "kind": "product",
+    "what": "The company built an SUV plant and SUV axle machining line, and production started in 2023. Management calls the SUV segment its 'next Growth Engine', in domestic and overseas markets, and says it is shifting toward LV and PV products with stronger realisations. This moves the business from tractors and heavy vehicles into passenger vehicles. No SUV revenue is disclosed.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Setup of the SUV plant began in 2019; production started in 2023",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "identified this segment as the next Growth Engine for itself",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The volume and segment tables split sales only into off-highway and CV, with no SUV or PV figure. No SUV revenue, capacity or target is given.",
+    "earnings_effect": "Management describes LV and PV as products with 'stronger realisations', meaning higher prices per part. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company is penetrating into SUV segments also and this penetration has already started yielding results and the Company has identified this segment as the next Growth Engine for itself."
+     },
+     {
+      "doc": "R1",
+      "quote": "We are expanding our presence in Light Vehicles (LV) and Passenger Vehicles (PV), which signals a strategic shift towards products with stronger realisations and long-term demand visibility."
+     }
+    ],
+    "watch": "SUV sales are not disclosed anywhere, so their size and growth cannot be checked."
+   },
+   {
+    "name": "GNA Axles Inc. (US subsidiary)",
+    "kind": "geography",
+    "what": "The company has a wholly owned subsidiary incorporated in Michigan, USA, which has not started operations. Its purpose is not stated. The US is already a large export market for the company.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Not stated; it appears as a subsidiary in the FY2025-26 annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The AOC-1 shows capital of ₹95,654.30 at 1 USD = ₹95.6543 and an FY26 loss of ₹4,79,584.83 (about ₹0.05 crore), with no turnover.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no stated activity, revenue or investment for this subsidiary.",
+    "earnings_effect": "A small loss of about ₹0.05 crore in FY26.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Both the subsidiaries are yet to start their business operations."
+     }
+    ],
+    "watch": "Its role is unstated, and it may only be a sales or support entity for existing US customers."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "US tariffs cut export sales in FY26. Exports fell from ₹840.36 crore to ₹678.69 crore, and total sales fell about 4%.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "The Exports of the Company suffered due to imposition of the tariffs and were lower than the last year’s sale and which resulted in the overall drop of around 4 percent in the total sales of the Company."
+   },
+   {
+    "condition": "US tariffs were lowered and rationalised, and export sales improved in Q4 FY26.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "There has been an improvement in the Export sales of the Company also in the last quarter of the Fiscal 2025-26 as the demand from the US has increased due to lowering of the tariffs and their rationalisation."
+   },
+   {
+    "condition": "A lower GST rate on tractors and an above-normal monsoon lifted domestic tractor demand.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The lowering of GST rate on tractors coupled with abovenormal monsoon also helped the Industry."
+   },
+   {
+    "condition": "Tractors are increasingly used off the farm, in haulage, construction and rural infrastructure, which raises demand for the company's parts.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Another shift is the increase in the non farm use of the tractors like their deployment in haulage, construction, sand mining and rural infrastructure work etc have also helped the tractor Industry to perform their best"
+   },
+   {
+    "condition": "Domestic commercial-vehicle demand was good, and the company entered more CV segments. Domestic sales rose 13.94%.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Domestic demand from the Commercial Vehicle segment was also good as the Company was able to penetrate into more segments within the CV space."
+   }
+  ],
+  "summary": "GNA Axles remains a maker of axle shafts and spindles for tractor, off-highway and commercial-vehicle OEMs, and the documents show only two new things that are still early. The first is GNA Mobility, a subsidiary formed in 2025 to make LV, PV and EV components; it has approved an ₹800 crore investment plan but has not started operations or named products or customers. The second is SUV axle shafts, produced since 2023, which management calls its next growth engine with stronger realisations, but SUV revenue is never disclosed. Neither can be sized against the company's ₹1,777 crore of trailing sales from these documents. The ₹800 crore plan is large, at about 45% of trailing sales, so it could weigh on earnings through depreciation and funding costs before it produces revenue. The recent jump in sales (latest quarter +49.7%, trailing four quarters ₹1,777 crore against ₹1,445 crore) is not explained by these documents. The tailwinds they do describe are recovering US exports as tariffs eased and strong domestic tractor and CV demand. No large orders, order book or partnerships are disclosed. Separately, the year's filings show a promoter selling 1,135,767 shares, a director resigning and the death of the Executive Chairman.",
+  "nothing_new_because": null
+ }
+}

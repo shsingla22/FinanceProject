@@ -1,0 +1,699 @@
+{
+ "symbol": "CANFINHOME",
+ "stamp": "55055676654fa0e1220ac76619584a28",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:05:25",
+ "usage": {
+  "input": 145282,
+  "output": 9270,
+  "seconds": 74
+ },
+ "cost_usd": 0.766528,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4374.0,
+   "sales_prev_ttm_cr": 4054.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1131.0,
+   "sales_growth_latest_quarter": 0.07816968541468072,
+   "opm_pct": 31.0,
+   "industry": "Housing Finance Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 578
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106821164",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106709947",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106608236",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106507361",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-23",
+    "title": "Investor presentation",
+    "doc_id": "106869071",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-14",
+    "title": "Investor presentation",
+    "doc_id": "106817238",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "General Updates — Grant of stock options under CFHL Employee Stock Option Scheme 2024 ( ESOP 2024 / Scheme ).",
+    "doc_id": "106457669",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106468636",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — General Updates-Communication to Shareholders - Intimation of Tax Deduction on Dividend",
+    "doc_id": "106469576",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — newspaper publication regarding Special Window to facilitate re-lodgement of Transfer Requests of Physical Shares",
+    "doc_id": "106471576",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106481561",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Resignation — Resignation of Shri K Satyanarayana Raju as Non- Executive Director of the company w.e.f. December 31, 2025.",
+    "doc_id": "106484464",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106484472",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106490460",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Outcome of Board Meeting — Can Fin Homes Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106500079",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "General Updates — Outcome of Board Meeting",
+    "doc_id": "106500082",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Press Release — a press release dated January 17, 2026, titled \"FINANCIAL RESULTS FOR THE QUARTER ENDED 31.12.2025\".",
+    "doc_id": "106500084",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — Can Fin Homes Limited has informed regarding receipt of RBI Approval dated 28-01-2026 for re-appointment of Shri Suresh Srinivasan Iyer as Managing Director & CEO of the Company for a further period of 2 years",
+    "doc_id": "106509581",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — ESG Ratings",
+    "doc_id": "106580476",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106590160",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — the resignation letter submitted by Shri Vikram Saha, Dy. Managing Director and KMP.",
+    "doc_id": "106595171",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — Can Fin Homes Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106600002",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Press Release — a press release dated April 24, 2026, titled \"FINANCIAL RESULTS FOR THE QUARTER AND YEAR ENDED 31.03.2026\".",
+    "doc_id": "106600233",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106602777",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — Grant of ESOP",
+    "doc_id": "106656336",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 08, 2026.",
+    "doc_id": "106657418",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106657438",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106662257",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — 'Intimation To Shareholders Regarding TDS On Final Dividend For FY 2025-26'.",
+    "doc_id": "106668118",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106668740",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Appointment — Appointment of Mr Shailesh Kumar Singh as Executive Director of the company w.e.f. July 03, 2026.",
+    "doc_id": "106686275",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — the Copy of the Letter sent to Shareholders who have not registered their e-mail address providing weblink with QR Code for accessing the 39th AGM Notice and Annual Report 2025-26",
+    "doc_id": "106692186",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Outcome of Board Meeting — Can Fin Homes Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106702751",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Press Release — a press release dated July 18, 2026, titled \"Can Fin Homes Limited has informed the Exchange regarding a press release dated July 18, 2026, titled \"UN-AUDITED FINANCIAL RESULTS FOR THE QUARTER ENDED 30.06.2026\".",
+    "doc_id": "106702788",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Cessation — Cessation of Mrs Shubhalakshmi Aamod Panse as Non- Executive Independent Director of the company w.e.f. July 29, 2026.",
+    "doc_id": "106715578",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Appointment — Appointment of Mr Shri Murali Ramaswami as Non- Executive Independent Director of the company w.e.f. July 29, 2026.",
+    "doc_id": "106715917",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Appointment — Appointment of Mrs Varsha Vasant Purandare as Non- Executive Independent Director of the company w.e.f. July 30, 2026.",
+    "doc_id": "106715918",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Resignation — Resignation of Mr Swarupananda Mallick as Non- Executive Independent Director of the company w.e.f. July 30, 2026.",
+    "doc_id": "106718992",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106719140",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106719143",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — General Updates on the Final dividend of Rs. 8 per equity share of Rs. 2 each for the FY 2025-26 has been paid on August 03, 2026 to the Bank account of the shareholders registered with the Company /DP/RTA.",
+    "doc_id": "106722206",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — General Updates-ESG Rating for FY 2025-26 provided by SES ESG Research Private Limited. For more details refer the attchment.",
+    "doc_id": "106724108",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — the additional information regarding the Resignation of Shri Swarupananda Mallick, Independent Director who has resigned effective from 30/07/2026.",
+    "doc_id": "106724249",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — the ESG rating for FY 2025-26 provided by ESG Risk Assessment and Insights Limited. For more details please refer the attachment.",
+    "doc_id": "106731313",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "General Updates — the ESG Rating for FY 2025-26 provided by CRISIL ESG Ratings & Analytics Limited. For more details please refer the attachment.",
+    "doc_id": "106753432",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 29, 2026.",
+    "doc_id": "106761571",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Cessation — Cessation of Shri R Madhu Kumar as Vice President (Head- Credit) & SMP of the company w.e.f. August 31, 2026.",
+    "doc_id": "106762780",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106767797",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Press Release — a press release dated September 11, 2026, titled \"Can Fin Homes Unveils Project Tejas\".",
+    "doc_id": "106778673",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — the intimation letter of ESG Rating for FY 2025-26 provided by Niche Ninety-Nine Capability and Certifications (OPC) Private Limited. For more details please refer the attachment.",
+    "doc_id": "106784321",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Outcome of Board Meeting — Can Fin Homes Limited has submitted to the Exchange regarding the Outcome of Board Meeting of Un-Audited Financial Results for the 2nd Quarter and Half Year Ended on September 30, 2026",
+    "doc_id": "106813014",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Press Release — a press release dated October 09, 2026, titled \"Press release on the Financial performance of the company for the Quarter and Half year ended September 30,2026.\".",
+    "doc_id": "106813103",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 27, 2026.",
+    "doc_id": "106830414",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106867369",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Can Fin Homes is a deposit-taking housing finance company promoted by Canara Bank, which holds about 30%. It lends mainly home loans to individuals through 274 branches in 21 states and union territories, and most of its loans are sourced through DSAs (about 79% of H1 FY27 disbursements). At September 2026 the loan book was ₹43,539 crore. By product it was 83% housing loans and 17% non-housing loans (LAP, mortgage, top-up and others). By borrower it was 67% salaried and 33% self-employed. About 66% of incremental disbursement still comes from the southern states. In Q2 FY27 net interest income was ₹431 crore and profit after tax ₹275 crore, on a spread of 2.81% and a NIM of 3.89%.",
+  "new": [
+   {
+    "name": "Project Tejas – new core lending technology platform (LOS/LMS)",
+    "kind": "technology",
+    "what": "This is an enterprise IT transformation that replaces a system dating from 2011 with a new loan origination and loan management system, cloud infrastructure, security, deposits, document management and HR modules. The project started in February 2025. LOS/LMS was rolled out in phases from July 2026 and went live in all branches from 1 October 2026. The rollout cut Q2 FY27 disbursements to ₹2,373–2,375 crore, against the ₹3,000 crore plan. Management says the platform will free staff for sales, cut turnaround times and make digital customer journeys possible.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Project begun February 2025; LOS/LMS pilot July 2026; all branches live from 1 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "Hold FY27 disbursement guidance of INR13,000 crores and AUM growth of 13%-14%; around INR16,000 crores disbursement and 15% plus AUM growth for FY28",
+     "market": null
+    },
+    "numbers_note": "Two programme sizes appear. P1 calls it a Rs. 297-crore, seven-year programme. T3 says the total outlay is about INR300 crore, of which INR100 crore is capex and INR200 crore is opex spread over 5 years, for a net added cost of about INR40 crore a year. The programme earns no revenue of its own.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Tejas is an enabler, not a revenue line. Its value shows up only through disbursement growth from 20% plus to about 22% (₹13,000 crore in FY27 and ₹16,000 crore in FY28), which the documents do not attribute to the platform separately.",
+    "earnings_effect": "It adds about ₹40 crore a year of cost and lifts cost-to-income to about 19.5% in FY27 from about 18%. Management hopes to bring the ratio back to about 18% in roughly three years as the book grows. It also cost one quarter of disbursements in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The highlight of the quarter for Can Fin, obviously, has been that the entire Project Tejas, which is the IT transformation project, has gone fully live."
+     },
+     {
+      "doc": "T1",
+      "quote": "there has been a major impact and as a result, the disbursements for the quarter were at only INR2,375 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "In INR40 crores is for the entire year because currently, the entire IT project was -- has a total outlay of INR300 crores, of which INR100 crores was capex, INR200 crores was opex spread over 5 years."
+     }
+    ],
+    "watch": "It is unproven whether the lost Q2 business is recovered in H2 (₹3,500 crore is targeted in Q3) and whether promised productivity gains offset the higher running cost."
+   },
+   {
+    "name": "Digital sourcing channel",
+    "kind": "product",
+    "what": "The new platform allows fully digital customer journeys, online applications and onboarding of lead aggregators. The company has never had a digital sourcing channel. It targets 10% of incremental disbursement from digital by March 2028, from nil today.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Enabled by the LOS/LMS go-live in Q2 FY27; not yet contributing",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 0,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Digital 10% of incremental disbursement by Mar-28 (projection)",
+     "market": null
+    },
+    "numbers_note": "The 10% target refers to disbursements, not to income or the loan book.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "10% of the planned FY28 disbursement of ₹16,000 crore is about ₹1,600 crore of new loans. Set against a loan book of roughly ₹43,500 crore and growing about 15%, that is only a few percent of the book, and therefore of interest income, by around FY29.",
+    "earnings_effect": "Not stated directly. Management says more direct sourcing should reduce DSA costs by perhaps a few basis points.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "If you see one of our sourcing, we have a 10% business we are expecting to come from the digital source."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, digital will be something which will add in terms of the channel available to us. That will slowly start inching up."
+     }
+    ],
+    "watch": "No digital business has been booked yet, and the 10% figure is a projection with no steps beyond the platform go-live disclosed."
+   },
+   {
+    "name": "In-house sales (marketing) team as a direct sourcing channel",
+    "kind": "customer_class",
+    "what": "The company built its own field sales team to reduce dependence on DSAs. The team grew from about 30–37 people in FY25 to about 90 today. Its disbursements rose from ₹130 crore in FY25 to ₹868–883 crore in FY26 and ₹564 crore in H1 FY27, about 11% of disbursements. Staff freed from the IT project are to raise the team to 150 by the end of FY27 and 250 in FY28.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Expanded from July 2025 (FY26)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "INR1,500 crores to INR1,600 crores of disbursement from the sales team in FY27; more than INR2,500 crores in FY28, aiming at 20% of disbursement",
+     "market": null
+    },
+    "numbers_note": "All figures are disbursements, not revenue. P1 gives ₹883 crore for FY26 and T3 says about ₹868 crore. H1 FY27 sales-team disbursement was ₹564 crore (P1) or ₹560 crore (T1).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Cumulative sales-team disbursements on stated figures for FY25–FY28 are about ₹130 + 883 + 1,550 + 2,500 ≈ ₹5,000 crore before rundown. Against a loan book expected to exceed ₹50,000 crore, that points to a mid-to-high single-digit share of the book. Part of this replaces DSA sourcing rather than adding to it.",
+    "earnings_effect": "Management says it helps reduce DSA costs but adds only a few basis points.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And we are looking at about INR1,500 crores this year coming from INR1,500 crores to INR1,600 crores coming from the sales team."
+     },
+     {
+      "doc": "T3",
+      "quote": "So that will obviously help us in a little -- in managing our or reducing our DSA costs."
+     }
+    ],
+    "watch": "H1 FY27 run-rate of ₹564 crore must almost double in H2 to reach the FY27 target."
+   },
+   {
+    "name": "Rooftop Solar Loan Scheme",
+    "kind": "product",
+    "what": "This is a new loan product that finances customers' purchase and installation of 3–10 kW rooftop solar systems. It is listed among the company's ESG initiatives. No volumes or targets are given.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Stated as launched in the Q2 FY27 presentation; no date given",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no disbursement, book size or target for the product.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Launched the Rooftop Solar Loan Scheme, aimed at empowering customers by offering financial support for the purchase and installation of rooftop solar photovoltaic systems ranging from 3 KW to 10 KW."
+     }
+    ],
+    "watch": "It appears only as an ESG bullet, so it may stay immaterial."
+   },
+   {
+    "name": "Can Fin Vishwas – housing loan for marginalized groups",
+    "kind": "product",
+    "what": "This is a new housing loan product aimed at marginalized and vulnerable groups to widen access to affordable housing finance. It sits alongside a stated push into the INR15–25 lakh affordable segment that qualifies for NHB's fixed-rate AHF refinance. No size is disclosed.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Stated in the Q2 FY27 presentation; no date given",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given for the product.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The Company introduced Can Fin Vishwas, a housing loan product designed for marginalized and vulnerable groups"
+     }
+    ],
+    "watch": "Its size is undisclosed, and credit quality in a weaker borrower segment is untested."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "IBM (system integrator); PwC (consulting); KPMG (implementation support); OEMs including Pennant Technologies for LOS/LMS",
+    "what": "Implementation partners for the Project Tejas IT transformation.",
+    "opens": "A modern loan origination and management platform enabling digital sourcing and automation.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "I would also like to extend our heartfelt gratitude to IBM, our System Integration partner, for their valuable expertise"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A 25 bp repo rate hike in October 2026 raises funding costs on about 65% of floating-rate borrowings. The company has passed on only 10 bp so far and may pass on 15 bp at the next hike to protect spread.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In terms of the rate hike, as I mentioned, we've already passed on, effective 8th of October, 10 basis points for our housing customers."
+   },
+   {
+    "condition": "Rising rates narrow the gap between bank home-loan rates and Can Fin's rates. That gap had widened to over 1 percentage point and drove high prepayments and balance-transfer outflows.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Basically, the gap will now start reducing, which will also help us in retaining good customers."
+   },
+   {
+    "condition": "NHB is expected to enlarge refinance and raise the share of fixed-rate Affordable Housing Fund (AHF) refinance. A ₹1,350 crore sanction has already been received at about 6.6–6.7%.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "you'd also have heard the news articles about NHB planning to increase the refinance as well as increase the proportion of refinance under the AHF component."
+   },
+   {
+    "condition": "New Section 22 property-registration checks in Telangana caused cancelled disbursements. The company has since changed its process to verify properties before processing a case.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The only other change during the quarter has been that in the state of Telangana, there's been a new Section 22 or something some Section has been wherein"
+   },
+   {
+    "condition": "Insurance commissions are proposed to be cut sharply. Can Fin's insurance commission income was about ₹12 crore in FY26, under 1% of PBT.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "it would not have any meaningful impact in terms of our profitability or anything, because the contribution of the insurance income is premium income is very, very low for us."
+   }
+  ],
+  "summary": "Can Fin Homes remains a conventional, mainly salaried, home-loan lender with no new business line. What is new is how it operates. Project Tejas, a roughly ₹297–300 crore IT programme, went fully live across all branches on 1 October 2026. Its rollout cut Q2 FY27 disbursements to about ₹2,373 crore against a ₹3,000 crore plan, and it adds about ₹40 crore a year of cost, lifting cost-to-income to about 19.5%. Two things build on that platform. The first is an in-house sales team, already about 11% of disbursements (₹564 crore in H1 FY27) and targeted at ₹1,500–1,600 crore in FY27 and over ₹2,500 crore in FY28. The second is a digital sourcing channel, at nil today and targeted at 10% of disbursements by March 2028. These are sourcing channels for the same loans, so they could make up a mid-single-digit to under-10% share of the book within about three years. Their main earnings effect is a few basis points of lower DSA cost, partly offset by the higher IT spend. Small new products such as rooftop solar loans and Can Fin Vishwas have no disclosed size. The key unproven points are whether the lost Q2 volume is recovered (₹3,500 crore is targeted in Q3), whether 20%-plus disbursement growth materialises, and whether spreads hold at about 2.75–2.8% as rates rise.",
+  "nothing_new_because": null
+ }
+}

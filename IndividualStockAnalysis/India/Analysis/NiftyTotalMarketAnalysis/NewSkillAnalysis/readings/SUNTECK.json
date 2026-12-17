@@ -1,0 +1,697 @@
+{
+ "symbol": "SUNTECK",
+ "stamp": "68a551e3d09fb48fe08429f33e3792a2",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:29:27",
+ "usage": {
+  "input": 75782,
+  "output": 15693,
+  "seconds": 128
+ },
+ "cost_usd": 0.616988,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1196.0,
+   "sales_prev_ttm_cr": 808.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 321.0,
+   "sales_growth_latest_quarter": 0.2738095238095237,
+   "opm_pct": 28.0,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 908
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106837149",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106714158",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106603114",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106516531",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106830091",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-22",
+    "title": "Investor presentation",
+    "doc_id": "106706301",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — receipt of an order from London Court of International Arbitration confirming withdrawal of claim and termination of arbitration with its joint venture partner.",
+    "doc_id": "106453214",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Incorporation — Incorporation of a wholly owned subsidiary of the Company.",
+    "doc_id": "106453266",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Incorporation — Incorporation of wholly owned subsidiary of the Company",
+    "doc_id": "106475528",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — an order dated 31-12-2025 passed by the Office of Goods and Services Tax in favour of the Company wherein the Company s contentions were examined and accepted by the Department. Accordingly, the demand, interest and penalty levied against the Company has been nullified.",
+    "doc_id": "106484653",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — the change in information regarding wholly owned subsidiary of the Company.",
+    "doc_id": "106491940",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — acquisition of 100% stake in Shreejikrupa Hotels and Properties Private Limited.",
+    "doc_id": "106502121",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Sunteck Realty Limited has submitted to the Exchange, the unaudited financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106508586",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"Press Release for the Financial Results for the quarter and nine months ended 31st December 2025\".",
+    "doc_id": "106508606",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Change in Management — the reappointment of Mr. Chaitanya Dalal and Mr. Mukesh Jain, Independent Directors of the Company for second term of five consecutive years, subject to approval of the Shareholders.",
+    "doc_id": "106508638",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Incorporation — Incorporation of wholly owned subsidiaries of the Company.",
+    "doc_id": "106530578",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Sale or disposal — intimation of wholly-owned subsidiaries of the Company becoming a wholly owned Step-down subsidiaries of the Company",
+    "doc_id": "106557342",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Other Restructuring — wholly-owned subsidiary of the Company becoming a wholly owned Step-down subsidiary of the Company",
+    "doc_id": "106580938",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Outcome of Board Meeting — Sunteck Realty Limited has submitted to the Exchange the Audited financial results (Consolidated and Standalone) for the quarter and year ended March 31, 2026.",
+    "doc_id": "106596060",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Press Release — a press release dated April 21, 2026, titled \"Press Release on Financial Results for the quarter and year ended 31st March 2026\".",
+    "doc_id": "106596065",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Change in Management — appointment of M/s. Kejriwal & Associates, Cost Accountants (Firm Registration No. 101363) as the Cost Auditor of the Company for the FY 2026-27",
+    "doc_id": "106596081",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Acquisition — Acquisition of 100% stake in Tanirika Infrastructure Private Limited",
+    "doc_id": "106599857",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Acquisition — incorporation of wholly owned subsidiaries of the Company.",
+    "doc_id": "106671061",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Acquisition — incorporation of a wholly owned subsidiary.",
+    "doc_id": "106677957",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Sunteck Realty Limited has submitted to the Exchange, outcome of Board Meeting - Approval of Unaudited financial results (Standalone and Consolidated) for the quarter ended June 30, 2026 and other business matters.",
+    "doc_id": "106705375",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"Press Release on Financial Results for the quarter ended 30th June 2026\".",
+    "doc_id": "106705473",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — Newspaper advertisement with regard to Notice for transfer of equity shares of the Company to IEPF",
+    "doc_id": "106722500",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — Intimation of Annual General Meeting, Record Date and Cut-off Date",
+    "doc_id": "106760622",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Business Responsibility & Sustainability Report FY2025-26",
+    "doc_id": "106764907",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — the letter providing web link of the Notice and Annual Report FY2025-26 to the Shareholders of the Company under Regulation 36(1)(b) of SEBI LODR Regulations, 2015",
+    "doc_id": "106765109",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Updates — Chairman's Statement delivered at the 43rd Annual General Meeting of the Company",
+    "doc_id": "106792316",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — intimation under Regulation 30 of the SEBI Listing Regulations.",
+    "doc_id": "106794521",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 01, 2026.",
+    "doc_id": "106805621",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Demerger — Scheme of Arrangement",
+    "doc_id": "106805629",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — Sunteck Realty Limited has informed the Exchange that the wholly owned subsidiary of the Company has acquired land admeasuring approx. 4.5 acres, adjacent to New Link Road, Borivali West, Mumbai.",
+    "doc_id": "106807429",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Issue of Securities — issuance of Commercial Paper of Rs. 70 crores",
+    "doc_id": "106823926",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Sunteck Realty Limited has submitted to the Exchange, the Outcome of Board Meeting",
+    "doc_id": "106829229",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Press Release on Financial Results for the quarter and half year ended 30th September 2026\".",
+    "doc_id": "106829238",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Acquisition — the incorporation of a wholly owned subsidiary of the Company",
+    "doc_id": "106848528",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Acquisition — incorporation of wholly owned subsidiary of the Company.",
+    "doc_id": "106853533",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Change in Management — Completion of tenure of Mr. V P Shetty (DIN: 00021773) as an Independent Director",
+    "doc_id": "106854536",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sunteck Realty develops and sells homes, plus some offices, in the Mumbai Metropolitan Region across ten micro-markets. It sells in three tiers. Uber luxury covers BKC and Nepean Sea Road. Premium luxury covers Sunteck City in Goregaon, Sky Park in Mira Road and Sunteck Beach Residences in Vasai. Aspirational luxury covers Naigaon and Kalyan. In Q2 FY27, pre-sales of ₹824 crore split 25% uber, 51% premium and 25% aspirational; for H1 the split was 27/50/23. Reported revenue (₹1,196 crore over the last four quarters) is booked as projects complete, so it lags pre-sales. The company also earns commercial rental (annuity) income of about ₹86 crore annualised. By development model, its ₹46,880 crore of unsold GDV is 31% owned land, 66% JV/JDA and 3% redevelopment.",
+  "new": [
+   {
+    "name": "Borivali West 11.5-acre uber-luxury project",
+    "kind": "acquisition",
+    "what": "In Q2 FY27 a wholly owned subsidiary bought 4.5 acres outright at Borivali West. The plot is adjacent to a 7-acre parcel the company already had, and the two will be developed together as one 11.5-acre project. Management puts the combined GDV at about ₹8,000 crore, roughly 6.7 times last-twelve-month sales, and plans to launch a phase in H2 FY27. It is now the second-largest micro-market in the company's GDV after Kalyan.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "The 4.5-acre purchase was disclosed on 2026-10-05. The original 7-acre parcel predates it and was earlier not shown in GDV.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says it is looking to launch one phase in H2 FY27 and to 'launch very soon even that project'.",
+     "market": "Combined estimated GDV of INR80 billion (₹8,000 crore)."
+    },
+    "numbers_note": "The documents disagree on the size of the addition. The Q2 additions table gives the new 4.5 acres a GDV of ₹3,000 crore, while Borivali's micro-market GDV rose from ₹3,000 crore (Q1) to ₹8,000 crore (Q2). The purchase price is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "GDV of ₹8,000 crore is about 6.7 times TTM sales of ₹1,196 crore. However, revenue is recognised only on project completion, and no completion timeline is given, so the contribution within three years cannot be sized from the documents.",
+    "earnings_effect": "Not stated for this project specifically. Management says every acquisition must clear a minimum project-level EBITDA margin of 30% to 35%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the business development, during the quarter, we have acquired a new land parcel of 4.5 acres at Borivali West through an outright purchase."
+     },
+     {
+      "doc": "T1",
+      "quote": "This takes our assembled landholding at Borivali West from 7 acres to 11.5 acres, and with an estimated GDV value of INR80 billion."
+     },
+     {
+      "doc": "F029",
+      "quote": "the wholly owned subsidiary of the Company has acquired land admeasuring approx. 4.5 acres, adjacent to New Link Road, Borivali West, Mumbai."
+     }
+    ],
+    "watch": "An analyst asked whether the older parcel sits in a no-development zone; management denied it but gave no approval status, so approvals and launch timing are unproven."
+   },
+   {
+    "name": "Growing commercial rental (annuity) book, including 5th Avenue ODC offices",
+    "kind": "business_line",
+    "what": "Sunteck already earns rent from Sunteck BKC 51 and Sunteck Icon. It is now building a commercial office block at 5th Avenue, ODC in Goregaon West. The company targets about ₹450 crore of annuity income by FY29E, against ₹76 crore in FY26 and about ₹86 crore annualised now. Construction of the commercial building had started by Q2 FY27; in July it was only 'looking to start very soon'.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "BKC 51 and Icon are existing assets. 5th Avenue commercial construction started during H1 FY27.",
+    "numbers": {
+     "revenue_cr": 86,
+     "revenue_period": "FY27 annualised (stated in the Q2 FY27 call)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Annuity book on track to reach ~Rs 450 cr by FY29E",
+     "market": null
+    },
+    "numbers_note": "The documents give FY26 annuity income of ₹76 crore and FY27 annualised of ₹86 crore. They state no capex for 5th Avenue commercial. The presentation cites an average rental yield of about 7–7.5% and an average ROIC of about 30% on the completed BKC assets.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The ₹450 crore FY29E target equals about 38% of today's TTM sales of ₹1,196 crore; current annuity income of ₹86 crore is about 7%. The share would be lower if property sales grow as guided.",
+    "earnings_effect": "Rental income is recurring. The company cites about 30% average ROIC on its completed BKC commercial assets and a 7–7.5% rental yield. No margin comparison with residential is stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Annuity book on track to reach ~Rs 450 cr by FY29E"
+     },
+     {
+      "doc": "T1",
+      "quote": "annuity income is running at an annualized INR86 crores against INR76 crores in FY '26"
+     },
+     {
+      "doc": "T1",
+      "quote": "And the construction for commercial also has started. We have started all the entire 5th Avenue construction, you can say, have started."
+     }
+    ],
+    "watch": "The FY29E target depends on 5th Avenue being completed (24–30 months guided in July 2026) and then leased, and none of that is yet visible in the numbers."
+   },
+   {
+    "name": "Nepean Sea Road uber-luxury project under the new Emaance brand",
+    "kind": "product",
+    "what": "This is a large redevelopment on Nepean Sea Road in South Mumbai, sold 'by invitation only' under Emaance, a brand Sunteck created for it. Some sales to existing tenants and owners have already been booked without RERA approval. The formal RERA launch, and with it construction-linked collections, is targeted before the end of FY27. Demolition of the old buildings is under way.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Sales to existing owners were already appearing in pre-sales by the Q3 FY26 call (January 2026). The RERA launch is pending.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are looking to launch with RERA as early -- definitely before end of FY '27",
+     "market": "About ₹3,000 crore of GDV so far (₹3,111 crore in the Q2 FY27 presentation)."
+    },
+    "numbers_note": "Pre-sales for this project are not split out. They are combined with BKC in uber-luxury pre-sales of ₹204 crore in Q2 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "GDV of about ₹3,111 crore is about 2.6 times TTM sales. Revenue is booked on completion, and the documents give no construction or completion timeline.",
+    "earnings_effect": "Management says uber and premium luxury carry high embedded EBITDA margins and that collections will rise sharply once construction starts. No project-specific margin is stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "under the Emaance brand, the new brand which Sunteck has launched."
+     },
+     {
+      "doc": "T1",
+      "quote": "Although it represents till now only INR3,000 crores of GDV, but for us, that is a very -- like a crown in our portfolio"
+     },
+     {
+      "doc": "T1",
+      "quote": "and we are looking to launch with RERA as early -- definitely before end of FY '27."
+     }
+    ],
+    "watch": "The RERA timing has slipped from 'Q4 FY26 or Q1 FY27' (January 2026) and 'first two quarters' (April 2026) to 'before end of FY27'."
+   },
+   {
+    "name": "Downtown Dubai project (first international market)",
+    "kind": "geography",
+    "what": "Sunteck holds a 50% economic interest, with no debt, in a land parcel next to Dubai Mall in the Burj Khalifa community, with a GDV of ₹9,000 crore. Management says all regulatory approvals are in place and the project is launch-ready. It deferred the launch because of the Middle East conflict, and in Q2 FY27 moved the project from 'to-be launched' to 'upcoming for launch' GDV because it does not expect a launch within one or two quarters.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "The land was bought earlier, and launch preparations (sales pavilion, approvals) took place through FY26. The launch was deferred from about March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Launch whenever the market is right; no date is given.",
+     "market": "GDV of ₹9,000 crore."
+    },
+    "numbers_note": "Investment to date is stated as 'not more than 200 crores, 225 crores' (July 2026), or AED 70 million plus about AED 60 million (April 2026). These figures are investment in the project, not capex. No ₹ conversion rate is given beyond management's rough 'INR24 to the dirham'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The ₹9,000 crore GDV is about 7.5 times TTM sales, but there is no launch date and the revenue-recognition timing is not stated.",
+    "earnings_effect": "Management says the project 'continues to remain highly profitable' because of its low land cost and zero debt. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "since we don't see the visibility to launch the Dubai project in next 1 or 2 quarters in spite of we being launch-ready for the Dubai project to keep the GDV number more realistic"
+     },
+     {
+      "doc": "T2",
+      "quote": "like our investment in Dubai as on today on the project is close to not more than 200 crores, 225 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, to-be launched GDV, if you go, that includes obviously 9,000 crores coming from Dubai projects."
+     }
+    ],
+    "watch": "The launch depends entirely on the Middle East situation settling, and demand after the conflict was called 'speculative' by management itself."
+   },
+   {
+    "name": "Andheri entry via redevelopment and an outright plot near the airport",
+    "kind": "acquisition",
+    "what": "In FY26 Sunteck added two Andheri projects. The first is a 2.5-acre society redevelopment near the Western Express Highway (GDV ₹1,250–1,500 crore), planned for launch in H2 FY27. The second is a 1.75-acre outright plot off Andheri-Kurla and Sahar Road near the international airport (GDV about ₹2,500 crore), bought through the acquisition of Shreejikrupa Hotels and Properties. Management is still deciding whether the airport plot will be residential or commercial for rental. Redevelopment as a model appears in the company's GDV only from FY26.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "FY26. The Shreejikrupa acquisition was completed on 19 January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 140,
+     "target": "Launch of the WEH redevelopment project is planned in H2 FY27. No target is given for the Sahar plot.",
+     "market": "Combined Andheri GDV of ₹3,665 crore (Q2 FY27 presentation)."
+    },
+    "numbers_note": "The ₹140 crore is the amount management said it spent on the 'JB Nagar' Andheri parcel in 9M FY26, not a capex budget. T1 calls the WEH project 'Andheri West', while earlier documents call it Andheri East.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "GDV of about ₹3,665 crore is about three times TTM sales, but revenue is booked on completion and no completion dates are given.",
+    "earnings_effect": "Management says new acquisitions are made at a minimum 30–35% project EBITDA margin, against a blended 35–40% on recent pre-sales.",
+    "evidence": [
+     {
+      "doc": "F006",
+      "quote": "The gross development value expected from the development of this land parcel is approx. Rs. 2,500 Crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "we are looking at a GDV again, close to similar INR1,250 crores to INR1,500 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "but we are definitely exploring both residential or commercial."
+     }
+    ],
+    "watch": "The airport plot's use is still undecided; management said in April it would decide 'in the next 15 days' but has given no update."
+   },
+   {
+    "name": "Extra floor space (FSI) on existing projects under a new policy",
+    "kind": "capacity",
+    "what": "A new policy has given Sunteck extra FSI, letting it add floors to towers already under construction or built. It has launched higher floors on Sky Park Towers 1–3 in Mira Road, equivalent to one new tower of about ₹750 crore GDV, and sold about ₹200 crore of it in Q2 FY27. Extra floors are also being added at Sunteck City 1st Avenue and 4th Avenue and at Pinnacle, and management expects to complete and monetise these within FY27.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "FY27, with the Sky Park higher-floor launch selling in Q1 and Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "So we are looking to monetize all this inventory in this current year itself.",
+     "market": "About ₹750 crore GDV for the Sky Park higher floors. No figure is given for the other projects."
+    },
+    "numbers_note": "The ₹200 crore is pre-sales in Q2 FY27, not recognised revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the Sky Park portion (₹750 crore GDV, about 63% of TTM sales) is sized. When it would be recognised as revenue is not stated.",
+    "earnings_effect": "Not stated. Management says the additional floors will be completed in three to six months and give 'a strong cash flow'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This is the extra FSI, obviously, due to the new policy, which we have got."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our total GDV for that tower is close to around INR750 crores"
+     },
+     {
+      "doc": "T1",
+      "quote": "in quarter 2, we have done a sales of almost INR200 crores."
+     }
+    ],
+    "watch": "The size of the extra FSI at projects other than Sky Park, and when it turns into recognised revenue, is not disclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-05",
+    "kind": "acquisition",
+    "with": "Not named (land seller)",
+    "what": "Outright purchase of about 4.5 acres adjacent to New Link Road, Borivali West, by a wholly owned subsidiary.",
+    "opens": "It lets the company combine the plot with its existing 7 acres into an 11.5-acre uber-luxury project with a combined GDV of about ₹8,000 crore.",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "the wholly owned subsidiary of the Company has acquired land admeasuring approx. 4.5 acres, adjacent to New Link Road, Borivali West, Mumbai."
+   },
+   {
+    "date": "2026-01-19",
+    "kind": "acquisition",
+    "with": "Shreejikrupa Hotels and Properties Private Limited",
+    "what": "A wholly owned subsidiary acquired 100% of this company, which holds 1.75 acres off Andheri-Kurla and Sahar Road near Mumbai's international airport.",
+    "opens": "A new Andheri project with GDV of about ₹2,500 crore, possibly commercial for rental; management stated about ₹140 crore was spent on the parcel in 9M FY26.",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "wholly owned subsidiary of the Company has completed the acquisition of 100% equity stake of Shreejikrupa Hotels and Properties Private Limited (SHPPL) on 19th January, 2026."
+   },
+   {
+    "date": "2026-04-24",
+    "kind": "acquisition",
+    "with": "Tanirika Infrastructure Private Limited",
+    "what": "The company acquired 100% of a small entity, which the filing gives a paid-up capital of ₹1,00,000 and turnover of ₹6,00,000.",
+    "opens": "Not stated in the documents.",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "The Company has executed a Share Purchase Agreement (SPA) on 24th April, 2026 for the acquisition of 100% equity stake in TIPL."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Not named (landowner)",
+    "what": "A joint development agreement for about 3.5 acres at Mira Road (Sunteck Belvedere Park, Mira Road 2), with GDV of about ₹1,200–1,400 crore.",
+    "opens": "The company's second Mira Road project, planned for launch in H2 FY27.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "The second one, near 3.5 acres joint development project at Mira Road"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Not named (housing society)",
+    "what": "A 2.5-acre society redevelopment project at Andheri near the Western Express Highway, with GDV of about ₹1,250 crore.",
+    "opens": "The redevelopment model, which is 3% of GDV and appears only from FY26.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "which includes first 1 to 2.5 acres redevelopment project at Andheri near Western Express Highway."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A new policy grants extra FSI, letting the company add floors to existing towers.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "This is the extra FSI, obviously, due to the new policy, which we have got."
+   },
+   {
+    "condition": "Demand in the aspirational (mid and affordable) segment is recovering on lower home-loan rates and income-tax benefits.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "the aspirational luxury segment is also showing some signs of initial recovery given the decrease in home loan rates and income tax benefits."
+   },
+   {
+    "condition": "The Middle East conflict has forced the Dubai launch to be deferred.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Only the timing of the launch has been recalibrated due to the ongoing situation."
+   },
+   {
+    "condition": "Mumbai housing prices are expected to stay flat rather than rise.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "I think stable price in this atmosphere or this current situation should be good enough."
+   },
+   {
+    "condition": "Prices of some import-dependent finishing materials such as tiles have risen.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "Maybe in some finished goods, there is the prices increase like in tiles and all some of the goods which are import dependent, which are maximum imports are happening."
+   }
+  ],
+  "summary": "Sunteck is a Mumbai residential developer; most of what is new is more land and bigger projects in the same business rather than a new line of business. The largest additions are the 11.5-acre Borivali West project (GDV about ₹8,000 crore, after a 4.5-acre purchase in Q2 FY27) and the Nepean Sea Road project under its new Emaance brand, which still awaits a RERA launch now promised before end-FY27. Other additions are the Andheri redevelopment and airport plots (about ₹3,665 crore GDV) and extra floor space on existing projects under a new policy. The only new geography, the ₹9,000 crore Downtown Dubai project, is launch-ready but deferred indefinitely because of the Middle East conflict, and was moved to 'upcoming for launch' GDV in Q2. The clearest sizeable growth line is the commercial rental book: management targets about ₹450 crore of annuity income by FY29E, against ₹86 crore annualised today, roughly 38% of current TTM sales of ₹1,196 crore, as 5th Avenue offices are built. Revenue is booked on completion, so these projects will reach reported sales with a lag. Management guides to 25% pre-sales growth for FY27, down from '25% to 30%' in July, and an embedded EBITDA margin of 35–40% on pre-sales, against 28% reported in Q2. Still unproven are the Nepean Sea RERA timing, approvals for Borivali, the Dubai launch, the leasing of 5th Avenue, and an undisclosed Scheme of Arrangement/demerger filed on 2026-10-01; net debt also rose from ₹266 crore to ₹421 crore in H1 FY27.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,621 @@
+{
+ "symbol": "MOSCHIP",
+ "stamp": "93034d12853f12e27a466751a0806b4e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:25:51",
+ "usage": {
+  "input": 20377,
+  "output": 7876,
+  "seconds": 59
+ },
+ "cost_usd": 0.239028,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 537.0,
+   "sales_prev_ttm_cr": 544.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 119.0,
+   "sales_growth_latest_quarter": -0.19047619047619047,
+   "opm_pct": -17.0,
+   "industry": "Computers Hardware & Equipments",
+   "broad_industry": "IT - Hardware",
+   "market_value_rank": 918
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Press Release — a press release dated December 04, 2025, titled \"MosChip Collaborates with EMASS on Silicon Implementation for its Breakthrough Edge AI SoC\".",
+    "doc_id": "106460956",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Outcome of Board Meeting — Board meeting held on December 17, 2025.",
+    "doc_id": "106470644",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Press Release — a press release dated January 19, 2026, titled \"MosChip Delivers a Custom SoC to ISRO s Space Applications Centre (SAC) for India s Satellite Navigation Program\".",
+    "doc_id": "106500579",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Appointment — Appointment of Mr Dr. Yellamanchali Sreenivas Rao as Independent Director of the company w.e.f. October 24, 2025.",
+    "doc_id": "106503924",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Board meeting held on January 31, 2026.",
+    "doc_id": "106514528",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Moschip Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106514535",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Press Release — a press release dated January 31, 2026, titled \"Medial Release on Q3 FY 2025-26 Financials\".",
+    "doc_id": "106514590",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Kerala Blasters FC Partners with MosChip as Official Technology Partner\".",
+    "doc_id": "106526017",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Amalgamation/Merger — Amalgamation/Merger of Softnautics Inc and Softnautics Private Limited (\"Wholly owned subsidiaries) with MosChip Technologies Limited.",
+    "doc_id": "106569625",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Amalgamation/Merger — Amalgamation/Merger of Softnautics Inc and Softnautics Private Limited with MosChip Technologies Limited",
+    "doc_id": "106572801",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 16, 2026.",
+    "doc_id": "106591347",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Issue of Securities — issue of Securities for Acquisition of 73% of the share capital of Vayavya Labs Private Limited ( VLPL ) from its existing shareholders for a total consideration of &#8377; 245.49 crores under the Share Purchase Agreement ( SPA ), comprising &#8377; 148.52 crores in cash and &#8377; 96.97 crores through issuance of swap shares.",
+    "doc_id": "106591357",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — General Update on Acquisition of 73% of the share capital of Vayavya Labs Private Limited ( VLPL ) from its existing shareholders for a total consideration of &#8377; 245.49 crores under the Share Purchase Agreement ( SPA ), comprising &#8377; 148.52 crores in cash and &#8377; 96.97 crores through issuance of swap shares.",
+    "doc_id": "106591377",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Press Release — a press release dated April 16, 2026, titled \"Submission of a copy of press release on acquisition of 73% equity capital of Vayavya Labs Private Limited\".",
+    "doc_id": "106591382",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — - Corrigendum to the Notice of 1st Extraordinary General Meeting (EGM) for FY 2026-27 scheduled on 12th May, 2026.",
+    "doc_id": "106613416",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106617897",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Disclosure of material issue — Moschip Technologies Limited has informed regarding postponement of EGM of the Company.",
+    "doc_id": "106617941",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Moschip Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106632530",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Appointment — Appointment of M/s Gokhale & Co., Chartered Accounts of the company w.e.f. May 20, 2026.",
+    "doc_id": "106632565",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"Market release on Audited Financial for FY 2025-26.\".",
+    "doc_id": "106632621",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Moschip Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106710553",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Market Release on Q1 FY 2026-27\".",
+    "doc_id": "106710568",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — order of the Hon'ble Supreme Court.",
+    "doc_id": "106766475",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Outcome of Board Meeting — Outcome of Circular Resolution dated September 03, 2026 - 27th AGM of the Company is scheduled to be held on Tuesday, 29-September-2026 at 05.00 p.m. (IST).",
+    "doc_id": "106768752",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — General Updates - weblink sent to shareholders whose email IDs are not registered",
+    "doc_id": "106773708",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106775020",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Press Release — a press release dated September 17, 2026, titled \"MosChip announces initial Bring-Up results of VIDYUT100 Smart Energy Meter IC Silicon\".",
+    "doc_id": "106783586",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — General Updates - CEO presentation presented in 27th AGM",
+    "doc_id": "106801210",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — ESG rating",
+    "doc_id": "106818448",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106821062",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Moschip Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106833358",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Submission of Q2 financial results '.",
+    "doc_id": "106833393",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Preferential issue — Preferential issue",
+    "doc_id": "106833399",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Press Release on un-audited financials for Q2 FY 27\".",
+    "doc_id": "106833451",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "General Updates — Corrigendum to EGM notice dated 28-October-2026",
+    "doc_id": "106867816",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Updates — 'EGM presentation'.",
+    "doc_id": "106870433",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Resignation — Resignation of Mr. Vinayendra Parvathaneni as Non- Executive Director of the company w.e.f. December 09, 2026.",
+    "doc_id": "106882880",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106882885",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Resignation — Resignation of Mr. Vinayendra Parvathaneni as Non- Executive Director of the company w.e.f. December 09, 2026.",
+    "doc_id": "106882978",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "MosChip Technologies is a silicon and product engineering services company. It designs chips for customers, from architecture through verification, physical design, analog/mixed-signal and turnkey ASIC delivery to post-silicon validation, and it builds hardware, embedded software, FPGA, digital/cloud and AI systems for products in the industrial, automotive, consumer electronics and other technology markets. It reports 1,700+ engineers, design centres in Hyderabad, Bengaluru, Pune and Ahmedabad, and a site in Santa Clara, USA. The documents do not give the share of sales from its two units, Silicon Engineering and Product Engineering. Sales for the four quarters to September 2026 were ₹537 crore, against ₹544 crore in the four quarters before. The latest quarter fell 19% from a year earlier to ₹119 crore, with an operating margin of -17%.",
+  "new": [
+   {
+    "name": "Turnkey ASIC programmes for government and space (ISRO SAC 28nm, Government of India 5nm HPC processor)",
+    "kind": "customer_class",
+    "what": "MosChip is moving beyond pieces of chip design into full spec-to-silicon ownership: packaging, evaluation hardware, validation and volume production. In January 2026 it delivered a custom 28nm SoC (system-on-chip) to ISRO's Space Applications Centre for India's satellite navigation programme. It also describes turnkey work on a 5nm High-Performance Computing processor for the Government of India. Strategic and government programmes of this kind widen the work it can take on and the value of each engagement.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "ISRO SAC delivery announced January 2026; the 5nm HPC programme is described in the FY26 annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no contract value or revenue for these programmes.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value, revenue or target is stated, so there is nothing to set against trailing sales of ₹537 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Announced successful silicon bring- up of a custom 28nm SoC and delivery of volidoted packaged silicon for India's satellite navigation programme."
+     },
+     {
+      "doc": "R1",
+      "quote": "Turnkey ASIC execution for High-Performance Computing processor (5nm) for government ol Indio supporting India's semiconductor Mission, Al and communication platforms"
+     }
+    ],
+    "watch": "Nothing shows the size or revenue timing of these programmes, and consolidated sales fell 19% year on year in the latest quarter despite them."
+   },
+   {
+    "name": "VIDYUT smart energy meter IC (own chip product under the Design Linked Incentive scheme)",
+    "kind": "product",
+    "what": "VIDYUT is MosChip's own smart energy meter chip, approved under the Government of India's Design Linked Incentive (DLI) scheme and aimed at domestic and export markets. In FY26, key analog and digital subsystems were validated through test chips and the communication protocol stack was finalised. In September 2026 the company announced initial bring-up results of VIDYUT100 silicon. This would be a move from selling engineering services to owning a chip product.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Test chips validated during FY26; initial silicon bring-up results announced 17 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "targeting domestic and export markets",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no volume, price, customer or revenue target for the chip.",
+    "earnings_effect": "not stated; it is in an investment and development phase with no revenue reported",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "VIDYUT Smart Energy Meter IC - a long- term silicon programme approved under the Government of India's Design Linked Incentive scheme, targeting domestic and export markets."
+     },
+     {
+      "doc": "F027",
+      "quote": "MosChip Announces Initial Bring-Up Results of VIDYUT100 Smart Energy Meter IC Silicon."
+     }
+    ],
+    "watch": "The chip has only reached initial bring-up; qualification, customer adoption and production volumes are all unproven."
+   },
+   {
+    "name": "Acquisition of 73% of Vayavya Labs",
+    "kind": "acquisition",
+    "what": "In April 2026 the board approved buying 73% of Vayavya Labs Private Limited for ₹245.49 crore: ₹148.52 crore in cash and ₹96.97 crore in swap shares issued at ₹192 each. A Supreme Court status-quo order in a dispute involving promoter-related persons delayed the deal. That order was vacated in October 2026, and the preferential issue went to an EGM on 25 November 2026 with a slightly reduced share count. The documents do not describe Vayavya's business or revenue.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval 16 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 245.49,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹245.49 crore is the purchase consideration for 73%, not revenue. It equals about 46% of MosChip's trailing sales of ₹537 crore. Swap shares were cut from 50,50,686 to 50,38,472.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Vayavya's revenue is not given in the documents, so its addition to sales cannot be sized. Only the price (₹245.49 crore, about 46% of trailing sales) is known.",
+    "earnings_effect": "not stated; ₹148.52 crore of cash consideration and new share issuance (dilution) are stated",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "Acquisition of 73% of the share capital of Vayavya Labs Private Limited (“VLPL”) from its existing shareholders for a total consideration of ₹ 245.49 crores under the Share Purchase Agreement (“SPA”), comprising ₹ 148.52 crores in cash and ₹ 96.97 crores through issuance of swap shares."
+     },
+     {
+      "doc": "F030",
+      "quote": "the status quo order dated 11th May, 2026, insofar as it relates to MosChip Technologies Limited, stands vacated."
+     },
+     {
+      "doc": "F035",
+      "quote": "Consequently, the number of equity shares proposed to be issued has been reduced from 50,50,686 to 50,38,472 and consequential changes have been made in the Notice."
+     }
+    ],
+    "watch": "Completion is not confirmed in the documents, Vayavya's business and profits are undisclosed, and promoter-related litigation has already delayed the deal once."
+   },
+   {
+    "name": "AgenticSky agentic-AI accelerators and ProductXcelerate hardware-to-AI blueprints",
+    "kind": "platform",
+    "what": "In October–November 2025 MosChip launched reusable engineering assets. AgenticSky is a set of agentic AI accelerators for vision, wearables, device control and human-machine interaction. ProductXcelerate is a set of pre-validated hardware-to-AI blueprints, such as an Industrial & BMS edge gateway, an automotive gateway and a retail auto-checkout kiosk. The company says these are used selectively inside customer programmes rather than sold as standalone products.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "October–November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is attributed to these assets; they are described as components within services programmes.",
+    "earnings_effect": "The company says reusable assets support margin expansion through operating leverage and decouple growth from headcount; it gives no figures.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Introduced Agentlc Al solution accelerators for vision, wearables, device control and humanmachine lnteraction."
+     },
+     {
+      "doc": "R1",
+      "quote": "Launched and showcased pre-validated, vertical- ready hardware-to- Al blueprints for selected product categortes."
+     }
+    ],
+    "watch": "There is no evidence yet that these assets win business or lift margins; the latest quarter's operating margin was -17%."
+   },
+   {
+    "name": "Edge AI SoC silicon implementation with EMASS (22nm)",
+    "kind": "partnership",
+    "what": "In December 2025 MosChip announced a collaboration with EMASS on silicon implementation of a 22nm ultra-low-power edge AI SoC. The work combines chip implementation with evaluation hardware and validation. It extends turnkey ASIC work into edge AI chips.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No contract value is disclosed.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F001",
+      "quote": "MosChip Collaborates with EMASS on Silicon Implementation for its Breakthrough Edge AI SoC"
+     }
+    ],
+    "watch": "This is a single customer programme of undisclosed size."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-19",
+    "what": "Delivery of a custom SoC for India's satellite navigation programme",
+    "customer": "ISRO Space Applications Centre (SAC)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F003",
+    "quote": "MosChip Delivers a Custom SoC to ISRO’s Space Applications Centre (SAC) for India’s Satellite Navigation Program"
+   },
+   {
+    "date": null,
+    "what": "Turnkey ASIC execution of a 5nm High-Performance Computing processor",
+    "customer": "Government of India",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "Turnkey ASIC execution for High-Performance Computing processor (5nm) for government ol Indio supporting India's semiconductor Mission, Al and communication platforms"
+   },
+   {
+    "date": "2025-12-04",
+    "what": "Silicon implementation of a 22nm edge AI SoC",
+    "customer": "EMASS",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F001",
+    "quote": "MosChip Collaborates with EMASS on Silicon Implementation for its Breakthrough Edge AI SoC"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-16",
+    "kind": "acquisition",
+    "with": "Vayavya Labs Private Limited",
+    "what": "Purchase of 73% of the equity for ₹245.49 crore, part cash and part swap shares",
+    "opens": "Not stated in the documents",
+    "value_cr": 245.49,
+    "doc": "F013",
+    "quote": "Acquisition of 73% of the share capital of Vayavya Labs Private Limited (“VLPL”) from its existing shareholders for a total consideration of ₹ 245.49 crores under the Share Purchase Agreement (“SPA”), comprising ₹ 148.52 crores in cash and ₹ 96.97 crores through issuance of swap shares."
+   },
+   {
+    "date": "2025-12-04",
+    "kind": "technology_tie_up",
+    "with": "EMASS",
+    "what": "Silicon implementation of EMASS's edge AI SoC",
+    "opens": "Edge AI chip implementation work",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "MosChip Collaborates with EMASS on Silicon Implementation for its Breakthrough Edge AI SoC"
+   },
+   {
+    "date": "2026-02-09",
+    "kind": "partnership",
+    "with": "Kerala Blasters FC",
+    "what": "MosChip named official technology partner of the football club",
+    "opens": "Brand visibility; no business scope is stated",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "Kerala Blasters FC Partners with MosChip as Official Technology Partner"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Government support for domestic chip design through the Design Linked Incentive scheme",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "VIDYUT Smart Energy Meter IC - a long- term silicon programme approved under the Government of India's Design Linked Incentive scheme, targeting domestic and export markets."
+   },
+   {
+    "condition": "Rising compute workloads are driving demand for advanced, power-efficient silicon",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Rising compute workloads and high- speed connectivity ore driving demond for advanced, powerefficient silicon."
+   },
+   {
+    "condition": "Expansion of India's semiconductor ecosystem",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Showcased Turnkey ASIC, silicon Design ond hardware engineering capabilities as India's semiconductor ecosystem continued to expand."
+   }
+  ],
+  "summary": "MosChip is an engineering services company, and what is new sits around that core. It now takes turnkey ASIC programmes for government and strategic customers: a 28nm SoC delivered to ISRO's Space Applications Centre and a 5nm HPC processor for the Government of India. It is developing its own VIDYUT smart energy meter chip under the DLI scheme, which reached initial silicon bring-up in September 2026. It has launched reusable AI accelerators and blueprints (AgenticSky, ProductXcelerate). It has also agreed to buy 73% of Vayavya Labs for ₹245.49 crore, about 46% of trailing sales of ₹537 crore. The documents give no revenue, order value, target or order book for any of these, so none can be sized against sales. The company says reusable assets should bring operating leverage, but the latest numbers point the other way: quarterly sales fell 19% year on year to ₹119 crore with a -17% operating margin, and trailing sales slipped from ₹544 crore. Still unproven are the VIDYUT chip's commercial adoption, what Vayavya brings (its business and revenue are undisclosed), and whether the high-profile government programmes translate into growth.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,720 @@
+{
+ "symbol": "IONEXCHANG",
+ "stamp": "2c219cafd05cf595b2ffab140dbc9a23",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:09:47",
+ "usage": {
+  "input": 116296,
+  "output": 19146,
+  "seconds": 152
+ },
+ "cost_usd": 0.848104,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2972.0,
+   "sales_prev_ttm_cr": 2843.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 675.0,
+   "sales_growth_latest_quarter": -0.0803814713896458,
+   "opm_pct": -13.0,
+   "industry": "Water Supply & Management",
+   "broad_industry": "Other Utilities",
+   "market_value_rank": 757
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856994",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747548",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106656156",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526562",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106439634",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106846897",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106735180",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106468603",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on the Litigation matter",
+    "doc_id": "106494903",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — ION Exchange (India) Limited has submitted to the Exchange, the financial results for the third quarter and nine months ended December 31, 2025.",
+    "doc_id": "106511940",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Bagging/Receiving of orders/contracts — Ion Exchange (India) Limited has informed the Exchange that Ion Exchange and Company LLC, a subsidiary of the Company, Located in Oman, has bagged/received an order(s)/contract(s).",
+    "doc_id": "106528761",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — update on the Litigation matter",
+    "doc_id": "106551403",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 18, 2026.",
+    "doc_id": "106560653",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical and manufacturing tie up with MANN + HUMMEL",
+    "doc_id": "106604073",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — ION Exchange (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106642568",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Bagging/Receiving of orders/contracts — ION Exchange (India) Limited has informed the Exchange that the Company has been awarded an international contract by Hyundai Engineering & Construction Co. Ltd.",
+    "doc_id": "106693267",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — ION Exchange (India) Limited has submitted to the Exchange, the unaudited financial results (Standalone & Consolidated) for the first quarter ended June 30, 2026.",
+    "doc_id": "106727406",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — Intimation under Regulation 30 - Letter sent to Shareholders of the Company.",
+    "doc_id": "106748515",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Updates — submission of Trust Deed of Ion Exchange ESOP Trust.",
+    "doc_id": "106812889",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — ION Exchange (India) Limited has submitted to the Exchange, the Unaudited Financial Results (Standalone & Consolidated) for the second quarter and half year ended September 30, 2026.",
+    "doc_id": "106843028",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Change in Management — the change in designation of Mr. Rajesh Sharma from Executive Chairman to Non- Executive Non-Independent Chairman of the Company with effect from January 1, 2027.",
+    "doc_id": "106843048",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Change in Management — the appointment of Mr. Rajendra Mehta as Chief Human Resource Officer.",
+    "doc_id": "106878028",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ion Exchange (India) sells water and wastewater treatment across the whole water cycle to industry, institutions, municipalities and homes in more than 50 countries. International markets give about 30% of revenue. From FY27 it reports five segments. FY26 consolidated segment revenues (P2) were Treatment Solutions (project/EPC business) ₹1,122 crore, Specialty Chemicals (ion exchange resins and water-treatment chemicals) ₹868 crore, Industrial Products (standard systems and membranes) ₹473 crore, Consumer Products (Zero B home water) ₹343 crore and Lifecycle Services (O&M, spares, BOOT) ₹289 crore. Against FY26 consolidated operating income of ₹2,915 crore that is roughly 38%, 30%, 16%, 12% and 10%; the segments sum to more than total because of inter-segment sales. The company is currently loss-making: Q2 FY27 consolidated EBITDA was a loss of ₹84.8 crore, mainly from revised cost-to-complete estimates on legacy projects.",
+  "new": [
+   {
+    "name": "Roha greenfield resin plant (non-solvent, export-oriented)",
+    "kind": "capacity",
+    "what": "Roha is a new ion exchange resin plant in Maharashtra, built mainly for exports. Management calls it India's first non-solvent resin facility, and it adds an integrated spent-acid recovery plant. Production began on 30 September 2025 and all manufacturing lines were commissioned by March 2026. WQA certification, needed to sell into the US drinking-water market, came after March 2026. The backward-integration unit is still being commissioned and is now expected by the end of FY27. The plant matters because the older Ankleshwar plant was capacity-constrained.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commissioning began in the last week of September 2025; all lines commissioned in Q4 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 450,
+     "target": "25% capacity utilization in the first full year of operation; full capacity over about four years; asset turnover of just under 2x on the manufacturing capex at full capacity",
+     "market": "P2: expand global resin market share 'from 2% to 5%'; T2: aspiring to take 10% of global resin volume with Roha and Ankleshwar together"
+    },
+    "numbers_note": "The figures differ across documents. Asset turnover was given as 2.5x over four years in T4 (Feb 2026) and as 'just under 2x' in T2 (Aug 2026). P2 shows the capacity expansion as 2X, while T2 says about 5x after a Phase II and debottlenecking. The 25% utilization target was reaffirmed in T3, called softer than expected in T2, and described as 'early days' in T1.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Just under 2x turnover on about ₹450 crore of capex implies roughly ₹850-900 crore of revenue at full capacity, about four years out. In T2 the CFO also said chemicals revenue of just under ₹900 crore could rise by at least 50% in a couple of years, which is about ₹450 crore or roughly 15% of trailing sales of ₹2,972 crore.",
+    "earnings_effect": "Negative for now. Roha cost about 7 percentage points of Specialty Chemicals segment margin in Q2 FY27, on top of input-cost inflation. Management expects its margin to be better than Ankleshwar once the plant is stabilised and backward integration is complete.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The plant was commissioned on 30th September 2025, the plant is now in operation for about a year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Coming to the impact of the Roha facility on the segment, it was around 7% at the segment level for this quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "We had said in the past that we expect once the Roha plant achieves full capacity over the next four years, we should have an asset turnover of just under 2x on the manufacturing CapEx, which we are incurring."
+     }
+    ],
+    "watch": "Utilization is behind plan, backward integration has slipped by about two quarters, and export volumes depend on customer qualification, freight conditions and passing on input costs."
+   },
+   {
+    "name": "Pharma resin capacity expansion at Ankleshwar",
+    "kind": "capacity",
+    "what": "The company is expanding its FDA-approved pharma resin plant at Ankleshwar and adding new weak acid cation and acrylic anion grades. The aim is import substitution in India and selling to global pharma customers. Management says it is mostly a know-how investment with low capex, and expects it done within about 12 months of August 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Disclosed in the August 2026 investor presentation and call; expansion in process.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Capacity expansion of 6x (T2) / 5x (P2), to be done 'in the next 12 months'",
+     "market": "P2: expand share 'from 1.5% to 7.5%'"
+    },
+    "numbers_note": "The call (T2) says 6x and the presentation (P2) says 5x. Pharma resin revenue is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to give FY26 pharma resin revenue, so the size of the multiplied base is unknown.",
+    "earnings_effect": "Described as asset-light, with asset turnover 'quite more than' Roha's, and as higher-margin specialty grades. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Our pharma resin factory is FDA approved, and the capacity expansion plan is 6x."
+     },
+     {
+      "doc": "T2",
+      "quote": "And we believe that we have the necessary actions being put in place to get this up and done in the next 12 months."
+     }
+    ],
+    "watch": "No revenue base is disclosed and the multiple differs between documents, so it cannot be sized."
+   },
+   {
+    "name": "MANN+HUMMEL PVDF UF and MBR membrane technology and new Goa line",
+    "kind": "technology",
+    "what": "In April 2026 the company signed a technology transfer agreement with MANN+HUMMEL to make PVDF ultrafiltration membranes and membrane bioreactor (MBR) systems in India. It also gets hot-sanitizable RO for biopharma, and the partnership was described as making it MANN+HUMMEL's sole partner in the domestic market. Production will be in a brownfield expansion next to the Goa membrane plant, due by the end of FY27, with volumes expected from FY28. This fills gaps in a membrane range the company already sells.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Partnership first announced in Q2 FY26 (November 2025 call); technology transfer agreement executed April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Plant 'should be up by the end of this financial year'; pick up volumes 'from the next financial year'; P2 says overall plan is '3X business growth' for membranes",
+     "market": "T3: 'The global membrane market is growing at a CAGR of 10%-plus'"
+    },
+    "numbers_note": "No revenue or capex figure is given for the membrane line. It sits inside Industrial Products (₹473 crore in FY26).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No membrane revenue base or target value is stated. Only the 3X growth aim and the market growth rate are given.",
+    "earnings_effect": "Management says margins could eventually exceed the current Industrial Products margin, which was about 11% EBIT in FY26, but it will price aggressively at first as a new entrant.",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "Under the Agreement, MANN + HUMMEL has, inter alia, agreed to transfer technology for the manufacture of PVDF Ultrafiltration (UF) membranes and Integrated Membrane Bioreactor (MBR) systems."
+     },
+     {
+      "doc": "T1",
+      "quote": "And that will be manufactured in the brownfield expansion that is coming up next to our current facility in Goa."
+     },
+     {
+      "doc": "T1",
+      "quote": "But over the longer term of the business, the margin profile will be better in the industrial product side than the current margin profile."
+     }
+    ],
+    "watch": "The plant is not yet built, and the company competes with global leaders such as DuPont, Toray and Veolia."
+   },
+   {
+    "name": "Oman PDO 20-year DBOOT water and sewage concession",
+    "kind": "business_line",
+    "what": "The Oman subsidiary, a joint venture in which the company holds 51%, won a 20-year design-build-own-operate contract from Petroleum Development Oman for potable water and sewage facilities. It is the company's first large build-own-operate concession, a step from O&M toward owning assets and selling water as a service. Execution is under way. JV capex is about USD 40 million over two years, funded with debt and equity, and O&M revenue is to start slowly in FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Awarded February 2026 (F004).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1730,
+     "capex_cr": 340,
+     "target": "Revenue 'will start coming in slowly from this financial year'",
+     "market": null
+    },
+    "numbers_note": "The contract is OMR 73.46 million, about ₹1,730 crore over 20 years per F004. Capex is USD 40 million, converted at 85 per US$ to about ₹340 crore; this is total JV capex, of which the company owns 51%. The contract is excluded from the standalone order book.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹1,730 crore over 20 years averages about ₹87 crore a year, roughly 2.9% of trailing sales of ₹2,972 crore, once the concession is running.",
+    "earnings_effect": "Management says BOOT contracts carry better margins but tie up capital. Capex is being incurred now, so the earnings benefit comes later.",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "has been awarded contract from Petroleum Development Oman, for the Design, Build, Own, Operation and Maintenance agreement for Potable Water Facility and Sewage Treatment Facility in the South PDO Concession Area aggregating to OMR 73.46 Million for a period of twenty years"
+     },
+     {
+      "doc": "T3",
+      "quote": "The CAPEX is around USD 40 million over the next two years, and we’ll be funding it with a mix of debt and equity."
+     },
+     {
+      "doc": "T3",
+      "quote": "A part of that revenue will start coming in slowly from this financial year."
+     }
+    ],
+    "watch": "Long capital lock-up and 20-year operating risk in a JV, with no stated margin or IRR."
+   },
+   {
+    "name": "Hyundai E&C filtration-units contract (lower-risk supply to an EPC contractor)",
+    "kind": "order",
+    "what": "In July 2026 the company won a USD 52.83 million contract from Hyundai Engineering & Construction to supply filtration units in the Middle East over 18 months. It is supplied FOB Mumbai, so the company's liability ends at the port. Management calls it a better-margin, lower-risk type of solution order, the profile it now wants after its losses on legacy EPC projects. At about ₹503 crore it equals roughly 17% of the latest order book.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Awarded 10 July 2026; kickoff and ordering of critical items under way by November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 503,
+     "capex_cr": null,
+     "target": "Expects 'a portion of that revenue' in FY27; executed over 18 months",
+     "market": null
+    },
+    "numbers_note": "The ₹503 crore conversion is the company's own figure (F009).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "₹503 crore over 18 months is about ₹335 crore a year, roughly 11% of trailing sales while it runs. It is a single contract that ends within about two years, so the share three years out depends on repeat orders the documents do not state.",
+    "earnings_effect": "Described as having a 'better margin profile' and 'fairly favorable profitability'. No figure is given.",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "the Company has been awarded an international contract by Hyundai Engineering & Construction Co., Ltd., for the supply of filtration units in the Middle East, aggregating to USD 52.83 million (approximately INR 503 crore, based on the prevailing exchange rate)."
+     },
+     {
+      "doc": "T1",
+      "quote": "This is for the supply of filtration units in the Middle East with a better margin profile."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, our contractual liability ends once we hand over goods in Mumbai."
+     }
+    ],
+    "watch": "Middle East shipments have already been deferred once because of the West Asia crisis, and it is a one-off contract."
+   },
+   {
+    "name": "Ultrapure water for solar and semiconductor",
+    "kind": "customer_class",
+    "what": "The company is pushing ultrapure water and zero-liquid-discharge systems into solar module makers and semiconductor fabs. It won ₹205 crore of solar orders from Rayzon Energy and INOX Solar in December 2025. It also picked up a small, undisclosed semiconductor project with a technology partner. It skipped two semiconductor awards on price.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Solar UPW orders through FY26; small semiconductor project disclosed in August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 205,
+     "capex_cr": null,
+     "target": null,
+     "market": "T4: government semiconductor 'Rs. 40,000 crores additional outlay'; no addressable market stated for the company"
+    },
+    "numbers_note": "₹205 crore is the two solar orders combined: Rayzon about ₹95 crore and INOX about ₹110 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The ₹205 crore of solar orders equals about 7% of trailing sales as one-time project revenue. No recurring target or semiconductor order value is stated.",
+    "earnings_effect": "Positioned as higher-technology, premium work versus commoditised EPC. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "F001",
+      "quote": "the Company has been awarded contracts from Rayzon Energy Private Limited and INOX Solar Limited, respectively, for Ultra-Pure Water system / ETP / ZLD aggregating to approximately INR 205 crores for Ultrapure water and Waste water treatment project."
+     },
+     {
+      "doc": "T2",
+      "quote": "In fact, we have picked up a small project of a semiconductor application."
+     }
+    ],
+    "watch": "Semiconductor orders are lumpy and price-competitive, and these are still project (EPC) risks."
+   },
+   {
+    "name": "Digital solutions (IoT and AI remote asset monitoring, digital twins)",
+    "kind": "product",
+    "what": "The company has its own digital team that built IoT and AI tools such as IonSiTE remote asset performance management and digital twins. After about 18 months of investment, the products are commercialized in India and overseas. They are meant to support the services business.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Investment over about the last 18 months; commercialized by November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or target figure is given.",
+    "earnings_effect": "Management says it 'will positively impact our financial profile in the future'. No figures are given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And this is a business that we have been investing in for the last 18 months, and we have now commercialized products, and they are being offered both in India and overseas, and we are seeing very good initial response."
+     },
+     {
+      "doc": "P1",
+      "quote": "Our Advanced Digital solutions offerings is seeing encouraging response, and this segment will positively impact our financial profile in the future."
+     }
+    ],
+    "watch": "There are no numbers at all, so its contribution cannot be verified."
+   },
+   {
+    "name": "Emerging solutions: PFAS, lithium extraction, brine valorization, green hydrogen",
+    "kind": "technology",
+    "what": "The company says it is building offerings in PFAS capture and destruction, lithium recovery from brines and battery waste, brine valorization, and high-purity water and electrolyzer systems for green hydrogen. Some capabilities are in place and others are being built or acquired through partnerships.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Presented in the August 2026 reclassification call and presentation.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No orders, revenue or targets are stated.",
+    "earnings_effect": "Management expects a technology premium versus commoditised EPC. No figures are given.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We will be one of the very few companies in the world who can offer resource recovery, brine valorization, water electrolysis, lithium extraction."
+     }
+    ],
+    "watch": "No orders have been disclosed and management admits not all solutions are in place."
+   },
+   {
+    "name": "Global build-out: Americas resin exports, regional CEOs, Saudi plant",
+    "kind": "geography",
+    "what": "The company is building regional leadership with CEOs for the Americas, Asia-Pacific and Middle East, and a Europe CEO joining in January. It obtained WQA certification so it can sell resins into the US drinking-water market, and expects a significant part of Roha's volume to go to North America. Its chemical blending plant in Dammam, Saudi Arabia started commercial production in 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "WQA certification after March 2026; Dammam commercial production by May 2026; regional CEOs appointed during 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 30,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "A 'significant part of the Roha volume' to serve North America",
+     "market": null
+    },
+    "numbers_note": "The 30% is the company's total international revenue share today, not revenue from the new markets.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for the Americas or for Dammam. The US opportunity is part of the Roha sizing above.",
+    "earnings_effect": "Not stated. Overseas organisation costs are being incurred now.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "but we expect a significant part of our Roha plant capacity utilization to come from overseas markets and specifically the North American market."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have now CEOs in place for America's region."
+     },
+     {
+      "doc": "T3",
+      "quote": "We are happy to say that our manufacturing plant in Dammam, Saudi Arabia for the Middle East market has now started commercial production"
+     }
+    ],
+    "watch": "No US revenue has been quantified yet, and shipping to Europe and Africa remains unpredictable."
+   },
+   {
+    "name": "Dedicated export line for Culligan at Wada",
+    "kind": "customer_class",
+    "what": "The company has set up a dedicated manufacturing line at its Wada standard-systems plant for Culligan, which it describes as a global leader in water treatment. This positions it as an OEM supplier to a global water-treatment brand. It is part of the capacity additions behind Industrial Products growth of about 35% in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Shown in the August 2026 investor presentation.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "P2: '₹2 Cr monthly revenue potential' for Wada",
+     "market": null
+    },
+    "numbers_note": "₹2 crore a month is a stated revenue potential for Wada, not actual revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹2 crore a month is about ₹24 crore a year, under 1% of trailing sales of ₹2,972 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Dedicated manufacturing line for Culligan, a global leader in water treatment"
+     }
+    ],
+    "watch": "The stated figure is only a potential, and no contract terms are disclosed."
+   },
+   {
+    "name": "Zero B consumer water business scaling",
+    "kind": "business_line",
+    "what": "Zero B is an existing home water purifier and softener business that has grown about 30% a year to ₹343 crore in FY26, or about 12% of sales. It is adding wellness products (hydrogen and alkaline water), on-the-go purifiers and heat pumps, and has entered Nepal. Management targets break-even in FY27.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Existing segment; FY22-FY26 revenue CAGR of 31%.",
+    "numbers": {
+     "revenue_cr": 343,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 12,
+     "growth_pct": 31,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'reach break-even during this financial year'",
+     "market": null
+    },
+    "numbers_note": "The share is ₹343 crore against FY26 consolidated operating income of ₹2,915 crore. H1 FY27 revenue was ₹212.9 crore, up 32%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "It is already about 12% of sales and growing roughly 30% a year against a company growing in single digits. Management expects 'a similar trajectory, though perhaps at a slightly lower rate'.",
+    "earnings_effect": "Loss-making: EBIT loss of ₹4.5 crore in H1 FY27. Profits are ploughed into advertising, and the target is break-even, then low single-digit margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As we have indicated in our earlier quarterly updates, our current plan is for the Consumer Products division to reach break-even during this financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Coming to the Consumer Product segment, it continues to deliver strong volume growth during the quarter, with revenue increasing by approximately 30% year-on-year to INR 1,005 million compared with INR 771 million in Q2 of FY ’26."
+     }
+    ],
+    "watch": "First-half results were 'marginally below expectations' on break-even, and the business still loses money."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-02-10",
+    "what": "20-year design, build, own, operate and maintain contract for potable water and sewage facilities (won by the Oman subsidiary)",
+    "customer": "Petroleum Development Oman",
+    "value_cr": 1730,
+    "new_segment": true,
+    "doc": "F004",
+    "quote": "aggregating to OMR 73.46 Million for a period of twenty years (approximately INR 1,730 crores for twenty years)."
+   },
+   {
+    "date": "2026-07-10",
+    "what": "Supply of filtration units in the Middle East over 18 months",
+    "customer": "Hyundai Engineering & Construction Co., Ltd.",
+    "value_cr": 503,
+    "new_segment": false,
+    "doc": "F009",
+    "quote": "the Company has been awarded an international contract by Hyundai Engineering & Construction Co., Ltd., for the supply of filtration units in the Middle East, aggregating to USD 52.83 million (approximately INR 503 crore, based on the prevailing exchange rate)."
+   },
+   {
+    "date": "2025-12-15",
+    "what": "Ultrapure water, ETP and ZLD systems for solar PV plants",
+    "customer": "Rayzon Energy Private Limited and INOX Solar Limited",
+    "value_cr": 205,
+    "new_segment": false,
+    "doc": "F001",
+    "quote": "the Company has been awarded contracts from Rayzon Energy Private Limited and INOX Solar Limited, respectively, for Ultra-Pure Water system / ETP / ZLD aggregating to approximately INR 205 crores for Ultrapure water and Waste water treatment project."
+   },
+   {
+    "date": "2026-05-29",
+    "what": "Water treatment package in Malawi, executed through a project joint venture (USD 18.1 million, about ₹154 crore at 85 per US$)",
+    "customer": "Northern Region Water Board, Malawi",
+    "value_cr": 154,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We have also entered into a project joint venture with a local partner in Malawi for the execution of a water treatment package valued at USD 18.1 million."
+   }
+  ],
+  "order_book": {
+   "value_cr": 2969,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "Our total order book stood at approximately INR 29,690 million."
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-29",
+    "kind": "technology_tie_up",
+    "with": "MANN + HUMMEL",
+    "what": "Technology transfer agreement to manufacture PVDF ultrafiltration membranes and integrated MBR systems at Goa",
+    "opens": "A complete membrane range including MBR and PVDF UF technology, for India and global markets",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "the Company has executed a Technology Transfer Agreement (“Agreement”) with MANN + HUMMEL."
+   },
+   {
+    "date": "2026-02-10",
+    "kind": "joint_venture",
+    "with": "Local partner in Ion Exchange & Co. LLC, Oman (company holds 51%)",
+    "what": "JV vehicle executing the 20-year PDO concession, with about USD 40 million of capex",
+    "opens": "Build-own-operate and water-as-a-service revenue in Oman",
+    "value_cr": 1730,
+    "doc": "T3",
+    "quote": "the balance will be shared by both partners, keeping in mind that IE & Co. LLC , Oman is a joint venture company where we hold a 51% share."
+   },
+   {
+    "date": "2026-05-29",
+    "kind": "joint_venture",
+    "with": "Local partner in Malawi",
+    "what": "Project JV for a water treatment package for the Northern Region Water Board",
+    "opens": "Project execution in Malawi in Southern Africa",
+    "value_cr": 154,
+    "doc": "T3",
+    "quote": "We have also entered into a project joint venture with a local partner in Malawi for the execution of a water treatment package valued at USD 18.1 million."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia crisis has raised raw-material costs for resins (for example styrene and oleum), and price increases are being passed on with a lag, more slowly in export markets.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The margins in this segment continue to remain under pressure due to the input cost inflation arising from the higher RM cost due to the West Asia crisis, along with the facility cost associated with our Roha plant."
+   },
+   {
+    "condition": "Shipping disruption to Europe and Africa, and deferred dispatches to the GCC, are delaying exports and project invoicing.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We are seeing those shipping lines not being as predictable and consistent as it was in the past."
+   },
+   {
+    "condition": "Large water projects face aggressive pricing, which keeps EPC margins thin.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "We continue to see very aggressive pricing in the marketplace as far as large projects are concerned."
+   },
+   {
+    "condition": "Jal Jeevan Mission funding has been extended to 2028, and fund flow to the company's UP project has begun to improve.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "strong support to the Jal Jeevan Mission project, which was officially again reinforced that the project will continue till 2028"
+   },
+   {
+    "condition": "Government support for semiconductors and other sunrise industries is creating demand for ultrapure water and wastewater treatment.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "In addition to that, the Government continues to invest in the sunrise industries like semiconductor with Rs. 40,000 crores additional outlay"
+   }
+  ],
+  "summary": "Most of what is new at Ion Exchange is capacity and business-model change around its existing water-treatment franchise, not a new business. The biggest item is the ₹450 crore Roha resin plant. On management's 'just under 2x' asset turnover it could add roughly ₹850-900 crore of revenue at full capacity in about four years, or 10-25% of today's ₹2,972 crore sales. Today, however, it costs about 7 points of chemicals margin, utilization is behind the 25% first-year goal, and backward integration has slipped to end-FY27. Other new elements include the MANN+HUMMEL membrane technology with a new Goa line due by end-FY27, a 6x pharma resin expansion, and a 20-year Oman BOOT concession worth about ₹87 crore a year. There is also a ₹503 crore Hyundai supply order with better margins, and first ultrapure-water orders from solar and semiconductor customers. Digital solutions and emerging technologies (PFAS, lithium, green hydrogen) are launched or developing but unquantified. All of this sits against a sharp profit setback: H1 FY27 consolidated net loss was ₹79.7 crore. Legacy-project cost overruns caused about 90% of Q2's loss, and that legacy project now spills into FY28. The main unproven points are whether Roha exports ramp, whether input costs ease, and whether Treatment Solutions returns to high single-digit margins as management expects.",
+  "nothing_new_because": null
+ }
+}

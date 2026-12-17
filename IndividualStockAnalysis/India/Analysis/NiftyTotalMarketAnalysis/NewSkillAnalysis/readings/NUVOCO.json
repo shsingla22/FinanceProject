@@ -1,0 +1,673 @@
+{
+ "symbol": "NUVOCO",
+ "stamp": "dd87f5b308f4730af2eaf89f7ce29622",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:58:05",
+ "usage": {
+  "input": 115272,
+  "output": 11311,
+  "seconds": 91
+ },
+ "cost_usd": 0.687308,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 11927.0,
+   "sales_prev_ttm_cr": 10782.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2790.0,
+   "sales_growth_latest_quarter": 0.13506916192026042,
+   "opm_pct": 15.0,
+   "industry": "Cement & Cement Products",
+   "broad_industry": "Cement & Cement Products",
+   "market_value_rank": 543
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106834158",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106703753",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106592974",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106504985",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-07-13",
+    "title": "Investor presentation",
+    "doc_id": "106696188",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-04-14",
+    "title": "Investor presentation",
+    "doc_id": "106589611",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106440547",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Agreements — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106444327",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106445449",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106448228",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — disclosure under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 - ESG Rating",
+    "doc_id": "106465049",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106469251",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106498129",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Outcome of Board Meeting — Nuvoco Vistas Corporation Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106498203",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Press Release — a press release dated January 15, 2026, titled \"Nuvoco Vistas announces its financial results for Q3 FY26\".",
+    "doc_id": "106498206",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106518249",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106557640",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106562753",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Agreements — Agreements",
+    "doc_id": "106562768",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106562771",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106573066",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Outcome of Board Meeting — Nuvoco Vistas Corporation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106589604",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Press Release — a press release dated April 14, 2026, titled \"Nuvoco Vistas announces its financial results for FY26\".",
+    "doc_id": "106589605",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "General Updates — Disclosure under Regulations 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106589613",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106589622",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Outcome of Board Meeting — Nuvoco Vistas Corporation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026. There is no change in the financial results and the intimation is made again to incorporate Large Corporate disclosure under NEAPS tab.",
+    "doc_id": "106590568",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106618958",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106694663",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106694664",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Outcome of Board Meeting — Nuvoco Vistas Corporation Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106696136",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Press Release — a press release dated July 13, 2026, titled \"Nuvoco Vistas announces its financial results for Q1FY27\".",
+    "doc_id": "106696145",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 13, 2026.",
+    "doc_id": "106696171",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Resignation — Resignation of Mr Puneet Agarwal, Partner of MSKA & Associates as Other of the company w.e.f. July 13, 2026.",
+    "doc_id": "106696173",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Outcome of Board Meeting — appointment of Statutory Auditors",
+    "doc_id": "106696179",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Appointment — Appointment of Walker Chandiok & Co LLP as Statutory Auditor of the company w.e.f. July 13, 2026.",
+    "doc_id": "106696184",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — ESG Rating by CRISIL",
+    "doc_id": "106706493",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — 'Intimation of the 27th Annual General Meeting date",
+    "doc_id": "106721844",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — submission of BRSR for FY 2025-26",
+    "doc_id": "106731066",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Dispatch of letter to shareholders as per Regulation 36(1)(b) of SEBI Listing Regulations",
+    "doc_id": "106731971",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106755285",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106764448",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — ESG Rating by CRISIL ESG Ratings & Analytics Limited",
+    "doc_id": "106787950",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106799844",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106800450",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106803119",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106804699",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Press Release — a press release dated October 12, 2026, titled \"Nuvoco celebrates Dus Saal Bemisaal as it marks a decade of purposeful growth\".",
+    "doc_id": "106814164",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — Intimation under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) Voluntary liquidation of Algebra Endeavour Private Limited (wholly owned subsidiary)",
+    "doc_id": "106819295",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — Nuvoco Vistas Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106825319",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Nuvoco Vistas announces its financial results for Q2 FY27\".",
+    "doc_id": "106825333",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106875307",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Nuvoco Vistas makes and sells cement, mostly through the trade (dealer) channel. Trade was 75% of volume in Q2 FY27, and premium brands such as Concreto, Duraguard Microfiber and Concreto Uno were 45% of trade volume. It also has a smaller ready-mix concrete (RMX) business and a modern building materials (MBM) business, which sells tile adhesives and construction chemicals. The documents give no sales share for these two. Its plants are in the East, North and now West of India, with 27 MMTPA of cement capacity. In FY26 it sold 20.4 million tons, had revenue of ₹11,338 crore and EBITDA of ₹1,881 crore. Management said about 70%-plus of sales come from the East.",
+  "new": [
+   {
+    "name": "Vadraj Cement: entry into Gujarat and Western India (Surat grinding unit, Kutch integrated unit, Sachana bulk terminal)",
+    "kind": "geography",
+    "what": "Nuvoco bought Vadraj Cement Limited, which has 6 MMTPA of grinding and 3.5 MMTPA of clinker capacity in Gujarat, and is refurbishing it. The 2 MMTPA Surat grinding unit was inaugurated in July 2026 and commissioned commercially in the last week of September 2026. The Kutch clinker unit and its jetty are due from Q3/Q4 FY27, and the Kutch grinding unit and railway siding in H1 FY28. A 1.5 MMTPA bulk terminal with its own railway siding at Sachana, near Ahmedabad, is targeted for Q2 FY28. This is the company's first own capacity in the West. Beyond the Gujarat sales themselves, it frees about 1 million tons of Rajasthan capacity for the North, where Nuvoco was near full capacity.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Acquisition before FY26; Surat grinding unit inaugurated 11 July 2026 and commissioned in the last week of September 2026 (Q2 FY27)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1800,
+     "target": "Gujarat sales scale-up of '1-2-3-4' million tons (FY26 to FY29); 2 million tons annualised Gujarat volume in Q4 FY27; Gujarat and Western Maharashtra EBITDA per ton to match Nuvoco's all-India EBITDA per ton by FY28 Q4 to FY29",
+     "market": null
+    },
+    "numbers_note": "₹1,800 crore is the acquisition cost of Vadraj. Separately: about ₹240 crore was stated for the Surat refurbishment, about ₹1,000 crore of Vadraj capex is planned in the rest of FY27, and about ₹800–900 crore of total capex in FY28 (mostly Kutch, Surat and Sachana). About ₹200 crore was also invested in the VEGL acquisition. No revenue for the West is disclosed.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management targets 4 million tons of Gujarat sales by FY29. At FY26 revenue per ton (₹11,338 crore over 20.4 MT, about ₹5,560 a ton), that is roughly ₹2,200 crore, or about 18% of last-four-quarter sales of ₹11,927 crore. About 1 MT was already sold in Gujarat from the Rajasthan plants before Vadraj, so the incremental part is about 3 MT, roughly 14% of sales.",
+    "earnings_effect": "Earnings are in an investment phase. Costs are high in the first year: clinker for Surat is being moved from Chhattisgarh and bought in the open market until Kutch clinker arrives. About ₹30–40 crore of interest and depreciation from Surat will start showing in the profit and loss from Q3 FY27. Net debt rose to over ₹5,000 crore, partly because Vadraj capex was brought forward. Management targets Gujarat EBITDA per ton equal to the company average by FY28 Q4 to FY29.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the project progress on Vadraj Cement Limited, the 2 million tons grinding unit at Limla cement plant in Surat was commissioned during the quarter."
+     },
+     {
+      "doc": "T4",
+      "quote": "Next year, by end of the year, we should get into 2 million sale and FY’28 will be 3 million and FY’29 will be 4 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "Overall, we are looking at as a company, from the current run rate of 1.5 annualized tons per annualized volume, we'll go to 2 million tons in Q4 this year."
+     }
+    ],
+    "watch": "The Kutch clinker unit, jetty and siding are not yet running. Until they are, Surat depends on expensive clinker brought in from elsewhere. Management also says it will need trade schemes to win dealers in a new market, so the target of company-level EBITDA per ton by FY29 is unproven."
+   },
+   {
+    "name": "Concreto Uno and Duraguard Microfiber premium cement brands",
+    "kind": "product",
+    "what": "Two newer premium cement brands have each reached an annualised 1 million tons. Concreto Uno is a premium composite cement sold in Bihar, Bengal and Jharkhand, and Duraguard Microfiber is a patented fibre-reinforced cement. Together with the established Concreto brand, they lifted premium products to a record 45% of trade volume in Q2 FY27. That compares with 40% in FY25 and 43% in FY26.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Concreto Uno went from zero to 1 million tons in under 18 months; both brands were reported as 1-million-ton brands from Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Increase premiumization by about 200 basis points every year over the next 2 to 3 years",
+     "market": null
+    },
+    "numbers_note": "Volumes are stated in tons, not rupees. Premium share is a share of trade volume, not of total sales.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The two brands together sell about 2 million tons a year, about 10% of FY26 volume of 20.4 MT and somewhat less of the current run rate, priced at a premium. Management targets about 200 bps a year of further premium mix gain.",
+    "earnings_effect": "Higher margin. Management says premium products earn ₹150–200 more contribution per ton than base cement.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Very happy to report that our Duraguard Microfiber and Concreto Uno, both brands have become 1-million-ton brand."
+     },
+     {
+      "doc": "T1",
+      "quote": "In fact, in the entire industry, if there's a premium product in the shortest possible time of less than 18 months reaching from 0 to 1 million, it's Concreto Uno."
+     },
+     {
+      "doc": "T4",
+      "quote": "Suffice to say that at a premiumization level, we can get anywhere between INR 150 to INR 200 increased contribution per ton of cement sold."
+     }
+    ],
+    "watch": "These are variants of cement the company already sells. Their gain is mix and margin rather than new demand, and premium share dipped from 44% to 42% in Q1 FY27 before reaching 45%."
+   },
+   {
+    "name": "East debottlenecking: 4 MMTPA of extra grinding capacity",
+    "kind": "capacity",
+    "what": "The company is adding about 1 MMTPA of grinding capacity at each of four East plants (Jojobera, Panagarh, Jajpur and Arasmeta) through equipment upgrades and debottlenecking. Hardware at Jojobera and Panagarh was said to be largely done and awaiting final consent to operate. In Q2 FY27 management chose to delay the East expansion from Q3/Q4 FY27 to Q1/Q2 FY28, to put cash and attention on Vadraj first.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Planned in phases through FY28; delay announced on the Q2 FY27 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "4 MMTPA in phases till FY28; now shifted to Q1, Q2 FY28",
+     "market": null
+    },
+    "numbers_note": "No capex figure is given for the East expansion alone. Management described its total cost as small.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "4 MMTPA is about 15% of the current 27 MMTPA capacity. However, management says this capacity is not needed to meet FY27 sales and gives no volume or sales target for it beyond overall growth of 8–9%.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "For our East operation, we continue to progress on our plan to add 4 million tons per annum of capacity in phases till FY28."
+     },
+     {
+      "doc": "T1",
+      "quote": "In this bargain, we took a conscious call to slightly delay the East expansion from Q3, Q4 FY27 to Q1, Q2 FY28."
+     }
+    ],
+    "watch": "The timeline has already slipped twice. The original target was end-FY26 or Q1 FY27, and it is now Q1/Q2 FY28."
+   },
+   {
+    "name": "46.4 MW wind-solar hybrid captive power with CleanMax",
+    "kind": "partnership",
+    "what": "Nuvoco signed definitive agreements to buy 26% of a CleanMax special-purpose company that will build a 46.4 MW wind-solar hybrid plant in Rajasthan to supply power to its Nimbol plant. The plant is expected to generate about 100 million units a year. It is the company's first sizeable renewable power supply; its existing green power is 50 MW of waste-heat recovery and small solar.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval 14 April 2026; definitive agreements signed 29 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No investment value is stated in the excerpts. Management said in January it would be a group-captive model rather than a capex model.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a cost-side project that adds no sales. Management says it will reduce power cost at the Rajasthan operations.",
+    "earnings_effect": "Expected to lower power cost and give long-term cost certainty in Rajasthan. No savings figure is given.",
+    "evidence": [
+     {
+      "doc": "F037",
+      "quote": "Comprises 20 MW of wind and 26.4 MWdc of solar capacity, with expected annual generation of approximately 100 million units (MU)."
+     },
+     {
+      "doc": "T1",
+      "quote": "Once operational, the project is expected to generate approximately 100 million units of renewable electricity annually"
+     }
+    ],
+    "watch": "The plant is not yet built. In January management said it should be operational in 12–18 months, and the size of the savings is not stated."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Vadraj Cement Limited",
+    "what": "Acquisition of Vadraj Cement, with 6 MMTPA of grinding and 3.5 MMTPA of clinker capacity in Gujarat, which is being refurbished.",
+    "opens": "Own manufacturing in Gujarat and Western India, and spare capacity in Rajasthan for the North.",
+    "value_cr": 1800,
+    "doc": "F022",
+    "quote": "~Rs. 240 crores towards refurbishment (excludes the acquisition cost of Rs.1,800 crores in VCL for the clinker unit at Kutch and grinding unit"
+   },
+   {
+    "date": "2026-02-03",
+    "kind": "acquisition",
+    "with": "JSW Cement Limited and Alpha Alternatives Holdings Private Limited (sellers of Algebra Endeavour Private Limited)",
+    "what": "Acquired 100% of Algebra Endeavour, the holding company of Vadraj Energy (Gujarat) Limited. Algebra is now being voluntarily liquidated so that VEGL becomes a direct wholly owned subsidiary.",
+    "opens": "Ownership of Vadraj Energy (Gujarat) Limited. The documents do not describe its business.",
+    "value_cr": 200,
+    "doc": "F010",
+    "quote": "This is to inform you that the Company has today consummated the transaction under the Securities Purchase Agreement and thereby acquired 100% of the securities of Algebra from the Sellers."
+   },
+   {
+    "date": "2026-09-29",
+    "kind": "joint_venture",
+    "with": "Clean Max Enviro Energy Solutions Limited",
+    "what": "A 26% stake in a special-purpose company that will build a 46.4 MW wind-solar hybrid plant supplying power in Rajasthan.",
+    "opens": "Captive renewable power and lower, more predictable power costs at Rajasthan operations.",
+    "value_cr": null,
+    "doc": "F037",
+    "quote": "the Company has today executed Share Purchase Agreement and other definitive agreements (viz., Shareholder Agreement, Energy Supply Agreement and other ancillary agreements), with Clean Max Enviro Energy Solutions Limited for acquiring 26% of the share capital"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Petcoke and coal prices spiked again with the Middle East conflict. Fuel cost rose to ₹1.59 per million kcal in Q2 FY27 and is guided to ₹1.8 in Q3, with a possible further rise in Q4.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Petcoke prices, in particular, surpassed the previous peaks we witnessed between March and April."
+   },
+   {
+    "condition": "Coal and railway rakes were diverted to power plants, which disrupted supply chains and forced clinker to move by road.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As a result, coal supply was prioritized for the power sector."
+   },
+   {
+    "condition": "Cement price increases taken in late September and October 2026 average about ₹20 per bag, which management expects to offset Q3 cost inflation of ₹100–120 per ton.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, the average INR20 price increase should totally defray the cost increase, and we'll have a delta benefit in realization in Q3 versus Q2."
+   },
+   {
+    "condition": "Industry demand is expected to grow about 8% in H2 FY27 after the monsoon, supported by government infrastructure capex.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But if you put a blended growth for India, I'm really looking at about 8% industry growth in H2."
+   },
+   {
+    "condition": "Few new clinker units are coming in the East, so East capacity utilisation is expected to climb back above 80%, which would support prices.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "very soon in the next 18 to 24 months, capacity utilization of the entire East will go to again cross 80%."
+   }
+  ],
+  "summary": "The genuinely new thing at Nuvoco is its move into Gujarat and Western India through the Vadraj Cement acquisition. The 2 MMTPA Surat grinding unit started commercial operation in late September 2026, and the Kutch clinker and grinding units, jetty, railway siding and Sachana bulk terminal follow between Q3 FY27 and Q2 FY28. Today Gujarat sales run at about 1.5 million tons a year against company volume of about 20 million tons. Management's 1-2-3-4 plan points to 4 million tons by FY29, which at FY26 revenue per ton would be roughly ₹2,200 crore, or about 14–18% of current sales of ₹11,927 crore. Earnings are in an investment phase. Surat runs on expensive clinker brought in from elsewhere, new interest and depreciation of about ₹30–40 crore start in Q3, and net debt has risen above ₹5,000 crore. Management targets company-average EBITDA per ton in the West only by FY28 Q4 to FY29. The other changes are smaller or are refinements: the Concreto Uno and Duraguard Microfiber premium brands (about 1 million tons each, lifting margins by ₹150–200 a ton), a delayed 4 MMTPA East debottlenecking, and a CleanMax renewable power stake that cuts costs rather than adding sales. The main unproven points are execution at Kutch and whether Nuvoco can win share in Gujarat without cutting prices, while fuel costs are rising sharply.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,520 @@
+{
+ "symbol": "OMNI",
+ "stamp": "bbdb85947744ce0a37ebbff6272ca28f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:15:52",
+ "usage": {
+  "input": 101340,
+  "output": 12386,
+  "seconds": 100
+ },
+ "cost_usd": 0.65308,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 626.0,
+   "sales_prev_ttm_cr": 409.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 176.0,
+   "sales_growth_latest_quarter": 0.4079999999999999,
+   "opm_pct": 29.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 732
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856350",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734082",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106647510",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-03-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106562490",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106846338",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106729394",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — Disclosure under Regulation 6(1) of the SEBI (LODR) Regulations, 2015",
+    "doc_id": "106550709",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — Appointment of MUFG Intime India Private Limited as RTA",
+    "doc_id": "106550716",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — Omnitech Engineering Limited has informed the Exchange note that the Board of Directors have authorized Chairperson & Managing Director, Whole time Director & Chief Financial Officer and Company Secretary & Compliance Officer to determine the materiality of an event or information",
+    "doc_id": "106550718",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — Code of Conduct under PIT Regulations",
+    "doc_id": "106550736",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106554852",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Outcome of Board Meeting — Omnitech Engineering Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106557521",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106577953",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Omnitech Engineering Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106638720",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — submission of the Machine Readable and Searchable Version of the Audited Financial Results for the Quarter and Financial Year ended March 31, 2026, originally submitted to the Exchange on May 25, 2026",
+    "doc_id": "106674643",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Omnitech Engineering Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106725817",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Outcome of Board Meeting — The Board of Directors of Omnitech Engineering Limited, at its meeting held on Tuesday, September 1, 2026, from 3:00 P.M. (IST) to 4:06 P.M. (IST), inter alia, approved the Notice of the 5th Annual General Meeting, recommended the appointment of Secretarial Auditor and Cost Auditor, appointed the Scrutinizer, and approved other matters incidental to the conduct of the AGM.",
+    "doc_id": "106764374",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Press Release — a press release dated October 21, 2026, titled \"Omnitech Engineering Expands into Data Centre InfrastructureValue Chain; Commences Receiving Commercial OrdersFollowing Successful First Article Approval\".",
+    "doc_id": "106823984",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Press Release — a press release dated October 21, 2026, titled \"Omnitech Engineering Strengthens Aerospace & Defence Manufacturing Portfolio with New Commercial Orders\".",
+    "doc_id": "106823988",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Omnitech Engineering Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844773",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — Receipt of Development Order from BrahMos Aerospace Private Limited Voluntary Business Update",
+    "doc_id": "106872082",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Omnitech Engineering makes high-precision machined components, welded assemblies and sub-assemblies to customers' drawings (build-to-print) and sells them directly to large global OEMs. For the quarter to September 2026, energy (mainly oil and gas operation-and-maintenance parts, plus wind and power) was 53.5% of revenue, motion control and automation 22.9%, industrial equipment systems 19.4% and others 4.2%. About 89% of that quarter's revenue came from outside India, with North America at 65.5%. Sales over the last four quarters were ₹626 crore, up from ₹409 crore in the four quarters before, and the latest quarter's operating margin was 29%.",
+  "new": [
+   {
+    "name": "Multi-year oilfield anchor contracts (Weatherford MPA and a second ~₹1,000 crore order)",
+    "kind": "order",
+    "what": "In March 2026 the company signed a Master Purchase Agreement with Weatherford Products GmbH, an existing customer, for a multi-year program worth more than US$100 million. Management describes a second order of about ₹1,000 crore from another oilfield-services customer, and that order carries a larger assembly content. Together the two orders make up about ₹2,000 crore of a backlog of roughly ₹3,000 crore, to be delivered over 3 to 5 years. Supply has started and is set to ramp up gradually, with most of the volume coming as the new Chhapara capacity starts in FY28 and FY29.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Weatherford MPA disclosed 2026-03-11; both programs said to start in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 2000,
+     "order_value_cr": 900,
+     "capex_cr": null,
+     "target": "Weatherford: 'it will start something from INR80 crores to INR100 crores and it will eventually go to a INR250 crores, INR300 crores' a year",
+     "market": null
+    },
+    "numbers_note": "The documents disagree on the size of the Weatherford order. The Q4 FY26 call (T3) says it is 'more than INR 900 crores', the Q3 call (T4) cites a ₹1,030 crore single-customer order, and the presentations say '>US$100mn'. ₹2,000 crore is management's figure for the two orders together (T2). In Q1 FY27 management said execution on these orders would be 'around INR50 crores and more' (T2).",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Weatherford alone is guided to reach ₹250–300 crore a year at full ramp, which is 40–48% of today's ₹626 crore sales. The two orders together (₹2,000 crore over 4–5 years) imply about ₹400–500 crore a year at maturity, against a stated peak capacity of ₹1,100–1,200 crore after the expansion.",
+    "earnings_effect": "Management says it prices all customers at roughly its average EBITDA margin, plus or minus 1–2%. It guides the group EBITDA margin at 30–32%, lowered from the 30–35% given in May 2026.",
+    "evidence": [
+     {
+      "doc": "F005",
+      "quote": "we wish to inform you that the Company has secured a contract through Master Purchase Agreement from Weatherford Products GmbH."
+     },
+     {
+      "doc": "T4",
+      "quote": "So basically it will start something from INR80 crores to INR100 crores and it will eventually go to a INR250 crores, INR300 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "But we have overall policies like average of the EBITDA we are trying to quote across the customer base, probably 1% or 2% up and down."
+     }
+    ],
+    "watch": "The agreement is a master purchase agreement, so actual offtake is set by customer schedules that can be brought forward or pushed back. The ramp also depends on the new Chhapara capacity, which is already running 1–2 months late."
+   },
+   {
+    "name": "Aerospace & defence",
+    "kind": "business_line",
+    "what": "The company is entering aerospace and defence. Its plants hold AS9100 certification, NADCAP certification for surface treatment, NDT and welding is in progress, and several first-article development orders have been executed and approved. In October 2026 it announced commercial orders from leading Indian defence-sector organisations for components and sub-assemblies. In November 2026 it received a development order from BrahMos Aerospace for metallic airframe assemblies and canister subsystems. Management also mentions an export defence order and a leased facility planned in Hyderabad to be close to defence customers.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "First-article work began about 1.5 years before the Q1 FY27 call; four FA development orders were noted in May 2026; first commercial orders were announced 2026-10-21",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'we are expecting in the 1 to 3 years, that will be gradually based on the FA approval, based on the order, it will start showing into the revenues' (T2)",
+     "market": null
+    },
+    "numbers_note": "Defence revenue is booked inside 'Others', which also contains metal forming and other applications. 'Others' was 6.9% of revenue in Q1 FY27 and 4.2% in Q2 FY27. No order values are disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order value or target for this segment is given. Management said it is 'very early' to give a number.",
+    "earnings_effect": "Management expects margins in this segment to be at least as good as the existing business. For now it is an investment phase: talent, NADCAP and development costs are being expensed, and management cites the new segments as one reason EBITDA margin fell.",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "Commercial orders secured from leading Indian defence-sector organisations;"
+     },
+     {
+      "doc": "F015",
+      "quote": "has received a Development Order from BrahMos Aerospace Private Limited for Assemblies / Sub-Assemblies of Metallic Airframe Components and Canister Subsystems."
+     },
+     {
+      "doc": "T2",
+      "quote": "And also, you mentioned about the margins and so on, definitely the margins are good enough in comparison to what we have today."
+     }
+    ],
+    "watch": "Approval cycles are long, NADCAP is not yet complete, and none of the defence orders has a disclosed value. The company itself judged the BrahMos order not material."
+   },
+   {
+    "name": "Data centre infrastructure components",
+    "kind": "business_line",
+    "what": "After about 1.5 years of development and a successful first-article approval, the company began receiving commercial orders in October 2026. The orders are for machined components and sub-assemblies used in data-centre infrastructure, including assemblies for cooling systems. This opens an end-market the company was not in before.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Commercial orders announced 2026-10-21, after about 1.5 years of qualification work",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no order value, revenue, customer name or target for data centres.",
+    "earnings_effect": "Management says margins will be the same as in the existing business. Entering the segment carries start-up costs that management cites as one reason EBITDA margin fell.",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "Commercial orders commenced following successful First Article (FA) approval by the customer;"
+     },
+     {
+      "doc": "T1",
+      "quote": "Margins won't differ at all."
+     },
+     {
+      "doc": "T1",
+      "quote": "The qualification time would roughly take around anywhere between 8 to 14 months depending upon how critical the nature of supply is."
+     }
+    ],
+    "watch": "Orders are at an early stage and of undisclosed size, there is a single named application, and management itself raised the possibility of slower data-centre capex."
+   },
+   {
+    "name": "Gas turbine components",
+    "kind": "product",
+    "what": "Within energy, the company is diversifying from oil and gas into gas turbine components other than blades, and into renewables. Management names Baker Hughes' and Siemens' gas turbine businesses as areas of competition.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Named as a focus area from the first earnings call in March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, orders or target for gas turbines are stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But we are currently focusing on all other components as far as gas turbines are concerned and not on the blade side."
+     },
+     {
+      "doc": "T4",
+      "quote": "But apart from that in the energy segments we are also as per our strategies we are also growing into the other side of like a renewables, then gas turbines and similar like that."
+     }
+    ],
+    "watch": "No orders or revenue for gas turbines have been disclosed."
+   },
+   {
+    "name": "New Chhapara facilities (IPO-funded capacity expansion)",
+    "kind": "capacity",
+    "what": "Two new facilities are being built at the Chhapara campus in Rajkot at a total capex of about ₹250 crore: about ₹100 crore for buildings and ₹150 crore for machines. Total machine-hour capacity would rise to roughly 4.2–4.3 million hours from 3.34 million. Management says the expanded company could reach peak sales of ₹1,100–1,200 crore, against roughly ₹800–900 crore from existing plants. Completion is expected in 10–11 months from November 2026, after a delay of 1–2 months.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Work began after the IPO in early 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 250,
+     "target": "'around INR1,100 crores to between INR1,200 crores' peak revenue for the company after expansion (T1); 30–35% annual growth for the next two years",
+     "market": null
+    },
+    "numbers_note": "The ₹800–900 crore figure for existing capacity is from the Q1 FY27 call (T2). The ₹1,100–1,200 crore peak is from the Q2 FY27 call (T1).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Lifting peak revenue capacity from ₹800–900 crore to ₹1,100–1,200 crore adds about ₹300 crore, which is roughly a quarter of the stated peak.",
+    "earnings_effect": "Depreciation and interest will rise because part of the expansion is funded with debt. Management expects asset turns of about 2 times and ROCE above 20% once the plants mature, and says reaching peak takes several years.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, if you will see the overall capex, it's coming to around INR250 crores of capex."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we, we are looking to be completed in next 10 to 11 months, coming 11 months."
+     },
+     {
+      "doc": "T1",
+      "quote": "But you can say around INR1,100 crores to between INR1,200 crores you can grab that opportunity."
+     }
+    ],
+    "watch": "The project is already behind schedule, machines will be added in stages, and the peak-revenue figure was lowered when an analyst suggested ₹1,400–1,500 crore."
+   },
+   {
+    "name": "Move to fabrication, assemblies and testing",
+    "kind": "capacity",
+    "what": "The company has set up a 7,200 MTPA fabrication line at Padavala and is investing in 17,000 PSI pressure testing. The aim is to supply fully assembled products rather than loose machined parts, moving up the value chain with existing oil and gas and motion-control customers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Fabrication line described as 'recently set up' in the 2026 presentations",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Revenue from assemblies is not separated out. Management says only that one of the two large oilfield orders has 'good numbers in the assembly portion'.",
+    "earnings_effect": "Management said assembly work may carry slightly higher margins: 'if it is assembly there may be a little more' (T4).",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "As a part of the Existing Facility 3 at Padavala, Rajkot, Gujarat, we have recently set up a fabrication line with annualized fabrication capacity of 7,200 MTPA which should further help us in supplying fully assembled components to our customers."
+     }
+    ],
+    "watch": "The documents give no figures for assembly revenue or orders."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-11",
+    "what": "Multi-year Master Purchase Agreement for precision components, executed over 3–5 years. Valued at >US$100 million in the presentations, 'more than INR 900 crores' in T3, and ₹1,030 crore in T4.",
+    "customer": "Weatherford Products GmbH",
+    "value_cr": 900,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "we wish to inform you that the Company has secured a contract through Master Purchase Agreement from Weatherford Products GmbH."
+   },
+   {
+    "date": null,
+    "what": "Second multi-year oilfield-services order of about ₹1,000 crore with significant assembly content. Together with Weatherford, the two orders total about ₹2,000 crore of the backlog.",
+    "customer": null,
+    "value_cr": 1000,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "So, it's around this is a some two orders out of INR3,000 crores, there is a INR2,000 crores of two orders."
+   },
+   {
+    "date": "2026-10-21",
+    "what": "Commercial orders for precision components and sub-assemblies for land-based defence systems and sub-systems.",
+    "customer": "Leading Indian defence-sector organisations (not named)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F013",
+    "quote": "Commercial orders secured from leading Indian defence-sector organisations;"
+   },
+   {
+    "date": "2026-10-21",
+    "what": "First commercial orders for components and sub-assemblies in the data-centre infrastructure value chain, following first-article approval.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F012",
+    "quote": "Commercial orders commenced following successful First Article (FA) approval by the customer;"
+   },
+   {
+    "date": "2026-11-26",
+    "what": "Development order for metallic airframe assemblies and canister subsystems. The company says the order is not material and disclosed it voluntarily.",
+    "customer": "BrahMos Aerospace Private Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F015",
+    "quote": "has received a Development Order from BrahMos Aerospace Private Limited for Assemblies / Sub-Assemblies of Metallic Airframe Components and Canister Subsystems."
+   }
+  ],
+  "order_book": {
+   "value_cr": 3178,
+   "as_of": "2026-10-31",
+   "doc": "T1",
+   "quote": "Our order book as of October 31st stood at around INR3,178 crores."
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Oil and gas operation-and-maintenance demand is described as steady, with new activity in the North Sea and Venezuela as well as the Middle East.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But there's a lot of traction in the North Sea as well as in the Venezuela side of the opportunities."
+   },
+   {
+    "condition": "Western OEMs are shifting supply to India to reduce supplier concentration.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "lot of companies from the West, that is from North America or from Europe are looking to diversify their manufacturing base in India which is also gaining lot of traction in overall business sentiments and energy is one part of that."
+   },
+   {
+    "condition": "The EU/UK free trade agreement may open assembly sourcing from India.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "We also believe that the evolving Europe and UK free trade agreement can create a additional opportunity for engineering components assembly requirements from the India"
+   },
+   {
+    "condition": "US tariffs: management reports no major impact on US sales.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "So, see, during the tariff also, there was not a major impact as far as our sales was concerned to US."
+   },
+   {
+    "condition": "Raw material cost increases are passed through to customers, but with a lag of a quarter or so, and material cost as a share of sales has risen.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "So, it takes around 2 to 3 months to pass through that."
+   }
+  ],
+  "summary": "Omnitech is a Rajkot-based, export-led maker of build-to-print precision parts, and most of its sales still come from oil and gas maintenance parts and motion-control components. The biggest change in the past year is two multi-year oilfield contracts, one with Weatherford and a second of about ₹1,000 crore, together worth about ₹2,000 crore. These lift the order book to ₹3,178 crore, about five times trailing sales of ₹626 crore. Weatherford alone is guided to ramp to ₹250–300 crore a year, mostly from FY28–FY29, once ₹250 crore of new Chhapara capacity takes peak revenue capacity to ₹1,100–1,200 crore. Genuinely new end-markets have reached first orders but not meaningful revenue: defence and aerospace (Indian defence commercial orders, a BrahMos development order) and data-centre components, while gas turbines are still in development. None of these has a disclosed order value, and defence sits inside an 'Others' line of only 4.2% of sales. Management says the new segments will earn margins at least as good as the core business, but they are currently weighing on EBITDA margin (29.2% in Q2 FY27). In the latest call (T1), margin guidance was trimmed to 30–32% from the earlier 30–35%, and FY27 growth guidance moved to 30–35% from the 35–40% given in August. What is still unproven: how fast the anchor orders convert, whether Chhapara is commissioned on time, and whether defence and data-centre orders grow beyond small first lots.",
+  "nothing_new_because": null
+ }
+}

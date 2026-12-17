@@ -1,0 +1,825 @@
+{
+ "symbol": "NRBBEARING",
+ "stamp": "3eceef56f9eedf6f3f5061f208b0733f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:53:01",
+ "usage": {
+  "input": 96003,
+  "output": 13609,
+  "seconds": 108
+ },
+ "cost_usd": 0.656192,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1456.0,
+   "sales_prev_ttm_cr": 1243.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 386.0,
+   "sales_growth_latest_quarter": 0.1876923076923076,
+   "opm_pct": 17.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 819
+  },
+  "left_out": [
+   "1 older transcripts of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856640",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106742478",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106741279",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106622534",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540832",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2025-11-12",
+    "title": "Investor presentation",
+    "doc_id": "106439216",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — NRB Bearing Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435713",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025 the Board has inter-alia considered and approved the Unaudited FinancialResults (Standalone and Consolidated) of the Company, for the quarter and half yearended September 30, 2025, along with the Limited Review Report, as submitted bythe Statutory Auditors of the Company",
+    "doc_id": "106435728",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"Press Release - Consolidated and Standalone Unaudited Financial Results for thequarter and half year ended September 30, 2025\".",
+    "doc_id": "106435965",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"Revised Press Release\".",
+    "doc_id": "106436396",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Agreements — the Joint Venture Agreement with the Italian company Unitec of the Mondial Group for the formation of a Joint Venture Company, for the manufacture of new range of Cylindrical Roller Bearings (CRBs) for the industrial business segment",
+    "doc_id": "106458444",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Press Release — a press release dated December 02, 2025, titled \"Press Release\".",
+    "doc_id": "106459159",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Outcome of Board Meeting — Board meeting held on December 09, 2025.",
+    "doc_id": "106464412",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106464414",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Agreements — Agreements",
+    "doc_id": "106508856",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"Press release\".",
+    "doc_id": "106508861",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — NRB Bearing Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106527014",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Disclosure of material issue — NRB Bearing Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106527074",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Appointment — Appointment of Mr Mr. Vineet Goel as Chief Financial Officer of the company w.e.f. February 11, 2026.",
+    "doc_id": "106527078",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Cessation — Cessation of Ms Dhara Dhedhi as Chief Financial Officer of the company w.e.f. February 10, 2026.",
+    "doc_id": "106527095",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Cessation — Cessation of Ashank Desai as Chairman of the company w.e.f. March 29, 2026.",
+    "doc_id": "106527096",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Appointment — Appointment of Tashwinder Singh as Chairman of the company w.e.f. March 30, 2026.",
+    "doc_id": "106527097",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Cessation — Cessation of Ashankdesai as Independent of the company w.e.f. March 30, 2026.",
+    "doc_id": "106527098",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Press release\".",
+    "doc_id": "106527418",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Communication to shareholders - Tax Deduction on Second Interim Dividendpayout'.",
+    "doc_id": "106528527",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 07, 2026.",
+    "doc_id": "106613639",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106613661",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106613699",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — NRB Bearing Limited has informed the Exchange that Board of Directors at its meeting held on May 07, 2026, declared Interim Dividend of Rs. 2.25 per equity share.",
+    "doc_id": "106613702",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — NRB Bearing Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106613710",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a press release dated May 08, 2026, titled \"Press Release\".",
+    "doc_id": "106614048",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — General Updates - TDS intimation to the shareholders",
+    "doc_id": "106617311",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106662914",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — dispatch of letter to shareholders whose e-mail addresses are not registered with Company/Registrar & Transfer Agent/Depository Participants",
+    "doc_id": "106689443",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — NRB wishes to inform you that our wholly owned subsidiary, Mahant Tool Room Private Limited (\"MTRPL\") has completed the acquisition of the business of M/s. Mahant Tool Room (MTR) (a sole proprietorship concern) today, i.e., July 17, 2026.",
+    "doc_id": "106701222",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Press Release — a press release dated July 17, 2026.",
+    "doc_id": "106701236",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106710161",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — Voluntary Submission of the Managing Director's Speech for the 61st Annual General Meeting.",
+    "doc_id": "106714376",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — 'Submission of Chairman's Speech and Revised Managing Director s Speech .'.",
+    "doc_id": "106714789",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Press Release\".",
+    "doc_id": "106732529",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — NRB Bearing Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106734293",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Agreements — Agreements",
+    "doc_id": "106825498",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — NRB Bearing Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845733",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106845806",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106845817",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release\".",
+    "doc_id": "106845864",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Updates — 'Communication To Shareholders - Tax Deduction On Interim Dividend Payout'.",
+    "doc_id": "106849933",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Updates — 'NRB Bearing Limited has informed the Exchange regarding email intimation sent to shareholders about payment of interim dividend for FY 2026-27'.",
+    "doc_id": "106870774",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — Communication to shareholders regarding payment and withholding of Interim Dividend for the Financial Year 2026-27.",
+    "doc_id": "106875446",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "NRB Bearings makes needle roller bearings, cylindrical roller bearings and related precision parts such as crank pins, pins and shafts. Its main customers are automotive OEMs and global tier-one suppliers (named as Magna, ZF and Daimler), selling into transmissions, chassis and steering, plus a growing industrial business. In the Q3 FY26 call (T5) management gave the segment mix as commercial vehicles 27-30%, two- and three-wheelers about 30%, passenger vehicles about 20% and aftermarket 10-12%. Industrial is now 14% (T2), and exports or international business are about 25% of sales (T5). Consolidated sales were ₹1,456 crore over the four quarters to September 2026, up from ₹1,243 crore, and Q2 FY27 sales were ₹386 crore, up 18.8%.",
+  "new": [
+   {
+    "name": "Aerospace and defence via Mahant Tool Room acquisition",
+    "kind": "acquisition",
+    "what": "A wholly owned subsidiary has bought the business of Mahant Tool Room, a Bengaluru maker of precision aerospace components for HAL such as landing gear, fuel-system parts, doors and rod ends. The deal was signed on 27 January 2026 for ₹27.5 crore cash and completed on 17 July 2026. It brings AS9100D certification and HAL orders, and gives NRB a route into aerospace bearings such as plain spherical bearings. NRB could not have entered this market itself for years.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Agreement signed January 27, 2026; acquisition completed July 17, 2026",
+    "numbers": {
+     "revenue_cr": 0.55,
+     "revenue_period": "Q2 FY27 (quarter to September 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 30,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a revenue of INR300 crores and profitability contribution of INR90 crores by 2031",
+     "market": null
+    },
+    "numbers_note": "Q2 sales of INR55 lakh converted to ₹0.55 crore. The purchase consideration was ₹27.5 crore. The order book was about ₹25 crore at the deal, about ₹50 crore per the May 2026 call, and 'maybe INR30 crores' for MTR alone in August 2026, with a separate ₹20 crore in NRB's non-aerospace defence business.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says MTR is moving towards about ₹1 crore of sales per quarter over the next nine months to a year, which is well under 1% of ₹1,456 crore. Management also says growth comes in years four and five. The ₹300 crore 2031 target would be about 20% of today's sales, but it lies beyond three years.",
+    "earnings_effect": "Higher margin than the core business: management puts aerospace at around 30% EBITDA margin and targets ₹90 crore of profit on ₹300 crore of revenue by 2031. It is too small today to affect earnings.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our actual sales for the past quarter was INR55 lakh, which is significantly higher than any targets that were set."
+     },
+     {
+      "doc": "T2",
+      "quote": "There we have projected INR300 crores, but with a revenue of INR300 crores and profitability contribution of INR90 crores by 2031."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think that overall, MTR is a very small part of what we are discussing over the next two to three years. The growth will really come in year four and year five."
+     }
+    ],
+    "watch": "The business started from about ₹2-2.5 crore of turnover and depends on HAL. Management itself says aerospace orders are hard to predict and bearing business takes at least 18 months to win."
+   },
+   {
+    "name": "Unitec joint venture for industrial cylindrical roller bearings",
+    "kind": "partnership",
+    "what": "In December 2025 NRB signed a 75:25 joint venture with Italy's Unitec (Mondial Group). The JV will make larger industrial cylindrical roller bearings, mainly for industrial gearboxes. The plant was moved from Hyderabad to a part-built facility bought at Shendra, Aurangabad, and is due for commissioning by April 2027. The partner brings European OEM customers and a buyback of about 20% of output.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "JV agreement December 1, 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 110,
+     "target": "the capacity that will cover would be INR130 crores",
+     "market": null
+    },
+    "numbers_note": "₹110 crore is the total investment in the JV, part of it funded by the partner and by debt. The ₹130 crore is revenue capacity, not guidance. Management said that capacity will not be fully used in FY28.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Full use of the ₹130 crore capacity would be about 9% of trailing sales of ₹1,456 crore, and less against a larger future base. Management says the capacity will not be fully used in FY28.",
+    "earnings_effect": "Not stated specifically for the JV. Management says the industrial bearings it targets are as profitable as the existing 18-20% EBITDA business. NRB owns 75%, so part of the profit goes to the partner.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Okay, the investment is INR110 crores, So the investment is INR110 crores and the capacity that will cover would be INR130 crores."
+     },
+     {
+      "doc": "T5",
+      "quote": "NRB holds 75% in this upcoming joint venture, which gives us strategic control and long-term direction."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are on track, but again, we would not like to give you the revenue breakup at this stage."
+     }
+    ],
+    "watch": "This is a new product range in a new plant that has yet to be commissioned, and the ramp-up after April 2027 is unquantified."
+   },
+   {
+    "name": "Industrial friction solutions (off-highway, gearboxes, electrification, farm)",
+    "kind": "business_line",
+    "what": "NRB is pushing its bearings beyond vehicles into construction and off-highway equipment, industrial gearboxes, switchgear, power generation and industrial electrification. It has added customers such as JCB UK and Siemens. Industrial grew 34% in FY26 and 48% in the latest period, and is now about 14% of sales. Management notes that its definition of industrial includes tractors and farm equipment.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ongoing; industrial share rose from about 11% to 14% over the last year or so",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 14,
+     "growth_pct": 48,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "our aim is to have it as 20% to 25% of our business",
+     "market": "Many of these are between USD10 billion to USD14 billion market opportunities"
+    },
+    "numbers_note": "The 48% growth is from the Q2 FY27 call (T1) and replaces the 34% FY26 figure given in August (T2). The market range is quoted for the new verticals generally, not for industrial alone.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Industrial is already 14% of sales and growing at 34-48% against about 19% for the company. Management's aim is 20-25% of the business, roughly three years out on its own rough guess.",
+    "earnings_effect": "Management says it targets industrial niches with 18-20% EBITDA, the same as the core. Some lines may reach 30% and some only 14%.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Our industrial business is 14% of our total now. It's grown steadily from 11% to 14%. Our growth was 34% in industrial."
+     },
+     {
+      "doc": "T1",
+      "quote": "Industrial has grown at 48%. I promised 34%, but actually it is at 48%."
+     },
+     {
+      "doc": "T4",
+      "quote": "But our aim is to have it as 20% to 25% of our business, if that's your question."
+     }
+    ],
+    "watch": "Industrial includes tractors and farm equipment, and the share figures are tracked only annually, so how much is genuinely new industrial demand is unclear."
+   },
+   {
+    "name": "NRB USA 'Make in USA' plant and GM Corvette win",
+    "kind": "geography",
+    "what": "NRB's new facility in Columbia, South Carolina won its first production order: planet pins for a General Motors Corvette transmission, supplied through an existing tier-one customer. The program is open only to US manufacturers. A US plant gives access to business NRB could not bid for from India.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First win announced in the August 10, 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management first said the win took lifetime nominations from ₹800 crore to ₹1,100 crore. It later clarified that it meant 'USD300,000' and that the ₹800 crore 'has moved ahead', so the order value is unclear and is left null.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or capacity figure is given for the US facility. The only figure is a '300,000 peak volume' for the Corvette program.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "This program is only open to US bearing manufacturers, and NRB USA marks this as the first win for their facility in Columbia, South Carolina."
+     },
+     {
+      "doc": "T2",
+      "quote": "And this itself is a 300,000 peak volume business for the Corvette, what I mentioned."
+     }
+    ],
+    "watch": "This is one small program at a brand-new plant, and management's own figures for its value are contradictory."
+   },
+   {
+    "name": "Automotive adjacencies: steering, wheel hubs, tapered/ball/spherical bearings",
+    "kind": "product",
+    "what": "NRB is moving from its base in transmission and chassis needle and cylindrical bearings into steering systems, wheel bearings and hubs, one-way clutches, and tapered, ball and spherical roller bearings. Its first visible step is bearings in a new BMW steering system supplied through Magna, launching from January 2027.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Steering launch from January 2027; adjacencies outlined in the 2026 calls",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are going to exponentially expand our automotive business",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order value or capacity is stated for these products.",
+    "earnings_effect": "Possibly lower margin. Management said that entering wheel applications would bring a volume jump at perhaps 16-17% margins, against the company's 18-20%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I have highlighted to you that from January, the steerings of the new BMWs when they are released will also have NRB Bearings."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are moving beyond legacy products into adjacent higher-value spaces at the same customers or similar customers, tapered and ball bearings, wheel hubs, spherical roller bearings of the highest and most critical applications."
+     },
+     {
+      "doc": "T5",
+      "quote": "And on the other hand, if you enter a very large segment, okay, like wheels, supplying to wheel applications then you would get a lot of volume jump but the margins might be for the sake of discussion 16% or 17%"
+     }
+    ],
+    "watch": "Apart from the BMW steering, nothing is quantified, and wheel products may dilute margins."
+   },
+   {
+    "name": "Robotics, automation and data-centre bearings",
+    "kind": "business_line",
+    "what": "NRB is developing precision components and bearings for robotics, humanoids, automated guided vehicles and automation equipment, and has a small order from HAAS Automation. Data-centre bearings are a new line still in research and development.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Discussed in 2026 calls",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management describes these orders as '250,000 each' without a currency or unit, so no figure is used. The August transcript was revised to name the customer 'HAAS Automation'; the earlier version said 'HAAS automotive systems'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only individual small orders are mentioned, and data centres have no product yet.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We recently announced that we got an order for HAAS Automation."
+     },
+     {
+      "doc": "T2",
+      "quote": "Data centers is a whole new line of bearings and we are in the product development stage, so I don't think that we have anything concrete that we are ready to announce."
+     }
+    ],
+    "watch": "These lines are at an early stage with tiny orders, and management says it has nothing concrete to announce on data centres."
+   },
+   {
+    "name": "Brownfield capacity expansion (₹270 crore programme)",
+    "kind": "capacity",
+    "what": "The board has sanctioned about ₹270 crore of capex to clear bottlenecks at plants running close to full. About ₹60 crore had been spent and ₹100 crore was ordered or being ordered by August 2026. Management says the new capacity is arriving and depreciation is already weighing on profit after tax.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Capex announced in FY26; machines arriving from mid-2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 270,
+     "target": "INR100 crores of capex gives us INR130 crores of sales",
+     "market": null
+    },
+    "numbers_note": "The ₹270 crore appears to include the ₹110 crore JV and up to ₹40 crore for land, so it overlaps with the Unitec item.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At management's ratio of ₹130 crore of sales per ₹100 crore of capex, ₹270 crore implies about ₹350 crore of sales, or roughly 24% of ₹1,456 crore. Part of this is the JV counted above.",
+    "earnings_effect": "Depreciation is rising, so management asks investors to look at EBITDA rather than profit after tax. Management aims to hold an 18-20% EBITDA margin, but Q2 FY27 was 18.2-18.6% adjusted.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So basically it's a total of INR270 crores. INR60 crores has already happened, another INR100 crores is either already ordered or in the process of being ordered."
+     },
+     {
+      "doc": "T2",
+      "quote": "Roughly as I mentioned before, INR100 crores of capex gives us INR130 crores of sales."
+     },
+     {
+      "doc": "T1",
+      "quote": "That is the reason why our profit after tax is not a correct measure. Because the depreciation is kicking in."
+     }
+    ],
+    "watch": "Capacity only helps if the new verticals and customer wins fill it at the margins management targets."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-10",
+    "what": "Mahant Tool Room orders in hand for aerospace and defence components",
+    "customer": "HAL (multiple divisions)",
+    "value_cr": 30,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "So you're talking about maybe INR30 crores or something like that currently in hand."
+   },
+   {
+    "date": "2026-08-10",
+    "what": "Production order for high-precision planet pins for the GM Corvette program; first win for NRB USA",
+    "customer": "General Motors program via a tier-one transmission maker",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We secured a production order to supply high-precision planet pins for a prestigious General Motors Corvette program through a leading tier one transmission manufacturer who is our existing customer."
+   },
+   {
+    "date": "2026-08-10",
+    "what": "Sukhoi-30 order for a plain spherical bearing",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "I mean, like, we mentioned recently we got the Sukhoi-30 order for a plain spherical bearing."
+   },
+   {
+    "date": "2026-11-05",
+    "what": "Bearings in the new BMW steering system from January 2027",
+    "customer": "BMW via Magna",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "I have highlighted to you that from January, the steerings of the new BMWs when they are released will also have NRB Bearings."
+   },
+   {
+    "date": "2026-08-10",
+    "what": "JCB UK won as a customer in heavy off-highway equipment",
+    "customer": "JCB UK",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "We are deepening our footprint in heavy-duty off-highway segments, and we recently announced in our AGM the acquisition of JCB UK as a customer."
+   },
+   {
+    "date": "2026-05-11",
+    "what": "Siemens added as a customer; aerospace wins on HAL and NAL platforms",
+    "customer": "Siemens; Hindustan Aeronautics; National Aerospace Laboratories",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "And new customers such as Siemens have been added, new aerospace wins include prestigious confidential platforms of Hindustan Aeronautics and National Aerospace Laboratories."
+   },
+   {
+    "date": "2026-08-10",
+    "what": "Order from HAAS Automation in the emerging automation segment",
+    "customer": "HAAS Automation",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "We recently announced that we got an order for HAAS Automation."
+   }
+  ],
+  "order_book": {
+   "value_cr": 50,
+   "as_of": "2026-08-10",
+   "doc": "T2",
+   "quote": "Yes, total will be around INR50 crores."
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-01",
+    "kind": "joint_venture",
+    "with": "Unitec (Mondial Group), Italy",
+    "what": "A 75:25 joint venture to make a new range of industrial cylindrical roller bearings, with a ₹110 crore investment and plant commissioning due April 2027 at Aurangabad",
+    "opens": "Larger industrial CRBs for gearboxes and access to Unitec's European OEM customers, with a buyback of part of the output",
+    "value_cr": 110,
+    "doc": "F005",
+    "quote": "The Company has signed Joint Venture Agreement with the Italian company Unitec of the Mondial Group for the formation of a Joint Venture Company, for the manufacture of new range of Cylindrical Roller Bearings (CRBs) for the industrial business segment."
+   },
+   {
+    "date": "2026-01-27",
+    "kind": "acquisition",
+    "with": "M/s. Mahant Tool Room, Bengaluru",
+    "what": "Business transfer to wholly owned subsidiary MTRPL for ₹27.5 crore cash, completed July 17, 2026",
+    "opens": "Aerospace and defence components, AS9100D certification and HAL as a customer",
+    "value_cr": 27.5,
+    "doc": "F010",
+    "quote": "NRB will acquire the business for an upfront cash consideration of ₹27.5 crore."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Cost escalation in electricity, logistics and petroleum products linked to the West Asia war",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "I mean, it basically constitutes cost escalation in terms of electricity, cost escalation in terms of logistics, all that the newspapers are full of, right?"
+   },
+   {
+    "condition": "Gas shortage in India disrupted customers' supply chains and reduced the Q4 FY26 plan",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "However, India was particularly affected by the gas shortage."
+   },
+   {
+    "condition": "Customers are consolidating suppliers towards co-development engineering partners",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Customers across industries are moving away from transactional, build-to-print component vendors."
+   },
+   {
+    "condition": "Indian defence rollout accelerating",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "from every angle that we can see defence rollout is speeding up."
+   },
+   {
+    "condition": "BIS standards and the government's push favour local manufacture over imported bearings",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "Because with the BIS and the push of the government of India there's a huge opportunity and most of the multinationals they're selling this as traded products"
+   }
+  ],
+  "summary": "NRB is an automotive needle and cylindrical roller bearing maker that is diversifying.\n\nThe new pieces are:\n- **Industrial friction solutions:** about 14% of sales, growing 34-48%, with a stated aim of 20-25% of the business. This is the largest and most proven of the new pieces.\n- **Unitec joint venture:** an industrial cylindrical roller bearing JV with ₹110 crore invested and ₹130 crore of revenue capacity (about 9% of today's sales), due for commissioning in April 2027.\n- **Aerospace and defence via Mahant Tool Room:** a ₹27.5 crore acquisition with an order book of about ₹30 crore. It sold only ₹0.55 crore in Q2 FY27, though management targets ₹300 crore of revenue at about 30% margins by 2031.\n- **Smaller beginnings:** a US plant with a first GM Corvette order, BMW steering bearings from January 2027, and early robotics and data-centre work.\n\nManagement has raised its growth talk from 15% to 19%+. In August it also floated an FY31 revenue figure of about ₹2,700 crore or more, above the earlier ₹2,500 crore aspiration. It aims to hold an 18-20% EBITDA margin, with aerospace higher and wheel products possibly lower.\n\nAgainst that, Q2 FY27 margin slipped to about 18-18.6% and depreciation from the ₹270 crore capex is weighing on profit. Apart from industrial, the new lines are too small or too early to move earnings within three years. Management's own figures on lifetime nominated business (₹800 crore to ₹1,100 crore, later clarified differently) and on order values are inconsistent.",
+  "nothing_new_because": null
+ }
+}

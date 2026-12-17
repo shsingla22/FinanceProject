@@ -1,0 +1,375 @@
+{
+ "symbol": "MANGLMCEM",
+ "stamp": "6ecdd05fdae9085a4fd126bc60c2047d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:56:06",
+ "usage": {
+  "input": 95248,
+  "output": 5502,
+  "seconds": 44
+ },
+ "cost_usd": 0.491032,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1800.37,
+   "sales_prev_ttm_cr": 1787.9,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 433.36,
+   "sales_growth_latest_quarter": 0.09744732576985426,
+   "opm_pct": 9.36,
+   "industry": "Cement & Cement Products",
+   "broad_industry": "Cement & Cement Products",
+   "market_value_rank": 1037
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Updates — 'Disclosure of Intimation received from the Promoters / Member of PromotersGroup under Regulation 10(5) SEBI (Substantial Acquisition of Shares andTakeovers) Regulations, 2011'.",
+    "doc_id": "106461201",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'Monthly Report on Re-lodgement of Transfer Requests of Physical Shares pursuant to SEBI Circular No. SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/97 dated July 2, 2025.'.",
+    "doc_id": "106463364",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Disclosure of material issue — Mangalam Cement Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106486744",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'Monthly Report on Re-lodgement of Transfer Requests of Physical Shares pursuant to SEBI Circular No. SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/97 dated July 2, 2025.'.",
+    "doc_id": "106499152",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Mangalam Cement Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523665",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106523721",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Updates — 'Monthly Report on Re-lodgement of Transfer Requests - JAN-26'.",
+    "doc_id": "106539462",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106575903",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106596687",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106601665",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106620825",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106620900",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — Mangalam Cement Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106626370",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106626434",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — 'Communication to Shareholders: Dividend for Financial Year 2025-26 Intimation on Tax Deduction at Source (TDS) / withholding tax on Dividend'.",
+    "doc_id": "106668314",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106716316",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — 'Letter sent to shareholders providing weblink of Annual Report of the Company for the Financial year 2025-26 to those members who have not registered their email addresses with the Company/Depositories'.",
+    "doc_id": "106716324",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the financial year 2025-26'.",
+    "doc_id": "106716328",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Update on Commissioning of Captive Solar Power Project and supply of Solar Power to the Company.'.",
+    "doc_id": "106730007",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — Financial Results for the Qrt ended 30.06.2026",
+    "doc_id": "106733180",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106811681",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Mangalam Cement Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841799",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Mangalam Cement makes and sells grey cement, mainly to retail buyers through a dealer network and to institutional customers. It has an integrated plant at Morak (Kota, Rajasthan) with captive limestone mines and an expanded grinding unit at Aligarh (Uttar Pradesh), and total grey cement capacity is now 5.60 MTPA. It sold 3.59 million tonnes of cement in FY2025-26 on revenue of ₹1,758 crore. It also runs a small MDF (medium-density fibreboard) division, Mangalam Timber. The documents do not give each segment's share of sales.",
+  "new": [
+   {
+    "name": "Aligarh grinding expansion of 1.20 MTPA",
+    "kind": "capacity",
+    "what": "The company commissioned 1.20 MTPA of extra cement grinding capacity at its Aligarh unit at the end of March 2026. This takes Aligarh to 1.95 MTPA and the company's total grey cement capacity to 5.60 MTPA, up from about 4.40 MTPA. Management says it will help the company serve its key markets more efficiently, reach more of the market and cut logistics costs. It is more of the same product, but it lifts the company's capacity by about 27%.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commissioning announced 31 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The enhanced capacity will strengthen the Company's ability to serve its key markets more efficiently, improve market penetration and optimize logistics",
+     "market": null
+    },
+    "numbers_note": "Capacity before the expansion (about 4.40 MTPA) is worked out as 5.60 minus 1.20. The documents give no capex, revenue or utilisation figure for the new capacity.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The new 1.20 MTPA is about 21% of the 5.60 MTPA total. FY26 sales were 3.59 MT, against roughly 4.40 MTPA of capacity before the expansion. If the new capacity is reasonably filled, it could carry 10–25% of sales. However, sales in the last four quarters (₹1,800 crore) were almost flat on the prior four quarters (₹1,788 crore), although the latest quarter grew 9.7%.",
+    "earnings_effect": "Not stated in figures. Management expects better logistics and operating efficiency. The latest quarter's operating margin was 9%, against an FY26 operating margin of 14.83%.",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "The Company is pleased to announce the commissioning of additional new grinding capacity of 1.20 mtpa at its Aligarh Unit in Uttar Pradesh."
+     },
+     {
+      "doc": "R1",
+      "quote": "Consequently, the Company's total grey cement manufacturing capacity has increased to 5.60 MTPA."
+     }
+    ],
+    "watch": "Rising industry capacity and competition could slow the ramp-up and weigh on prices, and the trailing sales figures do not yet show a volume step-up."
+   },
+   {
+    "name": "Group-captive solar power from Suryadeep RJ-1 (Barmer)",
+    "kind": "partnership",
+    "what": "The company took a 33.16% captive equity stake in Suryadeep RJ-1 Projects and signed a power purchase agreement with it. Suryadeep has built a 15.17 MW (AC) / 22 MW (DC) solar plant in Barmer, Rajasthan, and solar power began flowing to the company on 6 August 2026. Separately, solar capacity at Aligarh is being raised from 0.50 MW to 2.30 MW. This lowers energy cost and does not add sales.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Agreement in September 2024; power supply began 6 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "supporting increased renewable energy usage, lower energy costs, and enhanced sustainability",
+     "market": null
+    },
+    "numbers_note": "No investment amount or savings figure is stated in the documents provided.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a cost-saving power arrangement, not a source of revenue. It adds no sales.",
+    "earnings_effect": "Management expects lower energy costs. The size of the saving is not quantified.",
+    "evidence": [
+     {
+      "doc": "F019",
+      "quote": "We further wish to inform you that the Short-Term Open Access (STOA) for evacuation of power became effective from 6th August, 2026, and the supply of solar power to the Company has commenced from the same date."
+     },
+     {
+      "doc": "R1",
+      "quote": "Your Company holds 33.16% in Suryadeep RJ1 Projects Private Limited, ('Investee')."
+     }
+    ],
+    "watch": "The savings are not quantified, and supply runs under short-term open access, which depends on approvals and on how well the plant stabilises."
+   },
+   {
+    "name": "Jaisalmer limestone block (preferred bidder)",
+    "kind": "capacity",
+    "what": "The company was declared preferred bidder in an April 2026 e-auction for a mining lease on the Minyun Ki Dhani Main limestone block in Jaisalmer, Rajasthan. This would add raw-material reserves in a new district. No lease grant or development step is reported yet.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Preferred bidder declared after the auction of 21 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no reserve size, investment or plant plan linked to this block.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "the Company has been declared as the preferred bidder for this auction process by the Directorate of Mines and Geology, Government of Rajasthan."
+     }
+    ],
+    "watch": "An earlier preferred-bidder win, the Nimana Duniya Extension block, was rejected by the state government in December 2025, so this lease is not assured."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-06",
+    "kind": "partnership",
+    "with": "Suryadeep RJ-1 Projects Private Limited",
+    "what": "Captive equity stake of 33.16% plus a power purchase agreement for group-captive solar power from a 15.17 MW (AC) plant in Barmer",
+    "opens": "Lower-cost renewable power for the cement operations",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "Suryadeep RJ-1 Projects Private Limited has successfully commissioned its 15.17 MW (AC) / 22 MW (DC) Solar Power Plant located at Barmer District, Rajasthan"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Cement demand is expected to grow about 7–8% in FY2026-27, driven by housing and infrastructure",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Looking ahead, cement demand is expected to grow by approximately 7%-8% during FY 2026-27, supported by continued momentum in the housing sector, increased infrastructure investments, and accelerated execution of Government-led projects."
+   },
+   {
+    "condition": "Heavy industry capacity additions are expected, with about 75 MnTPA in FY2026-27, adding to competition and pressure on prices",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Indian cement industry continues to witness capacity expansion and heightened competition, which may exert pressure on pricing and market realizations."
+   },
+   {
+    "condition": "Rajasthan rejected a limestone block bid as too low compared with other auctions in the region",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F003",
+    "quote": "the Government of Rajasthan, Department of Mines and Petroleum vide its Order dated 31st December, 2025 has rejected the bid submitted by the Company"
+   },
+   {
+    "condition": "MDF raw material costs have risen sharply because of the Middle East crisis",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The Raw materials cost have increased sharply, particularly due to middle east crisis"
+   }
+  ],
+  "summary": "Little at Mangalam Cement is truly new; it remains a regional grey cement maker with a small MDF business. The main change is the 1.20 MTPA grinding expansion at Aligarh, commissioned in March 2026. It lifts total capacity to 5.60 MTPA, about 27% more than before, and could carry 10–25% of sales once filled. That ramp-up is not yet visible: trailing four-quarter sales of ₹1,800 crore are nearly flat, although the latest quarter grew 9.7%. On the cost side, group-captive solar power from a 33.16%-owned Barmer plant began in August 2026, and Aligarh rooftop solar is being expanded; both should lower energy costs, but the documents do not quantify the savings. The company is also preferred bidder for a Jaisalmer limestone block, though an earlier block win was rejected by the state. Margins are the open question: the latest quarter's 9% operating margin is well below FY26's 14.83%, and industry capacity additions threaten prices.",
+  "nothing_new_because": null
+ }
+}

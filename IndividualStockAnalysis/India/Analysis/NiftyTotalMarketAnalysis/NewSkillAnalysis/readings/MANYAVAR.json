@@ -1,0 +1,727 @@
+{
+ "symbol": "MANYAVAR",
+ "stamp": "0ba37f09676b9ea84b2ca9906aef6ac7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:51:28",
+ "usage": {
+  "input": 101965,
+  "output": 8432,
+  "seconds": 67
+ },
+ "cost_usd": 0.5765,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1461.0,
+   "sales_prev_ttm_cr": 1422.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 269.0,
+   "sales_growth_latest_quarter": 0.02281368821292773,
+   "opm_pct": 39.0,
+   "industry": "Speciality Retail",
+   "broad_industry": "Retailing",
+   "market_value_rank": 512
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857035",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106721188",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106622134",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540453",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848099",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-25",
+    "title": "Investor presentation",
+    "doc_id": "106711176",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Change in Management — change in Management viz. appointment of Senior Management Personnel in the Company.",
+    "doc_id": "106440225",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — the allotment of ESOP vide the enclosed letter.",
+    "doc_id": "106445158",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "General Updates — receipt of Order-in-Original dated November 20, 2025 (received on December 01, 2025) from the Office of the Deputy Commissioner of CGST, Range-III, Division-X, Mumbai West, under the CGST Act 2017, vide the enclosed letter.",
+    "doc_id": "106458496",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "General Updates — receipt of an Order-In-Original dated December 26, 2025 from the Office of the Assistant Commissioner, State Tax, Raipur-8, Raipur Division-2, Chattisgarh, under the CGST Act 2017, vide the enclosed letter.",
+    "doc_id": "106479403",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — Intimation Under Regulation 30 Regarding Compounding Under The Legal Metrology Packaged Commodities Rules, 2011.",
+    "doc_id": "106495140",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Vedant Fashions Limited has submitted to the Exchange, the standalone unaudited financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106532251",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — the rescheduling of meeting with investor(s) / analyst(s), as detailed in the enclosed letter.",
+    "doc_id": "106564374",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — the compounding under the Legal Metrology Act, 2009, vide the enclosed letter.",
+    "doc_id": "106568841",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Vedant Fashions Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106614393",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — the rescheduling of meeting with investor(s)/analyst(s), as detailed in the enclosed letter.",
+    "doc_id": "106621648",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — receipt of an Order-in-Appeal dated May 13, 2026, from the Office of the Additional Commissioner (Appeal), Kolkata Appeal-I, CGST & CX, Kolkata, under the CGST Act 2017, vide the enclosed letter.",
+    "doc_id": "106621689",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "General Updates — the rescheduling of meeting with investor(s)/analyst(s), as detailed in the enclosed letter.",
+    "doc_id": "106657826",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — Intimation regarding communication sent to shareholders in relation to transfer of unclaimed dividend and corresponding equity shares to the Investor Education and Protection Fund Authority.",
+    "doc_id": "106663300",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 25, 2026.",
+    "doc_id": "106675759",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Appointment — Appointment of M/s. Grant Thornton Bharat LLP as Internal Auditor of the company w.e.f. April 01, 2026.",
+    "doc_id": "106675771",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 17, 2026.",
+    "doc_id": "106702026",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — reconstitution of the Committees of the Board.",
+    "doc_id": "106702027",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Outcome of Board Meeting — Vedant Fashions Limited has submitted to the Exchange the unaudited financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106711135",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Outcome of Board Meeting — the reappointment of Directors.",
+    "doc_id": "106711138",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106711141",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Appointment — Appointment of Mr. Ravi Modi as Chairman & Managing Director of the company w.e.f. August 28, 2026.",
+    "doc_id": "106711145",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Appointment — Vedant Fashions Limited has submitted to the Exchange, that based on the recommendation of the Nomination and Remuneration Committee, the Board have approved the re-appointment of Mrs. Shilpi Modi as Whole-time Director of the Company for a further term of five years commencing from 28th August 2026 subject to approval of shareholders.",
+    "doc_id": "106711149",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Appointment — Vedant Fashions Limited has submitted to the Exchange, that based on the recommendation of the Nomination and Remuneration Committee, the Board have approved the re-appointment of Mr. Manish Mahendra Choksi as an Independent Director of the Company for the second term of five years commencing from 06th September 2026 subject to approval of shareholders.",
+    "doc_id": "106711173",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — the rescheduling of meeting with investor(s)/analyst(s), as detailed in the enclosed letter.",
+    "doc_id": "106735318",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — the rescheduling of meeting with investor/analyst, as detailed in the enclosed letter.",
+    "doc_id": "106765103",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 02, 2026.",
+    "doc_id": "106766915",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106766933",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106766934",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106766935",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Appointment — Appointment of Mr Nihir Parikh as Non- Executive Independent Director of the company w.e.f. September 02, 2026.",
+    "doc_id": "106766936",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Appointment — Appointment of Ms Neetu Kashiramka as Non- Executive Independent Director of the company w.e.f. September 02, 2026.",
+    "doc_id": "106766937",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Cessation — Cessation of Mr Tarun Puri as Non- Executive Independent Director of the company w.e.f. September 05, 2026.",
+    "doc_id": "106766938",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — reconstitution of the Committees of the Board.",
+    "doc_id": "106766943",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — 'convening of 24th Annual General Meeting ('AGM') On Monday, September 28, 2026'.",
+    "doc_id": "106766944",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Appointment — Appointment of Ms Neetu Kashiramka as Non- Executive Independent Director of the company w.e.f. September 02, 2026.",
+    "doc_id": "106766947",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — the rescheduling of meeting with investor/analyst, as detailed in the enclosed letter.",
+    "doc_id": "106770546",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Updates — receipt of an Order-in-Appeal dated August 28, 2026 (received on September 08, 2026) from the Office of the Commissioner of CGST and CEX (Appeals-III), Mumbai, under the CGST Act 2017, vide the enclosed letter.",
+    "doc_id": "106777172",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Resignation — Resignation of Mr Rahul Murarka as Chief Financial Officer of the company w.e.f. November 15, 2026.",
+    "doc_id": "106781053",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — 'Intimation of resignation of Chief Financial Officer of the Company'.",
+    "doc_id": "106781073",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106781654",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Updates — 'Intimation for communication sent to its Shareholders on Deduction of Tax at Source on Dividend'.",
+    "doc_id": "106781914",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — the compounding under the Legal Metrology Act, 2009, vide the enclosed letter.",
+    "doc_id": "106782624",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — 'Vedant Fashions Limited has informed the Exchange about ESG Rating & Core ESG Rating assigned voluntarily by Crisil ESG Ratings & Analytics Ltd.'.",
+    "doc_id": "106788134",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Vedant Fashions Limited has submitted to the Exchange the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847473",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Change in Management — change in Management viz. redesignation of Senior Management Personnel in the Company.",
+    "doc_id": "106848064",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 19, 2026.",
+    "doc_id": "106865930",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Change in Management — change in Management viz.. appointment of Chief Financial Officer & Key Managerial Personnel in the Company.",
+    "doc_id": "106865931",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Appointment — Appointment of Mr Vineet Poddar as Chief Financial Officer of the company w.e.f. November 23, 2026.",
+    "doc_id": "106865941",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — 'Change in the Corporate Office address of the Registrar and Share Transfer Agent (RTA) of the Company '.",
+    "doc_id": "106875638",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Vedant Fashions sells Indian wedding and celebration wear for men, women and children. It sells mainly through about 497 franchisee-owned exclusive brand outlets (EBOs) covering 1.67 million sq ft in 202 Indian cities, plus multi-brand outlets (MBOs), shop-in-shops (SIS), large-format stores, online channels and a few international stores. Its brands are Manyavar (men's, mid-premium, the core brand), Mohey (women's, just above 10% of revenue), Twamev (men's and women's premium), Mebaz (a South India regional brand) and Diwas (value festive kurtas). Management says EBOs bring about 90% of sales, and MBO, SIS and e-commerce together about 5%. FY26 revenue from operations was about ₹1,436 crore and PAT about ₹376 crore. Sales for the four quarters to September 2026 were ₹1,461 crore.",
+  "new": [
+   {
+    "name": "Diwas value festive-kurta brand",
+    "kind": "product",
+    "what": "Diwas is a celebration and festive wear brand launched in 2024. It sells kurtas at value to mid-premium prices, mainly through MBOs and e-commerce rather than the company's own EBOs. Management says Diwas will cross ₹100 crore this year. It has signed online deals with Myntra, Amazon, Blinkit and Zepto. It takes the company into the mass festive-kurta market, which management says adds 30-35% to its addressable market.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched in 2024 (company timeline); about a year old as of July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I think it will easily cross the INR100 crores mark this year (FY27); scaling it into a very large brand online and on MBO marketplaces is a one- to two-year journey",
+     "market": "Value side of festive kurtas, which would increase the company's addressable market by 30%, 35%"
+    },
+    "numbers_note": "The ₹100 crore is management's expectation for FY27, not a reported figure. The documents do not say whether it is revenue or 'sale of customers' at retail prices.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹100 crore would be about 7% of trailing sales of ₹1,461 crore. Management calls the next one to two years a scaling journey, which puts the brand at 5-10% of sales if delivered.",
+    "earnings_effect": "Not stated specifically for Diwas. Management says the newer brands are 'in path of achieving those numbers with amazing profitability metrics'. A value brand sold through MBO and e-commerce would normally earn below Manyavar's margins, but the documents do not say so.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I think it will easily cross the INR100 crores mark this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Diwas, on the other hand, is on the value side of festive kurtas, which would again increase our addressable market by 30%, 35%, because that market on the mass side is very large and a big volume play for us."
+     },
+     {
+      "doc": "T2",
+      "quote": "Even with e-commerce, we have cracked contracts and deals with a lot of channels from Myntra, Amazon, Blinkit, Zepto for Diwas."
+     }
+    ],
+    "watch": "The ₹100 crore figure is a spoken expectation and has not been reported, and a value brand sold through marketplaces may carry lower margins and more inventory risk than Manyavar."
+   },
+   {
+    "name": "Twamev premium brand and its exclusive flagship stores",
+    "kind": "product",
+    "what": "Twamev is the company's premium men's and women's wedding wear brand. It was launched in 2019, and exclusive Twamev EBOs started in 2024. The brand grew 40% in Q3 and the nine months of FY26, with same-store growth of 12% and about 16%. Management plans 30 flagship stores in India's top 30 markets; about 9 are open, and 21 remain to be opened through build-to-suit properties that take about two years each. The Orry 'Truly You' campaign in Q2 FY27 was meant to raise awareness, which management describes as having been very low.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Brand launched in 2019; exclusive Twamev EBOs launched in 2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 40,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Twamev requires 30 best stores in the top 30 markets of India; 21 remaining stores to open",
+     "market": "Allows us to capture 20%- 30% extra addressable market"
+    },
+    "numbers_note": "The 40% growth is for Q3 FY26 and the nine months to December 2025. No revenue figure is disclosed. Average selling price is ₹15,000-16,000, against about ₹5,000 for the company as a whole.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no Twamev revenue or share of sales. There are only about 9 EBOs today against a target of 30, and openings take about two years each, so its size cannot be worked out from the documents.",
+    "earnings_effect": "Management says the newer brands are building with 'amazing profitability metrics'. Twamev revenue per sq ft is 'slightly better off than Manyavar EBOs'. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Furthermore, our premium brand Twamev is doing very well with an overall growth of 40% in Q3 and YTD along with SSSG growth of 12% in Q3 and around 16% in the YTD."
+     },
+     {
+      "doc": "T1",
+      "quote": "Twamev is the premier higher end of our company, which allows us to capture 20%- 30% extra addressable market."
+     },
+     {
+      "doc": "T1",
+      "quote": "This is something I've mentioned time and time again, is that Twamev requires 30 best stores in the top 30 markets of India."
+     }
+    ],
+    "watch": "Store openings are slow because of two-year build-to-suit lead times, and no revenue has been disclosed to show the brand is material."
+   },
+   {
+    "name": "MBO, SIS and e-commerce channel under a new leadership team",
+    "kind": "business_line",
+    "what": "The company has built a separate senior leadership team for its multi-brand outlet, shop-in-shop and e-commerce channels. It has stopped reporting SIS separately so the team can choose between SIS and MBO formats. These channels make up about 5% of sales. In Q2 FY27 the MBO business met 100% of its budget 'after a long time', and management targets at least doubling the business in two years.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "New leadership team set up in FY27 (described in the July 2026 call)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "look at doubling the business from a two-year point of view is the bare minimum we are looking at; growth numbers on the high double-digit side",
+     "market": null
+    },
+    "numbers_note": "The 5% is management's rough estimate for MBO, SIS and e-commerce combined (T2).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About 5% of sales today. Doubling in two years while the rest of the company grows in single digits would take it to roughly 8-10% of sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "I think today, it would be somewhere close to 5% for all of them combined."
+     },
+     {
+      "doc": "T1",
+      "quote": "In the MBO business, after a long time, we actually achieved 100% of our budget for quarter two."
+     },
+     {
+      "doc": "T1",
+      "quote": "Further from that point on, look at doubling the business from a two-year point of view is the bare minimum we are looking at."
+     }
+    ],
+    "watch": "The doubling target rests on one quarter of meeting budget, and SIS reporting has been discontinued, which makes the channel harder to track."
+   },
+   {
+    "name": "Mohey's widening beyond bridal lehengas",
+    "kind": "product",
+    "what": "Mohey, launched in 2015, has moved beyond bridal lehengas into stitched suits, sarees and crop-top lehengas for the bride's family and guests. It now reaches just above 10% of revenue. Most new stores carry Mohey. There are only six or seven exclusive Mohey stores, and management is still working out an economically sustainable model before expanding that format.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Brand launched in 2015; non-bridal category push discussed through 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 10,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "take another two to three quarters but figure out the kind of model that will give us the financial profitability for the future and then go really aggressive in that model",
+     "market": "Mid-premium women's celebration wear, where the company holds under 1% market share"
+    },
+    "numbers_note": "Management describes the share of revenue as 'just above double digits'. An analyst on the call recalled an earlier figure of about 14%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Mohey is already just above 10% of revenue. Management calls the women's market very large relative to its under-1% share, but gives no target.",
+    "earnings_effect": "The exclusive Mohey store model is not yet economically sustainable, by management's account. Mohey revenue per sq ft is slightly lower than Manyavar's.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It is just above double digits now. It just touched double digits, broadly."
+     },
+     {
+      "doc": "T1",
+      "quote": "We had a strategic shift where we were a very focused bridal lehenga brand."
+     },
+     {
+      "doc": "T1",
+      "quote": "There, we are under 1% of the market share right now, and we are still one of the largest players."
+     }
+    ],
+    "watch": "Mohey's share of revenue has, if anything, slipped from the roughly 14% an analyst recalled, and the stand-alone store economics are unproven."
+   },
+   {
+    "name": "AI systems across operations and marketing",
+    "kind": "technology",
+    "what": "The company has launched 'VFL Brahma', which connects company-wide data to an AI system. It has deployed AI agents across departments, AI store cameras to improve conversion, and AI-driven optimisation of Google and Meta campaigns. It has also rebuilt its replenishment algorithms so that it can carry more than double the designs without adding dead stock. Management targets a 1-1.5% annual gain in conversion.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Discussed from May 2026; VFL Brahma announced in July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The goal is to improve conversion rate in the company by 1%, 1.5% every year",
+     "market": null
+    },
+    "numbers_note": "No spending figure is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an internal efficiency tool, not a revenue line. Its effect would show up in same-store growth and costs, and no figure is given.",
+    "earnings_effect": "Presented as efficiency-enhancing; not quantified.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "I'm also very pleased to announce the launch of VFL Brahma, which is a direct connector of our entire company's data to our AI brain, fostering a further culture of speed and efficiency."
+     },
+     {
+      "doc": "T3",
+      "quote": "But now we've created an AI system that is analysing all 20,000 keywords and making changes on its own."
+     }
+    ],
+    "watch": "Same-store growth was -0.3% in H1 FY27, so the measurable payoff has yet to appear."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Myntra, Amazon, Blinkit, Zepto",
+    "what": "E-commerce and quick-commerce distribution deals for the Diwas brand, with inventory kept in the channels' warehouses",
+    "opens": "Online and quick-commerce reach for the value festive brand",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Even with e-commerce, we have cracked contracts and deals with a lot of channels from Myntra, Amazon, Blinkit, Zepto for Diwas."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Regional competitors that entered after the IPO are closing stores, and management sees net closures in its top states",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Our internal data shows a little bit of consolidation from a quarter-on-quarter perspective for the last two quarters now."
+   },
+   {
+    "condition": "GST on most products rose from 12% to 18%, and the company did not fully pass the increase into prices, which hurt revenue and gross margin in FY26",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "And you are all aware that in our segment, GST has increased from 12% to 18% in 90% of our products."
+   },
+   {
+    "condition": "Weak spending by the middle class, which is Manyavar's core customer, while value and premium segments hold up",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "However, we did not see any major shift in that consumer sentiment, especially in the middleclass segment because Manyavar is catering to the middle-class segment."
+   },
+   {
+    "condition": "High store rentals are slowing new store signings",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "The challenge fully lies in the current real estate market where rentals are so high that we want to actually sign stores that we are confident we can sustain for the next 12 to 15 years"
+   },
+   {
+    "condition": "Fabric cost inflation linked to the war, which management expects to absorb mostly through new collections",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "So in our case, we do anticipate about 50 to 150 basis point increase in the total sort of this number, which is, let's say, on a INR 100 product, we can see an impact of INR 1 to INR 1.5 on the cost."
+   }
+  ],
+  "summary": "The company's core is still Manyavar men's wedding wear sold through franchised EBOs. Revenue grew only about 3% over the last year, same-store sales fell 5.8% in Q2 FY27, and the EBO count dropped from 508 to 497. What is new is a set of brand and channel extensions rather than a new business. The most concrete is Diwas, a value festive-kurta brand launched in 2024, which management says will cross ₹100 crore in FY27, about 7% of trailing sales. Twamev, the premium brand, grew about 40% in FY26 and widens the addressable market, but it has only about 9 exclusive stores and no disclosed revenue. The MBO, SIS and e-commerce channel (about 5% of sales) has a new leadership team and a target of at least doubling in two years. Mohey is just above 10% of revenue as it widens beyond bridal wear. None of these comes with margin figures beyond management's description of 'amazing profitability metrics' for the newer brands. The Diwas ₹100 crore, Twamev's store rollout and the MBO doubling are all unreported or unproven so far. A competitor shake-out is a possible tailwind, while the GST increase, weak middle-class demand and high rentals remain headwinds. A Manyavar kurta-store pilot and possible acquisitions were mentioned, but no step has been taken on either.",
+  "nothing_new_because": null
+ }
+}

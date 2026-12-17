@@ -1,0 +1,756 @@
+{
+ "symbol": "SUPRIYA",
+ "stamp": "201e3e721bc3f018a4b328d3a4a9970d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:20:36",
+ "usage": {
+  "input": 119992,
+  "output": 12673,
+  "seconds": 99
+ },
+ "cost_usd": 0.733428,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 879.0,
+   "sales_prev_ttm_cr": 715.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 206.0,
+   "sales_growth_latest_quarter": 0.030000000000000027,
+   "opm_pct": 22.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 655
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106858783",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748397",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652486",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537636",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448374",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106849944",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106742810",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors of the Company at its Meeting held on Wednesday, November 12, 2025, inter-alia considered and approved the Unaudited Financial Results of the Company for the quarter and half year ended September 30, 2025. A copy of the same is enclosed along with",
+    "doc_id": "106439630",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors of the Company at its Meeting held on Wednesday, November 12, 2025, inter-alia considered and approved the Unaudited Financial Results of the Company for the quarter and half year ended September 30, 2025. A copy of the same is enclosed along with",
+    "doc_id": "106439686",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Press Release for the Unaudited Financial Results for the Quarter and Half Year ended September 30, 2025\".",
+    "doc_id": "106441583",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Board meeting held on February 09, 2026.",
+    "doc_id": "106526898",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Supriya Lifescience Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526920",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106526947",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Press Release- Unaudited Financial Results for the Quarter and Nine Months ended December 31, 2025.\".",
+    "doc_id": "106527863",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106565906",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Update on inspection by United States Food & Drug Administration (USFDA)",
+    "doc_id": "106596597",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Supriya Lifescience Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106643970",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, titled \"Press Release - Audited Financial Results for quarter and year ended March 31, 2026\".",
+    "doc_id": "106644769",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106671129",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106686554",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors of the Company at its Meeting held on Thursday, August 13, 2026, inter-alia considered and approved Unaudited Financial Results for the Quarter ended June 30, 2026. A copy of the same is enclosed along with the Limited Review Report of the Statuto",
+    "doc_id": "106742554",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — 'Unaudited Financial Results for Quarter ended June 30, 2026'.",
+    "doc_id": "106742856",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Press Release for Unaudited Financial Results for quarter ended June 30, 2026\".",
+    "doc_id": "106743301",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106766336",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106766522",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106788824",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106811325",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "General Updates — General Updates on ESG Ratings by CRISIL",
+    "doc_id": "106815743",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106821537",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — General Updates under Regulation 30 of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106840687",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Supriya Lifescience Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106849847",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Financial Results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106849864",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Appointment — Appointment of Mr Mangesh Vaze as Chief Operating Officer, a Senior Management Personnel of the company w.e.f. November 06, 2026.",
+    "doc_id": "106849912",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Press Release\".",
+    "doc_id": "106851475",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 02, 2026.",
+    "doc_id": "106876777",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Public Announcement - Buyback of Shares — Board Resolution and public Announcement - Buyback of Shares",
+    "doc_id": "106879229",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106881527",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106882585",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Supriya Lifescience makes active pharmaceutical ingredients (APIs) at its Lote Parshuram plant in Maharashtra. It has a basket of more than 40 niche molecules in anesthetics, anti-histamines, vitamins, anti-asthmatics and anti-allergics, and sells them mainly to formulators in more than 120 countries. Exports were 80% of revenue in Q2 FY27; within exports, Europe contributed 43%, Asia 36% and LATAM 12%. About 74% of revenue comes from fully backward-integrated products. Sales for the four quarters to September 2026 were ₹879 crore. Q2 FY27 operating margin fell to 22%, against about 35% in FY26, and management cut its FY27 EBITDA margin guidance from 33–35% to 23–25% while keeping its ₹1,000 crore revenue target.",
+  "new": [
+   {
+    "name": "Ambernath finished-dosage / CMO facility",
+    "kind": "capacity",
+    "what": "This is a new finished-formulation plant at Ambernath with lines for tablets, capsules, injections, nasal products and liquid inhalation. It moves a pure API maker into finished dosage forms and contract manufacturing. The site was commercialised in 2026, two anesthetic liquid inhalation products have been launched from it, and a small RoW contract has been won. Revenue in FY27 is now expected to be close to zero because the EU audit slipped to November 2026, while the site carries about ₹60 crore a year of expenses.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Capitalised in Q4 FY26; first product launches from the site in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Site designed to generate at least INR450-500 crores of revenue; breakeven at about INR160-200 crores of revenue, about 1-1.5 years after EU approval",
+     "market": null
+    },
+    "numbers_note": "In February 2026 the CFO put Ambernath capex at INR140-160 crore (T4). Annual expenses are about INR60 crore (T1). Earlier calls expected FY27 revenue and EBITDA breakeven around Q3 FY27; T1 now says FY27 revenue 'might be closer to 0'.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The stated breakeven revenue of ₹160–200 crore, reached about 1–1.5 years after EU approval, would equal roughly 18–23% of today's ₹879 crore sales. The ₹450–500 crore design potential would be over 50%, but the company gives no timeline for it.",
+    "earnings_effect": "Management attributes about 6 percentage points of the current margin drop to Ambernath's roughly ₹60 crore of expenses with no matching revenue. It expects this drag to ease in FY28 once approvals and volumes arrive, though some effect will persist until scale is reached.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Ambernath is also one area which can be a big growth driver because once we have the EU approval, that site is designed to generate at least INR450 crores, INR500 crores of revenue moving forward."
+     },
+     {
+      "doc": "T1",
+      "quote": "Ambernath, I believe that, say, somewhere around INR160 crores to INR200 crores would be the sweet spot for the plan to have its breakeven set."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, I think that would still remain a large impact on the margin because we are looking at almost INR60 crores of expenses from Ambernath for the full year."
+     }
+    ],
+    "watch": "Everything depends on the EU audit outcome and on product registrations, and the regulatory timeline has already slipped several times."
+   },
+   {
+    "name": "Liquid inhalation anesthetic API and pending innovator CMO contract",
+    "kind": "product",
+    "what": "This is a high-purity liquid inhalation anesthetic API, commercialised in FY26 and now on steady monthly supplies. It has recently received a CEP for Europe, and a US DMF is expected soon. Module E has capacity for about 1,100 tonnes. A large CMO contract with an innovator covering both API and formulation is described as very close to signing; it would be API-led for the first two years and would then move to an exclusive model.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercialised in FY26; the CEP was received around Q2-Q3 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "About $400-500 million for the anesthetic molecule"
+    },
+    "numbers_note": "At 85 per US$ (no rate given in the documents), $400–500 million is roughly ₹3,400–4,250 crore of global market.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the market size and about 1,100 tonnes of capacity, but no revenue, price or contract value for the product, so its share of company sales cannot be sized.",
+    "earnings_effect": "Management expects regulated-market and CMO volumes to shift the mix back toward higher-priced regulated markets and to help restore margins. No figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Plus, one large CMO opportunity that we are discussing, on the anesthetic project that is very close to signing."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we can take up the product to almost 1,100 tonnes, that capacity we have already created."
+     },
+     {
+      "doc": "T1",
+      "quote": "For example, the anesthetic molecule itself is at about $400 million, $500 million and it sort of continues for the other products as well."
+     }
+    ],
+    "watch": "The CMO contract has been 'close to signing' since the February 2026 call and is still unsigned."
+   },
+   {
+    "name": "Cardiovascular (statin) advanced intermediate",
+    "kind": "product",
+    "what": "This is a cardiovascular advanced intermediate launched in Q3 FY26 to replace Chinese supply. The company has about 1,000 tonnes of capacity and is now fully backward integrated in the product. It says it has locked in contracts with three or four large users for about 300 tonnes, though that full volume will arrive over two to three years. Today the product sells mainly into domestic and semi-regulated markets.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in Q3 FY26; revenue began in Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 300 metric tonnes, reached over the next 2 to 3 years",
+     "market": null
+    },
+    "numbers_note": "The company declined to give a price or revenue for the product.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "A volume target of 300 tonnes is stated, but no price or revenue is given, so the product's share of sales cannot be computed.",
+    "earnings_effect": "Its early sales are in semi-regulated markets, where management says selling prices are lower; this is part of the current mix-driven margin pressure.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So we have been able to lock in contracts with three, four very large users, who will take care of the 300 metric ton capacity."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think next year it would definitely add significant revenue to our top line because by then, I think all the contracts would be in place"
+     }
+    ],
+    "watch": "Chinese price competition and slow contract conversion could keep volumes and margins below plan."
+   },
+   {
+    "name": "ADHD products (controlled substances)",
+    "kind": "product",
+    "what": "One ADHD API launched in FY26 is scaling up on demand from LATAM and Europe, and two more ADHD products are in the pipeline. The company is also negotiating a long-term contract with a US company to supply advanced intermediates for these APIs. Regulatory approvals are expected within three to four months.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First product launched in Q3 FY26; two more planned for FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Planning ~2 launches in ADHD; expected to contribute meaningfully starting next year",
+     "market": "About $100-150 million at the API level"
+    },
+    "numbers_note": "At 85 per US$ (no rate given in the documents), $100–150 million is roughly ₹850–1,275 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the API market size is stated; no revenue, volume or contract value is given for the company.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And we are, in fact, working on a contract with a U.S.-based company, a long-term contract for supplying the advanced intermediate of these APIs."
+     },
+     {
+      "doc": "T1",
+      "quote": "And on the finished formulation also, it has a very large market. At the API level, I think the market potential is about $100 million, $150 million."
+     }
+    ],
+    "watch": "These are controlled substances, and the sudden LATAM reclassification shows how regulation can abruptly stop sales."
+   },
+   {
+    "name": "DSM-Firmenich vitamin (riboflavin) contract manufacturing",
+    "kind": "partnership",
+    "what": "The company contract-manufactures a vitamin for DSM-Firmenich in a newly commissioned dedicated block. Food volumes came first, and pharma validation is now complete. Volumes are near DSM's peak at about 3 tonnes a month, and this is the company's first commercialised CMO relationship.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Food volumes began in FY26; pharma validation was completed in early 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Peak of about INR60 crores, expected in FY27",
+     "market": null
+    },
+    "numbers_note": "FY26 revenue was stated as INR30-35 crore, a range rather than a single figure.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A peak of about ₹60 crore is about 6.8% of trailing sales of ₹879 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So DSM actually has contributed to the tune of INR30 crores, INR35 crores in the last financial year. And the peak that we expect is about INR60 crores, which we'll be able to see in FY27."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, I think DSM has now reached a very stable state where we are very close to their peak volumes."
+     }
+    ],
+    "watch": "Growth beyond the stated ₹60 crore peak is not indicated."
+   },
+   {
+    "name": "Contrast media (iohexol) API",
+    "kind": "product",
+    "what": "This is a contrast media API that is still being developed with a cost-advantaged process. Its launch has been delayed several times and is now targeted for next quarter, with a commercial scale-up at the plant. The company also expects some formulation tie-ups for it at Ambernath.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "In development; launch originally planned for Q3/Q4 FY26, now expected next quarter",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Launch in H2 FY27",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or market figure is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And in terms of the contrast media, I think we are very close to launching that product."
+     },
+     {
+      "doc": "T2",
+      "quote": "Also, I think our biggest issue why the launch has been delayed by two quarters is because the R&D is still fine-tuning on the technology part of it because there have been multiple variations in the cost of the raw material."
+     }
+    ],
+    "watch": "It is a generic product with a giant incumbent, and the launch has slipped repeatedly."
+   },
+   {
+    "name": "GLP-1 / semaglutide formulations",
+    "kind": "business_line",
+    "what": "The company is developing a GLP-1 portfolio for a leading Indian generics company, targeting non-patented markets such as Russia and the Middle East from Ambernath. It has also patented a novel semaglutide tablet formulation. No agreement had been signed as of May 2026.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Discussions in FY26; development in progress",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Revenue to take at least 2 years",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or contract value is given.",
+    "earnings_effect": "Management says opportunities are chosen to keep the blended margin within the company's range; no specific effect is stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "GLP-1 portfolio development and supply in progress for a leading Indian generics company"
+     },
+     {
+      "doc": "T3",
+      "quote": "So, revenue will take at least 2 years because the development has also not started."
+     }
+    ],
+    "watch": "The agreement is unsigned, and sales depend on Ambernath approvals and on patent status in each market."
+   },
+   {
+    "name": "Whey protein (new protein technology)",
+    "kind": "business_line",
+    "what": "The company has built a nutrition protein product using technology from a US partner, with capacity of about 3,000 tonnes a year at its A21 site. Customers have approved samples and small commercial orders are expected, but progress is slow and well behind earlier expectations.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Samples supplied in FY26; commercial purchase orders expected now",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 1,000 tons in the first year, as stated in November 2025",
+     "market": null
+    },
+    "numbers_note": "Capacity is about 3,000 tons a year; no price is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Volumes are stated but no price or revenue, so the share of sales cannot be sized.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have been successfully able to send out the samples and customers have approved of."
+     },
+     {
+      "doc": "T5",
+      "quote": "So the market size, as it is a new product, there is no established market size, but the capacity what we have set up at our site, we can easily do about 3,000 tons a year kind of a capacity is what we have set up."
+     }
+    ],
+    "watch": "Customer formulations keep being delayed, and no meaningful revenue has yet appeared."
+   },
+   {
+    "name": "Patalganga (Isambe) greenfield site",
+    "kind": "capacity",
+    "what": "This is an 80,000 sq m greenfield site with all clearances received. Phase 1, budgeted at about ₹200 crore, will start with API and utility blocks because Lote is close to full capacity. Formulation blocks will follow in Phase 2. Boundary-wall work has started.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Possession received in January 2026; groundbreaking in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹200 crore is for Phase 1 only; Phase 2 is described as similar or larger.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue potential is stated for the site.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The total CapEx earmarked for this facility is around Rs. 200 crores for Phase-1."
+     }
+    ],
+    "watch": "It is early-stage construction, and its product mix has not yet been decided."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Contracts with three or four large users covering about 300 tonnes of the cardiovascular advanced intermediate, with volumes arriving over 2-3 years",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "So we have been able to lock in contracts with three, four very large users, who will take care of the 300 metric ton capacity."
+   },
+   {
+    "date": null,
+    "what": "A first RoW contract from Ambernath for a finished liquid anesthetic, small in value but the site's first entry into that market",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "In terms of the ROW contract, yes, this is from Ambernath for the same anesthetic product."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "DSM-Firmenich",
+    "what": "Contract manufacturing of a vitamin (riboflavin) for food and pharma uses",
+    "opens": "The CMO channel with large multinationals, with a peak of about ₹60 crore of revenue",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "So yes, we are actually after the DSM-Firmenich partnership, it has sort of opened up doors for us to talk to a lot of the larger companies"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Unnamed innovator (liquid anesthetic)",
+    "what": "A large API-plus-formulation CMO contract, not yet signed",
+    "opens": "Exclusive innovator-linked supply of the anesthetic, and later finished formulations from Ambernath",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Plus, one large CMO opportunity that we are discussing, on the anesthetic project that is very close to signing."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Leading Indian generics company (unnamed)",
+    "what": "GLP-1 portfolio development and supply, at an advanced discussion stage but unsigned",
+    "opens": "Entry into GLP-1 finished formulations",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "It's still in discussion phase, but it is at a very advanced discussion phase, but we still have not signed the agreement."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "US partners (unnamed)",
+    "what": "Protein technology licensed for the whey protein product",
+    "opens": "A nutrition protein business",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "But normally, as the market is growing and with the new technology what we have from our US partners, which has already been proven, it is a proven technology in the US market"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Several LATAM countries, including Colombia, Peru and Uruguay, reclassified some of the company's high-margin products as controlled substances with immediate effect. Customers now need import permits, which management expects to take 4-5 months.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "As far as the regulatory change goes, a lot of our high-margin controlled products in LATAM have recently been categorized as controlled substances."
+   },
+   {
+    "condition": "Raw material, KSM and solvent prices are elevated because of war and geopolitical tension. Price increases pass through to large contracts only with a lag of about two quarters.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Thirdly, due to the ongoing war and geopolitical tensions, raw material and solvent prices remained high, which has also impacted on our margins during the quarter."
+   },
+   {
+    "condition": "Buyers are shifting sourcing away from non-GMP Chinese suppliers to regulated-site producers, which is the company's China-plus-one strategy.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "We always feel good to have the products where China dominance is there, and we try to take the business from China."
+   },
+   {
+    "condition": "A change in Maharashtra's solar power policy raised power costs, including a retrospective charge of about ₹4.5-5 crore.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "Maharashtra government changed the solar power policy, which led to increased fuel and power costs during the quarter."
+   }
+  ],
+  "summary": "Supriya is moving from a backward-integrated API exporter into finished formulations and contract manufacturing, centred on its new Ambernath plant. Management says the plant could generate ₹450–500 crore of revenue and break even at ₹160–200 crore, which would be roughly 18–23% of today's ₹879 crore sales. Today, however, it produces almost no revenue while carrying about ₹60 crore of annual expense, because its EU audit slipped to November 2026. Newer APIs are also building up: a liquid anesthetic (with an unsigned innovator CMO deal), a cardiovascular intermediate targeting about 300 tonnes, ADHD products, and the DSM-Firmenich vitamin contract worth up to about ₹60 crore (about 7% of sales). None of these except DSM comes with a revenue figure. Contrast media, GLP-1 formulations and whey protein are still in development or sampling. For now the new businesses are hurting earnings: Ambernath costs, new products selling into lower-priced semi-regulated markets, a sudden LATAM regulatory change and high raw-material costs pushed Q2 FY27 EBITDA margin down to 22%, and management cut FY27 margin guidance to 23–25% from 33–35%. The main unproven items are EU approval of Ambernath, signing of the anesthetic CMO contract, and resumption of LATAM shipments, so management's recovery story depends heavily on regulatory timelines that have already slipped.",
+  "nothing_new_because": null
+ }
+}

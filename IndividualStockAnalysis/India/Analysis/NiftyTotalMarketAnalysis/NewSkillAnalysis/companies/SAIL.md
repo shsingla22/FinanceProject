@@ -157,19 +157,19 @@ From the documents:
 - *call of 1 Aug 2026* — “Safeguard is still in place, which is 11.5% as of now because it was there for 3 years, and now we are in the second year right now.”
 - *call of 1 Aug 2026* — “Pay commission, as you know, is going to come from 1st January 2027.”
 
-**Across the industry** (Iron & Steel): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Iron & Steel): of the 10 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
 | 2 Apr 2026 | CMD: effective | Krishna Kumar Singh takes over from Amarendu Prakash (internal); Chairman and Managing Director. resignation | 80 |
 | 9 May 2026 | CMD: effective | Ashok Kumar Panda takes over from Krishna Kumar Singh (internal); Chairman & Managing Director (CMD). interim holder replaced | 80 |
-| 9 May 2026 | CFO: effective | Ashok Kumar Panda takes over from Ashok Kumar Panda (internal); Director (Finance). moved to another role in the company or group | 25 |
+| 11 Dec 2026 | CFO: effective | Pravin Kumar takes over from Ashok Kumar Panda (internal); Director (Finance). moved to another role in the company or group | 25 |
 
-From the filings: “Shri Amarendu Prakash, Chairman and Managing Director, Steel Authority of India Limited (SAIL) has tendered notice of resignation to Ministry of Steel, Government of India”
+From the filings: “The Competent Authority has approved his resignation from the post of Chairman and Managing Director, SAIL w.e.f. 1®' April 2026.”
 
 ## A newer company
 

@@ -1,0 +1,825 @@
+{
+ "symbol": "PDSL",
+ "stamp": "199a799cd7b34646aa176575f37b594f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:50:28",
+ "usage": {
+  "input": 122732,
+  "output": 13254,
+  "seconds": 104
+ },
+ "cost_usd": 0.756008,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 14567.0,
+   "sales_prev_ttm_cr": 13069.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4432.0,
+   "sales_growth_latest_quarter": 0.29628546358584384,
+   "opm_pct": 3.5,
+   "industry": "Trading - Textile Products",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 828
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855727",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106744906",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106637098",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538045",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845497",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106732269",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Press Release — a press release dated November 18, 2025, titled \"PDS Limited s Annual Report Wins Gold at LACP 2025 Spotlight Awards, Moves Up to Rank 46 Globally\".",
+    "doc_id": "106449175",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Diversification/Disinvestment — Diversification/Disinvestment",
+    "doc_id": "106461180",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Press Release — a press release dated December 18, 2025, titled \"PDS Limited Strengthens Sustainability Leadership with SBTi-Validated Climate Targets\".",
+    "doc_id": "106471144",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Press Release — a press release dated December 20, 2025, titled \"PDS Strengthens Manufacturing Leadership to Drive Growth and Operational Excellence\".",
+    "doc_id": "106473006",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Diversification/Disinvestment — Diversification/Disinvestment",
+    "doc_id": "106489479",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106493055",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106498178",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106508141",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106508187",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Board meeting held on February 10, 2026.",
+    "doc_id": "106528949",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — PDS Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528955",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"PDS Reports Q3 & 9M FY26 Financial Results\".",
+    "doc_id": "106528965",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106545881",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106550733",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Updates — 'Clarification on Postal Ballot Notice pursuant to feedback received from Proxy Advisor(s).",
+    "doc_id": "106556808",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106557226",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106562677",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106574895",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Diversification/Disinvestment — Diversification/Disinvestment",
+    "doc_id": "106575584",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Press Release — a press release dated April 06, 2026, titled \"PDS Limited secures strategic sourcing mandate from a leading US value retailer\".",
+    "doc_id": "106580893",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106582610",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Frauds/Default by employees — Frauds/Default by employees",
+    "doc_id": "106594721",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Updates — 'Intimation of Dispatch of Notice to Creditors for Shifting of Registered Office.'.",
+    "doc_id": "106597376",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — PDS Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106625620",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"PDS Reports Q4FY26 & FY26 Results Revenue Up 11% Q-o-Q and 4% Y-o-Y in FY26, PAT Up 88% Q-o-Q\".",
+    "doc_id": "106625685",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106625688",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106631797",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Press Release — a press release dated Jun 02, 2026, titled \"PDS Recognised as a Great Place to Work® Across 10 Countries, Reinforcing Its Commitment to Being a People-First Organisation\".",
+    "doc_id": "106652182",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106674757",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106689141",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106689151",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — change in Registered Office.",
+    "doc_id": "106689248",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Diversification/Disinvestment — Diversification/Disinvestment",
+    "doc_id": "106694276",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Press Release — a press release dated July 13, 2026, titled \"PDS Announces Strategic Sourcing Partnership with a Leading French-Headquartered Global Supermarket\".",
+    "doc_id": "106695640",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Press Release — a press release dated July 14, 2026, titled \"PDS Limited and Busana Apparel Group Announce Strategic Partnership to Build the Next Generation of Global Apparel Manufacturing\".",
+    "doc_id": "106697688",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106698933",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106704177",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Diversification/Disinvestment — Diversification/Disinvestment",
+    "doc_id": "106708812",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106709437",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — PDS Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106732239",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"PDS Delivers a Strong Start to FY27 Q1 FY27 Revenue Up 15% YoY, PAT Up 43% YoY.\".",
+    "doc_id": "106732286",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — the ESG Ratings",
+    "doc_id": "106734114",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Diversification/Disinvestment — Diversification/Disinvestment",
+    "doc_id": "106751592",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'PDS Group Sustainability Report 2026 titled - Responsible by Design '.",
+    "doc_id": "106769033",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — Update on Disinvestment",
+    "doc_id": "106786571",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106787480",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Diversification/Disinvestment — Diversification/Disinvestment",
+    "doc_id": "106812860",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106823936",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — PDS Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845397",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"PDS Delivers Highest-Ever Quarterly Revenue of &#8377;4,432 Cr in Q2FY27, Revenue up 29%, PAT up 144% vs Q1FY27\".",
+    "doc_id": "106845538",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106845577",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Announcement under Regulation 30 (LODR) - Updates'.",
+    "doc_id": "106857295",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Press Release — a press release dated November 20, 2026, titled \"Resilient by Design, Recognised Worldwide, PDS Earns Platinum and Gold at LACP 2026\".",
+    "doc_id": "106867562",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "PDS Limited is an asset-light global apparel sourcing platform. Through about 40 entrepreneur-led verticals and 600+ partner factories, it designs, sources and ships private-label clothing and other goods for large retailers such as Primark, Tesco, ASDA, Walmart, Target, Kohl's and Fashion Nova. In H1 FY27 the Sourcing segment had revenue of ₹7,542 crore out of ₹7,876 crore consolidated, at a 2.3% EBIT margin. The Manufacturing segment (factories in Bangladesh and India) had revenue of ₹452 crore at a 5.8% EBIT margin, and PDS Ventures is a small investment arm. By geography, H1 FY27 revenue was 39% UK, 34% Europe, 23% Americas and 4% Asia, Middle East and others. Gross merchandise value for FY26 was about ₹19,666 crore against revenue of ₹13,110 crore.",
+  "new": [
+   {
+    "name": "Large multi-year Sourcing-as-a-Service (SaaS) mandates, led by a French supermarket contract",
+    "kind": "business_line",
+    "what": "Under Sourcing-as-a-Service, PDS runs a retailer's whole sourcing office on a cost-plus fee instead of buying and reselling the goods. In July 2026 it signed a multi-year contract to run the textile sourcing of a leading French-headquartered supermarket group across Bangladesh, Pakistan, India, Sri Lanka and Turkey. In April 2026 it signed a mandate with a leading US value retailer, and it also won mandates from Family Dollar and Pentland Brands. The French contract opens a market where the company says it 'hardly had any business in the past', and management says it has 'just now' been commissioned.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "SaaS has run for about three years; the French contract was announced on 13 July 2026 and was due to start from 1 November 2026.",
+    "numbers": {
+     "revenue_cr": 42,
+     "revenue_period": "Q1 FY27 (existing SaaS book only, before the new contracts)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "French retailer about $200 million in year 1; the French and US contracts together almost ₹2,000 crore of GMV in year 1; the Q1 FY27 mandates together carry 'annual business potential of US$330 million'",
+     "market": "Pallak Seth (Executive Vice Chairman) says the French contract is a 5-year contract managing almost $550 million of SaaS volume a year"
+    },
+    "numbers_note": "The documents give different sizes for the French contract over time. The July 2026 release says over US$250 million of FOB volume a year. The Q1 call says $300–400 million of GMV within 2 years. The Q2 call (T1) gives $550 million a year (Pallak Seth) and $200 million in year 1 (Sanjay Jain, Group CEO). These are GMV or volume figures, not revenue. Per the Q1 call, SaaS revenue is about 2.5% of GMV and PBT is about 25% of that revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The existing SaaS book turned ₹1,700 crore of quarterly GMV into ₹42 crore of revenue (about ₹170 crore a year). The new contracts' roughly ₹2,000 crore of year-1 GMV at the stated 2.5% would add about ₹50 crore of revenue. Together that is well under 2% of ₹14,567 crore trailing sales, even though the volumes handled are large.",
+    "earnings_effect": "Management says this business is high-margin and needs little capital: about 25% of SaaS revenue becomes PBT, it needs no working capital, and it is profitable from day 1 on a cost-plus model. Its effect on profit is therefore much larger than its share of revenue.",
+    "evidence": [
+     {
+      "doc": "F034",
+      "quote": "PDS expects to manage apparel sourcing valued at over US$250 million of FOB Volume annually."
+     },
+     {
+      "doc": "T1",
+      "quote": "like this French retailer contract is actually a 5-year sourcing contract with almost managing $550 million on Sourcing as a Service volume a year."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, therefore, you know, the GMV that I have, 2.5% of that comes to revenue and whatever revenue I have, 25% of that comes to PBT."
+     }
+    ],
+    "watch": "The French contract has only just started, its size is stated inconsistently ($200–550 million a year), and the 2.5%/25% economics come from the older SaaS book."
+   },
+   {
+    "name": "North America build-out",
+    "kind": "geography",
+    "what": "Over the last 3–4 years PDS has invested in new US verticals, including the acquired GSCL/Michael Yee business, and in pushing existing verticals into the US. Management says 7 of the top 10 US retailers have opened accounts, including Walmart, Target, Kohl's and Fashion Nova. Customers are moving from trial orders to volume, and the Americas share of revenue rose from 18% to 23% in H1 FY27. The US vertical turned PBT-positive in Q4 FY26.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Investment over the last 3–4 years; the GSCL acquisition was made after Q1 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 23,
+     "growth_pct": 44,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "U.S. could almost be 40% to 50% of our business in the next 4 to 5 years",
+     "market": null
+    },
+    "numbers_note": "The Q2 call (T1) gives H1 FY27 sales to the US of about $184 million, including Fashion Nova about $40 million, Kohl's about $31 million and Walmart about $20 million. The rupee value is not stated, so revenue_cr is left null. New-vertical investment in North America was ₹13.5 crore in Q1 FY27.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The Americas were already 23% of H1 FY27 revenue, growing 44% (54% in Q2). Management's stated aim is for the US to reach 40–50% of the business in 4–5 years.",
+    "earnings_effect": "The region was a loss-making investment area that turned PBT-positive in Q4 FY26. New-vertical losses are falling. Management says growth from existing verticals should keep the minority-interest share from rising.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Americas as a region has been a particularly strong growth driver with the region growing 54% in quarter 2 and 44% in H1."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, I would say U.S. could almost be 40% to 50% of our business in the next 4 to 5 years, based on what we are seeing from our store base now."
+     },
+     {
+      "doc": "T1",
+      "quote": "So for example, the H1 sales are about $184 million to U.S. and Walmart as an account is about $20 million in terms of sales"
+     }
+    ],
+    "watch": "US growth has been volatile: Americas revenue was flat in Q4 FY26 because of tariffs. The 40–50% figure is an aspiration, not guidance."
+   },
+   {
+    "name": "Knit Gallery – India manufacturing",
+    "kind": "acquisition",
+    "what": "PDS bought Knit Gallery, an Indian knitwear factory mainly serving kids' wear, with consolidation from mid-May 2025. This gives PDS its first owned manufacturing in India and a showcase for sourcing more from India under the new trade agreements. The company is now trying to move the factory to higher-priced fashion products.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Acquisition closed mid-May 2025 (FY26).",
+    "numbers": {
+     "revenue_cr": 250,
+     "revenue_period": "FY26 (management expectation)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a 40%, 50% growth next year and commensurate improvement in the margins of Knit Gallery (about ₹375 crore); average selling price to rise from $1.10–1.20 to $1.50",
+     "market": null
+    },
+    "numbers_note": "₹98 crore of debt (₹91 crore in a later document) was consolidated with the acquisition.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹250 crore of sales growing to the targeted ₹375 crore is about 2.6% of ₹14,567 crore trailing sales.",
+    "earnings_effect": "Management cited a PBT margin of about 4–5%, above the core sourcing EBIT margin of 2.3%. Overall manufacturing margins have nonetheless weakened.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "On your question specific to Knit Gallery, we are looking at current year somewhere around ₹250 crores plus of sales from Knit Gallery this year and a profit at this juncture about 4% to 5% of PBT margin from this factory."
+     },
+     {
+      "doc": "T1",
+      "quote": "So in our three factory portfolio, our Knit Gallery factory is growing and is looking very, very positive."
+     }
+    ],
+    "watch": "Manufacturing revenue was flat in H1 FY27 and a questioner noted margins fell from about 8% to 2.8% in the quarter, so the Knit Gallery growth target is unproven."
+   },
+   {
+    "name": "Busana Apparel Group manufacturing partnership",
+    "kind": "partnership",
+    "what": "In July 2026 PDS's manufacturing business partnered with Busana, an Indonesian apparel maker whose customers include HUGO BOSS, PVH, Uniqlo and Lululemon. The aim is to bring higher earning-per-minute fashion orders into PDS's Bangladesh factories and upskill their workers, moving away from value retailers.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced 14 July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given. The aim is to upgrade the customer mix within existing capacity; the whole manufacturing segment was ₹452 crore in H1 FY27.",
+    "earnings_effect": "Management expects higher earning-per-minute orders to lift manufacturing margins.",
+    "evidence": [
+     {
+      "doc": "F035",
+      "quote": "PDS Limited the global fashion supply chain solutions company has announced a strategic partnership between its manufacturing business and Busana Apparel Group, one of Indonesia's leading apparel manufacturing companies"
+     },
+     {
+      "doc": "T1",
+      "quote": "They're bringing in high earning per minute order, and they're also helping the skill upgradation of our workers to do this."
+     }
+    ],
+    "watch": "No orders from the partnership have been quantified, and Bangladesh order allocation is currently weak."
+   },
+   {
+    "name": "AI and digital transformation",
+    "kind": "technology",
+    "what": "PDS is rolling out a six-part technology programme: SAP S/4HANA, the Project PULSE procurement platform, real-time factory quality control, AI design tools, AI pricing and master data management. Its China subsidiary reportedly doubled turnover with the same headcount using low-cost AI tools. The aim is to scale without a matching rise in costs.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Transformation roadmap begun in FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost and productivity programme, not a revenue line, and the documents give no sizing.",
+    "earnings_effect": "Management expects higher productivity and operating leverage. It also says AI capability helped win the French contract.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So I was in our Shanghai office, and this company has got like from $60 million has gone to $120 million sales with 60 people, though staff has not increased"
+     }
+    ],
+    "watch": "The only evidence of benefit so far is one subsidiary's anecdote; group-wide savings are not quantified."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-13",
+    "what": "Multi-year Sourcing-as-a-Service contract to run the textile sourcing of a French-headquartered global supermarket across five countries. Year-1 volume is about $200 million per the CEO in T1 (over $250 million FOB a year per the July release). Fee revenue is a small fraction of this volume.",
+    "customer": "Leading French-headquartered global supermarket",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F034",
+    "quote": "PDS expects to manage apparel sourcing valued at over US$250 million of FOB Volume annually."
+   },
+   {
+    "date": "2026-04-06",
+    "what": "Sourcing-as-a-Service mandate from a US value retailer. The Q4 FY26 call (T3) says it has the potential to scale beyond about ₹475 crore over time; the Q2 FY27 call says about $10 million in year 1.",
+    "customer": "Leading US value retailer",
+    "value_cr": 475,
+    "new_segment": false,
+    "doc": "F020",
+    "quote": "PDS Limited secures strategic sourcing mandate from a leading US value retailer"
+   },
+   {
+    "date": "2026-08-07",
+    "what": "Q1 FY27 customer mandates with a combined annual business potential of US$330 million.",
+    "customer": "Family Dollar, a leading French retailer, Pentland Brands",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Won key customer mandates – Family Dollar, leading French Retailer, Pentland Brands with annual business potential of US$330 million"
+   }
+  ],
+  "order_book": {
+   "value_cr": 5674,
+   "as_of": "early October 2026",
+   "doc": "P1",
+   "quote": "Order book stood at ₹5,674cr as of early October, up 13% YoY"
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-14",
+    "kind": "partnership",
+    "with": "Busana Apparel Group (Indonesia)",
+    "what": "Strategic partnership with PDS's manufacturing business.",
+    "opens": "Fashion-brand customers and higher-value orders for PDS factories, plus worker upskilling.",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "PDS Limited the global fashion supply chain solutions company has announced a strategic partnership between its manufacturing business and Busana Apparel Group, one of Indonesia's leading apparel manufacturing companies"
+   },
+   {
+    "date": "2026-07-13",
+    "kind": "partnership",
+    "with": "Global sourcing arm of a French-headquartered supermarket",
+    "what": "PDS will run the retailer's textile sourcing through a dedicated operating subsidiary.",
+    "opens": "A first large position in the French market and credibility for more SaaS deals.",
+    "value_cr": null,
+    "doc": "F034",
+    "quote": "PDS expects to manage apparel sourcing valued at over US$250 million of FOB Volume annually."
+   },
+   {
+    "date": "2026-10-20",
+    "kind": "acquisition",
+    "with": "Mr. Bhawnish Suri and Mrs. Divya Suri",
+    "what": "Bought the remaining 49% of DBS Lifestyle HK alongside the exit from DBS Lifestyle India.",
+    "opens": "Full ownership of the HK entity, being renamed PDS Sourcing HK Limited.",
+    "value_cr": null,
+    "doc": "F048",
+    "quote": "has acquired the remaining 49% equity stake in DBS Lifestyle Limited, Hong Kong (“DBS Lifestyle HK”) from Mr. Bhawnish Suri and Mrs. Divya Suri"
+   },
+   {
+    "date": "2026-03-09",
+    "kind": "acquisition",
+    "with": "Minority holder of PDS Radius Brands FZCO",
+    "what": "Buyout of the remaining 25% minority stake.",
+    "opens": "Full ownership of the subsidiary; no new capability.",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "has acquired the remaining 25% equity stake in PDS Radius UAE with effect from March 9, 2026."
+   },
+   {
+    "date": "2026-01-27",
+    "kind": "acquisition",
+    "with": "Mr. Rakesh Chadha",
+    "what": "Proposed buyout of the remaining 15% minority stakes in four subsidiaries.",
+    "opens": "Full ownership of the subsidiaries; no new capability.",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "approved the proposal to initiate the secondary acquisition of the remaining 15% equity stake in 4 existing subsidiaries from Mr. Rakesh Chadha"
+   },
+   {
+    "date": "2026-01-01",
+    "kind": "acquisition",
+    "with": "Minority holder of JCraft Array Limited",
+    "what": "Buyout of the remaining 15% minority stake.",
+    "opens": "Full ownership of the subsidiary; no new capability.",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "has acquired the remaining 15% equity stake in JCraft with effect from January 1, 2026."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Retailers under cost pressure are restructuring and handing design and sourcing to third parties.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Now we are seeing, with the pressures coming in U.S. with inflation, many retailers are restructuring their operation and also looking at third party to do more for them."
+   },
+   {
+    "condition": "Supplier consolidation, in which retailers concentrate business with fewer, larger vendors.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "industry is shrinking, but only the strong players are going to go bigger and that consolidation period is immensely benefiting."
+   },
+   {
+    "condition": "US tariff realignment cutting India's effective tariff to 18% (and to zero for Bangladesh).",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "The U.S. reciprocal tariff framework has resulted in India's effective tariff exposure reducing from a peak level of 50% to 18%, materially improving India's competitiveness in the U.S. market."
+   },
+   {
+    "condition": "Customer caution on Bangladesh order allocation, which hurts PDS's own factories there.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And the Bangladesh order allocation by the customers has been under a bit of caution."
+   },
+   {
+    "condition": "Geopolitical tension, high inflation and high interest rates keeping retailers cautious.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "it has been a tough overall geopolitical situation across the world, high inflation in many parts of the world, high interest rates."
+   }
+  ],
+  "summary": "PDS is a mature apparel sourcing platform, and most of what is new is an extension of that business rather than a new industry. The clearest change is North America: after years of investment, the Americas grew 44% in H1 FY27 to 23% of revenue, with management aiming for the US to reach 40–50% of the business in 4–5 years. The second change is large multi-year Sourcing-as-a-Service contracts, led by a French supermarket deal (described as $200–550 million of volume a year) and a US value-retailer mandate. These are big in volume handled but small in revenue, about 2.5% of GMV, so well under 2% of sales. They are highly profitable, though: management says about 25% of SaaS revenue becomes PBT, with no working capital needed. In manufacturing, the Knit Gallery acquisition (about ₹250 crore of sales, targeted to grow 40–50%) and the Busana partnership aim to lift margins, but manufacturing revenue was flat in H1 FY27 and margins fell. Unproven so far: execution of the French contract, which has only just started; whether US growth holds through tariff swings; and whether the troubled Ted Baker brand business and the manufacturing segment can recover.",
+  "nothing_new_because": null
+ }
+}

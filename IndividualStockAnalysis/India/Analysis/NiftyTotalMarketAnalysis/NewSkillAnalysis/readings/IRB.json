@@ -1,0 +1,962 @@
+{
+ "symbol": "IRB",
+ "stamp": "a053ab97a52d02fae3584b9d96f3def2",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:16:44",
+ "usage": {
+  "input": 46971,
+  "output": 11505,
+  "seconds": 89
+ },
+ "cost_usd": 0.417984,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7832.0,
+   "sales_prev_ttm_cr": 8024.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1897.0,
+   "sales_growth_latest_quarter": 0.08338092518560813,
+   "opm_pct": 56.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 358
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106858211",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106728763",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106646808",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106542718",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451977",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-02-13",
+    "title": "Investor presentation",
+    "doc_id": "106534204",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Project-wise toll revenue for the Month of October 2025 '.",
+    "doc_id": "106435646",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — IRB Infrastructure Developers Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439077",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — Corporate Presentation for quarter ended September 30, 2025.",
+    "doc_id": "106439199",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Updates — update provided by IRB Infrastructure Trust regarding receipt of LOA for TOT-17.",
+    "doc_id": "106446191",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Updates — 'Invitation to offer for the acquisition of VM7 Expressway Private Limited (VM7) to the IRB InvIT Fund'.",
+    "doc_id": "106450962",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "General Updates — IRB Infrastructure Developers Limited has informed the Exchange that the Board of Directors of the Company has inter alia approved sale of the entire stake in VM7 Expressway Private Limited to the IRB InvIT Fund ( Trust )",
+    "doc_id": "106458450",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Agreements — IRB Infrastructure Developers Limited has informed the Exchange that the Board of Directors of the Company has inter alia approved to act as the project manager of the Trust with respect to the VM7 project.",
+    "doc_id": "106458452",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — 'Project-wise toll revenue for the Month of November 2025'.",
+    "doc_id": "106464262",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Update from IRB Infrastructure Trust ( the Trust ) on TOT-17 Project'.",
+    "doc_id": "106467352",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-21",
+    "title": "Agreements — Agreement to act as Project Manager for TOT-17 Project and convening of Extraordinary General Meeting.",
+    "doc_id": "106473262",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Updates — New project win by IRB Infrastructure Trust (TOT-18)",
+    "doc_id": "106475006",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Agreements — execution of letter agreement in relation to the share subscription agreement as disclosed in our letter dated November 30, 2021.",
+    "doc_id": "106476877",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Agreements — Agreements",
+    "doc_id": "106483146",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Updates — 'Update provided by IRB Infrastructure Trust regarding receipt of Letter of Award for the Project TOT-18'.",
+    "doc_id": "106489266",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — ' Toll Revenue For December 2025'.",
+    "doc_id": "106490611",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — IRB Infrastructure Developers Limited has informed the Exchange that the Statutory Auditor of the Company, have intimated the Company that the Firm has been converted into a Limited Liability Partnership ( LLP )'.",
+    "doc_id": "106498148",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — IRB Infrastructure Developers Limited has informed the Exchange that the Company has now executed the Project Implementation Agreement for the TOT-17 Project",
+    "doc_id": "106500956",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — an Update provided by IRB Infrastructure Trust in relation to TOT-17 Project.",
+    "doc_id": "106505634",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — Execution of Project Implementation Agreement in relation to the VM7 Project.",
+    "doc_id": "106506575",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Update on Transfer of VM7 Expressway Private Limited to the IRB InvIT Fund'.",
+    "doc_id": "106516071",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Update from IRB Infrastructure Trust (the Trust) on TOT-18 Project'.",
+    "doc_id": "106519552",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Project wise Toll Revenue for January 2026'.",
+    "doc_id": "106523811",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — IRB Infrastructure Developers Limited has submitted to the Exchange, outcome of Board meeting held on February 13, 2026.",
+    "doc_id": "106533992",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Bonus — IRB Infrastructure Developers Limited has informed the Exchange that the Board of Directors at its meeting held on February 13, 2026, have considered and approved bonus at the ratio of 1 : 1, i.e 1 Equity Shares for every 1 Equity Shares held.",
+    "doc_id": "106534031",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106534087",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Agreements — Material Related Party Transaction to act as Project Manager for TOT-18 Project and execution of Project Implementation Agreement",
+    "doc_id": "106534108",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — IRB Infrastructure Developers Limited has informed the Exchange that the Senior Management of the Company will be having meeting/group meetings with Investors/Analyst (virtual/in person), at the event titled Chasing Growth 2026 hosted by Kotak Securities Limited scheduled on February 26, 2026.",
+    "doc_id": "106541313",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — 'Update on Arbitration proceeding of Kaithal Tollway Limited (KTL) Project SPV of IRB InvIT Fund'.",
+    "doc_id": "106546977",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Updates — IRB Infrastructure Developers Limited has informed the Exchange that the Senior Management of the Company will be having meeting/group meetings with Investors/Analyst (virtual/in person), at the event titled 11th Annual J.P. Morgan India Credit Investor Trip hosted by J.P. Morgan scheduled on March 09, 2026.",
+    "doc_id": "106549550",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Updates — 'Toll Revenue for the month of February 2026'.",
+    "doc_id": "106552069",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — IRB Infrastructure Developers Limited has informed the Exchange that the Company has now executed the Project Implementation Agreement for the TOT-18 Project.",
+    "doc_id": "106566263",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — Update provided by IRB Infrastructure Trust in relation to TOT-18 Project'.",
+    "doc_id": "106576629",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'Toll Revenue for the month of March 2026'.",
+    "doc_id": "106585331",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — Update provided by IRB Infrastructure Trust in relation to Ganga Expressway Project",
+    "doc_id": "106604463",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'Project wise Toll Revenue for the month of April 2026'.",
+    "doc_id": "106614867",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Update provided by IRB Infrastructure Trust (an associate of the Company) regarding issuance of a preliminary and non-binding offer (the \"NBO\") by the Board of Directors of MMK Toll Road Private Limited, the Investment Manager to IRB Infrastructure Trust (the \"Private InvIT\") on May 14, 2026 to IRB InvIT Fund, a publicly offered and listed infrastructure investment trust",
+    "doc_id": "106623562",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Agreements — Agreements to continue to act as Project Manager top certain SPVs of IRB InvIT Fund",
+    "doc_id": "106624302",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-17",
+    "title": "Updates — update received from IRB Infrastructure Trust for Commencement of Toll Collection - Ganga Expressway Project.",
+    "doc_id": "106626901",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — IRB Infrastructure Developers Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106631291",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Agreements — Agreement.",
+    "doc_id": "106631303",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — 'Corporate Presentation for the quarter ended March 31, 2026'.",
+    "doc_id": "106631640",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Updates — 'Project wise Toll Revenue for the month of May 2026'.",
+    "doc_id": "106657619",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Update on approval of the binding term sheet of the PIA'.",
+    "doc_id": "106684471",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Agreements — IRB Infrastructure Developers Limited has informed that The Board at its meeting held today i.e. July 2, 2026, inter-alia approved to enter into Project Implementation Agreements (\"PIA\") with IRB InvIT Fund to act as the Project Manager.",
+    "doc_id": "106684473",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'The Board has approved the Notice of Postal Ballot'.",
+    "doc_id": "106684476",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — 'project wise toll revenue for the month of June 2026'.",
+    "doc_id": "106690826",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — IRB Infrastructure Developers Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106716986",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — 'Corporate Presentation for quarter ended June 30, 2026'.",
+    "doc_id": "106717061",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — 'project wise toll revenue for the month of July 2026'.",
+    "doc_id": "106734685",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Acquisition — IRB Infrastructure Developers Limited has informed the Exchange that the Board of Directors has approved investment in the units of IRB InvIT Fund through subscription in a preferential issue",
+    "doc_id": "106757498",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Scheme of Arrangement — Scheme of Amalgamation of certain wholly owned subsidiaries with IRB Infrastructure Developers Limited.",
+    "doc_id": "106757508",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — 'Continuation of Directorship of Mr. Ravindra Dhariwal and convening of 28th Annual General Meeting.",
+    "doc_id": "106757525",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106759476",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Dispatch of letters to the members providing a weblink along with exact path, to access the Annual Report of the Company for the FY 2025-26 in compliance with Reg 36(1)(b) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106759501",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Updates — 'project wise toll revenue for the month of August 2026'.",
+    "doc_id": "106776585",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — 'monetization of non core assets'.",
+    "doc_id": "106788040",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — 'update on binding term sheet from IRB Infrastructure Trust to IRB InvIT fund'.",
+    "doc_id": "106788452",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Updates — 'Company sponsored IRB InvIT Fund completes Fund-Raise through Institutional Placement and Preferential Allotment of Units'.",
+    "doc_id": "106799353",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Agreements — Execution of Project Implementation / Management Agreements with IRB InvIT Fund to act as the Project Manager",
+    "doc_id": "106799559",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'Update on Transfer of two Projects from IRB Infrastructure Trust to IRB InvIT Fund '.",
+    "doc_id": "106803394",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Moody s Investor Service has issued an update on the long term corporate family rating and the instrument rating assigned to USD senior secured notes.'.",
+    "doc_id": "106804770",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Updates — 'Fitch Ratings has affirmed IRB Infrastructure Developers Limited's Long-Term Issuer Default Rating and the rating on its US-dollar senior secured notes '.",
+    "doc_id": "106807255",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — 'Project wise Toll Revenue for the Month of September 2026'.",
+    "doc_id": "106811619",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — IRB Infrastructure Developers Limited has submitted to the Exchange, the financial results for the quarter and six months ended September 30, 2026.",
+    "doc_id": "106846856",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'corporate presentation for the quarter ended September 30, 2026'.",
+    "doc_id": "106847122",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Updates — Project-wise toll revenue for the month of October 2026.",
+    "doc_id": "106854039",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Updates — 'Project-wise toll revenue for the month of November 2026 '.",
+    "doc_id": "106882711",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "IRB Infrastructure Developers describes itself as \"India's leading and the largest toll concessionaire\" (F020). It collects tolls on highways through wholly-owned subsidiaries such as IRB MP Expressway and IRB Ahmedabad Vadodara Super Express Tollway. It sponsors two infrastructure investment trusts, the listed IRB InvIT Fund (the Public InvIT) and the IRB Infrastructure Trust (the Private InvIT), and is paid by both to act as project manager, doing construction, upgradation and operation and maintenance work on their road projects. The documents give no split of sales by segment. Sales over the last four quarters were ₹7,832 crore, down from ₹8,024 crore in the four quarters before, even though the latest quarter grew 8.3% year on year at a 56% operating margin. The documents do not explain the fall. The four call transcripts and the one presentation supplied are only cover letters pointing to the company's website, so there is no management commentary to draw on.",
+  "new": [
+   {
+    "name": "TOT-17 Uttar Pradesh toll bundle: project-manager contract with the associate Private InvIT",
+    "kind": "order",
+    "what": "The Private InvIT, an associate of the company, won NHAI's TOT-17 bundle of Lucknow–Ayodhya–Gorakhpur and Lucknow–Sultanpur roads in Uttar Pradesh. It paid an upfront concession fee of ₹9,270 crore and began tolling on 23 January 2026. IRB, with approval from its shareholders, signed a Project Implementation Agreement to be project manager for 20 years. The work covers initial upgradation, operation and maintenance, and project implementation. This is the largest single contract in the year's filings, but it is the same kind of work IRB already does for its InvITs.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "LOA November 2025; PIA executed January 19, 2026; tolling from January 23, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 6785,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹6,785 crore includes GST at 18% and is spread over a 20-year, revenue-linked concession. About ₹5,750 crore excluding GST, or roughly ₹288 crore a year on average; that is my arithmetic, not a company figure. The ₹9,270 crore concession fee was paid by the InvIT's SPV, not by IRB. Tolls from this road go to the associate and are not IRB's consolidated sales.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹5,750 crore excluding GST over 20 years is roughly ₹288 crore a year, or about 3.7% of trailing sales of ₹7,832 crore. Upgradation work could make the early years larger, but the documents do not give a phasing.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "The Company has agreed to act as the Project Manager for a revenue linked concession period of 20 years from the Appointed Date, for an aggregate estimated value of up to Rs.6,785 crores (including GST @18%)."
+     },
+     {
+      "doc": "F018",
+      "quote": "The Project SPV made payment of upfront Concession Fee of Rs.9,270Crs to the National Highway Authority of India (NHAI) on 22nd January 2026 after achieving Financial Closure for the project."
+     }
+    ],
+    "watch": "The contract is revenue-linked and is with a related party, so IRB's actual income depends on traffic on the corridor and on the related-party terms, neither of which the documents disclose in detail."
+   },
+   {
+    "name": "TOT-18 Odisha: entry into a 13th state",
+    "kind": "geography",
+    "what": "The Private InvIT won NHAI's TOT-18 concession for the Chandikhole–Bhadrak section of NH-16 in Odisha, its sixth toll-operate-transfer project. The press release calls it the group's 13th Indian state and its second in the eastern region. The upfront payment to NHAI is ₹3,087 crore. IRB signed a Project Implementation Agreement as project manager in March 2026, and tolling began around April 1, 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Preferred bidder December 23, 2025; LOA January 6, 2026; PIA March 24, 2026; tolling from about April 1, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 1600,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "largest TOT portfolio with market share of approx. 44%"
+    },
+    "numbers_note": "The ₹3,087 crore upfront payment is made by the InvIT's SPV, not by IRB. The ₹1,600 crore is the stated addition to IRB's order book; the period over which it will be earned is not given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The order book rises by about ₹1,600 crore, which is about 20% of one year's sales. The documents do not say how many years it will be earned over, so its annual share cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F011",
+      "quote": "Group expands footprint to 13th Indian State, 2nd in the Eastern Region"
+     },
+     {
+      "doc": "F011",
+      "quote": "Order Book will increase by approx. Rs.1,600Crs"
+     }
+    ],
+    "watch": "The period over which the ₹1,600 crore is earned, and its margin, are not disclosed."
+   },
+   {
+    "name": "Ganga Expressway Group 1 (Meerut–Budaun) begins operations",
+    "kind": "capacity",
+    "what": "The Private InvIT's SPV for the greenfield six-lane Ganga Expressway Group 1 started trial traffic on April 30, 2026, after the expressway's inauguration. It began collecting tolls on May 17, 2026. The SPV now appears in the group's monthly toll disclosures.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Trial runs April 30, 2026; toll collection from May 17, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The asset is held by the associate Private InvIT. Its tolls are not IRB's consolidated sales, and the text provided gives no toll figures for it.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, project-management fee or order value tied to IRB for this asset.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F034",
+      "quote": "IRB Infrastructure Trust’s SPV to commence Trial Runs of Traffic on Ganga Expressway Group 1 (Meerut to Budaun Corridor) from tomorrow, 30th April 2026; Tolling on the Corridor to start soon"
+     },
+     {
+      "doc": "F038",
+      "quote": "In this regard, please find attached a copy of an update provided by Trust, in relation to commencement of toll collection on the Project w.e.f. May 17, 2026."
+     }
+    ],
+    "watch": "Traffic ramp-up on a new greenfield corridor is unproven, and how much of it reaches IRB's own earnings is not stated."
+   },
+   {
+    "name": "Monetisation of non-core land: phased development near Pune and redevelopment in Mumbai",
+    "kind": "business_line",
+    "what": "The board gave in-principle approval to monetise non-core assets in two ways. The first is phased development of about 350 of roughly 1,100 acres owned by a wholly-owned subsidiary in Maval, Pune. The second is redevelopment of about 3,500 sq. m. of land at Chandivali, Mumbai. This would take the company into land and real-estate development, which it is not in today.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board in-principle approval September 22, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value, revenue or timeline is stated, and the approval is subject to definitive documentation and regulatory approvals.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F056",
+      "quote": "phased development of land parcels of ~ 350 acres out of total ~ 1,100 acres owned by Aryan Infrastructure Investments Private Limited (“AIIPL”) at Villages Taje and Pimpaloli, Taluka Maval, District Pune"
+     },
+     {
+      "doc": "F056",
+      "quote": "The approval is subject to definitive documentation / necessary regulatory and statutory approvals."
+     }
+    ],
+    "watch": "Nothing has been signed. The structure, partners, value and timing are all unknown."
+   },
+   {
+    "name": "Asset recycling into the Public InvIT, with long project-manager contracts kept",
+    "kind": "business_line",
+    "what": "IRB sold its Gandeva–Ena (VM7) hybrid-annuity project to the Public InvIT for ₹513 crore of equity, which it says reduces consolidated debt by about ₹700 crore. It kept a 15-year project-manager role on VM7 worth up to ₹244.57 crore. Separately, the Private InvIT sold two toll roads (Solapur Yedeshi and CG Tollway) to the Public InvIT at an enterprise value of ₹4,605 crore, and IRB signed ₹2,663 crore of project-manager agreements for them. IRB's board also approved investing up to ₹351 crore in the Public InvIT's preferential issue. The stated aim is to free capital for about ₹8,000 crore of upcoming opportunities in the sector.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "VM7 transfer completed February 2, 2026; SYTL/CGTL transfer completed September 30, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 2400,
+     "order_value_cr": 2663,
+     "capex_cr": 351,
+     "target": "Inching a step ahead to reach an asset base of Rs.1,40,000Crs by FY29",
+     "market": "upcoming opportunities in the Sector to the tune of around Rs.8,000Crs"
+    },
+    "numbers_note": "₹2,663 crore includes taxes and runs over about 18 years on a weighted-average basis. VM7's project-manager fee of ₹2,445.7 million is ₹244.57 crore. The ₹351 crore is an approved investment of up to that amount in InvIT units, not capital expenditure on plant.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹2,663 crore over about 18 years is roughly ₹148 crore a year, about 1.9% of ₹7,832 crore. The CG Tollway and Solapur Yedeshi SPVs were also on the list of Private InvIT SPVs whose project-management terms were being extended (F040), so part of this may replace existing work rather than add to it.",
+    "earnings_effect": "The company says the VM7 sale cuts consolidated debt by about ₹700 crore. No margin effect is stated.",
+    "evidence": [
+     {
+      "doc": "F020",
+      "quote": "Receives Rs.513Crs consideration towards equity investment; consolidated debt to be reduced by approx. Rs.700Crs"
+     },
+     {
+      "doc": "F043",
+      "quote": "Unlocked equity value of Rs.2,744Crs from the deal proceeds to fund upcoming opportunities in the Sector to the tune of around Rs.8,000Crs"
+     },
+     {
+      "doc": "F044",
+      "quote": "for approximately Rs.2,663 crore on fixed price basis (inclusive of applicable taxes) over the balance concession period for the Project SPVs, which is approx. 18 years on weighted average life"
+     }
+    ],
+    "watch": "These are related-party transactions between IRB and trusts it sponsors, and the ₹8,000 crore of new opportunities has not yet been won."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-12-21",
+    "what": "Project manager for the TOT-17 project (upgradation, O&M, implementation) for 20 years, revenue-linked",
+    "customer": "IRB Harihara Corridors Pvt Ltd (SPV of IRB Infrastructure Trust, an associate)",
+    "value_cr": 6785,
+    "new_segment": false,
+    "doc": "F010",
+    "quote": "The Company has agreed to act as the Project Manager for a revenue linked concession period of 20 years from the Appointed Date, for an aggregate estimated value of up to Rs.6,785 crores (including GST @18%)."
+   },
+   {
+    "date": "2026-07-02",
+    "what": "Project manager for the Solapur Yedeshi and CG Tollway projects after their transfer to the Public InvIT, about 18 years",
+    "customer": "IRB InvIT Fund and its project SPVs",
+    "value_cr": 2663,
+    "new_segment": false,
+    "doc": "F044",
+    "quote": "for approximately Rs.2,663 crore on fixed price basis (inclusive of applicable taxes) over the balance concession period for the Project SPVs, which is approx. 18 years on weighted average life"
+   },
+   {
+    "date": "2025-12-23",
+    "what": "Addition to the order book from the TOT-18 Odisha project",
+    "customer": "IRB Infrastructure Trust (TOT-18 SPV)",
+    "value_cr": 1600,
+    "new_segment": false,
+    "doc": "F011",
+    "quote": "Order Book will increase by approx. Rs.1,600Crs"
+   },
+   {
+    "date": "2026-05-15",
+    "what": "Continued project-manager O&M role for three Public InvIT SPVs from April 1, 2030 to the end of their concessions",
+    "customer": "IRB Jaipur Deoli, IRB Pathankot Amritsar, IRB Talegaon Amravati (SPVs of IRB InvIT Fund)",
+    "value_cr": 1136,
+    "new_segment": false,
+    "doc": "F037",
+    "quote": "for an approximate aggregate value up to INR 1,136 crore on fixed price basis (plus applicable taxes payable as per agreement i.e. approximately up to INR 1,340 crore including GST @18%)"
+   },
+   {
+    "date": "2026-02-27",
+    "what": "Arbitral award entitlement as Sponsor and Project Manager of Kaithal Tollway (a one-off claim, not an order)",
+    "customer": "NHAI (award against it)",
+    "value_cr": 273.54,
+    "new_segment": false,
+    "doc": "F028",
+    "quote": "As the Sponsor and the Project Manager of KTL, the Company is entitled for a sum of Rs.273.54 crore, together with interest applicable up to the date of realisation"
+   },
+   {
+    "date": "2025-12-01",
+    "what": "Project manager for the VM7 project for about 15 years after its sale to the Public InvIT",
+    "customer": "IRB InvIT Fund",
+    "value_cr": 244.57,
+    "new_segment": false,
+    "doc": "F006",
+    "quote": "for an aggregate fixed consideration of up to Rs.2,445.7 million (inclusive of applicable taxes)"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-02",
+    "kind": "partnership",
+    "with": "IRB InvIT Fund (Public InvIT, sponsored by IRB)",
+    "what": "Sale of 100% of VM7 Expressway (Gandeva–Ena hybrid-annuity project) for ₹513 crore of equity, with IRB staying on as project manager",
+    "opens": "Frees capital and cuts debt while keeping O&M income from the project",
+    "value_cr": 513,
+    "doc": "F020",
+    "quote": "the Company has transferred VM7 (Gandeva Ena HAM project) to the Trust for an aggregate purchase consideration of an equity value of INR 513 crore."
+   },
+   {
+    "date": "2026-08-26",
+    "kind": "acquisition",
+    "with": "IRB InvIT Fund",
+    "what": "Board approval to subscribe to the Public InvIT's preferential issue of units",
+    "opens": "Keeps IRB's sponsor stake as the InvIT raises funds to buy assets",
+    "value_cr": 351,
+    "doc": "F050",
+    "quote": "for an amount of up to Rs. 351,00,00,000 (Indian rupees Three Hundred Fifty-One Crore Only)."
+   },
+   {
+    "date": "2026-01-19",
+    "kind": "partnership",
+    "with": "IRB Harihara Corridors Pvt Ltd (SPV of IRB Infrastructure Trust)",
+    "what": "Project Implementation Agreement for the TOT-17 project",
+    "opens": "20 years of project-manager work on the Uttar Pradesh TOT-17 bundle",
+    "value_cr": 6785,
+    "doc": "F017",
+    "quote": "Please note that the Company has now executed the Project Implementation Agreement with the IRBHCPL in relation to the implementation of TOT-17 Project."
+   },
+   {
+    "date": "2026-03-24",
+    "kind": "partnership",
+    "with": "IRB Chandibhadra Tollway Pvt Ltd (SPV of IRB Infrastructure Trust)",
+    "what": "Project Implementation Agreement for the TOT-18 project in Odisha",
+    "opens": "Project-manager work in a new state, Odisha",
+    "value_cr": null,
+    "doc": "F031",
+    "quote": "Please note that the Company has agreed to act as the Project Manager of IRBCTPL and executed the Project Implementation Agreement with the IRBCTPL in relation to the implementation of TOT-18 Project."
+   },
+   {
+    "date": "2025-12-24",
+    "kind": "partnership",
+    "with": "Bricklayers Investment Pte. Ltd. (GIC)",
+    "what": "Letter agreement amending the 2021 share subscription agreement with GIC and the promoters; the terms are not in the text provided",
+    "opens": "not stated",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "the Company has executed a letter agreement dated December 24, 2025 (“Letter Agreement”) in relation to the share subscription agreement as disclosed in our letter dated November 30, 2021"
+   },
+   {
+    "date": "2025-12-30",
+    "kind": "partnership",
+    "with": "Cintra INR Investments BV",
+    "what": "Letter agreement amending the 2021 investment agreement with Cintra and the promoters; the terms are not in the text provided",
+    "opens": "not stated",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "the Company has executed a letter agreement dated December 30, 2025 (“Letter Agreement”) in relation to the investment agreement as disclosed in our letter dated November 29, 2021"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Toll collections across the group's roads are growing strongly year on year, helped by newly added projects",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "F066",
+    "quote": "Gross Toll Revenue for October 2026 increased by ~26 % on Y-o-Y basis"
+   },
+   {
+    "condition": "Toll growth slowed in the latest month disclosed",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F067",
+    "quote": "Gross Toll Revenue for November 2026 increased by ~ 17 % on Y-o-Y basis"
+   },
+   {
+    "condition": "NHAI continues to auction toll-operate-transfer (TOT) bundles, a market in which the group says it is the largest player",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F011",
+    "quote": "6th TOT Project for IRB Group - further strengthening the largest TOT portfolio with market share of approx. 44%"
+   },
+   {
+    "condition": "The company sees a pipeline of new highway opportunities to fund",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F043",
+    "quote": "Unlocked equity value of Rs.2,744Crs from the deal proceeds to fund upcoming opportunities in the Sector to the tune of around Rs.8,000Crs"
+   },
+   {
+    "condition": "Credit ratings held steady with a stable outlook",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "F062",
+    "quote": "Fitch Ratings has affirmed IRB Infrastructure Developers Limited's Long-Term Issuer Default Rating and the rating on its US-dollar senior secured notes at 'BB+'. The Outlook is Stable."
+   }
+  ],
+  "summary": "IRB is a highway toll operator and the sponsor and project manager of two InvITs. Most of what changed this year is more of that same model, not a new business. The largest addition is a 20-year project-manager contract on the Private InvIT's TOT-17 Uttar Pradesh bundle, worth up to ₹6,785 crore including GST. That is roughly ₹288 crore a year, or about 4% of trailing sales of ₹7,832 crore. Other additions are the TOT-18 Odisha project in a new state, which adds about ₹1,600 crore to the order book; a ₹2,663 crore, 18-year project-manager deal on two roads moved to the Public InvIT; and the start of tolling on the greenfield Ganga Expressway. IRB also sold its VM7 project for ₹513 crore, which it says cuts debt by about ₹700 crore, and it targets an asset base of ₹1,40,000 crore by FY29. The only genuinely new line of business is an in-principle plan to develop about 350 acres of land near Pune and redevelop land in Mumbai, and it has no stated value or timeline. Group toll collections grew 17–28% year on year in recent months, yet IRB's own trailing sales fell 2.4%, which the documents do not explain. The four call transcripts and the presentation are only cover letters, so there is no management guidance on margins or on the earnings effect of any of these items.",
+  "nothing_new_because": null
+ }
+}

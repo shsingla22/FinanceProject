@@ -1,0 +1,403 @@
+{
+ "symbol": "TFCILTD",
+ "stamp": "9c4f7415142c6bd5643df162cfd02202",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:11:53",
+ "usage": {
+  "input": 90818,
+  "output": 8597,
+  "seconds": 69
+ },
+ "cost_usd": 0.535212,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 305.0,
+   "sales_prev_ttm_cr": 255.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 80.0,
+   "sales_growth_latest_quarter": 0.21212121212121215,
+   "opm_pct": 59.0,
+   "industry": "Financial Institution",
+   "broad_industry": "Finance",
+   "market_value_rank": 745
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025.",
+    "doc_id": "106434703",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Tourism Finance Corporation of India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106434719",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106436901",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106487056",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Board meeting held on January 30, 2026.",
+    "doc_id": "106513555",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Tourism Finance Corporation of India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513615",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106514653",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Retirement — Retirement",
+    "doc_id": "106514676",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Updates — 'Disclosure under Reg 30 of SEBI (LODR) Reg 2015'.",
+    "doc_id": "106515145",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Tourism Finance Corporation of India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106621169",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 13, 2026.",
+    "doc_id": "106621170",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 13, 2026.",
+    "doc_id": "106621242",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 13, 2026.",
+    "doc_id": "106621243",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106622364",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — Tourism Finance Corporation of India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106703300",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106704781",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — 'Book Closure and Record date'.",
+    "doc_id": "106715669",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Intimation Letter'.",
+    "doc_id": "106719247",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Resignation — Resignation of Mr Parkash Chand as Non- Executive Director of the company w.e.f. October 13, 2026.",
+    "doc_id": "106817069",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Tourism Finance Corporation of India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841655",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 03, 2026.",
+    "doc_id": "106841656",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106842487",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Tourism Finance Corporation of India (TFCI) is a non-deposit-taking NBFC in RBI's middle layer. It lends term loans to hotels and other tourism projects and, increasingly, to real estate, manufacturing, infrastructure, NBFC/HFC/ARC borrowers and against property and listed shares. The company reports a single segment, 'financing & investment business activity', so it gives no revenue split by sector. FY26 total income was ₹276.83 crore, profit after tax ₹123.46 crore, total AUM and investments ₹2,336.80 crore, gross NPA 0.37% and capital adequacy 55.53%. Of the ₹2,002 crore sanctioned in FY26, the sanction table shows ₹540 crore to tourism-hospitality and ₹1,462 crore to 'other sectors'.",
+  "new": [
+   {
+    "name": "Investments in Category-II Alternative Investment Funds (Holystone, Certus, Oxyzo)",
+    "kind": "business_line",
+    "what": "During FY26 TFCI began investing in SEBI-registered Category-II AIFs, with commitments of up to ₹90 crore across three funds. It is co-sponsor of the Holystone hospitality fund (up to ₹25 crore), anchor investor in the Certus real-estate debt fund (up to ₹50 crore) and an investor in Oxyzo Credit Fund I (up to ₹15 crore). The FY26 sanction table shows AIF as a new line, with 2 sanctions of ₹65 crore and no earlier cumulative amount. This gives the company fund-based exposure and a sponsor role it did not have before.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Decisions disclosed to the exchange on 2026-01-04 (Holystone, Certus) and 2026-02-01 (Oxyzo); first sanctions in FY2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 90,
+     "target": "committing to invest upto Rs.90 crore, in Category-II Alternative Investment Funds (AIFs)",
+     "market": null
+    },
+    "numbers_note": "₹90 crore is the total commitment (investment), not capex in the plant sense. The FY26 sanction table gives ₹6,500 lakh, which is ₹65 crore. F004 calls Holystone 'equity focussed', while the annual report calls it a 'hybrid (equity & debt) fund'.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The ₹90 crore commitment is about 3.9% of FY26 total AUM and investments of ₹2,336.80 crore. Income from it should therefore be a low single-digit share of the ₹305 crore trailing sales. The documents state no income figure.",
+    "earnings_effect": "Not stated. Management says the AIFs aim to 'diversify its investment portfolio, strengthen income streams and support long-term value creation'.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "to invest upto Rs.90 crore, in Category-II Alternative Investment Funds (AIFs) registered with the Securities and Exchange Board of India (SEBI) to provide structured and growth-oriented credit/capital to hospitality, real-estate and diverse sectors."
+     },
+     {
+      "doc": "F004",
+      "quote": "has decided to act as co-sponsor and an anchor investor of Holystone Hospitality Fund - an equity focussed Category II Alternative Investment Fund (AIF) upto 5% of the fund corpus"
+     },
+     {
+      "doc": "R1",
+      "quote": "Your Company is an anchor investor in this real-estate debt fund and has committed to investing 10% of the fund corpus, subject to a maximum amount of Rs.50 crore."
+     }
+    ],
+    "watch": "The funds still have to raise capital and deploy it, and returns depend on third-party managers. Holystone's SEBI registration was only applied for as of January 2026."
+   },
+   {
+    "name": "Shift of lending toward non-tourism sectors (real estate, NBFC/ARC, manufacturing, infrastructure)",
+    "kind": "customer_class",
+    "what": "Hotels have historically dominated TFCI's book. Of ₹18,395 crore cumulative sanctions since inception, ₹13,596 crore went to tourism. In FY26, however, 73% of sanctions (₹1,462 crore of ₹2,002 crore) went to other sectors. The largest of these were real estate (₹774 crore, close to half of all real-estate sanctions ever made), NBFC/ARC (₹277 crore), manufacturing (₹153 crore) and infrastructure (₹134 crore). The FY27 plan continues this mix while keeping hospitality as a key focus. These are sectors the company was already in, but they are now growing quickly in its new business.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ongoing; the documents say the company 'continued its focus' on these sectors in 2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1462,
+     "capex_cr": null,
+     "target": "TFCI will also actively pursue lending opportunities in resilient and performing sectors such as manufacturing, healthcare, education, renewable energy, social infrastructure, warehousing, logistics and real estate",
+     "market": "NBFCs about Rs.48.38 lakh crore AUM; HFCs about Rs.7 lakh crore AUM; ARCs Rs.1.32 lakh crore AUM; residential real-estate sales of Rs.6.65 lakh crore in FY2026"
+    },
+    "numbers_note": "₹1,462 crore is FY26 sanctions to other sectors (₹146,200 lakh in the sanction table). It is not revenue. The documents give no revenue or outstanding-loan split by sector.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Other sectors took 73% of FY26 sanctions (₹1,462 crore of ₹2,002 crore). As these loans disburse, they should become well over a quarter of the loan book and its interest income. The actual revenue split is not disclosed.",
+    "earnings_effect": "Not stated by sector. Overall, FY26 net interest margin rose to 6.43% from 5.07%, and gross NPA fell to 0.37% from 3.22%. Management describes real-estate construction finance as carrying risk that needs 'structured financial controls'.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During 2025-26, the Company continued its focus on lending opportunities in hospitality/ tourism, manufacturing, social/urban infrastructure, real-estate and NBFC/HFC/ARC sectors."
+     },
+     {
+      "doc": "R1",
+      "quote": "TFCI sanctioned term loans aggregating Rs.2002 crore (PY: Rs.1599 crore) and disbursed term loans aggregating Rs.1334 crore (PY: Rs.915 crore) at year-on-year growth of 25% and 46% respectively."
+     },
+     {
+      "doc": "R1",
+      "quote": "The sector offers construction finance opportunities albeit with risk mitigation and structured financial controls."
+     }
+    ],
+    "watch": "Real estate is now the largest new-sanction sector while residential inventory overhang has risen to about 18 months. Asset quality in these less familiar sectors is untested over a full cycle."
+   },
+   {
+    "name": "Loans against listed securities and retail (LAS/Retail)",
+    "kind": "product",
+    "what": "The sanction table carries a separate 'LAS/Retail' line covering loans against listed shares and property. It shows 3 sanctions of ₹60 crore in FY26, against ₹116 crore cumulative, so roughly half of all such lending was sanctioned in the year. The FY27 plan names 'loan against property and lending against listed securities' among the areas to explore.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated; cumulative sanctions of ₹116 crore, of which ₹60 crore came in FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 60,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Figures are sanctions (₹6,000 lakh in FY26; ₹11,596 lakh cumulative), not revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "FY26 LAS/Retail sanctions of ₹60 crore were 3% of total sanctions of ₹2,002 crore, and cumulative sanctions of ₹116 crore are about 5.6% of FY26 AUM of ₹2,088 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "It also provides loan against security of property and listed shares in the ordinary course of business."
+     }
+    ],
+    "watch": "The line is small and its revenue is not disclosed. Loans against shares are exposed to swings in market prices."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-04",
+    "kind": "partnership",
+    "with": "Holystone Hospitality Fund (Category II AIF)",
+    "what": "TFCI is co-sponsor and anchor investor, at up to 5% of the fund corpus, capped at ₹25 crore according to the annual report.",
+    "opens": "A fund-sponsor role and equity/hybrid exposure to hospitality assets.",
+    "value_cr": 25,
+    "doc": "F004",
+    "quote": "has decided to act as co-sponsor and an anchor investor of Holystone Hospitality Fund - an equity focussed Category II Alternative Investment Fund (AIF) upto 5% of the fund corpus"
+   },
+   {
+    "date": "2026-01-04",
+    "kind": "partnership",
+    "with": "Certus TFCI Real Estate Fund (Category II AIF)",
+    "what": "TFCI is anchor investor, at 10% of the corpus, capped at ₹50 crore.",
+    "opens": "Indirect real-estate debt exposure through a fund.",
+    "value_cr": 50,
+    "doc": "R1",
+    "quote": "Your Company is an anchor investor in this real-estate debt fund and has committed to investing 10% of the fund corpus, subject to a maximum amount of Rs.50 crore."
+   },
+   {
+    "date": "2026-02-01",
+    "kind": "partnership",
+    "with": "Oxyzo Credit Fund I (Category II AIF)",
+    "what": "TFCI is an investor of up to 5% of the corpus, capped at ₹15 crore.",
+    "opens": "Diversified-sector private credit exposure.",
+    "value_cr": 15,
+    "doc": "R1",
+    "quote": "Your Company is an investor in diversified sectors debt fund and has committed maximum investment of Rs.15 crore."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Hotel demand is growing faster than supply, and a large pipeline of branded hotel rooms is being signed.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "During CY2025, the hotel demand grew by approximately 9.6%, which continued to outpace supply resulting in a demand-supply gap of around 8–9%."
+   },
+   {
+    "condition": "Domestic tourism is surging while foreign arrivals are falling.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Though the Foreign Tourist Arrivals at ~9.02 million in CY2025 were 9.4% lower than CY2024, the Domestic Tourist Visits were at ~4132 million reflected a surge by 40.2% compared to CY2024."
+   },
+   {
+    "condition": "Residential real-estate inventory overhang is rising just as real estate becomes TFCI's largest new-sanction sector.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "the pan-India residential inventory overhang has increased to around 18 months in FY2026 compared with 14 months in the previous fiscal."
+   },
+   {
+    "condition": "Regulators now allow NBFCs to invest in ARC security receipts, which widens the stressed-asset market TFCI lends into.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "the Securities and Exchange Board of India (SEBI) has permitted NBFCs, including HFCs, to invest in Security Receipts (SRs) issued by ARCs"
+   }
+  ],
+  "summary": "TFCI is a long-standing hotel lender, and little at the company is truly new. The most clearly new step is that in FY26 it committed up to ₹90 crore to three Category-II AIFs (Holystone hospitality, Certus real estate and Oxyzo credit), with ₹65 crore sanctioned in the year. That commitment is under 4% of its ₹2,337 crore AUM and investments, so it is unlikely to exceed a low single-digit share of income, and the documents give no return figure. The bigger change is in the mix of new lending: 73% of FY26 sanctions (₹1,462 crore of ₹2,002 crore) went outside tourism, led by real estate at ₹774 crore. That points to non-tourism loans becoming well over a quarter of the book, although the company discloses no revenue split. The company's results are improving: trailing sales of ₹305 crore are up about 20% on the prior year, FY26 NIM rose to 6.43% from 5.07%, gross NPA fell to 0.37%, and its ratings were upgraded to AA-. The plans for co-lending, MSE/LAP lending and fee-based advisory are stated intentions with no step taken yet. The main thing still unproven is asset quality in real-estate construction finance, given the rising residential inventory overhang. No earnings-call transcript was provided, so nothing more recent than the annual report and filings could be checked.",
+  "nothing_new_because": null
+ }
+}

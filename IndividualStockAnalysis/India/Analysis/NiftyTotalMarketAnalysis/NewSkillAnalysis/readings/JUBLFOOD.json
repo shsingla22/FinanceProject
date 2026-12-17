@@ -1,0 +1,845 @@
+{
+ "symbol": "JUBLFOOD",
+ "stamp": "e6b668d5e6958027eb63f2019c5d98d8",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:57:38",
+ "usage": {
+  "input": 116828,
+  "output": 8807,
+  "seconds": 70
+ },
+ "cost_usd": 0.643452,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 10106.0,
+   "sales_prev_ttm_cr": 8847.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2608.0,
+   "sales_growth_latest_quarter": 0.11452991452991457,
+   "opm_pct": 20.0,
+   "industry": "Restaurants",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 269
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106858515",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106750846",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643088",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537066",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450127",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-05-20",
+    "title": "Investor presentation",
+    "doc_id": "106631552",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-02-23",
+    "title": "Investor presentation",
+    "doc_id": "106542766",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Jubilant Foodworks Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106441846",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "General Updates — specimen intimation sent to those shareholders whose dividend for FY 24-25 have been withheld.",
+    "doc_id": "106454218",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "General Updates — Grant Of Options Under JFL Employees Stock Option Scheme 2025",
+    "doc_id": "106458229",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Action(s) initiated or orders passed — Jubilant FoodWorks Limited has informed the Exchange Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations. 2015.",
+    "doc_id": "106462063",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Change in Management — changes in Senior Management",
+    "doc_id": "106464823",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Action(s) initiated or orders passed — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106479247",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Sale or disposal — Intimation of sale of stake in Hashtag Loyalty Private Ltd., an associate company",
+    "doc_id": "106481730",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Updates — 'Q3FY26 Business Update'.",
+    "doc_id": "106489364",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106515092",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106523406",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — Grant of Options under JFL Employees Stock Option Schemes",
+    "doc_id": "106527983",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Jubilant Foodworks Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528237",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Jubilant FoodWorks Limited Reports Q3FY26 Results\".",
+    "doc_id": "106528243",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Sale or disposal — Update on sale of stake in Hashtag Loyalty Private Ltd., an associate company",
+    "doc_id": "106541271",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106548498",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Commencement of commercial production/operations — Commencement of Commercial Production from Commissary at Raigad, Maharashtra",
+    "doc_id": "106554967",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )",
+    "doc_id": "106557666",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106562960",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Change in Management — Change in Senior Management",
+    "doc_id": "106564260",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106571896",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Updates — 'Business Update'.",
+    "doc_id": "106573116",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Outcome of Board Meeting — Non-renewal of Multiple Unit Development Franchise Agreement (MUDFA) for Dunkin brand",
+    "doc_id": "106574375",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Closure of operations — Non-renewal of Multiple Unit Development Franchise Agreement (MUDFA) for Dunkin brand",
+    "doc_id": "106574385",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — renewal of Master Franchise Agreement with Domino s Pizza International Franchising Inc.",
+    "doc_id": "106576661",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Q4FY26 and FY26 Business Update'.",
+    "doc_id": "106581044",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Rumour Verification - Regulation 30(11) — Clarification on news article published in mainstream and other media, and material price movement observed in Company s stock price",
+    "doc_id": "106582877",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — 'Jubilant FoodWorks Limited has informed the Exchange about Grant of Options under JFL Employees Stock Option Schemes'.",
+    "doc_id": "106631402",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Jubilant Foodworks Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106631515",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — Letter to Shareholders on Financial Results for Q4 FY26 and FY26",
+    "doc_id": "106631538",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106635263",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106635267",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Submission of communication email sent to shareholders whose dividend(s) remains unpaid pursuant to Second 100 days campaign -\"Saksham Niveshak\", from April 01, 2026 to July 09, 2026",
+    "doc_id": "106637167",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Acquisition — investment in wholly owned subsidiary company",
+    "doc_id": "106663673",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI Listing Regulations.",
+    "doc_id": "106673359",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — Q1FY27 Business Update.",
+    "doc_id": "106688107",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106696775",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'Grant of Options under JFL Employees Stock Option Schemes'.",
+    "doc_id": "106698405",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — Communication sent to Shareholders for Tax Deduction at Source (TDS) on Dividend",
+    "doc_id": "106704112",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Submission of Communication letter sent to the shareholders for transfer of equity shares to Investor Education & Protection Fund",
+    "doc_id": "106705587",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106706330",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106706539",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Acquisition — Update on investment in wholly owned subsidiary company",
+    "doc_id": "106708598",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — Business Responsibility and Sustainability Report.",
+    "doc_id": "106720270",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Jubilant FoodWorks Limited has informed about the Letter dispatched to the Shareholders of the Company for Integrated Annual Report FY 2025-26",
+    "doc_id": "106720336",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015",
+    "doc_id": "106726214",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Updates — 'Corrigendum to the Integrated Annual Report for the Financial Year 2025-26'.",
+    "doc_id": "106739765",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Jubilant FoodWorks Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741435",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — Letter to Shareholders on Financial Results for Q1 FY27",
+    "doc_id": "106741457",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Resignation — resignation of Company Secretary & Compliance Officer",
+    "doc_id": "106741519",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106741553",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Change in Management — update on change in senior management",
+    "doc_id": "106778624",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106779196",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — Communication to Shareholders - Intimation for payment of Dividend for FY 2025-26 through Electronic Means",
+    "doc_id": "106779367",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Change in Management — Change in Senior Management",
+    "doc_id": "106780150",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106780317",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — Jubilant FoodWorks Limited has filed an Intimation regarding non-credit of Dividend for FY 2025-26",
+    "doc_id": "106791347",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'Q2FY27 Business Update'.",
+    "doc_id": "106809953",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Jubilant Foodworks Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106850374",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Letter to Shareholders on Financial Results",
+    "doc_id": "106850403",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Resignation — an update on the change in date of resignation of the Company Secretary",
+    "doc_id": "106850819",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106851097",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Resignation — Resignation of Ms. Suman S. Hegde as Chief Financial Officer of the Company w.e.f. January 08, 2027.",
+    "doc_id": "106880017",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106880091",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Jubilant FoodWorks runs quick-service restaurants: mainly Domino's Pizza in India, plus Popeyes fried chicken and Hong's Kitchen in India, Domino's and the COFFY café brand in Turkey, Azerbaijan and Georgia, and Domino's in Sri Lanka and Bangladesh. It sells to consumers through delivery, dine-in and takeaway, and delivery was 76.1% of Domino's India sales in Q4FY26. For FY26 the India (standalone) business had revenue of Rs 68,562 million, about 72% of consolidated revenue of Rs 95,125 million. Turkey had Rs 24,560 million (about 26%), and Sri Lanka plus Bangladesh had about Rs 2,084 million (about 2%). The Dunkin' brand was exited and is reported as discontinued operations.",
+  "new": [
+   {
+    "name": "Popeyes India (fried chicken brand)",
+    "kind": "business_line",
+    "what": "Popeyes is a second restaurant brand in India, in fried chicken. It had about 100 stores at Q2FY27, against 73 in Dec 2025 and 78 in March 2026. Like-for-like growth was 28% in FY26 and 40-45% in Q1FY27. Management now calls it the company's 'second growth engine' and has a stated path to about 250 stores and roughly Rs 1,000 crore of revenue.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The brand is described in Feb 2026 as about 3-3.5 years old. Separate disclosure began with Q1FY27 once it reached about 100 stores.",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "Run-rate cited on the Aug 2026 call ('at about Rs. 100 crores of revenue')",
+     "share_of_sales_pct": null,
+     "growth_pct": 45,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 250 stores and a Rs 1,000 crore run-rate business ('Explicit path to be a ~250 store – Rs. 1K Cr in 3-4 years'). Store opening guidance is about 40-45 stores a year.",
+     "market": null
+    },
+    "numbers_note": "The Rs 100 crore revenue is a spoken approximation, and the period it covers is not stated. The 45% growth is like-for-like growth for Q1FY27; the FY26 figure was 28%.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The Rs 1,000 crore target equals about 9.9% of today's trailing four-quarter sales of Rs 10,106 crore. Because the rest of the company is also growing at double digits, it would likely be a somewhat smaller share three years out. The target itself is set for 3-4 years.",
+    "earnings_effect": "Popeyes currently dilutes margins. Restaurant-level unit economics are 'still' to come in place, and marketing and rent costs are high. Management sees another 100-200 bps of gross-margin gain for the brand. Even at scale, fried-chicken margins are said to be lower than Domino's, so the brand would remain a mix drag.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Answering your other question on why not accelerate, we have about 100 stores, and we know where to put the next 150, which takes us to a Rs 1,000 crores kind of a run rate business or more than that."
+     },
+     {
+      "doc": "T2",
+      "quote": "So these 3 structural tailwinds or structural factors are giving us 40%-45% growth rate."
+     },
+     {
+      "doc": "T4",
+      "quote": "even if you look at the fried chicken players, their margins are lower than that of Domino's."
+     }
+    ],
+    "watch": "Store-level and EBITDA profitability are not yet proven, and moving from malls to high streets with higher rents could slow the path to profit."
+   },
+   {
+    "name": "Advertising on the Domino's app (post-order page)",
+    "kind": "product",
+    "what": "In Q2FY26 the company launched an ad-monetisation platform. It sells advertising slots on the post-order and rider-tracking page of its own apps, which have about 17 million monthly active users. Clients named include Apple, Tata Neu, Flipkart Minutes, ICICI and HDFC, and more than 10 clients were active by Q3FY26. This is a new kind of revenue, outside food sales.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Started right after Diwali 2025 (Q2/Q3FY26).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In Nov 2025 the ambition was 'at least 50 basis points of the revenue'. In Feb 2026 the CEO said 'about 1% of our revenues' at the right time, and that it could reach a three-digit crore figure 'in fullness of time'.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management's own ceiling is about 0.5%-1% of revenue. On today's Rs 10,106 crore that is roughly Rs 50-100 crore.",
+    "earnings_effect": "Management says this revenue flows to the bottom line, so it would carry a high margin even though it is small in sales.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Our tech teams launched an ad monetization platform on Domino’s app"
+     },
+     {
+      "doc": "T4",
+      "quote": "So at least my own take is at the right time, I'm not saying it short-term, we should get about 1% of our revenues on that channel."
+     },
+     {
+      "doc": "T4",
+      "quote": "We know all of this flows into the bottom line."
+     }
+    ],
+    "watch": "No revenue has been disclosed, and the company has chosen not to monetise the pre-order journey, which caps how large this can get."
+   },
+   {
+    "name": "Cafe Domino's format",
+    "kind": "product",
+    "what": "Cafe Domino's is a value-focused café format that sells mostly through dine-in. It has 15-20 stores. Management says it adds materially to average daily sales and like-for-like growth at those stores, but it has not yet judged the economics.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated; first discussed on the Nov 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only a store count of 15-20 and no revenue, target or roll-out plan.",
+    "earnings_effect": "Not stated. Management says it needs time to understand the economics and payback periods.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yeah, I think the Cafe is very small, right? We are like 15, 20 stores, and it does add materially to average daily sales or like-for-like growth."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think we need time to fully understand the economics, customer profile, payback periods for us to fully declare victory or defeat anyway."
+     }
+    ],
+    "watch": "The format is an experiment, and the decision to scale it is still open."
+   },
+   {
+    "name": "Domino's menu platforms (sourdough, cheese, chicken, beverages)",
+    "kind": "product",
+    "what": "Domino's launched a run of new products in the last two years. These include Sourdough Pizza, Cheese Lava Pull Apart, Big Big Pizza, 2-in-1 Cheese Burst, Chicken/Paneer Maxxx, Cold Coffy beverages and Mousse Cakes. Together these innovations now contribute close to a double-digit share of top-line growth, and they raise gross margin.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Mostly FY25-FY27; sourdough was launched in Q2FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Each platform is described as a 'Rs. 1,000 Cr opportunity'.",
+     "market": null
+    },
+    "numbers_note": "The company does not disclose innovation revenue, calling it sensitive.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gives only a qualitative 'almost double-digit contribution' to top-line growth, plus the Rs 1,000 crore per-platform aspiration in the Feb 2026 presentation.",
+    "earnings_effect": "Accretive to gross margin. India gross margin rose to 75.5% in Q4FY26, with the increase attributed partly to margin-accretive SKUs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "All of this put together, if you look at innovations over the last year, they now contribute almost double-digit contribution to our overall top-line growth."
+     },
+     {
+      "doc": "T4",
+      "quote": "Our recent new product launches, including Sourdough Pizza and Cheese Lava Pull Apart, have seen an overwhelming response and have scaled rapidly in a short period. Also, these products are accretive to gross margin."
+     }
+    ],
+    "watch": "These are variants within pizza, and management concedes that some launches 'give a high initially, then they do not sustain'."
+   },
+   {
+    "name": "Mumbai (Raigad) commissary",
+    "kind": "capacity",
+    "what": "A new supply-chain centre at Raigad, Maharashtra, began commercial production on 11 March 2026. Management says it completes the large supply-chain investment cycle, which gives capacity for roughly 4,000-5,000 stores. Capex now shifts to stores and technology.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "March 11, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Annual capex guidance is 'in the range of INR750 crores to INR900 crores' for FY27.",
+     "market": null
+    },
+    "numbers_note": "The capex figure is company-wide, not specific to the plant.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plant is an enabler for store growth and does not generate its own sales.",
+    "earnings_effect": "Lower supply-chain costs. Management says commissary cost savings sit in gross margin, and RoCE improved on better use of supply-chain assets.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And while we commissioned the Mumbai food factory in March and some bit is yet to be commissioned, but from a cash flow standpoint, we are not building such large assets and we have done for up to almost 5,000 stores."
+     }
+    ],
+    "watch": "The benefit depends on store growth filling the capacity."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-31",
+    "kind": "licence",
+    "with": "Domino's Pizza International Franchising Inc.",
+    "what": "Renewal of the exclusive Domino's master franchise for India for 15 years, with an option of a further 10 years. Sri Lanka and Bangladesh were also renewed.",
+    "opens": "Nothing new; it secures the core brand rights. Management expects no change in royalty.",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "have entered into a Master Franchise Agreement on March 31, 2026, for renewal of the exclusive franchise rights to develop and operate Domino’s Pizza stores in India (‘MFA India’) for a term of 15 (fifteen) years"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "ICICI, HDFC, Tata Neu, Apple, Flipkart Minutes (advertisers)",
+    "what": "Advertising clients on the Domino's app post-order page.",
+    "opens": "A non-food advertising revenue stream.",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "So, we launched this with ICICI, then got HDFC, then got Tata Neu, then Apple and Flipkart Minutes."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A shortage of commercial LPG and a rise in its price, linked to the West Asia conflict, plus higher energy and fuel costs.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "F021",
+    "quote": "due to the ongoing geopolitical situation in the Middle East, there are supply constraints on the distribution of commercial LPG across the country."
+   },
+   {
+    "condition": "Unplanned cost inflation of about 200 bps at Domino's, from LPG, wages and fuel. About 140 bps has been absorbed through pricing (about 1.4-2%) and efficiencies, leaving about 60 bps.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Unfortunately, they have been hit by 200 basis points of unforeseen, unplanned costs very suddenly, but they have been able to absorb almost 140 basis points with all the action they have taken."
+   },
+   {
+    "condition": "Minimum-wage increases across states and the new Labour Code, which raise labour costs.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "since April this year, almost 14 to 15 states in India have taken minimum wage hikes across the board."
+   },
+   {
+    "condition": "Dairy (cheese), chicken and vegetable inflation.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In the immediate year, dairy prices are seeing significant inflation coming through, and we have seen that in the milk prices that are coming across states."
+   },
+   {
+    "condition": "Food aggregators cut minimum order values to Rs 99/Rs 49. This forced Domino's to follow, which lowers ticket size and weakens dine-in and takeaway.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The aggregators moved to INR99 and therefore we had to follow and move to INR99."
+   }
+  ],
+  "summary": "The one genuinely new growth business is Popeyes in India. It has reached about 100 stores, like-for-like growth is 40-45%, and revenue is roughly Rs 100 crore today. Management targets about 250 stores and a Rs 1,000 crore run-rate in 3-4 years, roughly 10% of today's Rs 10,106 crore sales and likely 5-10% of a larger company by then. For now Popeyes dilutes margins: restaurant-level economics are still being fixed, and management says fried-chicken margins stay below Domino's even at scale. Smaller new items are the in-app advertising business, capped by management's own ambition at about 0.5-1% of revenue but high-margin, and an early Cafe Domino's format of 15-20 stores with unproven economics. A steady run of menu launches drives almost double-digit contribution to growth and lifts gross margin, but these are pizza variants rather than new businesses. The Mumbai commissary completes the supply-chain build. On the other side, LPG shortages, wage, dairy and fuel inflation, and lower aggregator order minimums have cost about 200 bps at Domino's, of which about 60 bps remains unrecovered according to the latest call. Compared with the May call, the Nov call says Popeyes is ahead of plan on cutting the emerging-brand drag and that Domino's like-for-like growth is recovering towards the 5-7% guidance (4.1% in Q2FY27). Popeyes profitability remains the key unproven point.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,541 @@
+{
+ "symbol": "YASHO",
+ "stamp": "dbd74b45ef955718e4f94aed730acb81",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:50:59",
+ "usage": {
+  "input": 96248,
+  "output": 10827,
+  "seconds": 86
+ },
+ "cost_usd": 0.601532,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1104.0,
+   "sales_prev_ttm_cr": 716.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 348.0,
+   "sales_growth_latest_quarter": 0.901639344262295,
+   "opm_pct": 21.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 825
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106841996",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734304",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106636045",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538012",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437299",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106832613",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-31",
+    "title": "Investor presentation",
+    "doc_id": "106719851",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Intimation under Regulation 31A of the SEBI (LODR) Regulations, 2015 for submission of Reclassification application from Promoter /Promoter Group to Public '.",
+    "doc_id": "106436401",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Updates — 'Financials for Q2FY26 in Machine Readable Form '.",
+    "doc_id": "106457877",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — of receipt of No-objection from the BSE Limited (BSE) and National Stock Exchange of India Limited (NSE) under Regulation 31A of the SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106467358",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — shareholders approval forreclassification of certain persons forming part of the Promoter Group from PromoterGroup Shareholder to Public Shareholder .",
+    "doc_id": "106526451",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Board meeting held on February 12, 2026.",
+    "doc_id": "106531834",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Yasho Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106531841",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"Q3FY26 performance update\".",
+    "doc_id": "106532747",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Yasho Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106627629",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106627642",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled \"Q4FY26 performance update\".",
+    "doc_id": "106628412",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — In compliance with Regulation 34(2)(f) of the SEBI Listing Regulations, please find enclosed herewith the Business Responsibility and Sustainability Report ( BRSR ) of the Company for the financial year 2025-26",
+    "doc_id": "106697358",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — - Detailed Communication providing exact weblink of the Annual Report for the financial year 2025-26",
+    "doc_id": "106697359",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Yasho Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106718758",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 31, 2026.",
+    "doc_id": "106718764",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Press Release Q1FY27\".",
+    "doc_id": "106719852",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Updates — 'Interview with ET NOW'.",
+    "doc_id": "106720576",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Yasho Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106831829",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 28, 2026.",
+    "doc_id": "106831833",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Performance update Q2FY27\".",
+    "doc_id": "106832614",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release (Revised) — a revised press release dated October 28, 2026, titled \"Performance Update Q2FY27\".",
+    "doc_id": "106832714",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Yasho Industries makes specialty chemicals at two plants in Gujarat: a multi-purpose plant at Vapi and a newer, larger plant at Pakhajan. It sells about 152 products to industrial and consumer customers, many of them global MNCs, in more than 50 countries. Industrial chemicals (lubricant additives, rubber chemicals and performance chemicals) made up 90% of H1 FY27 revenue, and consumer chemicals (flavours, fragrances, personal care and food applications) made up 10%. Exports were 70% of H1 FY27 revenue. Sales for the four quarters to September 2026 were ₹1,104 crore, and plant utilisation was 66% in Q2 FY27.",
+  "new": [
+   {
+    "name": "15-year customer-funded supply contract with a global MNC",
+    "kind": "order",
+    "what": "In Q2 FY26 Yasho signed a 15-year supply agreement with a global MNC for lubricant derivatives. The customer funds a dedicated plant through advances. Yasho has received ₹120.03 crore so far, and committed capex on the project stands at ₹97.60 crore. Equipment installation is due to finish in Q3 FY27, trial production is due in Q4 FY27, and commercial production is due in Q1 FY28. Management describes the product as an existing product with some changes to its chemistry and process.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Signed in Q2 FY26 (announced on the November 2025 call)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 150,
+     "capex_cr": 97.6,
+     "target": "Trial production by Q4 FY27 and commercialization in Q1 FY28",
+     "market": null
+    },
+    "numbers_note": "₹150 crore is the expected annual revenue stated on the Q2 FY26 call, not a total contract value. ₹97.60 crore is the committed capex as of Q2 FY27 (an earlier call estimated the project cost at ₹85-90 crore). The customer advances received total ₹120.03 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Expected annual revenue of about ₹150 crore against the FY28 revenue target of more than ₹1,600 crore is roughly 9%. Against trailing sales of ₹1,104 crore it would be about 14%.",
+    "earnings_effect": "Management says it must give the customer some price benefit because the customer funded the plant, but it expects to hold the company-level blended margin.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Signing of 15-year long-term supply agreement with the global MNC for lubricant derivatives, which is expected to contribute approximately INR150 crores in annual revenue from FY '27 end with plant becoming operational by Q4 FY '27."
+     },
+     {
+      "doc": "P1",
+      "quote": "For the MNC contract signed last year, the company has received ₹ 120.03 crore to date and committed capex stood at ₹ 97.60 crore."
+     },
+     {
+      "doc": "T5",
+      "quote": "They have to recover the cost. So we have to give them -- we have to give them some price benefit."
+     }
+    ],
+    "watch": "The start date has already moved from Q4 FY27 to Q1 FY28, and the margin on this contract is undisclosed and likely below the company average."
+   },
+   {
+    "name": "₹250 crore expansion: two new production buildings at Pakhajan",
+    "kind": "capacity",
+    "what": "In Q1 FY27 Yasho doubled its FY27 capex plan from ₹125 crore to ₹250 crore. Most of the money goes to two new production buildings (Buildings 3 and 4) for products developed in-house, plus some equipment for the existing Buildings 1 and 2. The company has committed ₹64.10 crore for machinery and ₹80 crore for buildings, and has tied up a ₹150 crore term loan. The latest call (T1) says the new buildings will run earliest by Q4 FY28 or Q1 FY29, later than the Q1 FY28 start for a first phase given on the Q1 call. T1 also says soft customer commitments cover about 50% of the capacity, against 60-65% stated on the Q1 call.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced at Q1 FY27 (August 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 250,
+     "target": "Revenue of about 2.5x the capex; 50-60% utilisation in the first year (FY29) for the new buildings",
+     "market": "~$15Bn industrial chemicals market (lubricants, rubber and performance chemicals)"
+    },
+    "numbers_note": "The 2.5x asset turn is management's stated ratio. ₹625 crore is simple arithmetic on that ratio, not a figure the company gave. Management also said this capex is not included in the FY28 target of more than ₹1,600 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹250 crore of capex at the stated 2.5x asset turn implies about ₹625 crore of revenue at full use. At the stated 50-60% first-year utilisation from FY29, that is a large share of a company targeting more than ₹1,600 crore in FY28.",
+    "earnings_effect": "Not stated specifically. Management expects operating leverage from higher utilisation but guides only to an EBITDA margin of 20%-plus. The expansion is debt-funded, with debt/EBITDA to be kept below 2.5x.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Accordingly, we have decided to enhance our planned capital expenditure for FY27 from Rs. 125 crores to Rs. 250 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Building 3 and building 4 will be operational earliest by Q4 of '28 or Q1 of FY29."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think, yes, we will like to keep it 2.5x of the CAPEX."
+     }
+    ],
+    "watch": "Timelines have slipped and stated customer cover has fallen from 60-65% to about 50% soft commitments, so filling the new buildings is not yet secured."
+   },
+   {
+    "name": "New molecules and products from the expanded R&D centre",
+    "kind": "product",
+    "what": "Yasho commissioned a new R&D laboratory at Pakhajan in October 2025 and now has more than 50 scientists. Its product count has risen from over 140 to about 152. Management targets new molecules of at least ₹50-100 crore in revenue each, and says part of the new buildings will make newly developed molecules. On the Q1 call it said about 30% of revenue had come from new product lines over two years. In the same call, however, it said only a few new products had been launched and that most growth came from existing products.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "R&D lab commissioned 29 October 2025; products launched over the last two years",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 30,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 23,
+     "target": "Each new molecule to add at least INR50 crores revenue",
+     "market": null
+    },
+    "numbers_note": "The 30% is management's spoken approximation on the Q1 FY27 call and conflicts with its other remark in the same call. ₹23 crore is the R&D lab investment.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management says about 30% of revenue already comes from products added over the last two years. Future growth is to come 'only from the new product chemistry', partly through the ₹250 crore buildings.",
+    "earnings_effect": "On the Q1 call management said products launched in the last 12 months carry roughly 10-12% better margin. On the Q2 call it called the assumption that new products have higher margins 'a wrong assumption', so the effect on margins is unclear.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Well, I think we have gained over the last two years almost about 30% revenue contribution come from a new product line."
+     },
+     {
+      "doc": "T2",
+      "quote": "The couple of products which we have launched in the last 12 months has a better margin and the offtake has increased."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, I don't think so. That's a wrong assumption."
+     }
+    ],
+    "watch": "Management's statements on how much revenue and margin new products bring contradict each other, and no product-level figures are disclosed."
+   },
+   {
+    "name": "Entry into Asian and African markets",
+    "kind": "geography",
+    "what": "Partly in response to US tariffs in FY26, Yasho began selling into Asian and African markets, as well as Central and South America. These are regions it had previously avoided. Management says it is gaining traction there, and exports rose to 70-71% of revenue in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY26 (diversification after US tariffs); foray noted in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue figures for these regions.",
+    "earnings_effect": "Margins are at par with or slightly lower than in the US and Europe, according to management.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "The company also forayed into Asian and African geographies."
+     },
+     {
+      "doc": "T2",
+      "quote": "And the margins are at par, I can say that, or maybe slightly lower, but nothing to be an alarming low side."
+     }
+    ],
+    "watch": "These markets carry lower margins and face strong competition from Asian (Chinese) producers."
+   },
+   {
+    "name": "Supplying global lubricant-additive makers that are localising in India",
+    "kind": "customer_class",
+    "what": "Large global lubricant-additive companies are setting up production in India, and Yasho is receiving inquiries to supply them with raw materials. Management sees a chance to win global business from these customers as well. Part of the ₹250 crore capex is tied to this strategy.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Discussed since Q2 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to size the opportunity, calling any figure a guess.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yes. We also see some inquiries on that part of it. A lot of people are looking to source local Indian product."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, this will be part of that strategy and part of it is incremental."
+     }
+    ],
+    "watch": "The opportunity is at the inquiry stage only, with no disclosed orders, and new suppliers need 12-36 months of customer approvals."
+   },
+   {
+    "name": "Performance chemicals and other industrial applications beyond rubber and lubricants",
+    "kind": "business_line",
+    "what": "The R&D team is working on chemistries for performance chemicals and other industrial uses beyond Yasho's traditional rubber and lubricant products. Performance-chemical customers are approaching Yasho for arrangements similar to the MNC supply contract.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "~$15Bn industrial chemicals market including lubricants, rubber and performance chemicals"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or capacity figures are given for this segment on its own.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "I can tell you we are working more to the performance chemicals, which can drive the future growth of the company also besides our traditional field where we are working today."
+     },
+     {
+      "doc": "T1",
+      "quote": "So there are a lot of opportunities coming from some of the Performance Chemicals also who are looking at us to work on similar arrangement."
+     }
+    ],
+    "watch": "No product, customer or revenue has been disclosed for this segment."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "15-year long-term supply agreement for lubricant derivatives, with the customer funding the plant; about ₹150 crore of expected annual revenue from Q1 FY28",
+    "customer": "A global MNC (not named, under NDA)",
+    "value_cr": 150,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "Signing of 15-year long-term supply agreement with the global MNC for lubricant derivatives, which is expected to contribute approximately INR150 crores in annual revenue from FY '27 end with plant becoming operational by Q4 FY '27."
+   },
+   {
+    "date": "2026-07-31",
+    "what": "Several long-term supply commitments from various customers; values not disclosed. These led the company to raise its FY28 revenue target to more than ₹1,600 crore.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Company has received several long-term commitments from various customers."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Freight costs doubled and shipments were delayed because of the Middle East crisis.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "During the quarter, the cost of freight increased from INR10 crores in Q1 to INR20 crores in Q2."
+   },
+   {
+    "condition": "Raw material prices rose 10-15% over six months, and supply is hard to procure. Fixed-price contracts delay how fast the cost can be passed on.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "six months now, prices has increased by 10% to 15% because of the raw material price increase"
+   },
+   {
+    "condition": "Global lubricant-additive makers are localising sourcing in India, and customers are seeking alternative supply chains.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Yes. We also see some inquiries on that part of it. A lot of people are looking to source local Indian product."
+   },
+   {
+    "condition": "The US removed the punitive tariffs, reopening a market that had been about a quarter of sales.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So, once tariff has gone, our sales to the US has increased sizably."
+   },
+   {
+    "condition": "Competition from Chinese producers is intense.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Strong, very strong. They are very, very competitive and they do come hard."
+   }
+  ],
+  "summary": "Yasho's main new driver is a 15-year supply contract with a global MNC. The customer has already advanced ₹120 crore to fund a dedicated plant, which should start commercial production in Q1 FY28 and bring about ₹150 crore of annual revenue, roughly 9% of the FY28 target of more than ₹1,600 crore. That contract likely carries a lower margin than the rest of the business. The company has also doubled FY27 capex to ₹250 crore for two new Pakhajan buildings. At the stated 2.5x asset turn these could add about ₹625 crore of revenue, but they will run only from Q4 FY28 or Q1 FY29, with about 50% soft customer commitments. Newer products from the expanded R&D centre are already a large part of growth by management's account (about 30% of revenue), although its statements on their size and margins conflict. Smaller new threads include entry into Asian and African markets, supplying global lubricant-additive makers that are localising in India, and work on performance chemicals; none of these is sized. Margins fell from 24.2% in Q1 to 21% in Q2 FY27 on freight and energy costs, and management now guides only to 20%-plus. Still unproven are the MNC plant's start-up, filling the new buildings, and holding margins while the Middle East crisis drives freight and raw material costs higher.",
+  "nothing_new_because": null
+ }
+}

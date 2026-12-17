@@ -1,0 +1,747 @@
+{
+ "symbol": "TVSSRICHAK",
+ "stamp": "9de9d879bbd6e487084c219176559ee8",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:14:43",
+ "usage": {
+  "input": 101237,
+  "output": 13800,
+  "seconds": 108
+ },
+ "cost_usd": 0.680948,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4239.0,
+   "sales_prev_ttm_cr": 3366.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1273.0,
+   "sales_growth_latest_quarter": 0.37473002159827207,
+   "opm_pct": 8.0,
+   "industry": "Tyres & Rubber Products",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 961
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — TVS Srichakra Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106436643",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Press Release — a press release dated November 24, 2025, titled \"Eurogrip tyres showcased its premium product portfolio of tyres at two major international platforms, Expo Moto International Trade Show, Mexico City and Colombo Motor Show in Sri Lanka\".",
+    "doc_id": "106453067",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106455833",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106463185",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Press Release — a press release dated December 09, 2025, titled \"Eurogrip Tyres Showcases Premium Portfolio at Automechanika, Dubai\".",
+    "doc_id": "106463892",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106481439",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106499281",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106499878",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"launching of Exclusive Retail Outlet in New Delhi which will be Company s eleventh signature store in India\".",
+    "doc_id": "106517435",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Eurogrip Tyres Launches Exclusive Retail Outlet in Alappuzha\".",
+    "doc_id": "106526021",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — TVS Srichakra Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106531438",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Appointment — Appointment of Mr. R Naresh as Managing Director (Designated as Executive Vice-Chairman) of the company w.e.f. Jun 16, 2026.",
+    "doc_id": "106531457",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106562500",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106570294",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Press Release — a press release dated March 31, 2026, titled \"Launching of Exclusive Retail Outlet in Ahmedabad which will be Company s 13th signature store in India.\".",
+    "doc_id": "106575493",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Press Release — a press release dated March 31, 2026, titled \"Launching of Exclusive Retail Outlet in Ludhiana which will be Company s 14th signature store in India\".",
+    "doc_id": "106575496",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Agreements — Agreements",
+    "doc_id": "106586935",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — 'Second 100-Day Campaign - Saksham Niveshak'.",
+    "doc_id": "106599670",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"Launching of Exclusive Retail Outlet in Bahraich, Uttar Pradesh which will be Company s 15th signature store in India\".",
+    "doc_id": "106600997",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106614150",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — TVS Srichakra Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106643231",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106644001",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106657698",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Press Release — a press release dated Jun 23, 2026, titled \"the launch of five exclusive retail outlets in Hyderabad\".",
+    "doc_id": "106670908",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Press Release — a press release dated Jun 23, 2026, titled \"the launch of an exclusive retail outlet in Panipat\".",
+    "doc_id": "106670938",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-19",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106702877",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Three new exclusive retail stores in Mehsana, Gujarat and Noida & Bareilly, Uttar Pradesh.\".",
+    "doc_id": "106718657",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — TVS Srichakra Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741217",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Press Release — a press release dated August 20, 2026, titled \"the showcasing of PROTORQ RACING - the new slick racing tyre range, at PETRONAS TVS India One Make Championship 2026\".",
+    "doc_id": "106751274",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — communication being sent to the members whose e-mail address(es) are not registered with the Company/Depository Participant(s)/ Integrated Registry Management Services Private Limited, Registrar & Share Transfer Agent of the Company, providing the web-links and path of the Annual Report for the Financial Year 2025-26 and Notice of the 43rd Annual General Meeting",
+    "doc_id": "106764738",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106768299",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Press Release — a press release dated September 25, 2026, titled \"Two new exclusive retail outlets inaugurated in Uttar Pradesh and Uttarakhand\".",
+    "doc_id": "106793142",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — the show cause notice received by the company",
+    "doc_id": "106799592",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed by the Office of the State Tax Officer, Rudrapur, Uttarakhand on 05.10.2026.",
+    "doc_id": "106808672",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — realization of Investment upon Selective Capital Reduction by TASL Automobile Solutions Private Limited, Promoter group company",
+    "doc_id": "106810801",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106820975",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — We are enclosing herewith a copy of the Press Release regarding Eurogrip Tyres invites students and creators to participate in Torq Challenge 4.0 and Creator Challenge.",
+    "doc_id": "106841535",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — We are enclosing herewith a copy of the Press Release titled 'Eurogrip Reinforces Global Footprint. Showcases new product lines at EICMA 2026 & SEMA 2026'.",
+    "doc_id": "106847450",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Press Release — We are enclosing herewith a copy of the Press Release titled 'Eurogrip s Diwali film visits Chilla, tracing why the festival comes a day late. Exploring the intrigue.'",
+    "doc_id": "106854254",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — TVS Srichakra Limited has submitted to the Exchange, the Un-audited Financial Results (Standalone and Consolidated) and Limited Review Reports for the quarter and half year ended 30th September 2026.",
+    "doc_id": "106860390",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106881245",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106887254",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "TVS Srichakra makes two-wheeler, three-wheeler and off-highway (OHT) tyres in Madurai (Tamil Nadu) and Rudrapur (Uttarakhand). It sells them under the TVS Eurogrip, TVS Tyres, Eurogrip and Super Grip brands to Indian vehicle makers (OEMs), to the Indian replacement market through depots, distributors and retailers, and to about 100 countries. Tyres and tubes are 99.47% of standalone turnover and exports are 19.69%. Standalone revenue from operations was ₹3,389.66 crore in FY26 and consolidated turnover ₹3,643.35 crore. The documents do not split sales between two-wheeler and OHT tyres. Outside tyres, the group owns TVS Sensing Solutions (₹178.39 crore turnover in FY26) and a US distributor, Super Grip Corporation (₹91.82 crore turnover). Sales over the four quarters to September 2026 were ₹4,239 crore, against ₹3,366 crore a year earlier.",
+  "new": [
+   {
+    "name": "Global off-highway tyre (OHT) business and dedicated OHT capacity",
+    "kind": "business_line",
+    "what": "The company has been building a range of off-highway tyres for agriculture, port, construction and industrial uses, aimed mainly at export markets. It introduced many products 'at a hectic pace' over the last two years and spent FY26 establishing their commercial production. In May 2026 the board approved ₹110 crore for capacity expansion at the OHT plant in Madurai. This matters because management calls the OHT market large (over US$20 billion) and says global sales are growing much faster than domestic sales.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Products developed and introduced over roughly the two years to FY26; OHT plant expansion approved 27 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 110.0,
+     "target": null,
+     "market": "an overall market size of over US$ 20 billion"
+    },
+    "numbers_note": "The documents give no OHT revenue figure. Total exports (two-wheeler and OHT together) were 19.69% of standalone FY26 turnover. The OHT plant's existing capacity is shown as about 75 to 85 metric tons per annum at 75-80% utilisation in a garbled exchange table (F022), so that table's figures are uncertain.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "OHT revenue is not stated. The only sizing figures are the ₹110 crore OHT capex and total exports at 19.69% of turnover, which also include two-wheeler tyres.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "FY26 saw a mix of new product development initiatives alongside a period of establishing commercial production of a range of products developed and introduced at a hectic pace over the last two years especially in the OHT tyre segment."
+     },
+     {
+      "doc": "R1",
+      "quote": "We are similarly focusing on global opportunities in the OHT segment which presents an overall market size of over US$ 20 billion."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Board of Directors, at its meeting held on 27th May 2026, approved further capital expenditure of ₹220.00 crores, comprising ₹110.00 crores for the Two-Wheeler (2W) plant and ₹110.00 crores for the Off-Highway Tyre (OHT) plant, towards capacity expansion at the manufacturing facilities located at Vellaripatti, Madurai."
+     }
+    ],
+    "watch": "OHT revenue and margins are never disclosed, so it cannot be confirmed how much of the recent sales growth comes from OHT."
+   },
+   {
+    "name": "Super Grip Corporation, USA (owned US distribution)",
+    "kind": "geography",
+    "what": "Super Grip Corporation is a wholly owned US subsidiary, acquired on 2 November 2023. It gives the company its own sales presence in the US. FY26 was spent integrating it into the global sales push, but it lost money because of US tariffs. The parent has lent it about ₹53 crore and in April 2026 took over its motorsport suite-licence and sponsorship agreements.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Acquired 02.11.2023",
+    "numbers": {
+     "revenue_cr": 91.82,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Outstanding parent loan of USD 55,87,425 is stated by the company as ₹52.96 crore. FY26 loss after tax was ₹18.03 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "FY26 turnover of ₹91.82 crore is about 2.2% of the ₹4,239 crore four-quarter sales. Nothing in the documents points to a step change in size.",
+    "earnings_effect": "Loss-making: a loss after tax of ₹18.03 crore in FY26 on ₹91.82 crore turnover, which pulls consolidated profit below standalone profit.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Super Grip Corporation, the US based wholly owned subsidiary of your Company, recorded a net operational turnover of ₹91.82 crores and recorded loss after tax of ₹18.03 crores during the year."
+     },
+     {
+      "doc": "R1",
+      "quote": "While a large part of the year was challenging because of the tariff situation in the US, the Company saw better performance towards the end of FY26."
+     }
+    ],
+    "watch": "Whether the 'better performance towards the end of FY26' turns into a profit, given US tariffs and continuing loans from the parent."
+   },
+   {
+    "name": "Sensor businesses: TVS Sensing Solutions and Fiber Optic Sensing Solutions",
+    "kind": "business_line",
+    "what": "Through its investment subsidiary, the company owns TVS Sensing Solutions, a non-tyre business. It had turnover of ₹178.39 crore in FY26 (up 14.18%) and profit after tax of ₹12.08 crore. TVS Sensing raised money through a rights issue and made Fiber Optic Sensing Solutions a wholly owned subsidiary from 8 January 2026. That business grew 317.5% to ₹30.04 crore and turned profitable. The documents do not say what products these units make.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "TVS Sensing Solutions held since 04.06.2018; Fiber Optic Sensing Solutions wholly owned from 8 January 2026",
+    "numbers": {
+     "revenue_cr": 178.39,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": null,
+     "growth_pct": 14.18,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Fiber Optic Sensing Solutions reported separate turnover of ₹30.04 crore (up 317.5%) and profit after tax of ₹1.23 crore. The documents do not say whether its figures are included in TVS Sensing Solutions' turnover.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹178.39 crore is about 4.2% of the ₹4,239 crore four-quarter sales, or about 4.9% with the fiber-optic unit's ₹30.04 crore. At the stated 14% growth it would remain under about 5% of a growing total.",
+    "earnings_effect": "Profitable. TVS Sensing Solutions' profit after tax of ₹12.08 crore on ₹178.39 crore turnover is a net margin of about 6.8%, above the standalone tyre business's 2.44% net profit margin.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "TVS Sensing Solution Private Limited (TVSSSPL), recorded a net operational turnover of ₹178.39 crores during the year, showing an increase of 14.18% compared to the previous year."
+     },
+     {
+      "doc": "R1",
+      "quote": "FOSSPL recorded a net operational turnover of ₹30.04 crores showing an increase of 317.50% compared to the previous year."
+     }
+    ],
+    "watch": "The documents never say what these units sell or to whom, so their growth path cannot be judged."
+   },
+   {
+    "name": "Weber Drivetrain acquisition (51%) via TVS Sensing Solutions",
+    "kind": "acquisition",
+    "what": "TVS Sensing Solutions agreed in July 2026 to buy 51% of Weber Drivetrain Private Limited from G-Power Energy & Technology. Weber became a step-down subsidiary of the company from 31 August 2026. The filing's description of Weber's business is cut off, so what it adds is not stated. Its paid-up capital is only ₹1 lakh.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Agreement 19 July 2026; completed 31 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The purchase price and Weber's turnover are not given in the visible text. Paid-up capital is ₹1,00,000 (₹0.01 crore). The stage is a placeholder: the documents say nothing about Weber's operations.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, price or target is stated. The tiny paid-up capital suggests a small entity but does not size its sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F031",
+      "quote": "Consequent to the completion of the acquisition, Weber has become a subsidiary of TVSSPL and, accordingly, a step-down subsidiary of the Company with effect from 31st August, 2026."
+     }
+    ],
+    "watch": "Neither Weber's business nor its size is disclosed in these documents."
+   },
+   {
+    "name": "Tyres for electric two-wheeler OEMs",
+    "kind": "customer_class",
+    "what": "The company says it has been cleared to supply most of the new makers of electric two-wheelers, and it won approvals for several products from Indian OEMs making EVs. This extends its traditional OEM supply into the fast-growing EV segment. Management cites EVs at about 20% of global two-wheeler sales, growing at about 30% a year.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Approvals reported in FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "EVs already constitute about 20% of global two-wheeler sales and are expected to grow at a 30% CAGR over the next few years."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No EV-related revenue or volume is disclosed.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Got approval for multiple products for Indian OEM targeting EV vehicle."
+     },
+     {
+      "doc": "R1",
+      "quote": "In addition to this, your company has been assessed and cleared for supplies by a vast majority of the new clutch of OEMs manufacturing electric (EV) two-wheelers."
+     }
+    ],
+    "watch": "Being cleared to supply is not the same as volume, and EV tyre revenue is not disclosed."
+   },
+   {
+    "name": "Premium higher-cc, radial and racing motorcycle tyres",
+    "kind": "product",
+    "what": "The company won several OEM approvals for radial tyres on higher-cc motorcycles. It says it became a supplier for premium higher-cc bikes and scooters in India and abroad, and launched a Super Sport range for Europe. In August 2026 it showcased PROTORQ RACING, a new slick racing tyre range. This moves it up from commuter tyres into premium segments.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26; PROTORQ RACING shown August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or volume figures are given for premium or radial tyres.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Successful multiple OEM approval in higher cc motorcycle in radial segment."
+     },
+     {
+      "doc": "R1",
+      "quote": "With improved focus on technology and process capability enhancement, we achieved supplier status for premium higher cc bikes & Scooter market both in India and global market."
+     },
+     {
+      "doc": "F029",
+      "quote": "regarding the showcasing of PROTORQ RACING - the new slick racing tyre range, at PETRONAS TVS India One Make Championship 2026."
+     }
+    ],
+    "watch": "The documents give no figure showing premium tyres are a meaningful part of sales."
+   },
+   {
+    "name": "E-rickshaw tyres",
+    "kind": "customer_class",
+    "what": "The company says it has achieved a significant share of tyres for the growing e-rickshaw segment. This is an extension of its three-wheeler tyre business into a new vehicle type.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Stated in the FY2025-26 annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given; 'significant share' refers to share of the segment, not of company sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Your Company has also achieved significant share in the growing E-rickshaw segment."
+     }
+    ],
+    "watch": "The size of the segment and the company's revenue from it are not disclosed."
+   },
+   {
+    "name": "Capacity expansion programme (Uttarakhand Unit-2, Madurai two-wheeler and OHT plants, debottlenecking)",
+    "kind": "capacity",
+    "what": "In the year the company approved four rounds of tyre capacity spending:\n- ₹210 crore at Uttarakhand Unit-2 (Jan 2026), adding about 40-45% to that unit's 92-95 lakh tyres a year, due in the first half of FY2027-28.\n- ₹220 crore at Madurai (May 2026), split between the two-wheeler and OHT plants.\n- ₹49.20 crore for debottlenecking (Oct 2026), adding about 6-7%.\n- ₹80.70 crore more at Madurai (Dec 2026), adding about 5-6%.\nTotal existing capacity is 340-350 lakh tyres a year at 90-95% utilisation.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Approvals between 17 January 2026 and 15 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 559.9,
+     "target": "Uttarakhand addition in the 'First half of FY 2027-28'",
+     "market": null
+    },
+    "numbers_note": "Capex is the sum of ₹210 + ₹220 + ₹49.20 + ₹80.70 crore. The ₹110 crore OHT portion is also listed under the OHT item.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The Uttarakhand addition of 40-45% on 92-95 lakh tyres is about 37-43 lakh tyres, or about 11-12% of the 340-350 lakh total. The further 6-7% and 5-6% additions bring the total to roughly 20-25% more tyre capacity. This is a volume estimate only, since prices are not stated.",
+    "earnings_effect": "Not stated. The expansion is financed by a combination of internal accruals and debt, which will add depreciation and interest.",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "has approved capital investment upto Rs.210.00 Crores at the manufacturing unit located at Rudrapur, Uttarakhand, towards capacity addition to the existing capacity at Unit -2."
+     },
+     {
+      "doc": "F042",
+      "quote": "has approved capital investment for an amount not exceeding Rs.80.70 Crores towards additional capacity enhancement at Madurai manufacturing facility."
+     }
+    ],
+    "watch": "The added capacity mostly arrives in FY2027-28 or later, while raw material costs are rising, so returns on this spending depend on demand holding up."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-19",
+    "kind": "acquisition",
+    "with": "G-Power Energy & Technology Private Limited (seller) / Weber Drivetrain Private Limited",
+    "what": "TVS Sensing Solutions agreed to buy 51% of Weber Drivetrain; the deal completed on 31 August 2026.",
+    "opens": "A drivetrain-named business within the non-tyre sensing subsidiary; its line of business is not stated in the visible text.",
+    "value_cr": null,
+    "doc": "F026",
+    "quote": "entered into a Share Purchase Agreement with G-Power Energy & Technology Private Limited for acquisition of 5,100 equity shares constituting 51% of the paid-up equity share capital of Weber Drivetrain Private Limited"
+   },
+   {
+    "date": "2026-01-08",
+    "kind": "acquisition",
+    "with": "Fiber Optic Sensing Solutions Private Limited",
+    "what": "TVS Sensing Solutions bought the remaining shares, making the fiber-optic unit wholly owned.",
+    "opens": "Full ownership of a fast-growing fiber-optic sensing unit (₹30.04 crore turnover in FY26).",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "TVSSSPL acquired 1,000 Equity shares of ₹10 per share in Fiber Optic Sensing Solutions Private Limited (FOSSPL) as a result of which FOSSPL became wholly owned subsidiary effective from 8th January 2026."
+   },
+   {
+    "date": "2026-03-20",
+    "kind": "acquisition",
+    "with": "Navia Two Power Private Limited",
+    "what": "A 5.92% equity stake in a captive solar power project company, built up in two steps (Nov 2025 and Mar 2026).",
+    "opens": "Supply of solar power under the group captive model, raising the share of renewable electricity at its plants.",
+    "value_cr": 3.79,
+    "doc": "F013",
+    "quote": "acquired 19,863 Equity Shares of Navia Two Power Private Limited (“Navia”), by subscribing to the right issue at face value of Rs.10/- each and at a premium of Rs. 1,897.02 per share for purchase of Solar power under Group Captive mode."
+   },
+   {
+    "date": "2026-04-10",
+    "kind": "partnership",
+    "with": "Bristol Motor Speedway, LLC, USA (with Super Grip Corporation)",
+    "what": "The parent took over Super Grip's suite licence and sponsorship agreements with a US motorsport venue.",
+    "opens": "Brand-building in the US market under the parent company's own name.",
+    "value_cr": null,
+    "doc": "F017",
+    "quote": "to assume all rights, duties, and obligations of Super Grip Corporation under the Suite License Agreement dated 16th February 2024 and Sponsorship Agreement dated 5th April 2024, originally executed by Super Grip Corporation, USA, with Bristol Motor Speedway, LLC, USA."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A sharp rise in raw material prices since the start of FY27, driven by the Middle East conflict",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "However, the start to FY27 has seen an unprecedented increase in raw material prices - largely driven by the Middle East conflict."
+   },
+   {
+    "condition": "A recovery in Indian vehicle demand after the GST rate cuts",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "For the Indian auto industry, FY26 saw a slow first half followed by resurgence in the second half, on the back of GST cuts."
+   },
+   {
+    "condition": "The shift of two-wheelers to electric",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "EVs already constitute about 20% of global two-wheeler sales and are expected to grow at a 30% CAGR over the next few years."
+   },
+   {
+    "condition": "US tariffs hurting the US subsidiary",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "While a large part of the year was challenging because of the tariff situation in the US, the Company saw better performance towards the end of FY26."
+   },
+   {
+    "condition": "A forecast of a weaker monsoon that could hold back rural demand",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "With the added concern of the forecast for a poorer than normal monsoon, which is likely to suppress rural demand."
+   }
+  ],
+  "summary": "TVS Srichakra remains essentially a two- and three-wheeler tyre maker. What is new is a push into global off-highway tyres, premium radial and racing tyres, tyres for electric two-wheeler and e-rickshaw makers, and a large capacity programme of about ₹560 crore approved during 2026. None of the tyre initiatives has a disclosed revenue figure, so their size cannot be checked. Group-wide sales are clearly accelerating: four-quarter sales of ₹4,239 crore are up about 26%, and the latest quarter grew 37.5%. Outside tyres, the sensing subsidiaries (about ₹178 crore turnover, profitable, around 4% of sales) added a fiber-optic unit and, in August 2026, 51% of Weber Drivetrain, whose business is not described. The US subsidiary Super Grip, about 2% of sales, lost ₹18 crore in FY26. The capacity additions could lift tyre volume roughly 20-25% from FY2027-28. However, the sharp rise in raw material costs since early FY27 squeezes margins (8% operating margin in the latest quarter). Higher depreciation and debt from the capex will weigh on earnings until the new capacity is filled. No call transcript or investor presentation was provided, so management's targets for these initiatives are not stated.",
+  "nothing_new_because": null
+ }
+}

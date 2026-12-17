@@ -1,0 +1,741 @@
+{
+ "symbol": "DOMS",
+ "stamp": "ac79dcd9e5a1b18fedb4b604e747118e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:55:16",
+ "usage": {
+  "input": 122023,
+  "output": 16866,
+  "seconds": 134
+ },
+ "cost_usd": 0.825412,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2535.0,
+   "sales_prev_ttm_cr": 2140.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 668.0,
+   "sales_growth_latest_quarter": 0.176056338028169,
+   "opm_pct": 12.0,
+   "industry": "Stationary",
+   "broad_industry": "Household Products",
+   "market_value_rank": 525
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850713",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106733624",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106633660",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106522310",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106446634",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106840518",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106722426",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on November 10, 2025",
+    "doc_id": "106435271",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — DOMS Industries Limited has informed the Exchange Result Release in relation to the Unaudited Financial Results for the quarter and six months ended September 30, 2025",
+    "doc_id": "106435575",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Acquisition — Disclosure of Events/ Information under Regulation 30 of SEBI LODR Regulations, 2015",
+    "doc_id": "106480866",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — DOMS Industries Limited has submitted to the Exchange, the unaudited financial results for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106513457",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Incorporation of DOMS Foundation",
+    "doc_id": "106513522",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Formation of Joint Venture",
+    "doc_id": "106513538",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — Result Release in relation to the Unaudited Financial Results for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106513597",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Incorporation — Incorporation of DOMS FOUNDATION",
+    "doc_id": "106562569",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "General Updates — Disclosure of Events/ Information under Regulation 30 of SEBI LODR Regulations, 2015",
+    "doc_id": "106563128",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Acquisition — update on Acquisition",
+    "doc_id": "106575375",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — DOMS Industries Limited has submitted to the Exchange, the Audited Financial Results for the financial year ended March 31, 2026.",
+    "doc_id": "106627968",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106628062",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a Result Release in relation to the Audited Financial Results for the financial year ended March 31, 2026",
+    "doc_id": "106628106",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — disclosure of Events/ Information under Regulation 30 of SEBI LODR Regulations, 2015",
+    "doc_id": "106631435",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Memorandum of Understanding/Agreements — Disclosure of Events/ Information under Regulation 30 of SEBI LODR Regulations, 2015",
+    "doc_id": "106660409",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — Intimation of Press Release by FILA, Foreign Corporate Promoter of the Company",
+    "doc_id": "106667161",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — Disclosure Of Events/Information Under Regulation 30 Of SEBI LODR Regulations, 2015",
+    "doc_id": "106680164",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Disclosure of Events/ Information under Regulation 30 of SEBI LODR Regulations, 2015",
+    "doc_id": "106683830",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — Disclosure of Events/ Information under Regulation 30 of SEBI LODR Regulations, 2015",
+    "doc_id": "106707625",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — DOMS Industries Limited has submitted to the Exchange, Unaudited (Standalone and Consolidated) Financial Results for the quarter ended June 30, 2026",
+    "doc_id": "106722335",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Result Release in relation to the Unaudited (Standalone and Consolidated) Financial Results for the quarter ended June 30, 2026\".",
+    "doc_id": "106722468",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Annual General Meeting of the Company proposed to be held on September 03, 2026",
+    "doc_id": "106735536",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Letter to Shareholders for providing weblink of Annual Report for the financial year 2025-26",
+    "doc_id": "106740109",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — Managing Director Speech Delivered at 20th Annual General Meeting of the Company",
+    "doc_id": "106768849",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — Disclosure of Events/ Information under Regulation 30 of SEBI LODR Regulations, 2015",
+    "doc_id": "106800681",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Acquisition — Incorporation of Wholly Owned Subsidiary",
+    "doc_id": "106827106",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — DOMS Industries Limited has submitted to the Exchange about Unaudited Financial Results for the quarter and six months ended September 30, 2026",
+    "doc_id": "106840351",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Resignation — Resignation of Mr. Mitesh Padia as Company Secretary & Compliance Officer of the Company w.e.f. December 31, 2026.",
+    "doc_id": "106840451",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a Result Release in relation to the Unaudited Financial Results for the quarter and six months ended September 30, 2026",
+    "doc_id": "106840524",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106840637",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "DOMS Industries makes and sells stationery and art materials, mainly under the DOMS brand, through a largely general-trade network in India. Its products are pencils, colour pencils, erasers, pens, paper stationery, kits, adhesives and back-to-school items. It also sells baby diapers and wipes through its 51.8% subsidiary Uniclan (Wowper brand). Uniclan had FY26 revenue of about ₹203 crore against consolidated revenue of ₹2,326.4 crore, about 8.7%. In Q2 FY27, 86.6% of gross product sales of ₹690.2 crore were domestic and the rest were exports, including to its promoter F.I.L.A.'s group. General trade was 75% of gross product sales that quarter. Sales for the last four quarters were ₹2,535 crore. Q2 FY27 EBITDA margin fell to 12.4% from 17.5% a year earlier because of raw-material inflation linked to the West Asia conflict.",
+  "new": [
+   {
+    "name": "Reynolds pen brand (asset and brand acquisition)",
+    "kind": "acquisition",
+    "what": "DOMS bought the Reynolds brand from the Newell group, together with its moulds, assembly machines, sales team and contracts, but not its factory. The deal closed on 1 July 2026. The moulds were moved to Umbergaon, and production of Reynolds pens such as Brite and 045 has started in the new plant. Revenue is expected from Q3 FY27, gaining momentum in Q4 FY27. Reynolds gives DOMS a second brand in the ₹10–₹100 pen segment, where DOMS has mainly sold ₹5 and ₹10 pens.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Agreement signed 10 June 2026; completed 1 July 2026; own production started around Q2–Q3 FY27",
+    "numbers": {
+     "revenue_cr": 135,
+     "revenue_period": "FY26, under the previous owner (stated as ₹130–140 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 31.45,
+     "target": "probably by FY29, Reynolds brand should be contributing close to 10% of the company's overall revenues",
+     "market": "pens in the INR10 to INR100 price segment (no size stated)"
+    },
+    "numbers_note": "The ₹135 crore is the midpoint of the stated ₹130–140 crore and was earned under Newell, not DOMS. The consideration of US$3.7 million is converted at the default ₹85 per US$, giving about ₹31.45 crore; it excludes inventory.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management's stated target is close to 10% of company revenue by FY29. However, the CFO says Reynolds adds no fresh capacity and replaces DOMS-branded pen output, so most of this is a shift in brand mix rather than extra sales.",
+    "earnings_effect": "The transferred sales team cost about 0.5–1% of quarterly sales in Q2 FY27, before matching revenue arrived, which weighed on margins. Management wants Reynolds to reach the group's roughly 16% EBITDA margin, and expects slightly higher average selling prices.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And given this, we believe that in a short period of time in the near term, probably by FY29, Reynolds brand should be contributing close to 10% of the company's overall revenues."
+     },
+     {
+      "doc": "T1",
+      "quote": "We've already started production for some of the most fast-moving Reynolds products like Brite and 045."
+     },
+     {
+      "doc": "T1",
+      "quote": "because Reynolds is not going to add to any fresh capacity. It is going to be a replacement."
+     }
+    ],
+    "watch": "It is unproven whether Reynolds pens made by DOMS sell well enough to justify the brand, and because they use the same capacity they may cannibalise DOMS-branded pens rather than add to sales."
+   },
+   {
+    "name": "50-acre greenfield manufacturing complex at Umbergaon",
+    "kind": "capacity",
+    "what": "DOMS is building a roughly 50-acre plant planned to have about nine production buildings. Eventually this would roughly double its existing manufacturing area of about 2 million sq ft. The first building, of about 170,000 sq ft, was commissioned in Q2 FY27 for pens. Wooden pencil and further office-supply capacity are due before March 2027, and other buildings are being fitted out. Management has said for years that growth follows capacity, and its core lines ran at over 95% utilisation.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Land bought January 2023; first building commissioned Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 925,
+     "target": "total capex would be close to INR850 crores to INR1,000 crores; targeted INR3 of sales per rupee of capex after 18–24 months of ramp-up; wooden pencil capacity from about 5.8 million to about 8 million pieces a day",
+     "market": null
+    },
+    "numbers_note": "The ₹925 crore is the midpoint of the stated ₹850–1,000 crore total project cost; part of it was spent earlier from IPO money. Company-wide FY27 capex is over ₹200 crore in H1 plus ₹100–125 crore in H2.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "At the stated ₹850–1,000 crore project cost and the stated target of ₹3 of sales per rupee invested, full ramp-up implies capacity for sales comparable to today's ₹2,535 crore annual sales. Full construction is said to take about three more years, and the plant makes existing product lines.",
+    "earnings_effect": "Management says it uses the same cost-sheet margin philosophy for the plant. It is driving higher depreciation and debt now: depreciation hit Q1 PAT, and debt has roughly doubled to about ₹200 crore and may rise further.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This building is dedicated to our office supplies business, primarily for pen manufacturing under the Reynolds brand with revenue contribution expected from Q3 FY27 onwards."
+     },
+     {
+      "doc": "T3",
+      "quote": "So Priyank bhai, this entire project of 45 acres starting from the land that we purchased to full development of the construction and full development of plant and machinery, the total capex would be close to INR850 crores to INR1,000 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, Rahul, firstly, historically, we've always targeted that for every rupee that we invest in capital expenditure, we should be able to generate INR3 of sales."
+     }
+    ],
+    "watch": "Construction has already slipped, from Q4 FY26 possession to Q2 FY27, and the pencil-first plan was reversed to pens-first, so the speed of ramp-up and of debt reduction is unproven."
+   },
+   {
+    "name": "Ballpoint pens / writing instruments",
+    "kind": "product",
+    "what": "DOMS entered refill ballpoint pens only in June 2023. Pens are now the main driver of its office-supplies category, which an analyst on the Q2 FY26 call put at about 80% year-on-year growth. Pen capacity was about 3–3.25 million a day in November 2025, with a target of about 5 million a day including exam pens. The new plant's first building is dedicated to writing instruments. Highlighters were added in FY25.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "June 2023",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "combined capacity for pens ... close to 5 million pens a day (stated for end of FY26)",
+     "market": null
+    },
+    "numbers_note": "The documents give no pen revenue figure. The roughly 80% office-supplies growth for Q2 FY26 was stated by an analyst and was not contradicted.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity in pens per day is stated, but no revenue or share figure is given for pens or office supplies in a readable form, so the size cannot be set against ₹2,535 crore sales.",
+    "earnings_effect": "Management says pens carry a margin profile similar to the rest of the business. Pens are polymer-heavy and therefore hit hardest by the current crude-linked inflation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "the first ballpoint pen with refills that we introduced were in June of 2023."
+     },
+     {
+      "doc": "T5",
+      "quote": "So today, we should be close to about 3 million to 3.25 million pens a day in terms of our pen manufacturing capacity."
+     }
+    ],
+    "watch": "Pens is a highly penetrated category and DOMS is a late entrant, so share gains depend on product launches and capacity while polymer costs squeeze margins."
+   },
+   {
+    "name": "In-house pen tip manufacturing",
+    "kind": "technology",
+    "what": "DOMS has always bought ballpoint tips from third parties. It is now installing a Swiss-imported tip line, with more machines ordered. This backward integration is meant to give control over tip quality and types.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Machines ordered in FY26; installation under way in Q1–Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "manufacture at least about 30% to 40% of tip requirements in-house going forward",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Tips are for captive use, and the documents mention no outside sales of tips.",
+    "earnings_effect": "Management says the integration will not raise margins significantly because the benefit will be passed to the channel or consumers.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "a lot more machines are going to come in, which will help us to manufacture at least about 30% to 40% of tip requirements in-house going forward."
+     }
+    ],
+    "watch": "It is unproven whether the tips match purchased quality at scale."
+   },
+   {
+    "name": "Baby hygiene (Uniclan / Wowper diapers and wipes)",
+    "kind": "business_line",
+    "what": "DOMS bought 51.8% of Uniclan Healthcare in 2024, giving it a baby-diaper business sold heavily through e-commerce, with about 35% of segment sales online. It has added a diaper line, a wet-wipes line and traded flat diapers. Uniclan grew 21.5% in Q2 FY27, but its margin fell to 6.4% from 8.1% because diaper raw materials are crude-linked.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Acquired 2024",
+    "numbers": {
+     "revenue_cr": 203,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 8.7,
+     "growth_pct": 21.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "maintain a growth of close to 20%; margins of around 8% to 10% for this business segment in the longer term",
+     "market": null
+    },
+    "numbers_note": "The 8.7% share is ₹203 crore divided by FY26 consolidated revenue of ₹2,326.4 crore. The 21.5% growth is for Q2 FY27.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "FY26 revenue of ₹203 crore is about 8.7% of company sales. The stated ~20% growth target is close to the group's 18–20% guidance, so its share should stay roughly where it is.",
+    "earnings_effect": "This business has a lower margin than the core: a targeted 8–10% EBITDA margin versus about 17% historically for stationery. Higher Uniclan contribution has already diluted consolidated margin.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, FY26 on a full year basis, we've done a revenue of around INR203 crores at Uniclan."
+     },
+     {
+      "doc": "T1",
+      "quote": "Uniclan, which is majorly our baby hygiene business, they reported a revenue growth of 21.5%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Hence, we've seen the EBITDA margins come down from 8.1% in the previous year quarter to 6.4%."
+     }
+    ],
+    "watch": "The business is seasonal, crude-sensitive and low-margin, and any capex for growth beyond FY28 is still to be decided with Uniclan's promoters."
+   },
+   {
+    "name": "JV with Seven SpA for premium backpacks",
+    "kind": "partnership",
+    "what": "DOMS is forming a 50:50 joint venture with Seven SpA, an Italian backpack maker majority-owned by F.I.L.A. Seven had revenue of about €90 million in 2024. The JV is to make premium backpacks and bags in Umbergaon, first for Seven's and FILA's global requirements and later for a niche Indian market. DOMS Seven Private Limited was incorporated as a wholly owned subsidiary on 22 October 2026, and Seven is due to join it. The completion deadline has been extended twice, now to 31 January 2027.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval 30 January 2026; JV company incorporated 22 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 15,
+     "target": "achieving a 3x to a 4x sort of gross fixed asset turnover is something which is achievable",
+     "market": "Seven generated revenues of close to EUR90 million in 2024 (Seven's own sales, not the JV's)"
+    },
+    "numbers_note": "The ₹15 crore is the approved total investment of up to that amount by both partners together. Management says it has no revenue projection.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management states no revenue projection. The only sizing given is up to ₹15 crore of initial investment, which at the stated 3–4x asset turn would be small against ₹2,535 crore; the eventual size depends on how much of Seven's roughly €90 million in sales moves to India.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The primary objective of the JV would be to manufacture and supply backpacks, bags and pencil cases targeting the premium segment."
+     },
+     {
+      "doc": "F025",
+      "quote": "Accordingly, the said transaction will be completed on or before January 31, 2027."
+     }
+    ],
+    "watch": "The JV has been delayed twice, and management says DOMS will have to prove itself before Seven shifts production from Italy and China."
+   },
+   {
+    "name": "School bags and back-to-school range (Skido, pencil boxes)",
+    "kind": "product",
+    "what": "Through Skido Industries (51% owned since 2024), DOMS now makes DOMS-branded school bags for the mass market and bags for its kits. It has also started making metal and other pencil boxes for children. The CFO cited the back-to-school category as a strong contributor in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Skido acquired 2024; bags launched at end of the FY25 back-to-school season",
+    "numbers": {
+     "revenue_cr": 14,
+     "revenue_period": "FY26 (Skido)",
+     "share_of_sales_pct": null,
+     "growth_pct": 55,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 55% growth is Skido's FY26 revenue rising from ₹9 crore to ₹14 crore. Q4 FY26 Skido revenue was ₹4.5 crore against ₹2.8 crore a year earlier.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Skido's ₹14 crore is about 0.6% of ₹2,535 crore in sales; new land and a factory are planned, but no target is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "For a full year sort of a basis, if you look, the revenues increased from INR9 crores to INR14 crores."
+     },
+     {
+      "doc": "T4",
+      "quote": "we have recently commenced manufacturing and supply of vibrant metal pencil boxes designed specifically for kids."
+     }
+    ],
+    "watch": "The business is still very small, and management says it is still learning it."
+   },
+   {
+    "name": "New product categories: adhesives, mechanical pencils, highlighters",
+    "kind": "product",
+    "what": "Over the last two years DOMS has added mechanical pencils (Q2 FY26), highlighters (end FY25) and an expanded adhesives range backed by new capacity. Management names adhesives as one of the key growth drivers for FY27, alongside office supplies and paper stationery.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY25–FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, share or capacity figures are given for these products.",
+    "earnings_effect": "Management says margins are similar across its products.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "we've launched mechanical pencils, which were launched in Q2 FY'26, and they've got a good reception from the market."
+     },
+     {
+      "doc": "T3",
+      "quote": "another category within the office supplies broad category was highlighters, again, a product which we launched towards the end of last financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "We also saw strong momentum in our hobby and craft portfolio, supported by an expanded range of adhesive products"
+     }
+    ],
+    "watch": "These are extensions within existing categories, and their contribution is not disclosed."
+   },
+   {
+    "name": "DOMS-branded exports into new countries via FILA distribution",
+    "kind": "geography",
+    "what": "Under its distribution agreement with FILA, DOMS-branded products have begun shipping to Chile, Mexico, Canada, Europe, Turkey, South Africa and Australia, with repeat orders reported from Chile. These sales come on top of DOMS's established OEM exports to FILA group companies.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "for the full year, exports should be around 13% to 15% of our overall sales (all exports, FY27)",
+     "market": null
+    },
+    "numbers_note": "The target covers all exports, not only the new countries.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Exports as a whole are guided at 13–15% of sales, but the new-country portion is not quantified.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Additionally, our distribution agreement with FILA has yielded positive results with initiation of exports of DOMS' branded stationery products to countries like Chile, Mexico, Canada, Europe, Turkey, South Africa and Australia."
+     }
+    ],
+    "watch": "Exports were flat in Q1 FY27 because of West Asia logistics problems and weak European demand, and the company says it prioritises the domestic market when capacity is short."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-01",
+    "kind": "acquisition",
+    "with": "Newell group sellers (Reynolds Pens India, Sanford L.P., Luxembourg Brands and others)",
+    "what": "Itemised purchase of the Reynolds brand, its trademarks, patents and designs, moulds and machinery, contracts and the sales team",
+    "opens": "A second pen brand in the ₹10–₹100 segment and a vehicle for other office products",
+    "value_cr": 31.45,
+    "doc": "F015",
+    "quote": "The aggregate consideration for the transaction is US$ 3,700,000"
+   },
+   {
+    "date": "2026-01-30",
+    "kind": "joint_venture",
+    "with": "Seven SpA (a F.I.L.A. group company)",
+    "what": "A 50:50 JV, through DOMS Seven Private Limited, to make premium backpacks, bags and pencil cases",
+    "opens": "OEM backpack exports for FILA and Seven globally, and a premium bag range in India",
+    "value_cr": 15,
+    "doc": "T4",
+    "quote": "is basically a total investment of upto INR15 crores by both partners in proportion to their shareholding in the JV company."
+   },
+   {
+    "date": "2026-03-31",
+    "kind": "acquisition",
+    "with": "Existing shareholders of Pioneer Stationery",
+    "what": "Bought a further 6.5% of the paper-stationery subsidiary, taking DOMS's holding to 64.0%",
+    "opens": "A larger share of an existing paper-stationery subsidiary; nothing new",
+    "value_cr": 5.54,
+    "doc": "F010",
+    "quote": "The Company has purchased the remaining 3,900 Equity Shares from certain existing shareholders of Pioneer, for a total consideration of ₹ 5,53,80,000"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "F.I.L.A. group",
+    "what": "A distribution arrangement for DOMS-branded products in FILA's markets",
+    "opens": "New export countries in the Americas, Europe, Africa and Australia",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Additionally, our distribution agreement with FILA has yielded positive results with initiation of exports of DOMS' branded stationery products to countries like Chile, Mexico, Canada, Europe, Turkey, South Africa and Australia."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Crude-linked raw-material inflation from the West Asia conflict, at about 15% on the input basket and still rising in October 2026",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The raw material pricing are at probably its peak since the time this West Asian conflict has started."
+   },
+   {
+    "condition": "Geopolitical disruption to export routes and markets, including Bangladesh and West Asia",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So now because of the geopolitical condition in Bangladesh, sales to Bangladesh have been impacted."
+   },
+   {
+    "condition": "GST cut to 0% on core stationery, covering about 45% of DOMS's sales, narrowing the gap with unorganised players",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "Furthermore, the GST rate reduction on some of our core products creates a level playing field between organized and unorganized players, providing better market penetration opportunities and shift in demand towards branded products."
+   },
+   {
+    "condition": "Removal of high US tariffs that had cut wooden-pencil exports to FILA's US entity",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "But having said that, the outlook with now tariffs being done away with, our entity, FILA Group entity in US also recalibrating their pricing structures, we believe this business to pick momentum again."
+   },
+   {
+    "condition": "Rupee weakness against the Chinese yuan making competing imports dearer",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "The currency fluctuation probably has made imports slightly expensive."
+   }
+  ],
+  "summary": "DOMS remains mainly a pencil and scholastic-stationery maker. What is new is a push into writing instruments, a baby-diaper business, and a large new plant. The largest new element by sales is Uniclan's baby hygiene business, at about ₹203 crore in FY26 or roughly 9% of sales. It grows about 20% a year but targets only an 8–10% margin, so it dilutes group margins. The 1 July 2026 purchase of the Reynolds brand for about US$3.7 million brings a brand that sold ₹130–140 crore under its previous owner. Management targets Reynolds at close to 10% of revenue by FY29, but says it mainly replaces DOMS-branded pens in the same capacity rather than adding volume. The roughly 50-acre greenfield plant (₹850–1,000 crore total cost, first building running since Q2 FY27) could at the stated ₹3-per-rupee asset turn eventually support sales comparable to today's ₹2,535 crore. It is, however, capacity for existing products, and it is raising depreciation and debt. Smaller items are the delayed Seven SpA backpack JV (up to ₹15 crore, deadline January 2027), Skido bags (₹14 crore), in-house pen tips, and new FILA export markets. The latest call also changed the plan: the new plant now starts with pens instead of pencils, as the February 2026 call had said. The overriding issue now is about 15% raw-material inflation, which has cut EBITDA margin to 12.4% from about 17%. Management asks for a couple of quarters' patience before larger price rises, so the margin recovery and Reynolds' ramp-up remain unproven.",
+  "nothing_new_because": null
+ }
+}
