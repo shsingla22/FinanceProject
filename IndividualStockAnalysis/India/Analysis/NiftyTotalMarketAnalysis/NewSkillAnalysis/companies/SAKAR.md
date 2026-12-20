@@ -180,7 +180,7 @@ From the documents:
 - *call of 17 Feb 2026* — “Because getting a slot to apply for the MAs is basically the challenge in Europe presently.”
 - *call of 22 May 2026* — “The second part is that yes, obviously if something is happening there in Middle East, the impact may come over indirectly to us in terms of API or logistic or something else.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

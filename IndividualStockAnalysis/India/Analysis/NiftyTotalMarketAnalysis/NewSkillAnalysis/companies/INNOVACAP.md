@@ -126,7 +126,7 @@ From the documents:
 - *call of 14 May 2026* — “And definitely, those who are complying will be in an advantage phase that I can say.”
 - *call of 14 May 2026* — “This time, demand is increasing at a normal growth rate or normal pace, there are some disruptions on the supply side.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 88% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 88% have a condition working for them that is at least moderate.
 
 ## Management
 

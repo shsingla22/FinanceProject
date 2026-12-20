@@ -202,7 +202,7 @@ From the documents:
 - *call of 4 Feb 2026* — “generic product for SEMA is launched, it would also improve the access and the market will expand.”
 - *call of 5 May 2026* — “more than $320 billion patented drugs are losing LOE by 2035”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

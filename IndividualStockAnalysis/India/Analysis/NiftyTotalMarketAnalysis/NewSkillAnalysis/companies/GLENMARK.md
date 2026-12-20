@@ -202,7 +202,7 @@ From the documents:
 - *filing of 23 Sep 2026* — “Glenmark Pharmaceuticals Ltd (Glenmark), a research-led, global pharmaceutical company today announced that it has received the Establishment Inspection Report (EIR) from the U.S. Food and Drug Administration (U.S. FDA) for its formulations manufacturing facility in Goa, India with a Voluntary Action Indicated (VAI) status.”
 - *filing of 1 Apr 2026* — “passed under relevant provisions of the Central Goods and Services Tax Act, 2017 for the period FY 2019-20 and 2020-21 demanding GST amount along with interest and penalty.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

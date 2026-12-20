@@ -194,7 +194,7 @@ From the documents:
 - *call of 3 Jun 2026* — “On the CDMO side, we continue to see robust customer engagement supported by global China Plus One outsourcing trend, which is driving innovators to increasingly diversify supply chain towards India.”
 - *call of 3 Jun 2026* — “The U.S. FDA is looking at companies with a far tougher lens than what they were a year or 2 years ago.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

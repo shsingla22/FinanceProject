@@ -161,7 +161,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “Frequent and ad hoc changes to drug pricing regulations, such as those governed by the National List of Essential Medicines (NLEM) and the Drug Price Control Order (DPCO), create uncertainty and risk in long-term investment planning, R&D efforts, and product launches.”
 - *annual report, year to 31 Mar 2026* — “market saturation and price competition in generic formulations are expected to rise.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

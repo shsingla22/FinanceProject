@@ -1,6 +1,6 @@
 # What is new — company by company
 
-**1,254 companies** (the Nifty Total Market and the 1,250 largest by market value), judged on **15 Dec 2026**. **1,250 were read by claude-opus-5-5 (961) and claude-fable-5-2 (289)**: every call transcript of the last year, the two latest presentations and the year's filings of each — to find what is genuinely new and how much it can add to the business. Built from *New*: "It takes something new to produce a startling advance in the price of a stock."
+**1,255 companies** (the Nifty Total Market and the 1,250 largest by market value), judged on **15 Dec 2026**. **1,251 were read by claude-opus-5-5 (962) and claude-fable-5-2 (289)**: every call transcript of the last year, the two latest presentations and the year's filings of each — to find what is genuinely new and how much it can add to the business. Built from *New*: "It takes something new to produce a startling advance in the price of a stock."
 
 The findings come first; the rating is at the end and is built from them.
 
@@ -8,14 +8,14 @@ The findings come first; the rating is at the end and is built from them.
 
 |  | Count |
 |---|---:|
-| Companies read | 1,250 |
-| … with at least one new thing | 1,235 |
-| … with a new thing that can reach 10% or more of sales | 796 |
-| … entering a business new to the company | 867 |
-| New things in all | 7,754 — new product 1873, new business line 1633, new capacity 1308, new geography 783, new kind of customer 577, acquisition 521, new technology 518, partnership 374, order win 167 |
+| Companies read | 1,251 |
+| … with at least one new thing | 1,236 |
+| … with a new thing that can reach 10% or more of sales | 797 |
+| … entering a business new to the company | 868 |
+| New things in all | 7,764 — new product 1876, new business line 1634, new capacity 1310, new geography 785, new kind of customer 577, acquisition 522, new technology 519, partnership 374, order win 167 |
 | Companies with a stated order book | 264 |
-| Orders named; and those 5% or more of a year's sales | 3,057; 716 |
-| Joint ventures, partnerships, tie-ups and acquisitions | 4,042 |
+| Orders named; and those 5% or more of a year's sales | 3,059; 716 |
+| Joint ventures, partnerships, tie-ups and acquisitions | 4,046 |
 | Companies with a strong condition working for them | 545 |
 
 ## 2. The largest new things
@@ -105,7 +105,7 @@ New things already selling or with orders in hand, that can reach 10% or more of
 | [GRM OVERSEAS LIMITED](companies/GRMOVER.md) | GRMOVER | India packaged-staples business under the 10X brand | new business line | already significant | ₹740 cr (FY26); 46% of sales | over 25% of sales | It was already 46% of FY26 revenue and ₹381 crore of ₹880 crore total income (about 43%) in H1 FY27. Management targets ₹2,000 crore of a ₹3,500 crore total in FY28, or 57%. |
 | [PSP PROJECTS LIMITED](companies/PSPPROJECT.md) | PSPPROJECT | Adani Group as promoter and captive anchor customer on a cost-plus model | new kind of customer | already significant | 45% of sales; order book ₹9,229 cr | over 25% of sales | Group projects are 72% of the ₹12,872 crore order book (₹9,229 crore), and management says the book will be executed in 2.5 to 3 years. That points to group work being well over a quarter of sales. |
 
-*The first 80 of 836; all are in `_new_things.csv`.*
+*The first 80 of 837; all are in `_new_things.csv`.*
 
 ## 3. Entering something new — early
 
@@ -191,10 +191,10 @@ Businesses, markets and technologies new to the company that are announced, bein
 | [ANLON HEALTHCARE LIMITED](companies/AHCL.md) | AHCL | Loxoprofen topical gel for India | being built | no figure given | 10–25% of sales | There is no approval yet, and a pan-India consumer brand needs marketing and distribution the company has never built. |
 | [Amara Raja Energy & Mobility Ltd.](companies/ARE&M.md) | ARE&M | Battery energy storage systems (BESS) integration plant | being built | no figure given | 10–25% of sales | There are no customer orders or an order book stated yet. Imported cells leave a 10-15% cost disadvantage against Chinese systems, and several competitors are adding capacity. |
 | [ARVIND SMARTSPACES LTD](companies/ARVSMART.md) | ARVSMART | Entry into Mumbai (MMR) apartments and society redevelopment | being built | no figure given | 10–25% of sales | No Mumbai project has launched yet. Approvals may push launches into Q4 or later, and the brand is untested against large incumbent developers in Mumbai. |
-| [Balrampur Chini Mills Ltd.](companies/BALRAMCHIN.md) | BALRAMCHIN | 80,000 TPA Poly Lactic Acid (PLA) bioplastic plant | being built | no figure given | 10–25% of sales | This is a new chemistry business: yields, conversion costs, quality, customer adoption and the pan masala mandate are all unproven, and management has asked for six months' patience before giving … |
-| [DDEV PLASTIKS IND LTD](companies/DDEVPLSTIK.md) | DDEVPLSTIK | Battery Energy Storage Systems (BESS) assembly | being built | no figure given | 10–25% of sales | The plant is not built and there are no orders. Timelines have slipped three times in a year. The business is cell-import assembly in a field where management itself says competition 'is coming up in … |
+| [Bajaj Healthcare Limited](companies/BAJAJHCARE.md) | BAJAJHCARE | Peptide API plant (Semaglutide and other peptides) | being built | no figure given | 10–25% of sales | The plant has already slipped a year, needs customer approvals after start-up, and enters a Semaglutide market that many Indian companies are crowding into. |
+| [Bajaj Healthcare Limited](companies/BAJAJHCARE.md) | BAJAJHCARE | Oncology API plant (backward integration for Bajaj Oncocare and CDMO) | being built | no figure given | 10–25% of sales | Management gave no figure for current Oncocare sales, so the ₹200 crore target cannot be checked against a base, and the first year is only approvals. |
 
-*The first 80 of 1253; all are in `_new_things.csv`.*
+*The first 80 of 1257; all are in `_new_things.csv`.*
 
 ## 4. Themes across companies
 
@@ -675,7 +675,7 @@ Financial firms, along with an airline and a ship lessor, are setting up GIFT Ci
 | [UCO Bank](companies/UCOBANK.md) | UCOBANK | GIFT City IFSC Banking Unit | launched, still small | cannot be sized from the documents |
 | [UTI Asset Management Company Ltd.](companies/UTIAMC.md) | UTIAMC | UTI International: new fund launches, alliance-led expansion and GIFT City retail licence | being built | 2–5% of sales |
 
-### Peptide and GLP-1 drugs and their supply chain — 43 companies
+### Peptide and GLP-1 drugs and their supply chain — 44 companies
 
 Companies are launching generic semaglutide and other GLP-1 drugs, building peptide APIs and CDMO capacity, and supplying pens, cartridges, solvents, resins and process equipment for these drugs.
 
@@ -688,6 +688,7 @@ Companies are launching generic semaglutide and other GLP-1 drugs, building pept
 | [Anthem Biosciences Ltd.](companies/ANTHEM.md) | ANTHEM | Unit 3 (Neo Anthem) ramp-up: peptides, high-potent/oncology and pilot plant | growing fast | 10–25% of sales |
 | [Anthem Biosciences Ltd.](companies/ANTHEM.md) | ANTHEM | Generic semaglutide (GLP-1) API for Indian formulators | being built | cannot be sized from the documents |
 | [Alembic Pharmaceuticals Ltd.](companies/APLLTD.md) | APLLTD | Peptide / GLP-1 development programme | being built | cannot be sized from the documents |
+| [Bajaj Healthcare Limited](companies/BAJAJHCARE.md) | BAJAJHCARE | Peptide API plant (Semaglutide and other peptides) | being built | 10–25% of sales |
 | [Biocon Ltd.](companies/BIOCON.md) | BIOCON | Generic liraglutide (GLP-1 peptide) | launched, still small | cannot be sized from the documents |
 | [Biocon Ltd.](companies/BIOCON.md) | BIOCON | Generic semaglutide | being built | cannot be sized from the documents |
 | [Blue Jet Healthcare Ltd.](companies/BLUEJET.md) | BLUEJET | Peptide fragments and GLP-1 linked intermediates | first orders | cannot be sized from the documents |
@@ -736,6 +737,56 @@ Companies are launching generic semaglutide and other GLP-1 drugs, building pept
 | [Torrent Pharmaceuticals Ltd.](companies/TORNTPHARM.md) | TORNTPHARM | Semaglutide (oral and injectable) launch, including Semalix disposable pens | launched, still small | cannot be sized from the documents |
 | [Wockhardt Ltd.](companies/WOCKPHARMA.md) | WOCKPHARMA | Next-generation insulin analogues and semaglutide pipeline | being built | cannot be sized from the documents |
 | [Zydus Lifesciences Ltd.](companies/ZYDUSLIFE.md) | ZYDUSLIFE | Semaglutide injection in a reusable multi-dose pen (India, then 20-plus markets) | launched, still small | cannot be sized from the documents |
+
+### Contract development and manufacturing (CDMO) for innovators — 34 companies
+
+Pharma, chemical and agrochemical companies are building CDMO and custom-synthesis businesses that make molecules for global innovator companies under long-term contracts.
+
+| Company | Symbol | Its new thing | Stage | Can become |
+|---|---|---|---|---|
+| [Aarti Pharmalabs Ltd.](companies/AARTIPHARM.md) | AARTIPHARM | CDMO/CMO scale-up toward ₹1,000 crore | growing fast | 10–25% of sales |
+| [Aarti Pharmalabs Ltd.](companies/AARTIPHARM.md) | AARTIPHARM | Atali Block 2 dedicated CDMO block | being built | 5–10% of sales |
+| [Acutaas Chemicals Ltd.](companies/ACUTAAS.md) | ACUTAAS | Innovator CDMO business (anchor oncology intermediate plus a basket of contracts) | already significant | over 25% of sales |
+| [Acutaas Chemicals Ltd.](companies/ACUTAAS.md) | ACUTAAS | New CDMO molecules beyond the anchor product | first orders | 10–25% of sales |
+| [ANLON HEALTHCARE LIMITED](companies/AHCL.md) | AHCL | CDMO – three molecules for two global innovators | being built | cannot be sized from the documents |
+| [Akums Drugs and Pharmaceuticals Ltd.](companies/AKUMS.md) | AKUMS | European CDMO supply contract (Plant 2, oral liquids) | first orders | 5–10% of sales |
+| [Akums Drugs and Pharmaceuticals Ltd.](companies/AKUMS.md) | AKUMS | Regulated-market CDMO pipeline beyond the European contract | being built | cannot be sized from the documents |
+| [Alivus Life Sciences Ltd.](companies/ALIVUS.md) | ALIVUS | CDMO (contract development and manufacturing) ramp-up | growing fast | 10–25% of sales |
+| [Aurobindo Pharma Ltd.](companies/AUROPHARMA.md) | AUROPHARMA | A1 Biochem acquisition (contract research, to build a small-molecule CRDMO) | launched, still small | under 2% of sales |
+| [Bajaj Healthcare Limited](companies/BAJAJHCARE.md) | BAJAJHCARE | Oncology API plant (backward integration for Bajaj Oncocare and CDMO) | being built | 10–25% of sales |
+| [Bajaj Healthcare Limited](companies/BAJAJHCARE.md) | BAJAJHCARE | Regulated-market API registrations (Europe CEPs, Korea KDMF, Brazil, Egypt) and UK/EU CDMO | first orders | cannot be sized from the documents |
+| [BHAGIRADHA CHEM & INDS L](companies/BHAGCHEM.md) | BHAGCHEM | Contract manufacturing / CDMO with innovator companies | being built | cannot be sized from the documents |
+| [Concord Biotech Ltd.](companies/CONCORDBIO.md) | CONCORDBIO | Fermentation CDMO for innovators | first orders | under 2% of sales |
+| [Coromandel International Ltd.](companies/COROMANDEL.md) | COROMANDEL | Fluorination chemistry launch plant and CDMO / specialty chemicals | being built | cannot be sized from the documents |
+| [Deepak Nitrite Ltd.](companies/DEEPAKNTR.md) | DEEPAKNTR | New specialty molecules, CDMO and R&D-led products (personal care, electronics, flow chemistry) | being built | cannot be sized from the documents |
+| [Divi's Laboratories Ltd.](companies/DIVISLAB.md) | DIVISLAB | Three dedicated custom synthesis projects backed by long-term supply commitments | first orders | 10–25% of sales |
+| [Dr. Reddy's Laboratories Ltd.](companies/DRREDDY.md) | DRREDDY | Contract development and manufacturing (Aurigene Pharmaceutical Services) | growing fast | 2–5% of sales |
+| [Gland Pharma Ltd.](companies/GLAND.md) | GLAND | Strategic CDMO partnership with a global pharmaceutical company | being built | 5–10% of sales |
+| [Godrej Industries Ltd.](companies/GODREJIND.md) | GODREJIND | Astec LifeSciences CDMO | launched, still small | under 2% of sales |
+| [GUJARAT THEMIS BIOSYN LTD](companies/GUJTHEM.md) | GUJTHEM | Acquisition of MicroBiopharm Japan (MBJ), a fermentation-based CDMO | already significant | over 25% of sales |
+| [HIKAL LIMITED](companies/HIKAL.md) | HIKAL | Animal Health CDMO business | growing fast | 10–25% of sales |
+| [HIKAL LIMITED](companies/HIKAL.md) | HIKAL | Multi-year agrochemical CDMO contract with a Europe-based global agrochemical company | first orders | 2–5% of sales |
+| [INSECTICIDES (I) LTD](companies/INSECTICID.md) | INSECTICID | Technical exports and contract manufacturing (CDMO) for overseas companies | first orders | 5–10% of sales |
+| [IOL CHEM AND PHARMA LTD](companies/IOLCP.md) | IOLCP | Dedicated specialty chemical plant under long-term tolling contract | first orders | 2–5% of sales |
+| [IOL CHEM AND PHARMA LTD](companies/IOLCP.md) | IOLCP | Pharmaceutical formulations CDMO (contract tablet manufacturing) | being built | 2–5% of sales |
+| [Jubilant Ingrevia Ltd.](companies/JUBLINGREA.md) | JUBLINGREA | CDMO and fine-chemicals molecule pipeline (incl. pharma innovators, personal care) | growing fast | 10–25% of sales |
+| [Jubilant Ingrevia Ltd.](companies/JUBLINGREA.md) | JUBLINGREA | Large agrochemical innovator CDMO contract (Bharuch plant) | first orders | 10–25% of sales |
+| [Jubilant Pharmova Ltd.](companies/JUBLPHARMA.md) | JUBLPHARMA | Custom API manufacturing for big pharma at Nanjangud | first orders | cannot be sized from the documents |
+| [Laurus Labs Ltd.](companies/LAURUSLABS.md) | LAURUSLABS | Small-molecule CDMO moving into commercial supply | already significant | over 25% of sales |
+| [Laurus Labs Ltd.](companies/LAURUSLABS.md) | LAURUSLABS | Animal health CDMO, with crop science behind it | launched, still small | cannot be sized from the documents |
+| [MOREPEN LAB. LTD](companies/MOREPENLAB.md) | MOREPENLAB | CDMO business built on a ₹825 crore global supply mandate | already significant | over 25% of sales |
+| [NACL INDUSTRIES LIMITED](companies/NACLIND.md) | NACLIND | Intermediates and contract manufacturing for multinationals | first orders | cannot be sized from the documents |
+| [Neuland Laboratories Ltd.](companies/NEULANDLAB.md) | NEULANDLAB | Commercial CMS (innovator CDMO) molecules becoming the main business | already significant | over 25% of sales |
+| [PI Industries Ltd.](companies/PIIND.md) | PIIND | Pharma CRDMO (PI Health Sciences) | launched, still small | 5–10% of sales |
+| [Sai Life Sciences Ltd.](companies/SAILIFE.md) | SAILIFE | End-to-end integrated strategic engagements with large pharma | first orders | cannot be sized from the documents |
+| [Sai Life Sciences Ltd.](companies/SAILIFE.md) | SAILIFE | Integrated discovery programmes for large pharma | first orders | cannot be sized from the documents |
+| [SAI PARENTERALS LIMITED](companies/SAIPARENT.md) | SAIPARENT | CDMO exports as the main business | already significant | over 25% of sales |
+| [Shilpa Medicare Ltd.](companies/SHILPAMED.md) | SHILPAMED | Specialty small-molecule CDMO (API CDMO, peptides, polymers) | growing fast | 5–10% of sales |
+| [SMS PHARMACEUTICALS LTD.](companies/SMSPHARMA.md) | SMSPHARMA | CDMO platform (SMS coLab Private Limited) | being built | cannot be sized from the documents |
+| [SOLARA ACTIVE PHA SCI LTD](companies/SOLARA.md) | SOLARA | CRAMS (contract research and manufacturing) and the Vizag plant repurposing | first orders | under 2% of sales |
+| [SYMBIOTEC PHARMALAB LTD](companies/SYMBIOTEC.md) | SYMBIOTEC | Fermentation CDMO for biomanufacturing at Ujjain (US alternative-protein customer) | first orders | 2–5% of sales |
+| [Tube Investments of India Ltd.](companies/TIINDIA.md) | TIINDIA | 3xper Innoventure – contract drug development and manufacturing (CDMO) | first orders | cannot be sized from the documents |
+| [Viyash Scientific Ltd.](companies/VIYASH.md) | VIYASH | CDMO and lifecycle-management supply to originators | growing fast | 5–10% of sales |
 
 ### Enterprise AI agents and platforms — 33 companies
 
@@ -791,54 +842,6 @@ IT services, software and BPO companies are launching their own agentic AI platf
 | [Wipro Ltd.](companies/WIPRO.md) | WIPRO | New AI services: AI data centers, AI foundry, physical AI, AI devices, frontier-model operations | first orders | cannot be sized from the documents |
 | [Wipro Ltd.](companies/WIPRO.md) | WIPRO | Wipro Intelligence platforms (WINGS, WeGA and industry platforms) | launched, still small | cannot be sized from the documents |
 | [Zaggle Prepaid Ocean Services Ltd.](companies/ZAGGLE.md) | ZAGGLE | Agentic AI accounts-payable and procure-to-pay deployments (Zoyer) | launched, still small | cannot be sized from the documents |
-
-### Contract development and manufacturing (CDMO) for innovators — 33 companies
-
-Pharma, chemical and agrochemical companies are building CDMO and custom-synthesis businesses that make molecules for global innovator companies under long-term contracts.
-
-| Company | Symbol | Its new thing | Stage | Can become |
-|---|---|---|---|---|
-| [Aarti Pharmalabs Ltd.](companies/AARTIPHARM.md) | AARTIPHARM | CDMO/CMO scale-up toward ₹1,000 crore | growing fast | 10–25% of sales |
-| [Aarti Pharmalabs Ltd.](companies/AARTIPHARM.md) | AARTIPHARM | Atali Block 2 dedicated CDMO block | being built | 5–10% of sales |
-| [Acutaas Chemicals Ltd.](companies/ACUTAAS.md) | ACUTAAS | Innovator CDMO business (anchor oncology intermediate plus a basket of contracts) | already significant | over 25% of sales |
-| [Acutaas Chemicals Ltd.](companies/ACUTAAS.md) | ACUTAAS | New CDMO molecules beyond the anchor product | first orders | 10–25% of sales |
-| [ANLON HEALTHCARE LIMITED](companies/AHCL.md) | AHCL | CDMO – three molecules for two global innovators | being built | cannot be sized from the documents |
-| [Akums Drugs and Pharmaceuticals Ltd.](companies/AKUMS.md) | AKUMS | European CDMO supply contract (Plant 2, oral liquids) | first orders | 5–10% of sales |
-| [Akums Drugs and Pharmaceuticals Ltd.](companies/AKUMS.md) | AKUMS | Regulated-market CDMO pipeline beyond the European contract | being built | cannot be sized from the documents |
-| [Alivus Life Sciences Ltd.](companies/ALIVUS.md) | ALIVUS | CDMO (contract development and manufacturing) ramp-up | growing fast | 10–25% of sales |
-| [Aurobindo Pharma Ltd.](companies/AUROPHARMA.md) | AUROPHARMA | A1 Biochem acquisition (contract research, to build a small-molecule CRDMO) | launched, still small | under 2% of sales |
-| [BHAGIRADHA CHEM & INDS L](companies/BHAGCHEM.md) | BHAGCHEM | Contract manufacturing / CDMO with innovator companies | being built | cannot be sized from the documents |
-| [Concord Biotech Ltd.](companies/CONCORDBIO.md) | CONCORDBIO | Fermentation CDMO for innovators | first orders | under 2% of sales |
-| [Coromandel International Ltd.](companies/COROMANDEL.md) | COROMANDEL | Fluorination chemistry launch plant and CDMO / specialty chemicals | being built | cannot be sized from the documents |
-| [Deepak Nitrite Ltd.](companies/DEEPAKNTR.md) | DEEPAKNTR | New specialty molecules, CDMO and R&D-led products (personal care, electronics, flow chemistry) | being built | cannot be sized from the documents |
-| [Divi's Laboratories Ltd.](companies/DIVISLAB.md) | DIVISLAB | Three dedicated custom synthesis projects backed by long-term supply commitments | first orders | 10–25% of sales |
-| [Dr. Reddy's Laboratories Ltd.](companies/DRREDDY.md) | DRREDDY | Contract development and manufacturing (Aurigene Pharmaceutical Services) | growing fast | 2–5% of sales |
-| [Gland Pharma Ltd.](companies/GLAND.md) | GLAND | Strategic CDMO partnership with a global pharmaceutical company | being built | 5–10% of sales |
-| [Godrej Industries Ltd.](companies/GODREJIND.md) | GODREJIND | Astec LifeSciences CDMO | launched, still small | under 2% of sales |
-| [GUJARAT THEMIS BIOSYN LTD](companies/GUJTHEM.md) | GUJTHEM | Acquisition of MicroBiopharm Japan (MBJ), a fermentation-based CDMO | already significant | over 25% of sales |
-| [HIKAL LIMITED](companies/HIKAL.md) | HIKAL | Animal Health CDMO business | growing fast | 10–25% of sales |
-| [HIKAL LIMITED](companies/HIKAL.md) | HIKAL | Multi-year agrochemical CDMO contract with a Europe-based global agrochemical company | first orders | 2–5% of sales |
-| [INSECTICIDES (I) LTD](companies/INSECTICID.md) | INSECTICID | Technical exports and contract manufacturing (CDMO) for overseas companies | first orders | 5–10% of sales |
-| [IOL CHEM AND PHARMA LTD](companies/IOLCP.md) | IOLCP | Dedicated specialty chemical plant under long-term tolling contract | first orders | 2–5% of sales |
-| [IOL CHEM AND PHARMA LTD](companies/IOLCP.md) | IOLCP | Pharmaceutical formulations CDMO (contract tablet manufacturing) | being built | 2–5% of sales |
-| [Jubilant Ingrevia Ltd.](companies/JUBLINGREA.md) | JUBLINGREA | CDMO and fine-chemicals molecule pipeline (incl. pharma innovators, personal care) | growing fast | 10–25% of sales |
-| [Jubilant Ingrevia Ltd.](companies/JUBLINGREA.md) | JUBLINGREA | Large agrochemical innovator CDMO contract (Bharuch plant) | first orders | 10–25% of sales |
-| [Jubilant Pharmova Ltd.](companies/JUBLPHARMA.md) | JUBLPHARMA | Custom API manufacturing for big pharma at Nanjangud | first orders | cannot be sized from the documents |
-| [Laurus Labs Ltd.](companies/LAURUSLABS.md) | LAURUSLABS | Small-molecule CDMO moving into commercial supply | already significant | over 25% of sales |
-| [Laurus Labs Ltd.](companies/LAURUSLABS.md) | LAURUSLABS | Animal health CDMO, with crop science behind it | launched, still small | cannot be sized from the documents |
-| [MOREPEN LAB. LTD](companies/MOREPENLAB.md) | MOREPENLAB | CDMO business built on a ₹825 crore global supply mandate | already significant | over 25% of sales |
-| [NACL INDUSTRIES LIMITED](companies/NACLIND.md) | NACLIND | Intermediates and contract manufacturing for multinationals | first orders | cannot be sized from the documents |
-| [Neuland Laboratories Ltd.](companies/NEULANDLAB.md) | NEULANDLAB | Commercial CMS (innovator CDMO) molecules becoming the main business | already significant | over 25% of sales |
-| [PI Industries Ltd.](companies/PIIND.md) | PIIND | Pharma CRDMO (PI Health Sciences) | launched, still small | 5–10% of sales |
-| [Sai Life Sciences Ltd.](companies/SAILIFE.md) | SAILIFE | End-to-end integrated strategic engagements with large pharma | first orders | cannot be sized from the documents |
-| [Sai Life Sciences Ltd.](companies/SAILIFE.md) | SAILIFE | Integrated discovery programmes for large pharma | first orders | cannot be sized from the documents |
-| [SAI PARENTERALS LIMITED](companies/SAIPARENT.md) | SAIPARENT | CDMO exports as the main business | already significant | over 25% of sales |
-| [Shilpa Medicare Ltd.](companies/SHILPAMED.md) | SHILPAMED | Specialty small-molecule CDMO (API CDMO, peptides, polymers) | growing fast | 5–10% of sales |
-| [SMS PHARMACEUTICALS LTD.](companies/SMSPHARMA.md) | SMSPHARMA | CDMO platform (SMS coLab Private Limited) | being built | cannot be sized from the documents |
-| [SOLARA ACTIVE PHA SCI LTD](companies/SOLARA.md) | SOLARA | CRAMS (contract research and manufacturing) and the Vizag plant repurposing | first orders | under 2% of sales |
-| [SYMBIOTEC PHARMALAB LTD](companies/SYMBIOTEC.md) | SYMBIOTEC | Fermentation CDMO for biomanufacturing at Ujjain (US alternative-protein customer) | first orders | 2–5% of sales |
-| [Tube Investments of India Ltd.](companies/TIINDIA.md) | TIINDIA | 3xper Innoventure – contract drug development and manufacturing (CDMO) | first orders | cannot be sized from the documents |
-| [Viyash Scientific Ltd.](companies/VIYASH.md) | VIYASH | CDMO and lifecycle-management supply to originators | growing fast | 5–10% of sales |
 
 ### Semiconductor materials, chemicals and equipment components — 31 companies
 
@@ -2224,7 +2227,7 @@ From the ManagementChange skill (its run of 17 Dec 2026, the year to 17 Dec 2026
 | [Siemens Ltd.](companies/SIEMENS.md) | SIEMENS | a promoter's exit |  | Siemens Energy Holding B.V. | 9 Dec 2025 |
 | [Sun Pharmaceutical Industries Ltd.](companies/SUNPHARMA.md) | SUNPHARMA | a promoter's exit |  | Sudhir, Raksha and Krishna Valia | 14 May 2026 |
 
-For the 502 companies that skill does not follow, this skill's own reading of filings finds a new chief executive or an open offer at 62: [ALEMBICLTD](companies/ALEMBICLTD.md), [ARVSMART](companies/ARVSMART.md), [ASTRAZEN](companies/ASTRAZEN.md), [BLISSGVS](companies/BLISSGVS.md), [BOSCH-HCIL](companies/BOSCH-HCIL.md), [BUILDPRO](companies/BUILDPRO.md), [CEIGALL](companies/CEIGALL.md), [CYIENTDLM](companies/CYIENTDLM.md), [DCAL](companies/DCAL.md), [DIAMONDYD](companies/DIAMONDYD.md), [EASEMYTRIP](companies/EASEMYTRIP.md), [FMGOETZE](companies/FMGOETZE.md), [FOSECOIND](companies/FOSECOIND.md), [GEOJITFSL](companies/GEOJITFSL.md), [GUJALKALI](companies/GUJALKALI.md), [GUJENERGY](companies/GUJENERGY.md), [GUJTHEM](companies/GUJTHEM.md), [HATHWAY](companies/HATHWAY.md), [HGS](companies/HGS.md), [HINDOILEXP](companies/HINDOILEXP.md), [HIRECT](companies/HIRECT.md), [HUHTAMAKI](companies/HUHTAMAKI.md), [IBULLSLTD](companies/IBULLSLTD.md), [IGPL](companies/IGPL.md), [INDOSTAR](companies/INDOSTAR.md), [INDOTECH](companies/INDOTECH.md), [ITDC](companies/ITDC.md), [JTEKTINDIA](companies/JTEKTINDIA.md), [KICL](companies/KICL.md), [KINGFA](companies/KINGFA.md), [KIRLOSIND](companies/KIRLOSIND.md), [KOLTEPATIL](companies/KOLTEPATIL.md), [KSHINTL](companies/KSHINTL.md), [KWIL](companies/KWIL.md), [MAHLOG](companies/MAHLOG.md), [MAITHANALL](companies/MAITHANALL.md), [MENONBE](companies/MENONBE.md), [NACLIND](companies/NACLIND.md), [NIBE](companies/NIBE.md), [NUCLEUS](companies/NUCLEUS.md), [PREMEXPLN](companies/PREMEXPLN.md), [PROTEAN](companies/PROTEAN.md), [RPGLIFE](companies/RPGLIFE.md), [SCILAL](companies/SCILAL.md), [SGFIN](companies/SGFIN.md), [SINDHUTRAD](companies/SINDHUTRAD.md), [SOLARA](companies/SOLARA.md), [SPORTKING](companies/SPORTKING.md), [STLNETWORK](companies/STLNETWORK.md), [STYLAMIND](companies/STYLAMIND.md), [SUNFLAG](companies/SUNFLAG.md), [TBZ](companies/TBZ.md), [TCI](companies/TCI.md), [TCPLPACK](companies/TCPLPACK.md), [TEAMLEASE](companies/TEAMLEASE.md), [UFBL](companies/UFBL.md), [UNIPARTS](companies/UNIPARTS.md), [VEEDOL](companies/VEEDOL.md), [VESUVIUS](companies/VESUVIUS.md), [VSTIND](companies/VSTIND.md), [WENDT](companies/WENDT.md), [WINDMACHIN](companies/WINDMACHIN.md).
+For the 503 companies that skill does not follow, this skill's own reading of filings finds a new chief executive or an open offer at 62: [ALEMBICLTD](companies/ALEMBICLTD.md), [ARVSMART](companies/ARVSMART.md), [ASTRAZEN](companies/ASTRAZEN.md), [BLISSGVS](companies/BLISSGVS.md), [BOSCH-HCIL](companies/BOSCH-HCIL.md), [BUILDPRO](companies/BUILDPRO.md), [CEIGALL](companies/CEIGALL.md), [CYIENTDLM](companies/CYIENTDLM.md), [DCAL](companies/DCAL.md), [DIAMONDYD](companies/DIAMONDYD.md), [EASEMYTRIP](companies/EASEMYTRIP.md), [FMGOETZE](companies/FMGOETZE.md), [FOSECOIND](companies/FOSECOIND.md), [GEOJITFSL](companies/GEOJITFSL.md), [GUJALKALI](companies/GUJALKALI.md), [GUJENERGY](companies/GUJENERGY.md), [GUJTHEM](companies/GUJTHEM.md), [HATHWAY](companies/HATHWAY.md), [HGS](companies/HGS.md), [HINDOILEXP](companies/HINDOILEXP.md), [HIRECT](companies/HIRECT.md), [HUHTAMAKI](companies/HUHTAMAKI.md), [IBULLSLTD](companies/IBULLSLTD.md), [IGPL](companies/IGPL.md), [INDOSTAR](companies/INDOSTAR.md), [INDOTECH](companies/INDOTECH.md), [ITDC](companies/ITDC.md), [JTEKTINDIA](companies/JTEKTINDIA.md), [KICL](companies/KICL.md), [KINGFA](companies/KINGFA.md), [KIRLOSIND](companies/KIRLOSIND.md), [KOLTEPATIL](companies/KOLTEPATIL.md), [KSHINTL](companies/KSHINTL.md), [KWIL](companies/KWIL.md), [MAHLOG](companies/MAHLOG.md), [MAITHANALL](companies/MAITHANALL.md), [MENONBE](companies/MENONBE.md), [NACLIND](companies/NACLIND.md), [NIBE](companies/NIBE.md), [NUCLEUS](companies/NUCLEUS.md), [PREMEXPLN](companies/PREMEXPLN.md), [PROTEAN](companies/PROTEAN.md), [RPGLIFE](companies/RPGLIFE.md), [SCILAL](companies/SCILAL.md), [SGFIN](companies/SGFIN.md), [SINDHUTRAD](companies/SINDHUTRAD.md), [SOLARA](companies/SOLARA.md), [SPORTKING](companies/SPORTKING.md), [STLNETWORK](companies/STLNETWORK.md), [STYLAMIND](companies/STYLAMIND.md), [SUNFLAG](companies/SUNFLAG.md), [TBZ](companies/TBZ.md), [TCI](companies/TCI.md), [TCPLPACK](companies/TCPLPACK.md), [TEAMLEASE](companies/TEAMLEASE.md), [UFBL](companies/UFBL.md), [UNIPARTS](companies/UNIPARTS.md), [VEEDOL](companies/VEEDOL.md), [VESUVIUS](companies/VESUVIUS.md), [VSTIND](companies/VSTIND.md), [WENDT](companies/WENDT.md), [WINDMACHIN](companies/WINDMACHIN.md).
 
 ## 9. The ratings
 
@@ -2236,7 +2239,7 @@ For the 502 companies that skill does not follow, this skill's own reading of fi
 | A | 75+ | 3 |
 | B+ | 65+ | 87 |
 | B | 55+ | 265 |
-| C | 40+ | 549 |
+| C | 40+ | 550 |
 | D | 25+ | 281 |
 | E | under 25 | 68 |
 
@@ -2320,8 +2323,8 @@ A recent breakout from a base that passes every core rule, or such a base still 
 
 ## 10. What was read, and how far to trust it
 
-- **1,250 companies read** by claude-opus-5-5 (961) and claude-fable-5-2 (289) (prompt version 3): 4,297 call transcripts, 1,859 presentations, 181 annual reports (their openings, for companies with no call or presentation on file) and 56,037 filings of the year, 33,986 of them with the letter opened. 4 companies were not read.
-- **Every quote was looked for again in its document.** Of 31,059 quotes: 30,889 found word for word, 26 found with small differences, 2 found in another of the company's documents, **142 not found**. An item with no quote found is dropped: 84 items were (industry 29, new 10, order_book 5, orders 25, partnerships 15).
+- **1,251 companies read** by claude-opus-5-5 (962) and claude-fable-5-2 (289) (prompt version 3): 4,299 call transcripts, 1,860 presentations, 181 annual reports (their openings, for companies with no call or presentation on file) and 56,071 filings of the year, 34,004 of them with the letter opened. 4 companies were not read.
+- **Every quote was looked for again in its document.** Of 31,092 quotes: 30,922 found word for word, 26 found with small differences, 2 found in another of the company's documents, **142 not found**. An item with no quote found is dropped: 84 items were (industry 29, new 10, order_book 5, orders 25, partnerships 15).
 - **The facts are the documents'; the judgements are the model's.** That a business exists, what was said of it and the figures given are checked against the documents. How large it *can become*, how far along it is and how new it is are the model's reading of those documents — reasoned from stated revenue, order books, capacity and targets, with the reasoning printed beside each — and can be wrong. Management's own targets are management's.
 - **Only what the company filed with NSE as text.** A call held but not filed, a scanned PDF, or news that reached the press but not the exchange is not here. Nothing from outside the documents is used.
 - Sales are the reported results of the last four quarters; bases, pivots and highs are the ChartPattern skill's; management changes are the ManagementChange skill's.
@@ -2466,6 +2469,7 @@ Every number is in `config.py`. The document gives none: it says what to look fo
 | [BAJAJ CONSUMER CARE LTD](companies/BAJAJCON.md) | BAJAJCON | C 46 | 100 | 50 | 62 | 0 | 0 | Scaling the non-ADHO 'growth portfolio' toward ₹500 crore (growing fast); Banjara's brand (Vishal Personal Care acquisition) (launched, still small); an appointment to the chief executive's seat |
 | [Bajaj Electricals Ltd](companies/BAJAJELEC.md) | BAJAJELEC | E 23 | 31 | 25 | 51 | 0 | 0 | BLDC (energy-efficient) fans and new BLDC capacity (growing fast) |
 | [Bajaj Finserv Ltd.](companies/BAJAJFINSV.md) | BAJAJFINSV | E 25 | 30 | 0 | 48 | 16 | 0 | AI across the group (FinAI and InsurAI) and Bajaj Finserv Intelligence (growing fast) |
+| [Bajaj Healthcare Limited](companies/BAJAJHCARE.md) | BAJAJHCARE | C 54 | 95 | 0 | 62 | 48 | — | Magnesium L-Threonate (Magtein) nutraceutical, now licensed for capsules in India (already significant); Peptide API plant (Semaglutide and other peptides) (being built) |
 | [Bajaj Housing Finance Ltd.](companies/BAJAJHFL.md) | BAJAJHFL | C 50 | 78 | 0 | 40 | 14 | 98 | Sambhav Home Loans (near-prime and affordable housing) (growing fast) |
 | [BAJAJ HINDUSTHAN SUGAR LT](companies/BAJAJHIND.md) | BAJAJHIND | E 20 | 0 | 0 | 62 | 0 | 0 | nothing new found |
 | [Bajaj Holdings & Investment Ltd.](companies/BAJAJHLDNG.md) | BAJAJHLDNG | E 23 | 29 | 0 | 40 | 20 | 0 | Direct stakes in Bajaj General Insurance and Bajaj Life Insurance (bought from Allianz SE) (already significant) |

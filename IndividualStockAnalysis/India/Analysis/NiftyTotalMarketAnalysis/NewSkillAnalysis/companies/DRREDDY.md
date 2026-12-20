@@ -215,7 +215,7 @@ From the documents:
 - *call of 28 Jul 2026* — “Both solvents and the fright on the EBITDA is close to around 1%.”
 - *call of 28 Jul 2026* — “Even according to the Tweet, we are supposed to have two years without tariff.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

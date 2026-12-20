@@ -12,3 +12,6 @@ documents,filing:failed 1; filing:no-text 24; filing:read 7877; filing:skipped 9
 feed,"788 rows read from 2026-12-13 to 2026-12-16; 237837 filings on file for 1250 companies, 2024-11-16 to 2026-12-16",2026-12-16T17:11:35+00:00
 documents,"54085 wanted, 19222 on file, 34861 to read",2026-12-16T17:12:14+00:00
 documents,filing:failed 6; filing:no-text 107; filing:read 42342; filing:skipped 392; presentation:no-text 9; presentation:read 3599; presentation:skipped 2; report:failed 4; report:no-text 56; report:read 2269; report:skipped 8; transcript:no-text 5; transcript:read 7509,2026-12-16T18:07:48+00:00
+feed,157 rows read for BAJAJHCARE; 237994 filings on file,2026-12-20T02:03:38+00:00
+documents,"27 wanted, 0 on file, 27 to read",2026-12-20T02:03:39+00:00
+documents,filing:failed 6; filing:no-text 107; filing:read 42364; filing:skipped 392; presentation:no-text 9; presentation:read 3600; presentation:skipped 2; report:failed 4; report:no-text 56; report:read 2271; report:skipped 8; transcript:no-text 5; transcript:read 7511,2026-12-20T02:03:46+00:00

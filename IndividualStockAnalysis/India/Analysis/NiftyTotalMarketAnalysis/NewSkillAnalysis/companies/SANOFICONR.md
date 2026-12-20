@@ -108,7 +108,7 @@ From the documents:
 - *call of 27 Mar 2026* — “the largest influencer today is social media.”
 - *call of 27 Mar 2026* — “It also gave opportunity for other brands to come in and take our space.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

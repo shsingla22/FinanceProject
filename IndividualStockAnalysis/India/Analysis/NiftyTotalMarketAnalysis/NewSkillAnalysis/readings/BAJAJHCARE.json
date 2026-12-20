@@ -1,0 +1,784 @@
+{
+ "symbol": "BAJAJHCARE",
+ "stamp": "642989d3c2c83563aa4584c826dac8d4",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-20T02:21:36",
+ "usage": {
+  "input": 46898,
+  "output": 15615,
+  "seconds": 125
+ },
+ "cost_usd": 0.499892,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 656.0,
+   "sales_prev_ttm_cr": 574.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 176.0,
+   "sales_growth_latest_quarter": 0.18918918918918926,
+   "opm_pct": 18.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": null
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106830314",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106711897",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2025-12-08",
+    "title": "Investor presentation",
+    "doc_id": "106462808",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Appointment — Appointment of Mr Parsotambhai Devsibhai Vaghela as Non- Executive Independent Director of the company w.e.f. November 21, 2025.",
+    "doc_id": "106452129",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Appointment — Appointment of Mr Shreekumar Shankarnarayan Nair as Chief Operating Officer, Senior Management Personnel of the Company w.e.f. November 27, 2025.",
+    "doc_id": "106455906",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106462633",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106484435",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Appointment — Appointment of Mrs Purnima Dhanraj Amin as Non- Executive Independent Director of the company w.e.f. January 05, 2026.",
+    "doc_id": "106487677",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Appointment — Appointment of Mr Umeshkumar Laxmidas Bhavsar as Non- Executive Independent Director of the company w.e.f. January 13, 2026.",
+    "doc_id": "106496358",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — Bajaj Healthcare Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106499311",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Appointment — Re-appointment of Mr Sajankumar Rameshwarlal Bajaj as Chairman & Managing Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106499369",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Appointment — Re-appointment of Mr Anil Champalal Jain as Managing Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106499370",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Appointment — Re-appointment of Ms Namrata Sajankumar Bajaj as Whole-Time Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106499371",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Appointment — Re-appointment of Mr Pakshal Anil Jain as Whole-Time Director of the company w.e.f. June 30, 2026.",
+    "doc_id": "106499372",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Press Release — a press release dated January 16, 2026, titled \"Press Release for the quarter ended December 31, 2025\".",
+    "doc_id": "106499568",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Updates — 'Financial Results'.",
+    "doc_id": "106500968",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106516120",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106559280",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 18, 2026.",
+    "doc_id": "106560591",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106612473",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Bajaj Healthcare Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106615338",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106615377",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a press release dated May 08, 2026, titled \"Press Release for the quarter and financial year ended 31st March 2026 \".",
+    "doc_id": "106615428",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Outcome of Board Meeting — Bajaj Healthcare Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106615703",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106671338",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Updates — 'The Company has received a recommendation from SEC-CDSCO to manufacture and market Cenobamate Tablets'.",
+    "doc_id": "106677744",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — Bajaj Healthcare Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106703988",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106704021",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Press Release — a press release dated July 20, 2026, titled \"Press Release for the quarter ended June 30, 2026\".",
+    "doc_id": "106704073",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — 'Intimation for grant of Employee Stock Options under Bajaj Healthcare Limited Employee Stock Option Plan 2024'.",
+    "doc_id": "106704099",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106739219",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the financial year 2025-26",
+    "doc_id": "106761411",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — the Inland Letters sent to Shareholders",
+    "doc_id": "106761418",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106814846",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — General Updates- Receipt of Hon ble NCLT Order approving Acquisition of Genrx Pharmaceuticals Private Limited on a Going Concern Basis",
+    "doc_id": "106817310",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Outcome of Board Meeting — Bajaj Healthcare Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106821223",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Press Release — a press release dated October 17, 2026, titled \"Press Release on the financial results of the Company for the quarter ended September 30, 2026\".",
+    "doc_id": "106821376",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bajaj Healthcare makes active pharmaceutical ingredients (APIs), intermediates, finished dosage formulations and nutraceutical ingredients. It sells APIs in India and abroad, supplies formulations to government institutions and to other pharma companies as a contract manufacturer, runs its own oncology brands under Bajaj Oncocare, and processes opium gum and poppy straw for the Government of India. In Q2 FY27 revenue from operations was ₹175.9 crore. Domestic API was ₹71.6 crore (about 41%), export API ₹62.6 crore (about 36%) and formulations ₹41.7 crore (about 24%). For H1 FY27 domestic API was ₹163.9 crore and formulations ₹65 crore of ₹341.5 crore total. One US-bound nutraceutical ingredient, Magnesium L-Threonate, is about 11% to 12% of turnover.",
+  "new": [
+   {
+    "name": "Peptide API plant (Semaglutide and other peptides)",
+    "kind": "capacity",
+    "what": "The company is building a commercial peptide API plant with 250 kg per annum capacity, using solid-phase synthesis and fermentation. The plant targets pharmaceutical, nutraceutical and cosmetic peptides, and Semaglutide (GLP-1) is the first product named. Six peptides are ready at pilot scale, and the company has a dedicated peptide R&D lab and pilot plant. This is a new technology and value chain for a company whose base is conventional APIs.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Plant under construction since at least December 2025. Completion is now scheduled by 31 March 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "First year (FY28-29) revenue around ₹70 to ₹100 crore, cumulative around ₹300 crore after FY28-29. Peak revenue at full utilisation of ₹200 to ₹300 crore at an 18% to 20% EBITDA margin.",
+     "market": "Semaglutide API priced at USD 120 to 150 per gram, as stated in July 2026."
+    },
+    "numbers_note": "The timeline has slipped. The December 2025 presentation said commercialising by March 2026, and T1 says completion by 31 March 2027. T1 then adds that customer approvals take another 6 to 10 months after commercial production starts.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Peak revenue of ₹200 to ₹300 crore against the FY29 target of ₹900 to ₹1,000 crore is about 20% to 33%. The first-year ₹70 to ₹100 crore is about 8% to 11%. A 10% to 25% band is the central reading.",
+    "earnings_effect": "Management guides an EBITDA margin of 18% to 20% for the plant, roughly in line with the current 18%. It also says the mix shift to peptides and oncology should bring 'some improvement in the margin'. The business is in an investment phase until about FY28-29.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The company is constructing a state-of-the-art commercial peptide manufacturing plant scheduled to complete by 31st March 2027 with the installed capacity of 250 kg per annum."
+     },
+     {
+      "doc": "T1",
+      "quote": "The real turnover or turnaround of this peptide facility will be '28, '29, and where we expect the first year to be around INR70 to INR100 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "Once we are to a peak and full utilization of plant, we can expect anything around INR200 crores to INR300 crores of revenue."
+     }
+    ],
+    "watch": "The plant has already slipped a year, needs customer approvals after start-up, and enters a Semaglutide market that many Indian companies are crowding into."
+   },
+   {
+    "name": "Oncology API plant (backward integration for Bajaj Oncocare and CDMO)",
+    "kind": "capacity",
+    "what": "The company is building a dedicated oncology API plant to supply its own oncology brands, which now come from third parties, and CDMO customers. A separate oncology R&D section has been set up. Management says it will backward-integrate 60% to 70% of the oncology portfolio and raise margins.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Under construction at least since December 2025. Commencement is now guided for Q2 FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Revenue of around ₹200 crore in two to three years once the plant is in operation, with a 10% to 15% increase in margin from backward integration.",
+     "market": null
+    },
+    "numbers_note": "The timeline has moved across documents. The December 2025 presentation said ready by 2027, the July 2026 call said Q4 2028, and the October 2026 call says commencing Q2 FY28.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About ₹200 crore against the FY29 target of ₹900 to ₹1,000 crore is about 20% to 22%. Against current sales of ₹656 crore it is about 30%.",
+    "earnings_effect": "Higher margin. Management says backward integration lifts the oncology margin by about 10% to 15%, and the first year will go mostly on approvals.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As planned, our oncology API plant will be commencing from second quarter of financial year 2028."
+     },
+     {
+      "doc": "T1",
+      "quote": "In next two to three years once this plant is in operation, we should reach a revenue of around INR200 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "In next two to three years, hopefully 60% to 70% of our product will be backward integrated, and revenue there will be increase of almost from current revenue, the increase will be around 10% to 15%."
+     }
+    ],
+    "watch": "Management gave no figure for current Oncocare sales, so the ₹200 crore target cannot be checked against a base, and the first year is only approvals."
+   },
+   {
+    "name": "Bajaj Oncocare branded oncology formulations",
+    "kind": "business_line",
+    "what": "Bajaj Oncocare is the company's own branded oncology business, selling directly into the market. It has more than 15 brands, including India's first Posaconazole 300 mg tablet. It is a move from B2B API supply into branded formulations, and its reach grew from 14 states in December 2025 to 23 states and 3 union territories by July 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in 2024.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Oncocare revenue is not disclosed separately. It sits within formulations, which were ₹41.7 crore in Q2 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is stated for the brand business itself, separate from the oncology API plant.",
+    "earnings_effect": "Management says formulation margins are better than API margins, and own-API supply should raise them further.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "On oncology side, our dedicated platform Bajaj Oncocare was launched in 2024, already has a presence across 23 states and 3 union territories with 15 plus brands"
+     }
+    ],
+    "watch": "The business is small and unquantified, and it depends on third-party API until the oncology plant runs."
+   },
+   {
+    "name": "Cenobamate API and tablets (first in India)",
+    "kind": "product",
+    "what": "Bajaj became the first company in India to receive DCGI approval for Cenobamate API and tablets in six strengths. Cenobamate is a next-generation anti-seizure drug. The tablets were launched in September 2026 through eight marketing partners, with Bajaj as the CDMO, and repeat orders have come in. It is the company's first differentiated specialty CNS product.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "SEC recommendation June 2026, DCGI approval August 2026, commercial launch September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In July 2026 management guided around ₹10 to ₹12 crore for FY27. In October 2026 it said quantifying the next two years would be very difficult but sales are growing.",
+     "market": null
+    },
+    "numbers_note": "September 2026 revenue was not disclosed. T1 withdrew from the FY27 figure given in T2.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹10 to ₹12 crore for FY27 against sales of ₹656 crore is about 1.5% to 1.8%. No larger target is given.",
+    "earnings_effect": "The CFO said the launch helped hold the EBITDA margin at about 18% in Q2 despite a lower gross margin.",
+    "evidence": [
+     {
+      "doc": "F028",
+      "quote": "the Company has received approval from the Drug Controller General of India (DCGI), under the Central Drugs Standard Control Organization (CDSCO), for the manufacture and marketing of Cenobamate API and Cenobamate Tablets in strengths of 12.5 mg, 25 mg, 50 mg, 100 mg, 150 mg and 200 mg."
+     },
+     {
+      "doc": "T2",
+      "quote": "So the launching quantity and put together this year, it will be around INR10 crores to INR12 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "It will be very difficult for the next 2-years, but it is growing, I can say."
+     }
+    ],
+    "watch": "Launch stocking may exceed steady demand, and secondary sales through the partners are not yet known."
+   },
+   {
+    "name": "Suvorexant tablets",
+    "kind": "product",
+    "what": "The company received CDSCO approval for a clinical trial and bioequivalence study of Suvorexant, a CNS drug. It has completed the bioequivalence study and is pursuing regulatory approval. Launch is expected after patent expiry.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "CDSCO trial approval 31 December 2025, with the bioequivalence study completed by July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Commercialisation 'next year quarter four' because of the patent, as stated in July 2026.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure or market size is given; management offered to share details offline.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "the Company has received approval from CDSCO today, i.e. December 31, 2025, to conduct Clinical Trial and Bioequivalence Study of Suvorexant Tablets."
+     },
+     {
+      "doc": "T2",
+      "quote": "Next year quarter four because the patent is still there for Suvorexant."
+     }
+    ],
+    "watch": "Regulatory approval and patent timing are still pending."
+   },
+   {
+    "name": "Genrx Pharmaceuticals acquisition / Nashik formulation plant",
+    "kind": "acquisition",
+    "what": "The NCLT approved Bajaj's acquisition of Genrx Pharmaceuticals, a company in liquidation, as a going concern on 13 October 2026. Genrx brings a formulation facility at Nashik. Bajaj is setting up the plant for solid orals (tablets, sachets, capsules), nasal, oral oncology, nutraceutical and ointment forms. The plant adds formulation capacity and dosage forms the company did not make.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Disclosed in April 2025, with NCLT approval on 13 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Around ₹200 to ₹250 crore from the unit in two to three years once it starts. The plant is expected to be operational by Q1 FY28.",
+     "market": null
+    },
+    "numbers_note": "The purchase price is not stated. T2 had guided commercial production in the second half of 2027.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹200 to ₹250 crore against the FY29 target of ₹900 to ₹1,000 crore is about 20% to 28%. Against current sales of ₹656 crore it is about 30% to 38%.",
+    "earnings_effect": "Management says formulation margins are better than API margins. No figure is given for this unit.",
+    "evidence": [
+     {
+      "doc": "F032",
+      "quote": "vide its order dated October 13, 2026, has approved the acquisition of Genrx Pharmaceuticals Private Limited on a going concern basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "in next two to three years once this facility start, we should grow around INR200 crores to INR250 crores from that unit."
+     },
+     {
+      "doc": "T1",
+      "quote": "The plant is expected to operational by first quarter of FY28."
+     }
+    ],
+    "watch": "The plant is not yet operating, and the revenue target needs licences and customers that are not in place."
+   },
+   {
+    "name": "Branded generic formulation exports to rest-of-world markets",
+    "kind": "geography",
+    "what": "The company has set up a new vertical, with a dedicated head, to register and market branded generic formulations abroad. Dossiers have been filed in Africa, Myanmar, the Philippines, Vietnam and Latin America. It has no formulation exports today.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Filings under way as of October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'in next 2 years, we should have business from that'",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given. Management only says formulations overall could reach 45% to 50% of sales in 3 to 4 years.",
+    "earnings_effect": "Management says formulation and export margins are better than API margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Dossiers have been submitted in several markets, including Africa, Myanmar, Philippines, Vietnam and Latin America."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, we are started filing it. So in next 2 years, we should have business from that."
+     }
+    ],
+    "watch": "Registrations are pending in each country, and branded export sales are unproven."
+   },
+   {
+    "name": "Regulated-market API registrations (Europe CEPs, Korea KDMF, Brazil, Egypt) and UK/EU CDMO",
+    "kind": "geography",
+    "what": "The company has filed about 110 DMFs and 12 European CEPs, of which 8 are approved. It has 17 Korean KDMF registrations, is pursuing Brazilian ANVISA GMP certification with 17 products identified, and has 3 products registered in Egypt. It also holds a CDMO agreement to supply 30 APIs to UK/EU customers. These filings are driving API export growth, which was 28.5% year on year in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "DMF filings over the last 1.5 to 2 years. Korea has started some business.",
+    "numbers": {
+     "revenue_cr": 62.6,
+     "revenue_period": "Q2 FY27 (total API exports)",
+     "share_of_sales_pct": 35.6,
+     "growth_pct": 28.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In July 2026 management said exports could grow to about 30% to 35% of sales in the near future, with first CEP-molecule revenue expected by end FY28.",
+     "market": null
+    },
+    "numbers_note": "Revenue is total API exports, which includes the existing Magnesium L-Threonate supply. It is not revenue from the new registrations alone. Share computed as 62.6/175.9.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figure separates revenue from new approvals. Management says approvals take two to three years to turn into business.",
+    "earnings_effect": "Management says export margins are better than domestic API margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In Europe, we have filed 12 CEP till date, of which 8 have been approved and 4 are under review."
+     },
+     {
+      "doc": "T1",
+      "quote": "In South Korea, we secured KDMF approval for two more products during this quarter, taking the total registration with the KDMF to 17."
+     }
+    ],
+    "watch": "Customer qualification after approval takes one to two years, and volumes and prices are not quantified."
+   },
+   {
+    "name": "Magnesium L-Threonate (Magtein) nutraceutical, now licensed for capsules in India",
+    "kind": "product",
+    "what": "The company supplies the nutraceutical ingredient Magnesium L-Threonate to the US patent holder. This is already about 11% to 12% of turnover and is expected to grow 15% to 20% in FY27. It has now secured an exclusive licence from the innovator to make and sell Magnesium L-Threonate capsules (Magtein), with plans to launch two brands with Indian CDMO partners.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Ingredient supply is ongoing, sold to a single US innovator. The capsule licence was disclosed in July 2026, with the first brand launches planned for Q3 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 11.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "15% to 20% growth in FY27 for the ingredient. The capsule launches are valued at about 1% to 2% of total revenue.",
+     "market": null
+    },
+    "numbers_note": "Share is the midpoint of the stated 11% to 12% of turnover (T1). In T2 the CFO put it at 10% of FY26 revenue, or about 350 metric tonnes.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "It is already 11% to 12% of sales and growing 15% to 20%. The India capsule launch adds about 1% to 2% of revenue.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In that, if you see the Magnesium L-Threonate, which we supply to the patent holder in U.S., which contributes to around 11% to 12% of the overall turnover."
+     },
+     {
+      "doc": "T2",
+      "quote": "We secure exclusive licensing right from the innovator for manufacturing and commercializing of Magnesium L-Threonate capsule which is sold globally as Magtein"
+     },
+     {
+      "doc": "T2",
+      "quote": "So the value they have given is almost like 1% to 2% of total revenue."
+     }
+    ],
+    "watch": "Heavy reliance on a single US customer is a concentration risk."
+   },
+   {
+    "name": "Backward integration of Vitamin C by fermentation (ICT MoU) and 8-10 other APIs",
+    "kind": "technology",
+    "what": "Under an MoU with the Institute of Chemical Technology, the company is developing a fermentation route to make Vitamin C from basic raw material. Management says no one in India makes it by this route. Vitamin C is about 8% to 9% of revenue. Separately, 8 to 10 APIs that make up 20% to 25% of revenue are being backward-integrated to cut dependence on China.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "MoU referenced in the FY25 annual report. Completion is expected in 2029.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Vitamin C fermentation to complete in 2029. A 1% to 2% margin gain is expected on the 8 to 10 integrated products.",
+     "market": null
+    },
+    "numbers_note": "This is a cost initiative, not new sales. Vitamin C is 8% to 9% of revenue, and the 8 to 10 products are 20% to 25%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It does not add sales; it affects the cost of products that are already 8% to 9% (Vitamin C) and 20% to 25% (other APIs) of revenue.",
+    "earnings_effect": "Management guides a marginal increase of 1% to 2% in margin on the 8 to 10 integrated products. No margin figure is given for Vitamin C.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So this will be a patented technology where we'll be manufacturing Vitamin C from the basic raw material."
+     },
+     {
+      "doc": "T2",
+      "quote": "You can put together around 20% to 25% will come from that 8 to 10 products and there will be a marginal increase from 1% to 2%."
+     }
+    ],
+    "watch": "The fermentation route is unproven at scale and not due until 2029."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Definitive CDMO agreement to develop and exclusively supply 30 APIs",
+    "customer": "UK/EU based customers",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "The Company has entered into a definitive CDMO agreement with esteemed UK/EU based customers for the supply of 30 Active Pharmaceutical Ingredient (APIs)"
+   },
+   {
+    "date": "2026-09-30",
+    "what": "Repeat orders for Cenobamate tablets from its eight Indian marketing partners after the September launch",
+    "customer": "Eight Indian marketing partners (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "But the one good thing is that we have got a repeated orders from them, so this clearly shows that their secondary sales are moving very well."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-13",
+    "kind": "acquisition",
+    "with": "Genrx Pharmaceuticals Private Limited (in liquidation)",
+    "what": "NCLT-approved acquisition as a going concern",
+    "opens": "A Nashik formulation plant covering solid orals, nasal, oral oncology, nutraceutical and ointment forms",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "vide its order dated October 13, 2026, has approved the acquisition of Genrx Pharmaceuticals Private Limited on a going concern basis."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "The US innovator of Magnesium L-Threonate (Magtein)",
+    "what": "Exclusive licence to make and sell Magnesium L-Threonate capsules",
+    "opens": "Finished nutraceutical products in India through CDMO partners, beyond ingredient supply",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We secure exclusive licensing right from the innovator for manufacturing and commercializing of Magnesium L-Threonate capsule which is sold globally as Magtein"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Eight Indian pharma companies (not named)",
+    "what": "Marketing tie-ups for Cenobamate tablets, with Bajaj as the CDMO",
+    "opens": "A CDMO model for specialty formulations",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We have already tied up with the eight companies in India who will be marketing this product."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Institute of Chemical Technology (ICT)",
+    "what": "MoU to develop fermentation-based Vitamin C",
+    "opens": "Full backward integration of Vitamin C from basic raw material",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "First point what we signed an MOU with the ICT, Institute of Chemical Technology, is totally backward integration of Vitamin C."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia (Gulf) crisis is raising freight and input costs, forcing higher inventory and weighing on gross margin and cash flow",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Gulf is having dispute, then the container freight, everything is increasing."
+   },
+   {
+    "condition": "Persistent API price and demand pressure, with domestic API prices expected to stay flat",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As you know, always API is always on pressure. Price pressure is there, even the demand pressure is there."
+   },
+   {
+    "condition": "Semaglutide injectable patent expiry: many formulators are launching and will need API from few API makers",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the patent which is off is for the injectable, and many companies have launched the injectables."
+   }
+  ],
+  "summary": "Bajaj Healthcare is trying to move from a mostly commodity domestic-API business toward specialty products. The main new pieces are a 250 kg peptide (Semaglutide) API plant due by March 2027, an oncology API plant due from Q2 FY28, the NCLT-approved Genrx/Nashik formulation plant, India-first Cenobamate (launched September 2026), and filings for formulation exports and regulated-market APIs.\n\nToday almost none of this is in the numbers. Cenobamate was guided at only ₹10 to ₹12 crore for FY27, and the plants are unbuilt. The visible change is formulations (+82% in Q2) and API exports (+28.5%), together near 60% of revenue.\n\nManagement's stated targets are large against ₹656 crore of trailing sales:\n- peptides ₹200 to ₹300 crore at peak;\n- oncology API about ₹200 crore;\n- Genrx ₹200 to ₹250 crore;\n- all inside an FY29 company target of ₹900 to ₹1,000 crore at an 18% to 21% EBITDA margin.\n\nThe pieces add up to more than the total target, so they should not be stacked. Earnings effects are stated only loosely: peptides at 18% to 20% EBITDA, a 10% to 15% margin uplift in oncology from backward integration, and formulations and exports earning more than domestic API.\n\nTimelines have already slipped:\n- the peptide plant moved from March 2026 to March 2027;\n- the oncology plant has moved between 2027 and FY28;\n- management stopped quantifying Cenobamate.\n\nCustomer approvals, Semaglutide competition and the West Asia cost squeeze remain the key unproven points.",
+  "nothing_new_because": null
+ }
+}

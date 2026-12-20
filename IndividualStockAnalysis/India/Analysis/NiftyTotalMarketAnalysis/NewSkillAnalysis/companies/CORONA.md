@@ -176,7 +176,7 @@ From the documents:
 - *call of 10 Feb 2026* — “here if the 25th or 26th March 2026, GLP-1 off patent will come to the end, but at that time it is only for the injectable not for the oral.”
 - *filing of 3 Nov 2026* — “total demand amounting to ₹ 4,87,97,160/including interest and penalty.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

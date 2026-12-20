@@ -217,7 +217,7 @@ From the documents:
 - *call of 22 May 2026* — “So that's a new rule which has come in place in February-March, so that's why our audit got delayed.”
 - *presentation of 27 Jul 2026* — “Rising input costs due to dynamic geopolitical environment are driving upward price revisions on essential cytotoxic drugs.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 88% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 88% have a condition working for them that is at least moderate.
 
 ## Management
 

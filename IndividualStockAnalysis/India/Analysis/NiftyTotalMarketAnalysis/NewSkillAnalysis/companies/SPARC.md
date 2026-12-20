@@ -148,7 +148,7 @@ From the documents:
 - *presentation of 13 Jan 2026* — “Our Citizen Petition is still under review, and the agency indicated that they need more time for resolving the CP, given the complexity of the matter.”
 - *presentation of 13 Jan 2026* — “Products like Enhertu and Trodelvy helped rediscover the ADC field, which is turning out to be one of the richest pipeline segments in oncology.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

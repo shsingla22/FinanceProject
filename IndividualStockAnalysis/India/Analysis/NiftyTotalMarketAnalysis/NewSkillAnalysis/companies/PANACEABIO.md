@@ -215,7 +215,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “Non-market activities under taken by international organisations without competitive process may discourage private investments in development of vaccines”
 - *annual report, year to 31 Mar 2026* — “Reciprocal tariﬀs introduced by the United States have added uncertainty to the outlook.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

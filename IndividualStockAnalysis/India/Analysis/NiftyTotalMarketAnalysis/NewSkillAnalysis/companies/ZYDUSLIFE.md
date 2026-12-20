@@ -230,7 +230,7 @@ From the documents:
 - *call of 7 Nov 2026* — “So, the market has expanded faster, both in terms of patients as well as in terms of more patients being put on to the drugs.”
 - *call of 7 Nov 2026* — “So, we still believe that the market will grow between 10 to 11% and we will definitely grow at 200 to 400 basis points consistently more than the IPM from the future point of view.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

@@ -195,7 +195,7 @@ From the documents:
 - *call of 12 Nov 2026* — “The tailwinds for India, and particularly for CDMO sector, present a significant opportunity.”
 - *call of 29 May 2026* — “This category faced pricing pressure from imports and we will remain opportunistic.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

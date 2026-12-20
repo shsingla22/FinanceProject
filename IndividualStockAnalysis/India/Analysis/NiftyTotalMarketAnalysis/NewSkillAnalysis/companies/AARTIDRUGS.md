@@ -155,7 +155,7 @@ From the documents:
 - *call of 10 Nov 2026* — “In our initial meeting, they intimated that will initiate before the year-end, December.”
 - *call of 23 May 2026* — “Only in March, we had some issue sourcing raw material, mainly ammonia.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

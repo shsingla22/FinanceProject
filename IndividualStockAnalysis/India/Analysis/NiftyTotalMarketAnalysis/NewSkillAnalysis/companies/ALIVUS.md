@@ -194,7 +194,7 @@ From the documents:
 - *call of 7 Aug 2026* — “Indian companies are in a sweet spot. We are seeing that quite nicely, especially from the U.S., okay?”
 - *call of 7 Aug 2026* — “Exchange is favoring us today because of the rupee depreciation to a great extent because we are net exporters.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

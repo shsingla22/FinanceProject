@@ -157,7 +157,7 @@ From the documents:
 - *call of 8 Nov 2026* — “at 7.1%, it was almost half of what the industry delivered at 14%.”
 - *call of 6 Aug 2026* — “almost 44%, 45% of our GenMeds portfolio is under price control.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

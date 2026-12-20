@@ -196,7 +196,7 @@ From the documents:
 - *call of 3 Nov 2026* — “Our selling and distribution expenditure was approximately INR8 crores above the normal quarterly average, largely because of freight.”
 - *call of 11 Aug 2026* — “But weight management is becoming a very big category or has already become a very big category in some markets, including the US, and we are seeing that trend kind of continue to other markets.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

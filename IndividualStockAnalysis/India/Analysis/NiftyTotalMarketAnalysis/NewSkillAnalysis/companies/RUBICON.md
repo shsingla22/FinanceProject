@@ -175,7 +175,7 @@ From the documents:
 - *call of 12 Nov 2026* — “The licensing process in India for controlled as well as other products have been revised. Now, you can only apply for an export license once we get the FDA approval.”
 - *presentation of 5 Nov 2026* — “Our product portfolio saw an average unit price increase of + 8.0% between FY22-25, against overall industry erosion of -5.2%”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

@@ -113,7 +113,7 @@ From the documents:
 - *call of 14 Aug 2026* — “We have been seeing a lot of volatility though.”
 - *call of 14 Aug 2026* — “there has been further increase in the minimum wage by Uttarakhand government”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

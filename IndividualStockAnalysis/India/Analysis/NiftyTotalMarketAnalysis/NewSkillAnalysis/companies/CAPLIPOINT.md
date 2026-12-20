@@ -205,7 +205,7 @@ From the documents:
 - *presentation of 12 Nov 2026* — “Aspiration is to have exceptional compliance record and focus on niche products which continues to be in shortage in US market.”
 - *presentation of 12 Nov 2026* — “Around 70% of that is Oncology products, which move more through Tenders.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

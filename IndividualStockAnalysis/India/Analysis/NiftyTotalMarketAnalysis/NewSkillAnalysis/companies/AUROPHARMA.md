@@ -223,7 +223,7 @@ From the documents:
 - *call of 13 Aug 2026* — “somebody is prepared to handle it, Aurobindo is the one, because we already have a”
 - *call of 11 Nov 2025* — “the key regulatory shifts include reducing the reliance on comparative efficacy”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

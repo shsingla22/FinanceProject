@@ -205,7 +205,7 @@ From the documents:
 - *call of 17 Feb 2026* — “We always feel good to have the products where China dominance is there, and we try to take the business from China.”
 - *call of 18 Aug 2026* — “Maharashtra government changed the solar power policy, which led to increased fuel and power costs during the quarter.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

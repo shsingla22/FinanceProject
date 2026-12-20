@@ -145,7 +145,7 @@ From the documents:
 - *call of 23 Oct 2026* — “And because of challenges with respect to container availability because of all this crisis, what's going on, all those shipments are actually not being able to move out by 30th of that particular month or something.”
 - *call of 29 Jul 2026* — “There is no legal implementing framework, and we are still awaiting clarification on what the product scope is.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

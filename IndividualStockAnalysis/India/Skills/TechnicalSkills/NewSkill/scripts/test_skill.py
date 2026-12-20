@@ -920,6 +920,24 @@ def test_themes_are_drawn_once_for_a_list(tmp_path, monkeypatch):
     assert TH.draw([], runner=runner) == [] and TH.draw([{"symbol": "Z", "industry": "", "new_things": []}], runner=runner) == []
 
 
+def test_a_company_added_extends_the_themes_and_redraws_none(tmp_path, monkeypatch):
+    monkeypatch.setattr(TH, "PATH", tmp_path / "_themes.json")
+    thing = lambda n: {"name": n, "kind": "business_line", "stage": "developing", "potential": "5_to_10"}     # noqa: E731
+    recs = [{"symbol": s, "industry": "Pharma", "new_things": [thing("Peptides")]} for s in "ABC"]
+    first = TH.draw(recs, runner=lambda p: {"ok": True, "text": '{"themes": [{"theme": "Peptides", "what": "w", "ids": [1, 2, 3]}]}', "model": "m"})
+    asked = []
+    runner = lambda p: asked.append(p) or {"ok": True, "text": '{"fits": [{"id": 4, "theme": 1}, {"id": 5, "theme": 2}, {"id": 1, "theme": 1}, {"id": 4, "theme": 1}]}'}  # noqa: E731
+    more = recs + [{"symbol": "D", "industry": "Pharma", "new_things": [thing("Semaglutide API"), thing("Oncology")]}]
+    got = TH.draw(more, runner=runner)
+    assert len(asked) == 1 and asked[0].startswith("THEMES\n1. Peptides — w") and "NEW LINES\n4 | D | Pharma | Semaglutide API" in asked[0]
+    assert "1 | A" not in asked[0]                                                                        # only the added company's lines are asked about
+    assert [m["symbol"] for m in got[0]["members"]] == ["A", "B", "C", "D"] and got[0]["theme"] == first[0]["theme"]   # id 5 names no theme; id 1 is not added
+    assert TH.draw(more, runner=runner) == got and len(asked) == 1 and json.loads(TH.PATH.read_text())["added"] == ["D"]
+    changed = [dict(recs[0], new_things=[thing("Peptide CDMO")])] + more[1:]
+    redrawn = TH.draw(changed, runner=lambda p: asked.append(p) or {"ok": True, "text": '{"themes": []}'})
+    assert redrawn == [] and asked[-1].startswith("1 | A | Pharma | Peptide CDMO")                        # a company's things changed: drawn again
+
+
 # ================================================================== boundaries the first mutation run let through
 
 def test_the_management_window_is_two_years_in_figures():

@@ -203,7 +203,7 @@ From the documents:
 - *call of 4 Jun 2026* — “So we have already seen 25% to 30% increase in the input raw materials.”
 - *filing of 19 Oct 2026* — “This launch helps address a critical shortage of the product in the U.S. market.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 88% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 88% have a condition working for them that is at least moderate.
 
 ## Management
 

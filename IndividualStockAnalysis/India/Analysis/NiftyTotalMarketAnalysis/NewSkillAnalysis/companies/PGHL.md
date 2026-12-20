@@ -139,7 +139,7 @@ From the documents:
 - *call of 18 Jun 2026* — “National Pharmaceutical Pricing Authority (NPPA) norms generally allow a maximum 10% price increase for non-scheduled drugs in any rolling 12-month period.”
 - *call of 18 Jun 2026* — “Regarding GLP-1 growth, as shared earlier, we see this as a complementary opportunity.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

@@ -1,8 +1,8 @@
 # Chart patterns — NiftyTotalMarket and the 1,250 largest companies
 
-The Nifty Total Market's 752 members and 502 more of the 1,250 largest listed companies by market value that are not in the index (the *size list*, mostly ranks 751–1,250), judged by the same rules. The **Group** column says which is which: **NTM** for an index member, **Size** for the size list.
+The Nifty Total Market's 752 members and 503 more of the 1,250 largest listed companies by market value that are not in the index (the *size list*, mostly ranks 751–1,250), judged by the same rules. The **Group** column says which is which: **NTM** for an index member, **Size** for the size list.
 
-*As of 2026-12-15 · the last year (2025-12-15 → 2026-12-15) · 1254 companies · seven patterns of *Common chart patterns*, each judged by its own rules and the document's general rules, with the document's sections 9–12 (wide and loose structures, faulty patterns, relative strength, newer stocks) laid over every pattern · daily prices from NSE, volume NSE + BSE, from the exchanges' own files (2024-07-08 onward), adjusted for splits and bonuses · market: NSE's indices.*
+*As of 2026-12-15 · the last year (2025-12-15 → 2026-12-15) · 1255 companies · seven patterns of *Common chart patterns*, each judged by its own rules and the document's general rules, with the document's sections 9–12 (wide and loose structures, faulty patterns, relative strength, newer stocks) laid over every pattern · daily prices from NSE, volume NSE + BSE, from the exchanges' own files (2024-07-08 onward), adjusted for splits and bonuses · market: NSE's indices.*
 
 **A pattern qualifies** when every core rule passes: its own, the general rules, and the core rules of sections 9–11 (no wide and loose structure; 7–8 weeks of consolidation; no heavy selling; no three bottoms; the RS line not falling through the base and recovered for as long as it fell; the stock beating the market over the last six months).
 
@@ -27,19 +27,19 @@ Several of the patterns are defined by the market around them: a base on top of 
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Cup with handle | 1337 | 859 | 3 | **2** | 0 | 0 | 7 |
 | Saucer with handle | 132 | 132 | 0 | **0** | 0 | 0 | 2 |
-| Double bottom | 2123 | 1042 | 5 | **1** | 1 | 0 | 19 |
-| Flat base | 1532 | 1020 | 42 | **34** | 0 | 1 | 131 |
+| Double bottom | 2126 | 1043 | 5 | **1** | 1 | 0 | 19 |
+| Flat base | 1534 | 1021 | 42 | **34** | 0 | 1 | 131 |
 | High tight flag | 64 | 55 | 5 | **5** | 0 | 2 | 23 |
-| Base on top of base | 1808 | 875 | 82 | **56** | 2 | 2 | 188 |
+| Base on top of base | 1810 | 876 | 82 | **56** | 2 | 2 | 188 |
 | Ascending base | 253 | 217 | 0 | **0** | 0 | 0 | 5 |
-| **All** | 7249 | 1233 | 137 | **98** | 3 | 5 | 375 |
+| **All** | 7256 | 1234 | 137 | **98** | 3 | 5 | 375 |
 
 **By group**
 
 | Group | Companies | Patterns found | Pass every core rule | Qualifying breakouts, last month | Qualifying, forming now | Fail exactly one core rule |
 |---|---:|---:|---:|---:|---:|---:|
 | Nifty Total Market members | 752 | 4608 | **73** | 2 | 4 | 257 |
-| Size list (not in the index) | 502 | 2641 | **25** | 1 | 1 | 118 |
+| Size list (not in the index) | 503 | 2648 | **25** | 1 | 1 | 118 |
 
 ## 1. Breakouts in the last month — every core rule passes
 
@@ -363,20 +363,20 @@ For each pattern found in the year (forming or broken out), how many fail each c
 | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | 4 |
 | A saucer stretches over a longer period of time than a cup (3–6 months). | 1 |
 
-**Double bottom** — 2123 found
+**Double bottom** — 2126 found
 
 | Core rule | Fails |
 |---|---:|
-| A downturn more than 2.5 times the market's decline is too wide and loose. | 1660 |
-| Its horizontal length is similar to a cup's: 3–6 months. | 1572 |
-| There should be a clear and definite price uptrend before the base begins. | 1322 |
-| The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does no | 1299 |
-| Buy stocks performing better than the general market just as they begin to emerge from sound bases. | 1091 |
+| A downturn more than 2.5 times the market's decline is too wide and loose. | 1662 |
+| Its horizontal length is similar to a cup's: 3–6 months. | 1574 |
+| There should be a clear and definite price uptrend before the base begins. | 1325 |
+| The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does no | 1300 |
+| Buy stocks performing better than the general market just as they begin to emerge from sound bases. | 1092 |
 | The second bottom matches the first or slightly undercuts it; one that does not may be a faulty pattern. | 986 |
-| A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | 798 |
-| Look for at least a 30% increase in the prior uptrend. | 591 |
-| The handle forms in the upper half of the base (handles in the bottom half are weak). | 545 |
-| Volume should be at least 40–50% above normal on the breakout (the cup's rule; the same rules apply to a W's h | 505 |
+| A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | 799 |
+| Look for at least a 30% increase in the prior uptrend. | 592 |
+| The handle forms in the upper half of the base (handles in the bottom half are weak). | 546 |
+| Volume should be at least 40–50% above normal on the breakout (the cup's rule; the same rules apply to a W's h | 506 |
 | The handle forms above the 10-week moving average (below it is weak). | 478 |
 | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks | 378 |
 | The depth of a double bottom is similar to a cup's: 12–15% to upwards of 33%; 50% cuts don't work. | 369 |
@@ -385,21 +385,21 @@ For each pattern found in the year (forming or broken out), how many fail each c
 | The handle has a downward shakeout. | 127 |
 | Heavy selling volume in the base is a red flag. | 81 |
 | A handle generally takes more than 1 or 2 weeks to form, and can take up to 6 weeks. | 81 |
-| The middle of the W should stop a little below the pattern's peak price. | 59 |
+| The middle of the W should stop a little below the pattern's peak price. | 60 |
 | Three bottoms is a red flag, not a good pattern. | 57 |
 | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to | 30 |
 
-**Flat base** — 1532 found
+**Flat base** — 1534 found
 
 | Core rule | Fails |
 |---|---:|
-| There should be a clear and definite price uptrend before the base begins. | 1150 |
-| The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does no | 1012 |
-| Buy stocks performing better than the general market just as they begin to emerge from sound bases. | 829 |
+| There should be a clear and definite price uptrend before the base begins. | 1152 |
+| The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does no | 1014 |
+| Buy stocks performing better than the general market just as they begin to emerge from sound bases. | 830 |
 | It does not correct more than 10% or 15%. | 770 |
-| It moves sideways for at least 5 or 6 weeks. | 712 |
-| Look for at least a 30% increase in the prior uptrend. | 580 |
-| The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks | 479 |
+| It moves sideways for at least 5 or 6 weeks. | 714 |
+| Look for at least a 30% increase in the prior uptrend. | 582 |
+| The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks | 481 |
 | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | 395 |
 | The pivot point is the breakout on high volume (at least 40–50% above normal, the cup's measure). | 242 |
 | It moves straight sideways in a tight price range. | 186 |
@@ -419,19 +419,19 @@ For each pattern found in the year (forming or broken out), how many fail each c
 | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does no | 4 |
 | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | 3 |
 
-**Base on top of base** — 1808 found
+**Base on top of base** — 1810 found
 
 | Core rule | Fails |
 |---|---:|
-| The general market averages keep making new lows. | 1234 |
-| There should be a clear and definite price uptrend before the base begins. | 1091 |
-| The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks | 822 |
-| A back-and-forth price consolidation (SKILL: four weeks or more). | 723 |
-| The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does no | 634 |
-| Look for at least a 30% increase in the prior uptrend. | 514 |
-| Buy stocks performing better than the general market just as they begin to emerge from sound bases. | 415 |
-| It builds a second consolidation just on top of its previous base. | 360 |
-| Breakout volume at least 40–50% above normal (the cup's measure). | 331 |
+| The general market averages keep making new lows. | 1235 |
+| There should be a clear and definite price uptrend before the base begins. | 1093 |
+| The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks | 823 |
+| A back-and-forth price consolidation (SKILL: four weeks or more). | 724 |
+| The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does no | 635 |
+| Look for at least a 30% increase in the prior uptrend. | 516 |
+| Buy stocks performing better than the general market just as they begin to emerge from sound bases. | 416 |
+| It builds a second consolidation just on top of its previous base. | 361 |
+| Breakout volume at least 40–50% above normal (the cup's measure). | 332 |
 | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | 294 |
 | … and advances, but cannot make the normal 20–30%. | 183 |
 | Three bottoms is a red flag, not a good pattern. | 69 |
@@ -516,7 +516,7 @@ Of the 137 patterns that pass their own rules and the general rules, **98 pass s
 
 ## 7. Newer stocks (§12)
 
-"Excellent opportunities in the unfamiliar, newer stocks": the document asks to track every new issue of the last 10–15 years (young growth stocks have their fastest earnings 5–10 years in), and to watch newcomers that fell to new lows in a bear market when they bounce back. By NSE's listing dates, **659 of the 1254 companies listed within the last 15 years** (186 of them 5–10 years ago).
+"Excellent opportunities in the unfamiliar, newer stocks": the document asks to track every new issue of the last 10–15 years (young growth stocks have their fastest earnings 5–10 years in), and to watch newcomers that fell to new lows in a bear market when they bounce back. By NSE's listing dates, **659 of the 1255 companies listed within the last 15 years** (186 of them 5–10 years ago).
 
 **Newer stocks with a qualifying pattern — forming now or broken out in the last month**
 
@@ -655,10 +655,10 @@ Each company's volume over the last 3 weeks (the week in progress included) agai
 
 | Volume, last 3 weeks | Price up over 2% | Price within 2% | Price down over 2% | All |
 |---|---:|---:|---:|---:|
-| Heavier | 160 | 54 | 79 | 293 |
+| Heavier | 161 | 54 | 79 | 294 |
 | About the same | 152 | 93 | 135 | 380 |
 | Lighter | 116 | 177 | 288 | 581 |
-| **All** | 428 | 324 | 502 | 1254 |
+| **All** | 429 | 324 | 502 | 1255 |
 
 **Patterns forming now that pass every core rule or all but one** (20) — the nearest to their pivot first. Volume drying up in a base is what the document looks for; heavier volume with the price falling is selling.
 
@@ -697,7 +697,7 @@ Each company's volume over the last 3 weeks (the week in progress included) agai
 | [FINEORG](companies/FINEORG.md) — FINE ORGANIC IND. LTD. | Size | Base on top of base, breakout 2026-11-30 | yes | 1.87x | 1.92 → 1.69 → 2.23 | mixed | +14.1% | buying — heavier volume as the price rises |
 | [PGIL](companies/PGIL.md) — Pearl Global Industries Ltd. | NTM | Base on top of base, breakout 2026-11-18 | yes | 1.02x | 1.29 → 0.58 → 1.46 | mixed | +7.3% | volume about the same as before |
 
-**The heaviest buying** — the largest rises in volume with the price up, of 160 companies:
+**The heaviest buying** — the largest rises in volume with the price up, of 161 companies:
 
 | Company | Group | Pattern | Qualifies (or core rules failed) | Volume, 3 weeks vs the 10 before | Week by week | Moving | Price over the 3 weeks | Reading |
 |---|---|---|---|---:|---|---|---:|---|
@@ -710,6 +710,7 @@ Each company's volume over the last 3 weeks (the week in progress included) agai
 | [AURIONPRO](companies/AURIONPRO.md) — Aurionpro Solution Ltd. | NTM | Flat base, breakout 2026-12-08 | 6 | 11.07x | 0.25 → 25.73 → 1.47 | mixed | +12.7% | buying — heavier volume as the price rises |
 | [REDTAPE](companies/REDTAPE.md) — Redtape Ltd. | NTM | Cup with handle, forming, pivot 12.1% above | 11 | 9.86x | 16.69 → 5.96 → 2.51 | falling | +5.4% | buying — heavier volume as the price rises |
 | [SPAL](companies/SPAL.md) — S. P. APPARELS LIMITED | Size | Cup with handle, breakout 2026-12-10 | 6 | 9.05x | 8.87 → 8.60 → 10.65 | mixed | +17.6% | buying — heavier volume as the price rises |
+| [BAJAJHCARE](companies/BAJAJHCARE.md) — Bajaj Healthcare Limited | Size | Double bottom, breakout 2026-12-14 | 2 | 8.97x | 1.00 → 0.51 → 50.04 | mixed | +18.2% | buying — heavier volume as the price rises |
 | [CORONA](companies/CORONA.md) — CORONA Remedies Ltd. | NTM | Base on top of base, breakout 2026-11-04 | yes | 7.67x | 5.32 → 12.48 → 1.51 | mixed | +17.6% | buying — heavier volume as the price rises |
 | [HIKAL](companies/HIKAL.md) — HIKAL LIMITED | Size | Double bottom, breakout 2026-12-09 | 4 | 7.34x | 0.31 → 14.76 → 6.34 | mixed | +7.3% | buying — heavier volume as the price rises |
 | [BANCOINDIA](companies/BANCOINDIA.md) — Banco Products (India) Ltd. | NTM | Base on top of base, breakout 2026-12-11 | 5 | 6.77x | 0.74 → 14.50 → 2.54 | mixed | +12.0% | buying — heavier volume as the price rises |
@@ -730,7 +731,6 @@ Each company's volume over the last 3 weeks (the week in progress included) agai
 | [RICOAUTO](companies/RICOAUTO.md) — RICO AUTO INDUSTRIES LTD | Size | Double bottom, breakout 2026-07-27 | 5 | 4.97x | 0.56 → 0.41 → 27.38 | mixed | +4.4% | buying — heavier volume as the price rises |
 | [PILANIINVS](companies/PILANIINVS.md) — PILANI INV & IND COR LTD | Size | Cup with handle, forming, pivot 12.6% above | 6 | 4.85x | 9.91 → 0.82 → 2.28 | mixed | +2.4% | buying — heavier volume as the price rises |
 | [JUNIPER](companies/JUNIPER.md) — JUNIPER HOTELS LIMITED | Size | Double bottom, forming, pivot 12.8% above | 6 | 4.71x | 0.36 → 1.48 → 23.67 | rising | +5.7% | buying — heavier volume as the price rises |
-| [TATAINVEST](companies/TATAINVEST.md) — Tata Investment Corporation Ltd. | NTM | Double bottom, breakout 2026-09-15 | 6 | 4.58x | 9.45 → 1.32 → 0.57 | falling | +4.0% | buying — heavier volume as the price rises |
 
 **The heaviest selling** — the largest rises in volume with the price down, of 79 companies:
 
@@ -988,6 +988,7 @@ Every rule, with exactly how it is measured and which numbers are the skill's ow
 | [BAJAJCON](companies/BAJAJCON.md) — BAJAJ CONSUMER CARE LTD | Size | Nifty Microcap 250 | 2010 | Double bottom | Right side of the W forming for 42 sessions; pivot ₹471.00 is 32.0% above the last close ₹356.75 | 0.50x (0.32 → 0.67 → 0.53) |
 | [BAJAJELEC](companies/BAJAJELEC.md) — Bajaj Electricals Ltd | NTM | beyond the Microcap 250 | 2007 | Double bottom | Right side of the W forming for 155 sessions; pivot ₹407.50 is 54.9% above the last close ₹263.10 | 0.19x (0.14 → 0.14 → 0.42) |
 | [BAJAJFINSV](companies/BAJAJFINSV.md) — Bajaj Finserv Ltd. | NTM | Nifty 100 | 2008 | Cup with handle | Handle forming for 15 sessions; pivot ₹1,990.00 is 4.8% above the last close ₹1,899.50 | 1.12x (1.16 → 1.06 → 1.13) |
+| [BAJAJHCARE](companies/BAJAJHCARE.md) — Bajaj Healthcare Limited | Size | Nifty 500 | — | Double bottom | Breakout on 2026-12-14 over the pivot ₹371.80 on volume +4966.1% vs normal; last close ₹414.05, +11.4% from the pivot | 8.97x (1.00 → 0.51 → 50.04) |
 | [BAJAJHFL](companies/BAJAJHFL.md) — Bajaj Housing Finance Ltd. | NTM | Nifty Midcap 150 | 2024 · newer | Cup with handle | Handle forming for 28 sessions; pivot ₹83.75 is 9.2% above the last close ₹76.68 | 0.77x (0.56 → 0.95 → 0.85) |
 | [BAJAJHIND](companies/BAJAJHIND.md) — BAJAJ HINDUSTHAN SUGAR LT | Size | beyond the Microcap 250 | 1995 | Double bottom | Breakout on 2026-08-20 over the pivot ₹20.40 on volume +2469.1% vs normal; last close ₹17.06, -16.4% from the pivot | 0.67x (0.97 → 0.44 → 0.49) |
 | [BAJAJHLDNG](companies/BAJAJHLDNG.md) — Bajaj Holdings & Investment Ltd. | NTM | Nifty 100 | 1995 | Saucer with handle | Handle forming for 11 sessions; pivot ₹12,899.00 is 7.7% above the last close ₹11,972.00 | 2.38x (3.23 → 1.73 → 1.91) |

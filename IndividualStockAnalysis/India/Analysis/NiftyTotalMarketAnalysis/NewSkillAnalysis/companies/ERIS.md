@@ -170,7 +170,7 @@ From the documents:
 - *presentation of 29 Jul 2026* — “Market segment declining −1.2% YoY”
 - *presentation of 26 Oct 2026* — “Base business largely uninterrupted; EU CAPA actions underway”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

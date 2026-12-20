@@ -143,7 +143,7 @@ From the documents:
 - *call of 20 Aug 2026* — “because one is the country shifting from branded to generic.”
 - *call of 10 Feb 2026* — “However, because GST was reduced from 12% to 5%, there is a direct impact on GMV since MRPs came down accordingly.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

@@ -223,7 +223,7 @@ From the documents:
 - *call of 10 Nov 2026* — “There has been no impact because our product portfolio does not fall under the revised NPPA price control list.”
 - *call of 20 Aug 2026* — “since due to the war the pace is a little slow to announce as of now”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

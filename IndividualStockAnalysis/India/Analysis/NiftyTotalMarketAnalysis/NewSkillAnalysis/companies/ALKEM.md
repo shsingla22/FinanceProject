@@ -189,7 +189,7 @@ From the documents:
 - *call of 20 Aug 2026* — “I think semaglutide has gone off patent and -- so those kind of things are driving Chronic, I think, by and large.”
 - *call of 1 Jun 2026* — “the current geopolitical environment and evolving global supply chain dynamics have resulted in increased logistics costs along with some pressure on APIs and the packaging materials.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

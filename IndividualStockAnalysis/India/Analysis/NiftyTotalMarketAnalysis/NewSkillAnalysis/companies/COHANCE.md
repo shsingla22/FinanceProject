@@ -182,7 +182,7 @@ From the documents:
 - *call of 11 Nov 2026* — “which means that two of our small molecule KSM are essentially becoming generics in the next one to two years?”
 - *call of 11 Nov 2026* — “With the broader funding environment improving, alongside better momentum in the development pipeline and order activity, our focus is on improving utilization and operating performance at NJ Bio, with a clear objective of moving the business to breakeven.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

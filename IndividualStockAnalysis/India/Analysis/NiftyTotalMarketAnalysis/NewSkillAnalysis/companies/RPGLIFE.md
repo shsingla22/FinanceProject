@@ -135,7 +135,7 @@ From the documents:
 - *presentation of 2 Sep 2026* — “Focused on high-value low-volume niche products which ware fairly insulated from price commoditization and Chinese competition.”
 - *presentation of 2 Sep 2026* — “Anti-Diabetic and Cardiology focused product portfolio with increasingly growing demand”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

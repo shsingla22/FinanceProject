@@ -204,7 +204,7 @@ From the documents:
 - *call of 12 Nov 2026* — “We also witnessed an uptick in enquiries from Biotech customers, that points to a revival in the biotech sector.”
 - *call of 12 Nov 2026* — “I see AI as a net positive for India, and also because given the fact that the better quality tools are available for us for process optimization, process development, that could effectively makes more competitive.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

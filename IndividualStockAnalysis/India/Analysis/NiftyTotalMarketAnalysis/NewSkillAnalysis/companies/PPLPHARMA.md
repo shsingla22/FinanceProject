@@ -156,7 +156,7 @@ From the documents:
 - *presentation of 29 Jul 2026* — “Judicious price increase and cost optimization initiatives offset raw material inflation.”
 - *presentation of 27 Oct 2026* — “Injectable Pain Management: Continued collaboration with suppliers to ensure product availability.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

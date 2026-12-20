@@ -74,7 +74,7 @@ From the documents:
 
 The documents speak of no condition in the industry that changes the company's prices, demand or supply.
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 88% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 88% have a condition working for them that is at least moderate.
 
 ## Management
 

@@ -224,7 +224,7 @@ From the documents:
 - *call of 11 Nov 2026* — “We have seen price erosion over the years happen on the Part D space more steeply than before.”
 - *call of 11 Nov 2026* — “One is the higher freight costs, about $5 million for the first half, and higher solvents cost, another $5 million.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

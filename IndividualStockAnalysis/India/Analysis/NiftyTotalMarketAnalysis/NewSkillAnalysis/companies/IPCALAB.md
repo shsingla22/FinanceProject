@@ -190,7 +190,7 @@ From the documents:
 - *call of 6 Nov 2026* — “And prices are returning back because situation of selling product at lower price cannot continue for long.”
 - *call of 17 Aug 2026* — “And now malaria business is becoming almost insignificant.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

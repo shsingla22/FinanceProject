@@ -212,7 +212,7 @@ From the documents:
 - *call of 22 May 2026* — “It tends to be more like 60%, 70% of the innovator's price.”
 - *call of 17 Nov 2026* — “Second quarter is fully impacted, whatever is the raw material / solvent hikes because of war.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

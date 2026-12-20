@@ -42942,6 +42942,448 @@ BAJAJFINSV,Mar 2024,Other asset items,Other Assets,342817.0
 BAJAJFINSV,Mar 2025,Other asset items,Other Assets,430046.0
 BAJAJFINSV,Mar 2026,Other asset items,Other Assets,529662.0
 BAJAJFINSV,Sep 2026,Other asset items,Other Assets,35949.0
+BAJAJHCARE,Mar 2015,Equity Capital,,2.0
+BAJAJHCARE,Mar 2016,Equity Capital,,7.0
+BAJAJHCARE,Mar 2017,Equity Capital,,7.0
+BAJAJHCARE,Mar 2018,Equity Capital,,7.0
+BAJAJHCARE,Mar 2019,Equity Capital,,7.0
+BAJAJHCARE,Mar 2020,Equity Capital,,14.0
+BAJAJHCARE,Mar 2021,Equity Capital,,14.0
+BAJAJHCARE,Mar 2022,Equity Capital,,14.0
+BAJAJHCARE,Mar 2023,Equity Capital,,14.0
+BAJAJHCARE,Mar 2024,Equity Capital,,14.0
+BAJAJHCARE,Mar 2025,Equity Capital,,16.0
+BAJAJHCARE,Mar 2026,Equity Capital,,17.0
+BAJAJHCARE,Sep 2026,Equity Capital,,17.0
+BAJAJHCARE,Mar 2015,Reserves,,78.0
+BAJAJHCARE,Mar 2016,Reserves,,82.0
+BAJAJHCARE,Mar 2017,Reserves,,92.0
+BAJAJHCARE,Mar 2018,Reserves,,107.0
+BAJAJHCARE,Mar 2019,Reserves,,122.0
+BAJAJHCARE,Mar 2020,Reserves,,164.0
+BAJAJHCARE,Mar 2021,Reserves,,245.0
+BAJAJHCARE,Mar 2022,Reserves,,315.0
+BAJAJHCARE,Mar 2023,Reserves,,354.0
+BAJAJHCARE,Mar 2024,Reserves,,265.0
+BAJAJHCARE,Mar 2025,Reserves,,450.0
+BAJAJHCARE,Mar 2026,Reserves,,516.0
+BAJAJHCARE,Sep 2026,Reserves,,540.0
+BAJAJHCARE,Mar 2015,Borrowings,,70.0
+BAJAJHCARE,Mar 2016,Borrowings,,81.0
+BAJAJHCARE,Mar 2017,Borrowings,,75.0
+BAJAJHCARE,Mar 2018,Borrowings,,87.0
+BAJAJHCARE,Mar 2019,Borrowings,,81.0
+BAJAJHCARE,Mar 2020,Borrowings,,91.0
+BAJAJHCARE,Mar 2021,Borrowings,,181.0
+BAJAJHCARE,Mar 2022,Borrowings,,257.0
+BAJAJHCARE,Mar 2023,Borrowings,,415.0
+BAJAJHCARE,Mar 2024,Borrowings,,333.0
+BAJAJHCARE,Mar 2025,Borrowings,,223.0
+BAJAJHCARE,Mar 2026,Borrowings,,249.0
+BAJAJHCARE,Sep 2026,Borrowings,,282.0
+BAJAJHCARE,Mar 2015,Other Liabilities,,38.0
+BAJAJHCARE,Mar 2016,Other Liabilities,,39.0
+BAJAJHCARE,Mar 2017,Other Liabilities,,45.0
+BAJAJHCARE,Mar 2018,Other Liabilities,,68.0
+BAJAJHCARE,Mar 2019,Other Liabilities,,57.0
+BAJAJHCARE,Mar 2020,Other Liabilities,,74.0
+BAJAJHCARE,Mar 2021,Other Liabilities,,86.0
+BAJAJHCARE,Mar 2022,Other Liabilities,,136.0
+BAJAJHCARE,Mar 2023,Other Liabilities,,115.0
+BAJAJHCARE,Mar 2024,Other Liabilities,,154.0
+BAJAJHCARE,Mar 2025,Other Liabilities,,144.0
+BAJAJHCARE,Mar 2026,Other Liabilities,,141.0
+BAJAJHCARE,Sep 2026,Other Liabilities,,142.0
+BAJAJHCARE,Mar 2015,Total Liabilities,,189.0
+BAJAJHCARE,Mar 2016,Total Liabilities,,209.0
+BAJAJHCARE,Mar 2017,Total Liabilities,,219.0
+BAJAJHCARE,Mar 2018,Total Liabilities,,268.0
+BAJAJHCARE,Mar 2019,Total Liabilities,,267.0
+BAJAJHCARE,Mar 2020,Total Liabilities,,343.0
+BAJAJHCARE,Mar 2021,Total Liabilities,,526.0
+BAJAJHCARE,Mar 2022,Total Liabilities,,721.0
+BAJAJHCARE,Mar 2023,Total Liabilities,,898.0
+BAJAJHCARE,Mar 2024,Total Liabilities,,765.0
+BAJAJHCARE,Mar 2025,Total Liabilities,,833.0
+BAJAJHCARE,Mar 2026,Total Liabilities,,923.0
+BAJAJHCARE,Sep 2026,Total Liabilities,,981.0
+BAJAJHCARE,Mar 2015,Fixed Assets,,108.0
+BAJAJHCARE,Mar 2016,Fixed Assets,,130.0
+BAJAJHCARE,Mar 2017,Fixed Assets,,128.0
+BAJAJHCARE,Mar 2018,Fixed Assets,,127.0
+BAJAJHCARE,Mar 2019,Fixed Assets,,128.0
+BAJAJHCARE,Mar 2020,Fixed Assets,,162.0
+BAJAJHCARE,Mar 2021,Fixed Assets,,208.0
+BAJAJHCARE,Mar 2022,Fixed Assets,,270.0
+BAJAJHCARE,Mar 2023,Fixed Assets,,366.0
+BAJAJHCARE,Mar 2024,Fixed Assets,,253.0
+BAJAJHCARE,Mar 2025,Fixed Assets,,238.0
+BAJAJHCARE,Mar 2026,Fixed Assets,,248.0
+BAJAJHCARE,Sep 2026,Fixed Assets,,263.0
+BAJAJHCARE,Mar 2015,CWIP,,1.0
+BAJAJHCARE,Mar 2016,CWIP,,1.0
+BAJAJHCARE,Mar 2017,CWIP,,0.0
+BAJAJHCARE,Mar 2018,CWIP,,2.0
+BAJAJHCARE,Mar 2019,CWIP,,1.0
+BAJAJHCARE,Mar 2020,CWIP,,5.0
+BAJAJHCARE,Mar 2021,CWIP,,57.0
+BAJAJHCARE,Mar 2022,CWIP,,52.0
+BAJAJHCARE,Mar 2023,CWIP,,22.0
+BAJAJHCARE,Mar 2024,CWIP,,7.0
+BAJAJHCARE,Mar 2025,CWIP,,3.0
+BAJAJHCARE,Mar 2026,CWIP,,8.0
+BAJAJHCARE,Sep 2026,CWIP,,11.0
+BAJAJHCARE,Mar 2015,Investments,,0.0
+BAJAJHCARE,Mar 2016,Investments,,0.0
+BAJAJHCARE,Mar 2017,Investments,,0.0
+BAJAJHCARE,Mar 2018,Investments,,0.0
+BAJAJHCARE,Mar 2019,Investments,,0.0
+BAJAJHCARE,Mar 2020,Investments,,5.0
+BAJAJHCARE,Mar 2021,Investments,,0.0
+BAJAJHCARE,Mar 2022,Investments,,0.0
+BAJAJHCARE,Mar 2023,Investments,,0.0
+BAJAJHCARE,Mar 2024,Investments,,0.0
+BAJAJHCARE,Mar 2025,Investments,,0.0
+BAJAJHCARE,Mar 2026,Investments,,0.0
+BAJAJHCARE,Sep 2026,Investments,,0.0
+BAJAJHCARE,Mar 2015,Other Assets,,79.0
+BAJAJHCARE,Mar 2016,Other Assets,,78.0
+BAJAJHCARE,Mar 2017,Other Assets,,91.0
+BAJAJHCARE,Mar 2018,Other Assets,,140.0
+BAJAJHCARE,Mar 2019,Other Assets,,137.0
+BAJAJHCARE,Mar 2020,Other Assets,,170.0
+BAJAJHCARE,Mar 2021,Other Assets,,260.0
+BAJAJHCARE,Mar 2022,Other Assets,,399.0
+BAJAJHCARE,Mar 2023,Other Assets,,510.0
+BAJAJHCARE,Mar 2024,Other Assets,,506.0
+BAJAJHCARE,Mar 2025,Other Assets,,591.0
+BAJAJHCARE,Mar 2026,Other Assets,,667.0
+BAJAJHCARE,Sep 2026,Other Assets,,708.0
+BAJAJHCARE,Mar 2015,Total Assets,,189.0
+BAJAJHCARE,Mar 2016,Total Assets,,209.0
+BAJAJHCARE,Mar 2017,Total Assets,,219.0
+BAJAJHCARE,Mar 2018,Total Assets,,268.0
+BAJAJHCARE,Mar 2019,Total Assets,,267.0
+BAJAJHCARE,Mar 2020,Total Assets,,343.0
+BAJAJHCARE,Mar 2021,Total Assets,,526.0
+BAJAJHCARE,Mar 2022,Total Assets,,721.0
+BAJAJHCARE,Mar 2023,Total Assets,,898.0
+BAJAJHCARE,Mar 2024,Total Assets,,765.0
+BAJAJHCARE,Mar 2025,Total Assets,,833.0
+BAJAJHCARE,Mar 2026,Total Assets,,923.0
+BAJAJHCARE,Sep 2026,Total Assets,,981.0
+BAJAJHCARE,Mar 2015,Land,Fixed Assets,38.66
+BAJAJHCARE,Mar 2016,Land,Fixed Assets,38.48
+BAJAJHCARE,Mar 2017,Land,Fixed Assets,38.48
+BAJAJHCARE,Mar 2018,Land,Fixed Assets,38.48
+BAJAJHCARE,Mar 2019,Land,Fixed Assets,38.48
+BAJAJHCARE,Mar 2020,Land,Fixed Assets,65.99
+BAJAJHCARE,Mar 2021,Land,Fixed Assets,86.83
+BAJAJHCARE,Mar 2022,Land,Fixed Assets,86.83
+BAJAJHCARE,Mar 2023,Land,Fixed Assets,86.85
+BAJAJHCARE,Mar 2024,Land,Fixed Assets,68.66
+BAJAJHCARE,Mar 2025,Land,Fixed Assets,69.69
+BAJAJHCARE,Mar 2026,Land,Fixed Assets,86.74
+BAJAJHCARE,Sep 2026,Land,Fixed Assets,
+BAJAJHCARE,Mar 2015,Building,Fixed Assets,50.98
+BAJAJHCARE,Mar 2016,Building,Fixed Assets,62.24
+BAJAJHCARE,Mar 2017,Building,Fixed Assets,63.78
+BAJAJHCARE,Mar 2018,Building,Fixed Assets,65.52
+BAJAJHCARE,Mar 2019,Building,Fixed Assets,67.12
+BAJAJHCARE,Mar 2020,Building,Fixed Assets,58.1
+BAJAJHCARE,Mar 2021,Building,Fixed Assets,76.26
+BAJAJHCARE,Mar 2022,Building,Fixed Assets,84.73
+BAJAJHCARE,Mar 2023,Building,Fixed Assets,116.62
+BAJAJHCARE,Mar 2024,Building,Fixed Assets,92.8
+BAJAJHCARE,Mar 2025,Building,Fixed Assets,92.16
+BAJAJHCARE,Mar 2026,Building,Fixed Assets,95.24
+BAJAJHCARE,Sep 2026,Building,Fixed Assets,
+BAJAJHCARE,Mar 2015,Plant Machinery,Fixed Assets,61.14
+BAJAJHCARE,Mar 2016,Plant Machinery,Fixed Assets,76.67
+BAJAJHCARE,Mar 2017,Plant Machinery,Fixed Assets,80.93
+BAJAJHCARE,Mar 2018,Plant Machinery,Fixed Assets,86.63
+BAJAJHCARE,Mar 2019,Plant Machinery,Fixed Assets,95.37
+BAJAJHCARE,Mar 2020,Plant Machinery,Fixed Assets,123.27
+BAJAJHCARE,Mar 2021,Plant Machinery,Fixed Assets,154.74
+BAJAJHCARE,Mar 2022,Plant Machinery,Fixed Assets,216.08
+BAJAJHCARE,Mar 2023,Plant Machinery,Fixed Assets,296.95
+BAJAJHCARE,Mar 2024,Plant Machinery,Fixed Assets,242.13
+BAJAJHCARE,Mar 2025,Plant Machinery,Fixed Assets,253.16
+BAJAJHCARE,Mar 2026,Plant Machinery,Fixed Assets,267.72
+BAJAJHCARE,Sep 2026,Plant Machinery,Fixed Assets,
+BAJAJHCARE,Mar 2015,Equipments,Fixed Assets,3.01
+BAJAJHCARE,Mar 2016,Equipments,Fixed Assets,3.75
+BAJAJHCARE,Mar 2017,Equipments,Fixed Assets,4.37
+BAJAJHCARE,Mar 2018,Equipments,Fixed Assets,5.87
+BAJAJHCARE,Mar 2019,Equipments,Fixed Assets,7.06
+BAJAJHCARE,Mar 2020,Equipments,Fixed Assets,12.08
+BAJAJHCARE,Mar 2021,Equipments,Fixed Assets,1.84
+BAJAJHCARE,Mar 2022,Equipments,Fixed Assets,2.26
+BAJAJHCARE,Mar 2023,Equipments,Fixed Assets,3.19
+BAJAJHCARE,Mar 2024,Equipments,Fixed Assets,3.26
+BAJAJHCARE,Mar 2025,Equipments,Fixed Assets,3.27
+BAJAJHCARE,Mar 2026,Equipments,Fixed Assets,3.35
+BAJAJHCARE,Sep 2026,Equipments,Fixed Assets,
+BAJAJHCARE,Mar 2015,Computers,Fixed Assets,1.4
+BAJAJHCARE,Mar 2016,Computers,Fixed Assets,1.54
+BAJAJHCARE,Mar 2017,Computers,Fixed Assets,1.7
+BAJAJHCARE,Mar 2018,Computers,Fixed Assets,1.81
+BAJAJHCARE,Mar 2019,Computers,Fixed Assets,2.24
+BAJAJHCARE,Mar 2020,Computers,Fixed Assets,2.51
+BAJAJHCARE,Mar 2021,Computers,Fixed Assets,2.86
+BAJAJHCARE,Mar 2022,Computers,Fixed Assets,3.74
+BAJAJHCARE,Mar 2023,Computers,Fixed Assets,4.38
+BAJAJHCARE,Mar 2024,Computers,Fixed Assets,4.19
+BAJAJHCARE,Mar 2025,Computers,Fixed Assets,4.32
+BAJAJHCARE,Mar 2026,Computers,Fixed Assets,4.55
+BAJAJHCARE,Sep 2026,Computers,Fixed Assets,
+BAJAJHCARE,Mar 2015,Furniture n fittings,Fixed Assets,4.61
+BAJAJHCARE,Mar 2016,Furniture n fittings,Fixed Assets,6.69
+BAJAJHCARE,Mar 2017,Furniture n fittings,Fixed Assets,8.24
+BAJAJHCARE,Mar 2018,Furniture n fittings,Fixed Assets,8.59
+BAJAJHCARE,Mar 2019,Furniture n fittings,Fixed Assets,9.12
+BAJAJHCARE,Mar 2020,Furniture n fittings,Fixed Assets,2.75
+BAJAJHCARE,Mar 2021,Furniture n fittings,Fixed Assets,3.02
+BAJAJHCARE,Mar 2022,Furniture n fittings,Fixed Assets,3.79
+BAJAJHCARE,Mar 2023,Furniture n fittings,Fixed Assets,9.46
+BAJAJHCARE,Mar 2024,Furniture n fittings,Fixed Assets,5.65
+BAJAJHCARE,Mar 2025,Furniture n fittings,Fixed Assets,5.67
+BAJAJHCARE,Mar 2026,Furniture n fittings,Fixed Assets,5.82
+BAJAJHCARE,Sep 2026,Furniture n fittings,Fixed Assets,
+BAJAJHCARE,Mar 2015,Vehicles,Fixed Assets,1.71
+BAJAJHCARE,Mar 2016,Vehicles,Fixed Assets,2.01
+BAJAJHCARE,Mar 2017,Vehicles,Fixed Assets,2.38
+BAJAJHCARE,Mar 2018,Vehicles,Fixed Assets,2.75
+BAJAJHCARE,Mar 2019,Vehicles,Fixed Assets,2.85
+BAJAJHCARE,Mar 2020,Vehicles,Fixed Assets,3.12
+BAJAJHCARE,Mar 2021,Vehicles,Fixed Assets,3.71
+BAJAJHCARE,Mar 2022,Vehicles,Fixed Assets,4.31
+BAJAJHCARE,Mar 2023,Vehicles,Fixed Assets,6.54
+BAJAJHCARE,Mar 2024,Vehicles,Fixed Assets,6.31
+BAJAJHCARE,Mar 2025,Vehicles,Fixed Assets,6.1
+BAJAJHCARE,Mar 2026,Vehicles,Fixed Assets,6.83
+BAJAJHCARE,Sep 2026,Vehicles,Fixed Assets,
+BAJAJHCARE,Mar 2015,Intangible Assets,Fixed Assets,0.0
+BAJAJHCARE,Mar 2016,Intangible Assets,Fixed Assets,0.0
+BAJAJHCARE,Mar 2017,Intangible Assets,Fixed Assets,0.0
+BAJAJHCARE,Mar 2018,Intangible Assets,Fixed Assets,0.0
+BAJAJHCARE,Mar 2019,Intangible Assets,Fixed Assets,0.0
+BAJAJHCARE,Mar 2020,Intangible Assets,Fixed Assets,0.0
+BAJAJHCARE,Mar 2021,Intangible Assets,Fixed Assets,0.0
+BAJAJHCARE,Mar 2022,Intangible Assets,Fixed Assets,0.0
+BAJAJHCARE,Mar 2023,Intangible Assets,Fixed Assets,0.0
+BAJAJHCARE,Mar 2024,Intangible Assets,Fixed Assets,0.0
+BAJAJHCARE,Mar 2025,Intangible Assets,Fixed Assets,0.0
+BAJAJHCARE,Mar 2026,Intangible Assets,Fixed Assets,0.0
+BAJAJHCARE,Sep 2026,Intangible Assets,Fixed Assets,6.4
+BAJAJHCARE,Mar 2015,Other fixed assets,Fixed Assets,0.01
+BAJAJHCARE,Mar 2016,Other fixed assets,Fixed Assets,0.01
+BAJAJHCARE,Mar 2017,Other fixed assets,Fixed Assets,0.0
+BAJAJHCARE,Mar 2018,Other fixed assets,Fixed Assets,0.0
+BAJAJHCARE,Mar 2019,Other fixed assets,Fixed Assets,-0.01
+BAJAJHCARE,Mar 2020,Other fixed assets,Fixed Assets,0.01
+BAJAJHCARE,Mar 2021,Other fixed assets,Fixed Assets,-0.01
+BAJAJHCARE,Mar 2022,Other fixed assets,Fixed Assets,-0.01
+BAJAJHCARE,Mar 2023,Other fixed assets,Fixed Assets,1.02
+BAJAJHCARE,Mar 2024,Other fixed assets,Fixed Assets,-0.02
+BAJAJHCARE,Mar 2025,Other fixed assets,Fixed Assets,2.1
+BAJAJHCARE,Mar 2026,Other fixed assets,Fixed Assets,2.44
+BAJAJHCARE,Sep 2026,Other fixed assets,Fixed Assets,
+BAJAJHCARE,Mar 2015,Gross Block,Fixed Assets,161.52
+BAJAJHCARE,Mar 2016,Gross Block,Fixed Assets,191.39
+BAJAJHCARE,Mar 2017,Gross Block,Fixed Assets,199.88
+BAJAJHCARE,Mar 2018,Gross Block,Fixed Assets,209.65
+BAJAJHCARE,Mar 2019,Gross Block,Fixed Assets,222.23
+BAJAJHCARE,Mar 2020,Gross Block,Fixed Assets,267.83
+BAJAJHCARE,Mar 2021,Gross Block,Fixed Assets,329.25
+BAJAJHCARE,Mar 2022,Gross Block,Fixed Assets,401.73
+BAJAJHCARE,Mar 2023,Gross Block,Fixed Assets,525.01
+BAJAJHCARE,Mar 2024,Gross Block,Fixed Assets,422.98
+BAJAJHCARE,Mar 2025,Gross Block,Fixed Assets,436.47
+BAJAJHCARE,Mar 2026,Gross Block,Fixed Assets,472.69
+BAJAJHCARE,Sep 2026,Gross Block,Fixed Assets,
+BAJAJHCARE,Mar 2015,Accumulated Depreciation,Fixed Assets,53.02
+BAJAJHCARE,Mar 2016,Accumulated Depreciation,Fixed Assets,61.83
+BAJAJHCARE,Mar 2017,Accumulated Depreciation,Fixed Assets,71.95
+BAJAJHCARE,Mar 2018,Accumulated Depreciation,Fixed Assets,83.03
+BAJAJHCARE,Mar 2019,Accumulated Depreciation,Fixed Assets,93.74
+BAJAJHCARE,Mar 2020,Accumulated Depreciation,Fixed Assets,105.59
+BAJAJHCARE,Mar 2021,Accumulated Depreciation,Fixed Assets,121.13
+BAJAJHCARE,Mar 2022,Accumulated Depreciation,Fixed Assets,131.98
+BAJAJHCARE,Mar 2023,Accumulated Depreciation,Fixed Assets,159.32
+BAJAJHCARE,Mar 2024,Accumulated Depreciation,Fixed Assets,170.23
+BAJAJHCARE,Mar 2025,Accumulated Depreciation,Fixed Assets,198.02
+BAJAJHCARE,Mar 2026,Accumulated Depreciation,Fixed Assets,224.49
+BAJAJHCARE,Sep 2026,Accumulated Depreciation,Fixed Assets,
+BAJAJHCARE,Mar 2015,Long term Borrowings,Borrowings,22.0
+BAJAJHCARE,Mar 2016,Long term Borrowings,Borrowings,31.0
+BAJAJHCARE,Mar 2017,Long term Borrowings,Borrowings,27.0
+BAJAJHCARE,Mar 2018,Long term Borrowings,Borrowings,21.0
+BAJAJHCARE,Mar 2019,Long term Borrowings,Borrowings,17.0
+BAJAJHCARE,Mar 2020,Long term Borrowings,Borrowings,24.0
+BAJAJHCARE,Mar 2021,Long term Borrowings,Borrowings,80.0
+BAJAJHCARE,Mar 2022,Long term Borrowings,Borrowings,66.0
+BAJAJHCARE,Mar 2023,Long term Borrowings,Borrowings,94.0
+BAJAJHCARE,Mar 2024,Long term Borrowings,Borrowings,39.0
+BAJAJHCARE,Mar 2025,Long term Borrowings,Borrowings,65.0
+BAJAJHCARE,Mar 2026,Long term Borrowings,Borrowings,48.0
+BAJAJHCARE,Sep 2026,Long term Borrowings,Borrowings,70.0
+BAJAJHCARE,Mar 2015,Short term Borrowings,Borrowings,37.0
+BAJAJHCARE,Mar 2016,Short term Borrowings,Borrowings,42.0
+BAJAJHCARE,Mar 2017,Short term Borrowings,Borrowings,39.0
+BAJAJHCARE,Mar 2018,Short term Borrowings,Borrowings,55.0
+BAJAJHCARE,Mar 2019,Short term Borrowings,Borrowings,55.0
+BAJAJHCARE,Mar 2020,Short term Borrowings,Borrowings,58.0
+BAJAJHCARE,Mar 2021,Short term Borrowings,Borrowings,101.0
+BAJAJHCARE,Mar 2022,Short term Borrowings,Borrowings,190.0
+BAJAJHCARE,Mar 2023,Short term Borrowings,Borrowings,321.0
+BAJAJHCARE,Mar 2024,Short term Borrowings,Borrowings,293.0
+BAJAJHCARE,Mar 2025,Short term Borrowings,Borrowings,158.0
+BAJAJHCARE,Mar 2026,Short term Borrowings,Borrowings,186.0
+BAJAJHCARE,Sep 2026,Short term Borrowings,Borrowings,197.0
+BAJAJHCARE,Mar 2015,Lease Liabilities,Borrowings,0.0
+BAJAJHCARE,Mar 2016,Lease Liabilities,Borrowings,0.0
+BAJAJHCARE,Mar 2017,Lease Liabilities,Borrowings,0.0
+BAJAJHCARE,Mar 2018,Lease Liabilities,Borrowings,0.0
+BAJAJHCARE,Mar 2019,Lease Liabilities,Borrowings,0.0
+BAJAJHCARE,Mar 2020,Lease Liabilities,Borrowings,0.0
+BAJAJHCARE,Mar 2021,Lease Liabilities,Borrowings,0.0
+BAJAJHCARE,Mar 2022,Lease Liabilities,Borrowings,0.0
+BAJAJHCARE,Mar 2023,Lease Liabilities,Borrowings,1.0
+BAJAJHCARE,Mar 2024,Lease Liabilities,Borrowings,1.0
+BAJAJHCARE,Mar 2025,Lease Liabilities,Borrowings,1.0
+BAJAJHCARE,Mar 2026,Lease Liabilities,Borrowings,16.0
+BAJAJHCARE,Sep 2026,Lease Liabilities,Borrowings,14.0
+BAJAJHCARE,Mar 2015,Preference Capital,Borrowings,2.0
+BAJAJHCARE,Mar 2016,Preference Capital,Borrowings,0.0
+BAJAJHCARE,Mar 2017,Preference Capital,Borrowings,0.0
+BAJAJHCARE,Mar 2018,Preference Capital,Borrowings,0.0
+BAJAJHCARE,Mar 2019,Preference Capital,Borrowings,0.0
+BAJAJHCARE,Mar 2020,Preference Capital,Borrowings,0.0
+BAJAJHCARE,Mar 2021,Preference Capital,Borrowings,0.0
+BAJAJHCARE,Mar 2022,Preference Capital,Borrowings,0.0
+BAJAJHCARE,Mar 2023,Preference Capital,Borrowings,0.0
+BAJAJHCARE,Mar 2024,Preference Capital,Borrowings,0.0
+BAJAJHCARE,Mar 2025,Preference Capital,Borrowings,0.0
+BAJAJHCARE,Mar 2026,Preference Capital,Borrowings,0.0
+BAJAJHCARE,Sep 2026,Preference Capital,Borrowings,0.0
+BAJAJHCARE,Mar 2015,Other Borrowings,Borrowings,9.0
+BAJAJHCARE,Mar 2016,Other Borrowings,Borrowings,7.0
+BAJAJHCARE,Mar 2017,Other Borrowings,Borrowings,9.0
+BAJAJHCARE,Mar 2018,Other Borrowings,Borrowings,11.0
+BAJAJHCARE,Mar 2019,Other Borrowings,Borrowings,8.0
+BAJAJHCARE,Mar 2020,Other Borrowings,Borrowings,9.0
+BAJAJHCARE,Mar 2021,Other Borrowings,Borrowings,0.0
+BAJAJHCARE,Mar 2022,Other Borrowings,Borrowings,-0.0
+BAJAJHCARE,Mar 2023,Other Borrowings,Borrowings,-0.0
+BAJAJHCARE,Mar 2024,Other Borrowings,Borrowings,0.0
+BAJAJHCARE,Mar 2025,Other Borrowings,Borrowings,0.0
+BAJAJHCARE,Mar 2026,Other Borrowings,Borrowings,-0.0
+BAJAJHCARE,Sep 2026,Other Borrowings,Borrowings,
+BAJAJHCARE,Mar 2015,Trade Payables,Other Liabilities,23.0
+BAJAJHCARE,Mar 2016,Trade Payables,Other Liabilities,16.0
+BAJAJHCARE,Mar 2017,Trade Payables,Other Liabilities,19.0
+BAJAJHCARE,Mar 2018,Trade Payables,Other Liabilities,43.0
+BAJAJHCARE,Mar 2019,Trade Payables,Other Liabilities,30.0
+BAJAJHCARE,Mar 2020,Trade Payables,Other Liabilities,57.0
+BAJAJHCARE,Mar 2021,Trade Payables,Other Liabilities,69.0
+BAJAJHCARE,Mar 2022,Trade Payables,Other Liabilities,105.0
+BAJAJHCARE,Mar 2023,Trade Payables,Other Liabilities,85.0
+BAJAJHCARE,Mar 2024,Trade Payables,Other Liabilities,89.0
+BAJAJHCARE,Mar 2025,Trade Payables,Other Liabilities,100.0
+BAJAJHCARE,Mar 2026,Trade Payables,Other Liabilities,115.0
+BAJAJHCARE,Sep 2026,Trade Payables,Other Liabilities,111.0
+BAJAJHCARE,Mar 2015,Advance from Customers,Other Liabilities,0.0
+BAJAJHCARE,Mar 2016,Advance from Customers,Other Liabilities,0.0
+BAJAJHCARE,Mar 2017,Advance from Customers,Other Liabilities,0.0
+BAJAJHCARE,Mar 2018,Advance from Customers,Other Liabilities,0.0
+BAJAJHCARE,Mar 2019,Advance from Customers,Other Liabilities,1.0
+BAJAJHCARE,Mar 2020,Advance from Customers,Other Liabilities,1.0
+BAJAJHCARE,Mar 2021,Advance from Customers,Other Liabilities,1.0
+BAJAJHCARE,Mar 2022,Advance from Customers,Other Liabilities,1.0
+BAJAJHCARE,Mar 2023,Advance from Customers,Other Liabilities,1.0
+BAJAJHCARE,Mar 2024,Advance from Customers,Other Liabilities,2.0
+BAJAJHCARE,Mar 2025,Advance from Customers,Other Liabilities,6.0
+BAJAJHCARE,Mar 2026,Advance from Customers,Other Liabilities,0.0
+BAJAJHCARE,Sep 2026,Advance from Customers,Other Liabilities,
+BAJAJHCARE,Mar 2015,Other liability items,Other Liabilities,15.0
+BAJAJHCARE,Mar 2016,Other liability items,Other Liabilities,23.0
+BAJAJHCARE,Mar 2017,Other liability items,Other Liabilities,26.0
+BAJAJHCARE,Mar 2018,Other liability items,Other Liabilities,24.0
+BAJAJHCARE,Mar 2019,Other liability items,Other Liabilities,26.0
+BAJAJHCARE,Mar 2020,Other liability items,Other Liabilities,16.0
+BAJAJHCARE,Mar 2021,Other liability items,Other Liabilities,16.0
+BAJAJHCARE,Mar 2022,Other liability items,Other Liabilities,30.0
+BAJAJHCARE,Mar 2023,Other liability items,Other Liabilities,29.0
+BAJAJHCARE,Mar 2024,Other liability items,Other Liabilities,62.0
+BAJAJHCARE,Mar 2025,Other liability items,Other Liabilities,38.0
+BAJAJHCARE,Mar 2026,Other liability items,Other Liabilities,26.0
+BAJAJHCARE,Sep 2026,Other liability items,Other Liabilities,31.0
+BAJAJHCARE,Mar 2015,Inventories,Other Assets,18.0
+BAJAJHCARE,Mar 2016,Inventories,Other Assets,20.0
+BAJAJHCARE,Mar 2017,Inventories,Other Assets,17.0
+BAJAJHCARE,Mar 2018,Inventories,Other Assets,34.0
+BAJAJHCARE,Mar 2019,Inventories,Other Assets,30.0
+BAJAJHCARE,Mar 2020,Inventories,Other Assets,39.0
+BAJAJHCARE,Mar 2021,Inventories,Other Assets,97.0
+BAJAJHCARE,Mar 2022,Inventories,Other Assets,159.0
+BAJAJHCARE,Mar 2023,Inventories,Other Assets,209.0
+BAJAJHCARE,Mar 2024,Inventories,Other Assets,144.0
+BAJAJHCARE,Mar 2025,Inventories,Other Assets,162.0
+BAJAJHCARE,Mar 2026,Inventories,Other Assets,216.0
+BAJAJHCARE,Sep 2026,Inventories,Other Assets,237.0
+BAJAJHCARE,Mar 2015,Trade receivables,Other Assets,52.0
+BAJAJHCARE,Mar 2016,Trade receivables,Other Assets,43.0
+BAJAJHCARE,Mar 2017,Trade receivables,Other Assets,53.0
+BAJAJHCARE,Mar 2018,Trade receivables,Other Assets,80.0
+BAJAJHCARE,Mar 2019,Trade receivables,Other Assets,78.0
+BAJAJHCARE,Mar 2020,Trade receivables,Other Assets,98.0
+BAJAJHCARE,Mar 2021,Trade receivables,Other Assets,99.0
+BAJAJHCARE,Mar 2022,Trade receivables,Other Assets,185.0
+BAJAJHCARE,Mar 2023,Trade receivables,Other Assets,194.0
+BAJAJHCARE,Mar 2024,Trade receivables,Other Assets,180.0
+BAJAJHCARE,Mar 2025,Trade receivables,Other Assets,252.0
+BAJAJHCARE,Mar 2026,Trade receivables,Other Assets,234.0
+BAJAJHCARE,Sep 2026,Trade receivables,Other Assets,252.0
+BAJAJHCARE,Mar 2015,Cash Equivalents,Other Assets,1.0
+BAJAJHCARE,Mar 2016,Cash Equivalents,Other Assets,0.0
+BAJAJHCARE,Mar 2017,Cash Equivalents,Other Assets,1.0
+BAJAJHCARE,Mar 2018,Cash Equivalents,Other Assets,8.0
+BAJAJHCARE,Mar 2019,Cash Equivalents,Other Assets,8.0
+BAJAJHCARE,Mar 2020,Cash Equivalents,Other Assets,4.0
+BAJAJHCARE,Mar 2021,Cash Equivalents,Other Assets,14.0
+BAJAJHCARE,Mar 2022,Cash Equivalents,Other Assets,2.0
+BAJAJHCARE,Mar 2023,Cash Equivalents,Other Assets,19.0
+BAJAJHCARE,Mar 2024,Cash Equivalents,Other Assets,3.0
+BAJAJHCARE,Mar 2025,Cash Equivalents,Other Assets,7.0
+BAJAJHCARE,Mar 2026,Cash Equivalents,Other Assets,38.0
+BAJAJHCARE,Sep 2026,Cash Equivalents,Other Assets,14.0
+BAJAJHCARE,Mar 2015,Loans n Advances,Other Assets,3.0
+BAJAJHCARE,Mar 2016,Loans n Advances,Other Assets,7.0
+BAJAJHCARE,Mar 2017,Loans n Advances,Other Assets,11.0
+BAJAJHCARE,Mar 2018,Loans n Advances,Other Assets,3.0
+BAJAJHCARE,Mar 2019,Loans n Advances,Other Assets,7.0
+BAJAJHCARE,Mar 2020,Loans n Advances,Other Assets,12.0
+BAJAJHCARE,Mar 2021,Loans n Advances,Other Assets,16.0
+BAJAJHCARE,Mar 2022,Loans n Advances,Other Assets,10.0
+BAJAJHCARE,Mar 2023,Loans n Advances,Other Assets,9.0
+BAJAJHCARE,Mar 2024,Loans n Advances,Other Assets,3.0
+BAJAJHCARE,Mar 2025,Loans n Advances,Other Assets,4.0
+BAJAJHCARE,Mar 2026,Loans n Advances,Other Assets,15.0
+BAJAJHCARE,Sep 2026,Loans n Advances,Other Assets,13.0
+BAJAJHCARE,Mar 2015,Other asset items,Other Assets,6.0
+BAJAJHCARE,Mar 2016,Other asset items,Other Assets,8.0
+BAJAJHCARE,Mar 2017,Other asset items,Other Assets,10.0
+BAJAJHCARE,Mar 2018,Other asset items,Other Assets,15.0
+BAJAJHCARE,Mar 2019,Other asset items,Other Assets,14.0
+BAJAJHCARE,Mar 2020,Other asset items,Other Assets,16.0
+BAJAJHCARE,Mar 2021,Other asset items,Other Assets,35.0
+BAJAJHCARE,Mar 2022,Other asset items,Other Assets,44.0
+BAJAJHCARE,Mar 2023,Other asset items,Other Assets,79.0
+BAJAJHCARE,Mar 2024,Other asset items,Other Assets,175.0
+BAJAJHCARE,Mar 2025,Other asset items,Other Assets,167.0
+BAJAJHCARE,Mar 2026,Other asset items,Other Assets,164.0
+BAJAJHCARE,Sep 2026,Other asset items,Other Assets,192.0
 BAJAJHFL,Mar 2020,Equity Capital,,488.0
 BAJAJHFL,Mar 2021,Equity Capital,,4883.0
 BAJAJHFL,Mar 2022,Equity Capital,,4883.0

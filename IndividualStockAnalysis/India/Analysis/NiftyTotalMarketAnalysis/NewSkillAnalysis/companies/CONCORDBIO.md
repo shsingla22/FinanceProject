@@ -195,7 +195,7 @@ From the documents:
 - *call of 5 Jun 2026* — “A major tender in the region remains in abeyance, which adversely impacted our revenues during the year.”
 - *call of 3 Nov 2026* — “with certain customers increasingly opting to procure API instead of finished formulations”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

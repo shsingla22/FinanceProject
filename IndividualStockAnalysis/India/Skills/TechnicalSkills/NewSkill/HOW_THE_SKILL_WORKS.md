@@ -158,6 +158,11 @@ entering. It is given only the list and may add nothing. Each id it returns is c
 belongs to one theme at most; a theme with fewer than three companies is not kept. This is how the report can say
 which companies are in the peptide and GLP-1 chain, in data centres, in defence electronics.
 
+When a company is added to the universe later (Bajaj Healthcare, on 20 Dec 2026) and nothing else has changed, the
+themes are not drawn again: the model is shown the themes already drawn and only the added company's new things, and
+says which of them fit which theme. The addition shows as an addition; the themes of every other company stay as they
+were. They are drawn afresh only when some company's new things themselves change (a new reading).
+
 ## New management
 
 > "Can be a new management that brings new vigor, ideas."

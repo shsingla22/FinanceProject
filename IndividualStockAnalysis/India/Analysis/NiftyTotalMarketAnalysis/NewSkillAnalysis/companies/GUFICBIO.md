@@ -224,7 +224,7 @@ From the documents:
 - *call of 20 Nov 2026* — “Here, every year, based on the molecules, there is a price erosion. So even if we grow by 30%, 32%, or 35% in terms of volume increase, our value growth is only 8%-10%, and then a new product launch makes it 2% to 3%.”
 - *call of 20 Nov 2026* — “The India market has anyway become a bloodbath, but with our registration happening in 22 countries.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 88% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 88% have a condition working for them that is at least moderate.
 
 ## Management
 

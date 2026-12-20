@@ -169,7 +169,7 @@ From the documents:
 - *call of 13 Nov 2025* — “In today's environment, where global customers are actively seeking dependable non-Chinese source.”
 - *call of 13 Nov 2025* — “So definitely, we saw more players coming in and obviously getting some market share.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

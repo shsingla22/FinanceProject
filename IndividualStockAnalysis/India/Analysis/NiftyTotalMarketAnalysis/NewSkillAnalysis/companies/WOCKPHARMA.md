@@ -197,7 +197,7 @@ From the documents:
 - *presentation of 4 Jun 2026* — “Enhanced biotech capacity to address surge in insulin demand”
 - *call of 11 Jun 2026* — “It has limited competition, about six, seven players, unlike monoclonal antibodies which have 15, 20 players.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

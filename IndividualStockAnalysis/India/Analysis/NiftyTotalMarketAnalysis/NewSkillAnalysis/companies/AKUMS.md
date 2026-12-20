@@ -188,7 +188,7 @@ From the documents:
 - *call of 5 Nov 2026* — “While the availability and the prices of input materials remain volatile, the demand outlook for CDMO remains strong.”
 - *filing of 14 May 2026* — “certain manufacturing sites at Haridwar have been impacted due to labour unrest at SIDCUL industrial area in Haridwar on 14th May, 2026.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

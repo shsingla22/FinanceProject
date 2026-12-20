@@ -172,7 +172,7 @@ From the documents:
 - *call of 20 Nov 2026* — “Considering the current devaluation of Indian currency, we would say that it favors us significantly.”
 - *call of 20 Nov 2026* — “To be honest with you, Europe is not doing so well in terms of the demand.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

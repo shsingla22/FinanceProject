@@ -172,7 +172,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “Forxiga franchise, as part of the SGLT2 class of drug (Sodium Glucose Cotransporter Inhibitors), faced strong headwinds from 650+ generic SGLT2i brands (IQVIA Sales audit MAT Dec 2025) of Dapagliflozin and its combinations.”
 - *annual report, year to 31 Mar 2026* — “the Company receiving a demand notice for an amount of ` 157.39 crore (and interest thereupon) under Trade Margin Rationalisation notification (‘TMR notification’) from National Pharmaceutical Pricing Authority (NPPA) alleging overcharging of a patented anti-cancer drug”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

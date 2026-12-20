@@ -179,7 +179,7 @@ From the documents:
 - *call of 30 Oct 2026* — “So for the U.S., there is a general acceptance that most products will have a waiver on Phase III.”
 - *call of 4 Jul 2026* — “We are looking at business growth from new products primarily because you rightly pointed out pricing pressures are there in the US generic business.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

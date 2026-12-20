@@ -210,7 +210,7 @@ From the documents:
 - *presentation of 16 Nov 2026* — “Oncology continues as the largest spending therapy area with growth projected in the 14–17% range through 2028 as new treatments continue to be launched.”
 - *call of 20 Nov 2026* — “There, the price competition is quite high because we are Swiss based and the costs are, by nature, much higher than in other regions in the world.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

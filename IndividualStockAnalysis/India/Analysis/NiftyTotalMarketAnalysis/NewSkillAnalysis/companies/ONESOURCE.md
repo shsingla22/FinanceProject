@@ -200,7 +200,7 @@ From the documents:
 - *call of 3 Nov 2026* — “The delayed deliveries to the customer does impact at least 45 to 60 days in terms of the overall cycle time.”
 - *call of 31 Jul 2026* — “It's too early to say, but we don't see this to be causing any long-term harm to us or to our customers.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

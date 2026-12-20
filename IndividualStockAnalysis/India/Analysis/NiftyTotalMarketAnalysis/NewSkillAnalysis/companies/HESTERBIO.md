@@ -166,7 +166,7 @@ From the documents:
 - *call of 2 Feb 2026* — “And it is an upcoming market. It's just recently got licensed here in India.”
 - *call of 18 May 2026* — “At the same time, we remain mindful of external risks, including the volatility in tender business timing and increasing raw material costs linked to the global geopolitical developments and supply chain disruptions happening currently.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

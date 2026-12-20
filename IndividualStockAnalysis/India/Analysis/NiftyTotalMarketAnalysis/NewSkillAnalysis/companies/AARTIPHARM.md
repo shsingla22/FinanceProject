@@ -154,7 +154,7 @@ From the documents:
 - *call of 4 Nov 2026* — “There was a big increase in projects that moved from China to us as a China Plus One strategy, where we were added as additional source.”
 - *call of 17 Nov 2025* — “But there is a lot of competition and I think people have stocked up.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

@@ -74,7 +74,7 @@ From the documents:
 
 - *filing of 23 Dec 2025* — “The product patent expires in most of these markets in March 2026.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

@@ -101,7 +101,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “In December 2025, India announced a ₹ 60,000 crores API push to boost domestic pharmaceutical manufacturing and to cut import dependence.”
 - *annual report, year to 31 Mar 2026* — “The Indian pharmaceutical sector has around US$ 10 billion opportunity by 2029 as various blockbuster drugs would be going off patent.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 88% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 88% have a condition working for them that is at least moderate.
 
 ## Management
 

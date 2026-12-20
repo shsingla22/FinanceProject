@@ -137,7 +137,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “Indian pharmaceutical firms have a H 85,690 crore (US$ 10 billion) opportunity by 2029 as 15 blockbuster drugs with combined revenue of about H 9,59,728 crore (US$ 112 billion) go off-patent between 2023 and 2029.”
 - *annual report, year to 31 Mar 2026* — “The global outlook has abruptly darkened following the outbreak of war in the Middle East on February 28, 2026.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 88% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 88% have a condition working for them that is at least moderate.
 
 ## Management
 

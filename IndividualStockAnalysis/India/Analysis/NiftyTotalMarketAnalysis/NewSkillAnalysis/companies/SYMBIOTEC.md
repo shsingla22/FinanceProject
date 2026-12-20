@@ -190,7 +190,7 @@ From the documents:
 - *call of 12 Nov 2026* — “Because though it is possible for me to go and sign up 100% of our available capacity with a single customer because insulin demand has gone over the roof.”
 - *call of 12 Nov 2026* — “And also the second thought is that when I look at global alternative protein companies, majority of them have not done well and, they have failed on maybe even gone bankrupt.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

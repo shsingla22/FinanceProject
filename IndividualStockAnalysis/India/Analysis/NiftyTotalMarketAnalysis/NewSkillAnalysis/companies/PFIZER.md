@@ -104,7 +104,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “IQVIA India estimates that trade generics accounted for around 12% of the market by value in 2025.”
 - *annual report, year to 31 Mar 2026* — “These developments may increase compliance costs and operational complexity in the near term for pharmaceutical companies.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

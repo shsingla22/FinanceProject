@@ -2,7 +2,7 @@
 
 The Nifty Total Market's members and the rest of the 1,250 largest listed companies by market value (the *size list*), judged by the document *Earnings growth*: §1 big or accelerating quarterly earnings per share and sales, §2 big annual earnings growth and return on equity. **NTM** marks an index member, **Size** the size list.
 
-*As of 2026-12-16 · 1254 companies · 1254 with quarterly results to judge · the latest quarter on file: Sep 2026 for 1247, Jun 2026 for 7 · consolidated figures where the company reports them · every growth figure is against the same quarter (or year) a year earlier, as the document asks.*
+*As of 2026-12-15 · 1255 companies · 1255 with quarterly results to judge · the latest quarter on file: Sep 2026 for 1248, Jun 2026 for 7 · consolidated figures where the company reports them · every growth figure is against the same quarter (or year) a year earlier, as the document asks.*
 
 **A company qualifies** when every core rule passes: EPS up 25%+ in the latest quarter, also without one-offs; operating profit up; the operating margin not deteriorating; profit up at least as much as sales; sales up 20%+; no two quarters of major deceleration; at least one other strong company in its industry; EPS up in each of the last 3 years, compounding 25%+ a year, and the latest year's growth not dropped to half an earlier rate of 25%+; return on equity of 17%+; results not out of date — and the annual rules can be judged (four consecutive years of EPS, a balance sheet). Each company is also marked a growth stock, a cyclical or a turnaround, and its P/E is shown — never judged.
 
@@ -10,7 +10,7 @@ The Nifty Total Market's members and the rest of the 1,250 largest listed compan
 
 | | Companies |
 |---|---:|
-| With quarterly results to judge | 1254 |
+| With quarterly results to judge | 1255 |
 | EPS up 25%+ in the latest quarter (the document's minimum) | 584 |
 | EPS up 70%+ ("three out of 4 showed more than 70%") | 244 |
 | Sales up 20%+ | 663 |
@@ -20,9 +20,9 @@ The Nifty Total Market's members and the rest of the 1,250 largest listed compan
 | **Every core rule passes — qualify** | **27** (20 NTM, 7 Size) |
 | Fail exactly one core rule | 77 |
 | Both sales and earnings accelerating 3 quarters running ("hold on") | 37 |
-| Two quarters of major earnings deceleration | 200 |
+| Two quarters of major earnings deceleration | 201 |
 | Annual growth dropped to half an earlier rate of 25%+ (a red flag) | 226 |
-| Growth stocks · cyclicals · turnarounds · other | 271 · 255 · 145 · 583 |
+| Growth stocks · cyclicals · turnarounds · other | 271 · 255 · 146 · 583 |
 | With a P/E (a profit over the last four quarters) · at 25–50 times | 1126 · 362 |
 
 ## 1. Companies that pass every core rule
@@ -312,9 +312,9 @@ Grouped by the rule that fails, the strongest latest quarter first.
 | [KANSAINER](companies/KANSAINER.md) — Kansai Nerolac Paints Ltd. | NTM | Paints | Sep 2026 | +8.4% | +18.6% | fails eps latest, excl one offs, pat vs sales, sales growth, group, eps each year, annual growth, roe, growth slowing |
 | [EPL](companies/EPL.md) — EPL Ltd. | NTM | Packaging | Sep 2026 | +5.2% | +29.9% | fails eps latest, excl one offs, margin steady, pat vs sales, decelerating, eps each year, annual growth, roe, growth slowing |
 
-**Two quarters of major earnings deceleration** (200): "can be trouble for the stock" — growth that was 40%+ fell under half of it, and under 25%, in each of the last two quarters.
+**Two quarters of major earnings deceleration** (201): "can be trouble for the stock" — growth that was 40%+ fell under half of it, and under 25%, in each of the last two quarters.
 
-[63MOONS](companies/63MOONS.md), [ABB](companies/ABB.md), [ABDL](companies/ABDL.md), [ACC](companies/ACC.md), [ACI](companies/ACI.md), [ADANIENT](companies/ADANIENT.md), [ADANIGREEN](companies/ADANIGREEN.md), [ADFFOODS](companies/ADFFOODS.md), [ADVENZYMES](companies/ADVENZYMES.md), [AEGISVOPAK](companies/AEGISVOPAK.md), [AHCL](companies/AHCL.md), [AHLUCONT](companies/AHLUCONT.md), [AMBER](companies/AMBER.md), [AMBUJACEM](companies/AMBUJACEM.md), [ANTHEM](companies/ANTHEM.md), [ANURAS](companies/ANURAS.md), [ARE&M](companies/ARE_M.md), [ASHAPURMIN](companies/ASHAPURMIN.md), [ASHOKA](companies/ASHOKA.md), [ASTRAZEN](companies/ASTRAZEN.md), [AZAD](companies/AZAD.md), [BALUFORGE](companies/BALUFORGE.md), [BANARISUG](companies/BANARISUG.md), [BANCOINDIA](companies/BANCOINDIA.md), [BAYERCROP](companies/BAYERCROP.md), [BBTC](companies/BBTC.md), [BHARATRAS](companies/BHARATRAS.md), [BIKAJI](companies/BIKAJI.md), [BIRLACORPN](companies/BIRLACORPN.md), [BLS](companies/BLS.md), [BOSCHLTD](companies/BOSCHLTD.md), [BPCL](companies/BPCL.md), [CANFINHOME](companies/CANFINHOME.md), [CARBORUNIV](companies/CARBORUNIV.md), [CARRARO](companies/CARRARO.md), [CARTRADE](companies/CARTRADE.md), [CCAVENUE](companies/CCAVENUE.md), [CEATLTD](companies/CEATLTD.md), [CEMPRO](companies/CEMPRO.md), [CHOICEIN](companies/CHOICEIN.md), [COFORGE](companies/COFORGE.md), [COROMANDEL](companies/COROMANDEL.md), [CRIZAC](companies/CRIZAC.md), [DALBHARAT](companies/DALBHARAT.md), [DATAPATTNS](companies/DATAPATTNS.md), [DBL](companies/DBL.md), [DBREALTY](companies/DBREALTY.md), [DCAL](companies/DCAL.md), [DEEDEV](companies/DEEDEV.md), [DHANUKA](companies/DHANUKA.md), [ECLERX](companies/ECLERX.md), [EFCIL](companies/EFCIL.md), [EIDPARRY](companies/EIDPARRY.md), [ELECON](companies/ELECON.md), [EPACKPEB](companies/EPACKPEB.md), [EPL](companies/EPL.md), [ESCORTS](companies/ESCORTS.md), [FILATEX](companies/FILATEX.md), [FINPIPE](companies/FINPIPE.md), [FISCHER](companies/FISCHER.md), [FORCEMOT](companies/FORCEMOT.md), [FORTIS](companies/FORTIS.md), [GABRIEL](companies/GABRIEL.md), [GALLANTT](companies/GALLANTT.md), [GICRE](companies/GICRE.md), [GMDCLTD](companies/GMDCLTD.md), [GMRP&UI](companies/GMRP_UI.md), [GODFRYPHLP](companies/GODFRYPHLP.md), [GODREJPROP](companies/GODREJPROP.md), [GREAVESCOT](companies/GREAVESCOT.md), [GRMOVER](companies/GRMOVER.md), [GSFC](companies/GSFC.md), [GUJENERGY](companies/GUJENERGY.md), [HAPPSTMNDS](companies/HAPPSTMNDS.md), [HATHWAY](companies/HATHWAY.md), [HATSUN](companies/HATSUN.md), [HBLENGINE](companies/HBLENGINE.md), [HEIDELBERG](companies/HEIDELBERG.md), [HINDPETRO](companies/HINDPETRO.md), [HINDUNILVR](companies/HINDUNILVR.md), [HIRECT](companies/HIRECT.md), [HLEGLAS](companies/HLEGLAS.md), [HUBTOWN](companies/HUBTOWN.md), [IDBI](companies/IDBI.md), [IFCI](companies/IFCI.md), [INA](companies/INA.md), [INDHOTEL](companies/INDHOTEL.md), [INDIAMART](companies/INDIAMART.md), [INDIANHUME](companies/INDIANHUME.md), [INDIASHLTR](companies/INDIASHLTR.md), [INDNIPPON](companies/INDNIPPON.md), [INDOSTAR](companies/INDOSTAR.md), [INOXWIND](companies/INOXWIND.md), [INTELLECT](companies/INTELLECT.md), [INTERARCH](companies/INTERARCH.md), [JAICORPLTD](companies/JAICORPLTD.md), [JAINREC](companies/JAINREC.md), [JAYKAY](companies/JAYKAY.md), [JINDRILL](companies/JINDRILL.md), [JKCEMENT](companies/JKCEMENT.md), [JKLAKSHMI](companies/JKLAKSHMI.md), [JKTYRE](companies/JKTYRE.md), [JMFINANCIL](companies/JMFINANCIL.md), [JSL](companies/JSL.md), [JSWDULUX](companies/JSWDULUX.md), [JUBLFOOD](companies/JUBLFOOD.md), [JYOTICNC](companies/JYOTICNC.md), [KALPATARU](companies/KALPATARU.md), [KAYNES](companies/KAYNES.md), [KCP](companies/KCP.md), [KEC](companies/KEC.md), [KIRLOSENG](companies/KIRLOSENG.md), [KIRLOSIND](companies/KIRLOSIND.md), [KPIGREEN](companies/KPIGREEN.md), [KRSNAA](companies/KRSNAA.md), [LINDEINDIA](companies/LINDEINDIA.md), [LLOYDSENT](companies/LLOYDSENT.md), [LUPIN](companies/LUPIN.md), [MAHSCOOTER](companies/MAHSCOOTER.md), [MAHSEAMLES](companies/MAHSEAMLES.md), [MANGLMCEM](companies/MANGLMCEM.md), [MARATHON](companies/MARATHON.md), [MAXESTATES](companies/MAXESTATES.md), [MAXHEALTH](companies/MAXHEALTH.md), [MAZDOCK](companies/MAZDOCK.md), [MEDPLUS](companies/MEDPLUS.md), [MIDWESTLTD](companies/MIDWESTLTD.md), [MOSCHIP](companies/MOSCHIP.md), [MRF](companies/MRF.md), [NAVNETEDUL](companies/NAVNETEDUL.md), [NIACL](companies/NIACL.md), [NIITMTS](companies/NIITMTS.md), [OLECTRA](companies/OLECTRA.md), [ORIENTCEM](companies/ORIENTCEM.md), [ORIENTHOT](companies/ORIENTHOT.md), [ORKLAINDIA](companies/ORKLAINDIA.md), [PACEDIGITK](companies/PACEDIGITK.md), [PARADEEP](companies/PARADEEP.md), [PARAGMILK](companies/PARAGMILK.md), [PATELENG](companies/PATELENG.md), [PERSISTENT](companies/PERSISTENT.md), [PFS](companies/PFS.md), [PGHH](companies/PGHH.md), [PHOENIXLTD](companies/PHOENIXLTD.md), [PICCADIL](companies/PICCADIL.md), [PNCINFRA](companies/PNCINFRA.md), [POWERICA](companies/POWERICA.md), [PREMEXPLN](companies/PREMEXPLN.md), [PRESTIGE](companies/PRESTIGE.md), [PROTEAN](companies/PROTEAN.md), [RAMCOCEM](companies/RAMCOCEM.md), [RAMCOSYS](companies/RAMCOSYS.md), [RAYMONDLSL](companies/RAYMONDLSL.md), [RBLBANK](companies/RBLBANK.md), [RELTD](companies/RELTD.md), [RICOAUTO](companies/RICOAUTO.md), [RISHABH](companies/RISHABH.md), [RPGLIFE](companies/RPGLIFE.md), [SAATVIKGL](companies/SAATVIKGL.md), [SAFARI](companies/SAFARI.md), [SAILIFE](companies/SAILIFE.md), [SAMHI](companies/SAMHI.md), [SANOFICONR](companies/SANOFICONR.md), [SARDAEN](companies/SARDAEN.md), [SHAILY](companies/SHAILY.md), [SHARDACROP](companies/SHARDACROP.md), [SHILCTECH](companies/SHILCTECH.md), [SHREECEM](companies/SHREECEM.md), [SHREEJISPG](companies/SHREEJISPG.md), [SMLMAH](companies/SMLMAH.md), [SPAL](companies/SPAL.md), [STARCEMENT](companies/STARCEMENT.md), [STEELCAS](companies/STEELCAS.md), [SUNCLAY](companies/SUNCLAY.md), [SUPRAJIT](companies/SUPRAJIT.md), [SUPRIYA](companies/SUPRIYA.md), [SUZLON](companies/SUZLON.md), [TAJGVK](companies/TAJGVK.md), [TATACHEM](companies/TATACHEM.md), [TATAINVEST](companies/TATAINVEST.md), [TATASTEEL](companies/TATASTEEL.md), [TEGA](companies/TEGA.md), [THERMAX](companies/THERMAX.md), [TI](companies/TI.md), [TIPSMUSIC](companies/TIPSMUSIC.md), [TMPV](companies/TMPV.md), [TORNTPOWER](companies/TORNTPOWER.md), [TRANSRAILL](companies/TRANSRAILL.md), [ULTRACEMCO](companies/ULTRACEMCO.md), [VARROC](companies/VARROC.md), [VENUSPIPES](companies/VENUSPIPES.md), [VIKRAMSOLR](companies/VIKRAMSOLR.md), [VIMTALABS](companies/VIMTALABS.md), [VIYASH](companies/VIYASH.md), [VSTIND](companies/VSTIND.md), [VSTTILLERS](companies/VSTTILLERS.md), [WAAREEENER](companies/WAAREEENER.md), [WESTLIFE](companies/WESTLIFE.md), [YATHARTH](companies/YATHARTH.md), [ZAGGLE](companies/ZAGGLE.md)
+[63MOONS](companies/63MOONS.md), [ABB](companies/ABB.md), [ABDL](companies/ABDL.md), [ACC](companies/ACC.md), [ACI](companies/ACI.md), [ADANIENT](companies/ADANIENT.md), [ADANIGREEN](companies/ADANIGREEN.md), [ADFFOODS](companies/ADFFOODS.md), [ADVENZYMES](companies/ADVENZYMES.md), [AEGISVOPAK](companies/AEGISVOPAK.md), [AHCL](companies/AHCL.md), [AHLUCONT](companies/AHLUCONT.md), [AMBER](companies/AMBER.md), [AMBUJACEM](companies/AMBUJACEM.md), [ANTHEM](companies/ANTHEM.md), [ANURAS](companies/ANURAS.md), [ARE&M](companies/ARE_M.md), [ASHAPURMIN](companies/ASHAPURMIN.md), [ASHOKA](companies/ASHOKA.md), [ASTRAZEN](companies/ASTRAZEN.md), [AZAD](companies/AZAD.md), [BAJAJHCARE](companies/BAJAJHCARE.md), [BALUFORGE](companies/BALUFORGE.md), [BANARISUG](companies/BANARISUG.md), [BANCOINDIA](companies/BANCOINDIA.md), [BAYERCROP](companies/BAYERCROP.md), [BBTC](companies/BBTC.md), [BHARATRAS](companies/BHARATRAS.md), [BIKAJI](companies/BIKAJI.md), [BIRLACORPN](companies/BIRLACORPN.md), [BLS](companies/BLS.md), [BOSCHLTD](companies/BOSCHLTD.md), [BPCL](companies/BPCL.md), [CANFINHOME](companies/CANFINHOME.md), [CARBORUNIV](companies/CARBORUNIV.md), [CARRARO](companies/CARRARO.md), [CARTRADE](companies/CARTRADE.md), [CCAVENUE](companies/CCAVENUE.md), [CEATLTD](companies/CEATLTD.md), [CEMPRO](companies/CEMPRO.md), [CHOICEIN](companies/CHOICEIN.md), [COFORGE](companies/COFORGE.md), [COROMANDEL](companies/COROMANDEL.md), [CRIZAC](companies/CRIZAC.md), [DALBHARAT](companies/DALBHARAT.md), [DATAPATTNS](companies/DATAPATTNS.md), [DBL](companies/DBL.md), [DBREALTY](companies/DBREALTY.md), [DCAL](companies/DCAL.md), [DEEDEV](companies/DEEDEV.md), [DHANUKA](companies/DHANUKA.md), [ECLERX](companies/ECLERX.md), [EFCIL](companies/EFCIL.md), [EIDPARRY](companies/EIDPARRY.md), [ELECON](companies/ELECON.md), [EPACKPEB](companies/EPACKPEB.md), [EPL](companies/EPL.md), [ESCORTS](companies/ESCORTS.md), [FILATEX](companies/FILATEX.md), [FINPIPE](companies/FINPIPE.md), [FISCHER](companies/FISCHER.md), [FORCEMOT](companies/FORCEMOT.md), [FORTIS](companies/FORTIS.md), [GABRIEL](companies/GABRIEL.md), [GALLANTT](companies/GALLANTT.md), [GICRE](companies/GICRE.md), [GMDCLTD](companies/GMDCLTD.md), [GMRP&UI](companies/GMRP_UI.md), [GODFRYPHLP](companies/GODFRYPHLP.md), [GODREJPROP](companies/GODREJPROP.md), [GREAVESCOT](companies/GREAVESCOT.md), [GRMOVER](companies/GRMOVER.md), [GSFC](companies/GSFC.md), [GUJENERGY](companies/GUJENERGY.md), [HAPPSTMNDS](companies/HAPPSTMNDS.md), [HATHWAY](companies/HATHWAY.md), [HATSUN](companies/HATSUN.md), [HBLENGINE](companies/HBLENGINE.md), [HEIDELBERG](companies/HEIDELBERG.md), [HINDPETRO](companies/HINDPETRO.md), [HINDUNILVR](companies/HINDUNILVR.md), [HIRECT](companies/HIRECT.md), [HLEGLAS](companies/HLEGLAS.md), [HUBTOWN](companies/HUBTOWN.md), [IDBI](companies/IDBI.md), [IFCI](companies/IFCI.md), [INA](companies/INA.md), [INDHOTEL](companies/INDHOTEL.md), [INDIAMART](companies/INDIAMART.md), [INDIANHUME](companies/INDIANHUME.md), [INDIASHLTR](companies/INDIASHLTR.md), [INDNIPPON](companies/INDNIPPON.md), [INDOSTAR](companies/INDOSTAR.md), [INOXWIND](companies/INOXWIND.md), [INTELLECT](companies/INTELLECT.md), [INTERARCH](companies/INTERARCH.md), [JAICORPLTD](companies/JAICORPLTD.md), [JAINREC](companies/JAINREC.md), [JAYKAY](companies/JAYKAY.md), [JINDRILL](companies/JINDRILL.md), [JKCEMENT](companies/JKCEMENT.md), [JKLAKSHMI](companies/JKLAKSHMI.md), [JKTYRE](companies/JKTYRE.md), [JMFINANCIL](companies/JMFINANCIL.md), [JSL](companies/JSL.md), [JSWDULUX](companies/JSWDULUX.md), [JUBLFOOD](companies/JUBLFOOD.md), [JYOTICNC](companies/JYOTICNC.md), [KALPATARU](companies/KALPATARU.md), [KAYNES](companies/KAYNES.md), [KCP](companies/KCP.md), [KEC](companies/KEC.md), [KIRLOSENG](companies/KIRLOSENG.md), [KIRLOSIND](companies/KIRLOSIND.md), [KPIGREEN](companies/KPIGREEN.md), [KRSNAA](companies/KRSNAA.md), [LINDEINDIA](companies/LINDEINDIA.md), [LLOYDSENT](companies/LLOYDSENT.md), [LUPIN](companies/LUPIN.md), [MAHSCOOTER](companies/MAHSCOOTER.md), [MAHSEAMLES](companies/MAHSEAMLES.md), [MANGLMCEM](companies/MANGLMCEM.md), [MARATHON](companies/MARATHON.md), [MAXESTATES](companies/MAXESTATES.md), [MAXHEALTH](companies/MAXHEALTH.md), [MAZDOCK](companies/MAZDOCK.md), [MEDPLUS](companies/MEDPLUS.md), [MIDWESTLTD](companies/MIDWESTLTD.md), [MOSCHIP](companies/MOSCHIP.md), [MRF](companies/MRF.md), [NAVNETEDUL](companies/NAVNETEDUL.md), [NIACL](companies/NIACL.md), [NIITMTS](companies/NIITMTS.md), [OLECTRA](companies/OLECTRA.md), [ORIENTCEM](companies/ORIENTCEM.md), [ORIENTHOT](companies/ORIENTHOT.md), [ORKLAINDIA](companies/ORKLAINDIA.md), [PACEDIGITK](companies/PACEDIGITK.md), [PARADEEP](companies/PARADEEP.md), [PARAGMILK](companies/PARAGMILK.md), [PATELENG](companies/PATELENG.md), [PERSISTENT](companies/PERSISTENT.md), [PFS](companies/PFS.md), [PGHH](companies/PGHH.md), [PHOENIXLTD](companies/PHOENIXLTD.md), [PICCADIL](companies/PICCADIL.md), [PNCINFRA](companies/PNCINFRA.md), [POWERICA](companies/POWERICA.md), [PREMEXPLN](companies/PREMEXPLN.md), [PRESTIGE](companies/PRESTIGE.md), [PROTEAN](companies/PROTEAN.md), [RAMCOCEM](companies/RAMCOCEM.md), [RAMCOSYS](companies/RAMCOSYS.md), [RAYMONDLSL](companies/RAYMONDLSL.md), [RBLBANK](companies/RBLBANK.md), [RELTD](companies/RELTD.md), [RICOAUTO](companies/RICOAUTO.md), [RISHABH](companies/RISHABH.md), [RPGLIFE](companies/RPGLIFE.md), [SAATVIKGL](companies/SAATVIKGL.md), [SAFARI](companies/SAFARI.md), [SAILIFE](companies/SAILIFE.md), [SAMHI](companies/SAMHI.md), [SANOFICONR](companies/SANOFICONR.md), [SARDAEN](companies/SARDAEN.md), [SHAILY](companies/SHAILY.md), [SHARDACROP](companies/SHARDACROP.md), [SHILCTECH](companies/SHILCTECH.md), [SHREECEM](companies/SHREECEM.md), [SHREEJISPG](companies/SHREEJISPG.md), [SMLMAH](companies/SMLMAH.md), [SPAL](companies/SPAL.md), [STARCEMENT](companies/STARCEMENT.md), [STEELCAS](companies/STEELCAS.md), [SUNCLAY](companies/SUNCLAY.md), [SUPRAJIT](companies/SUPRAJIT.md), [SUPRIYA](companies/SUPRIYA.md), [SUZLON](companies/SUZLON.md), [TAJGVK](companies/TAJGVK.md), [TATACHEM](companies/TATACHEM.md), [TATAINVEST](companies/TATAINVEST.md), [TATASTEEL](companies/TATASTEEL.md), [TEGA](companies/TEGA.md), [THERMAX](companies/THERMAX.md), [TI](companies/TI.md), [TIPSMUSIC](companies/TIPSMUSIC.md), [TMPV](companies/TMPV.md), [TORNTPOWER](companies/TORNTPOWER.md), [TRANSRAILL](companies/TRANSRAILL.md), [ULTRACEMCO](companies/ULTRACEMCO.md), [VARROC](companies/VARROC.md), [VENUSPIPES](companies/VENUSPIPES.md), [VIKRAMSOLR](companies/VIKRAMSOLR.md), [VIMTALABS](companies/VIMTALABS.md), [VIYASH](companies/VIYASH.md), [VSTIND](companies/VSTIND.md), [VSTTILLERS](companies/VSTTILLERS.md), [WAAREEENER](companies/WAAREEENER.md), [WESTLIFE](companies/WESTLIFE.md), [YATHARTH](companies/YATHARTH.md), [ZAGGLE](companies/ZAGGLE.md)
 
 **One quarter of major deceleration — wait for the next** (101): "before turning negative on a stock on basis of 1 quarter wait for 2 quarters."
 
@@ -326,7 +326,7 @@ Industries by how many of their companies are strong now (EPS up 25%+ on sales u
 
 | Industry | Companies | Strong now | Median EPS growth | Strong | Qualify |
 |---|---:|---:|---:|---|---|
-| Pharmaceuticals | 83 | 36 | +33.8% | AARTIDRUGS, AARTIPHARM, ACUTAAS, AJANTPHARM, AKUMS, APLLTD, AUROPHARMA, BLUEJET … | [RUBICON](companies/RUBICON.md) |
+| Pharmaceuticals | 84 | 36 | +33.6% | AARTIDRUGS, AARTIPHARM, ACUTAAS, AJANTPHARM, AKUMS, APLLTD, AUROPHARMA, BLUEJET … | [RUBICON](companies/RUBICON.md) |
 | Auto Components & Equipments | 62 | 33 | +31.6% | ASAHIINDIA, ASKAUTOLTD, CRAFTSMAN, EXIDEIND, FIEMIND, JAMNAAUTO, LUMAXTECH, MINDACORP … | [LUMAXTECH](companies/LUMAXTECH.md) |
 | Specialty Chemicals | 37 | 20 | +40.2% | AARTIIND, AETHER, ALKYLAMINE, BALAMINES, DEEPAKNTR, FLUOROCHEM, JUBLINGREA, LXCHEM … |  |
 | Non Banking Financial Company (NBFC) | 27 | 17 | +38.0% | BAJFINANCE, CGCL, CHOLAFIN, FEDFINA, IIFL, LTF, MANAPPURAM, MUTHOOTFIN … |  |
@@ -381,9 +381,9 @@ The Nifty 500's closes on file run from 2020-01-01 to 2026-12-15 (7.0 years). A 
 
 | Kind | Companies | Strong latest quarter | Median EPS growth, latest quarter | Qualify | One core rule short | Median P/E |
 |---|---:|---:|---:|---:|---:|---:|
-| Growth | 271 | 80 (29.5%) | +18.9% | 17 | 33 | 27.3 |
+| Growth | 271 | 80 (29.5%) | +18.9% | 17 | 33 | 27.2 |
 | Cyclical | 255 | 103 (40.4%) | +24.9% | 6 | 13 | 31.1 |
-| Turnaround | 145 | 72 (49.7%) | +40.8% | 4 | 14 | 42.2 |
+| Turnaround | 146 | 72 (49.3%) | +40.1% | 4 | 14 | 41.4 |
 | Other | 583 | 160 (27.4%) | +20.0% | 0 | 17 | 25.7 |
 
 **Of the 27 companies that qualify, 17 are growth stocks (63.0%), 6 cyclicals and 4 turnarounds** — the document's winners were three growth stocks in four.
@@ -457,7 +457,7 @@ The Nifty 500's closes on file run from 2020-01-01 to 2026-12-15 (7.0 years). A 
 
 ## 7. Weeding out the losers
 
-**"Insisting on 3 years of earnings growth will help weed out 80% of the stocks."** Of the 1176 companies with four consecutive years of EPS on file, 748 (63.6%) do not have EPS up in each of the last 3 years.
+**"Insisting on 3 years of earnings growth will help weed out 80% of the stocks."** Of the 1177 companies with four consecutive years of EPS on file, 749 (63.6%) do not have EPS up in each of the last 3 years.
 
 **"If the growth rates drop from the earlier rates that is a red flag. Example YoY annual growth of 30% if drops to 10-15%."** 226 companies grew EPS 25%+ a year over the two years before the latest and then half that rate or less, and under 25%, in the latest year. 4 of them pass every other core rule: [TARIL](companies/TARIL.md), [NATIONALUM](companies/NATIONALUM.md), [TINNARUBR](companies/TINNARUBR.md), [NDRAUTO](companies/NDRAUTO.md). Those that fail the fewest other rules:
 
@@ -511,12 +511,12 @@ The Nifty 500's closes on file run from 2020-01-01 to 2026-12-15 (7.0 years). A 
 
 | P/E | All companies | Strong latest quarter | Qualify |
 |---|---:|---:|---:|
-| Under 25 | 492 | 154 | 7 |
+| Under 25 | 493 | 154 | 7 |
 | 25–50 — where most of the biggest winners began | 362 | 111 | 6 |
 | 50–60 | 65 | 32 | 3 |
-| 60–115 — where the winners' P/Es expanded to | 149 | 65 | 10 |
+| 60–115 — where the winners' P/Es expanded to | 148 | 65 | 10 |
 | Over 115 | 58 | 25 | 0 |
-| No P/E (a loss over four quarters, or too few quarters) | 128 | 28 | 1 |
+| No P/E (a loss over four quarters, or too few quarters) | 129 | 28 | 1 |
 
 **"If you were not willing to buy growth stocks at 25-50 times earnings, you automatically eliminated biggest winners."** Of the 26 qualifiers with a P/E, 19 trade at 25 times earnings or more: a limit of 25 would drop them.
 
@@ -525,9 +525,9 @@ The Nifty 500's closes on file run from 2020-01-01 to 2026-12-15 (7.0 years). A 
 | | Companies | Median P/E today | A year ago |
 |---|---:|---:|---:|
 | All companies | 1051 | 27.8 | 32.7 |
-| Growth stocks | 235 | 27.8 | 29.9 |
+| Growth stocks | 234 | 27.5 | 29.9 |
 | Cyclicals | 226 | 30.3 | 34.1 |
-| Turnarounds | 91 | 37.2 | 46.2 |
+| Turnarounds | 92 | 36.7 | 44.6 |
 | Other | 499 | 25.0 | 30.9 |
 | Companies that qualify | 25 | 53.7 | 52.3 |
 
@@ -617,7 +617,7 @@ The Nifty 500's closes on file run from 2020-01-01 to 2026-12-15 (7.0 years). A 
 
 | Industry | Companies with a P/E | Median P/E | The lowest | Its P/E | The reason — qualifies / fails |
 |---|---:|---:|---|---:|---|
-| Pharmaceuticals | 77 | 38.4 | [SPARC](companies/SPARC.md) — Sun Pharma Advanced Research Company Ltd. | 3.5 | fails eps latest, excl one offs, operations, pat vs sales, eps each year |
+| Pharmaceuticals | 78 | 38.3 | [SPARC](companies/SPARC.md) — Sun Pharma Advanced Research Company Ltd. | 3.5 | fails eps latest, excl one offs, operations, pat vs sales, eps each year |
 | Auto Components & Equipments | 58 | 33.6 | [AUTOAXLES](companies/AUTOAXLES.md) — AUTOMOTIVE AXLES LIMITED | 12.6 | fails eps each year, roe, growth slowing |
 | Civil Construction | 35 | 18.8 | [ASHOKA](companies/ASHOKA.md) — Ashoka Buildcon Ltd. | 4.7 | fails eps latest, excl one offs, operations, margin steady, pat vs sales, sales growth, decelerating |
 | Specialty Chemicals | 34 | 28.2 | [DDEVPLSTIK](companies/DDEVPLSTIK.md) — DDEV PLASTIKS IND LTD | 10.8 | fails eps latest, excl one offs, pat vs sales, annual growth, growth slowing |
@@ -661,22 +661,22 @@ The Nifty 500's closes on file run from 2020-01-01 to 2026-12-15 (7.0 years). A 
 
 ## 9. Why companies fail — each core rule
 
-Of the 1254 companies with results (a company can fail several):
+Of the 1255 companies with results (a company can fail several):
 
 | Rule | Fails | Cannot be judged |
 |---|---:|---:|
 | fresh: The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | 0 | 0 |
-| eps latest: Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last | 670 | 0 |
-| excl one offs: Focus on profit after tax per share, and eliminate any one-offs from the earnings (look at the operations earn | 685 | 0 |
+| eps latest: Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last | 671 | 0 |
+| excl one offs: Focus on profit after tax per share, and eliminate any one-offs from the earnings (look at the operations earn | 686 | 0 |
 | operations: Eliminate one-offs: look at the operations earnings as well (operating profit, before other income). (Core: op | 304 | 0 |
 | margin steady: Deteriorating profit margin is a red flag and should be avoided (operating profit margin). | 368 | 0 |
 | pat vs sales: The PAT should at least increase as much as the sales (the PAT margin should not fall). | 603 | 0 |
-| sales growth: Insist on sales growth and also earnings growth (Waste Management: earnings up 75% on sales up 5%; the stock f | 591 | 0 |
-| decelerating: 2 quarters of major earnings deceleration can be trouble (growing at 50% and suddenly 15%) — but wait for 2 qu | 200 | 51 |
+| sales growth: Insist on sales growth and also earnings growth (Waste Management: earnings up 75% on sales up 5%; the stock f | 592 | 0 |
+| decelerating: 2 quarters of major earnings deceleration can be trouble (growing at 50% and suddenly 15%) — but wait for 2 qu | 201 | 51 |
 | group: Check the earnings of other companies in the industry group: if you can't find at least one other impressive s | 211 | 2 |
-| eps each year: Look for earnings per share that have increased in each of the last 3 years (not a flash in the pan). | 748 | 78 |
-| annual growth: Select stocks with 25–50% and higher annual earnings growth rate (the median of outstanding stocks at their ea | 733 | 130 |
-| roe: Look for big return on equity: all the really great stocks had ROE of at least 17%. | 841 | 2 |
+| eps each year: Look for earnings per share that have increased in each of the last 3 years (not a flash in the pan). | 749 | 78 |
+| annual growth: Select stocks with 25–50% and higher annual earnings growth rate (the median of outstanding stocks at their ea | 734 | 130 |
+| roe: Look for big return on equity: all the really great stocks had ROE of at least 17%. | 842 | 2 |
 | growth slowing: A growth stock of the previous cycle might not remain a growth stock of this cycle: if the growth rates drop f | 226 | 236 |
 
 ## 10. How the document's rules are read
@@ -844,6 +844,7 @@ Of the 1254 companies with results (a company can fail several):
 | [BAJAJCON](companies/BAJAJCON.md) — BAJAJ CONSUMER CARE LTD | Size | Personal Care | other | Sep 2026 | +65.7% | +25.7% | +14.8% | 25.3% | 18.6 | fails eps each year, annual growth |
 | [BAJAJELEC](companies/BAJAJELEC.md) — Bajaj Electricals Ltd | NTM | Household Appliances | other | Sep 2026 | +165.9% | +1.4% | — | -5.5% | — | fails sales growth, eps each year, annual growth, roe |
 | [BAJAJFINSV](companies/BAJAJFINSV.md) — Bajaj Finserv Ltd. | NTM | Holding Company | other | Sep 2026 | +22.6% | +16.7% | +15.0% | 13.0% | 27.8 | fails eps latest, excl one offs, sales growth, annual growth, roe |
+| [BAJAJHCARE](companies/BAJAJHCARE.md) — Bajaj Healthcare Limited | Size | Pharmaceuticals | turnaround | Sep 2026 | +19.0% | +18.9% | -33.0% | 3.2% | 23.5 | fails eps latest, excl one offs, sales growth, decelerating, eps each year, annual growth, roe |
 | [BAJAJHFL](companies/BAJAJHFL.md) — Bajaj Housing Finance Ltd. | NTM | Housing Finance Company | other | Sep 2026 | +18.2% | +18.3% | +24.0% | 12.1% | 22.7 | fails eps latest, excl one offs, pat vs sales, sales growth, annual growth, roe |
 | [BAJAJHIND](companies/BAJAJHIND.md) — BAJAJ HINDUSTHAN SUGAR LT | Size | Sugar | turnaround | Sep 2026 | a loss now | -16.3% | — | 22.1% | 31.1 | fails eps latest, excl one offs, operations, pat vs sales, sales growth, group, eps each year |
 | [BAJAJHLDNG](companies/BAJAJHLDNG.md) — Bajaj Holdings & Investment Ltd. | NTM | Holding Company | growth | Sep 2026 | +27.9% | -54.2% | +25.7% | 14.2% | 14.3 | fails operations, margin steady, sales growth, eps each year, roe |
@@ -945,7 +946,7 @@ Of the 1254 companies with results (a company can fail several):
 | [CHAMBLFERT](companies/CHAMBLFERT.md) — Chambal Fertilizers & Chemicals Ltd. | NTM | Fertilizers | growth | Sep 2026 | -2.6% | +9.1% | +25.2% | 20.4% | 7.3 | fails eps latest, excl one offs, pat vs sales, sales growth |
 | [CHEMPLASTS](companies/CHEMPLASTS.md) — CHEMPLAST SANMAR LIMITED | Size | Specialty Chemicals | cyclical | Sep 2026 | a loss now | +28.1% | — | -14.6% | — | fails eps latest, excl one offs, pat vs sales, eps each year, annual growth, roe |
 | [CHENNPETRO](companies/CHENNPETRO.md) — Chennai Petroleum Corporation Ltd. | NTM | Refineries & Marketing | other | Sep 2026 | +212.4% | +25.9% | -4.2% | 32.1% | 3.0 | fails eps each year, annual growth |
-| [CHOICEIN](companies/CHOICEIN.md) — Choice International Ltd. | NTM | Holding Company | growth · young | Sep 2026 | +12.3% | +36.1% | +47.9% | 16.1% | 72.3 | fails eps latest, excl one offs, pat vs sales, decelerating, roe, growth slowing |
+| [CHOICEIN](companies/CHOICEIN.md) — Choice International Ltd. | NTM | Holding Company | growth · young | Sep 2026 | +12.3% | +36.1% | +47.9% | 16.1% | — | fails eps latest, excl one offs, pat vs sales, decelerating, roe, growth slowing |
 | [CHOLAFIN](companies/CHOLAFIN.md) — Cholamandalam Investment and Finance Company Ltd. | NTM | Non Banking Financial Company (NBFC) | other | Sep 2026 | +38.0% | +23.8% | +23.7% | 19.3% | 24.1 | fails annual growth |
 | [CHOLAHLDNG](companies/CHOLAHLDNG.md) — Cholamandalam Financial Holdings Ltd. | NTM | Investment Company | other | Sep 2026 | +16.8% | +19.2% | +23.7% | 17.5% | 9.7 | fails eps latest, excl one offs, sales growth, annual growth, growth slowing |
 | [CIEINDIA](companies/CIEINDIA.md) — CIE Automotive India Ltd. | NTM | Auto Components & Equipments | cyclical | Sep 2026 | +13.8% | +11.0% | +28.1% | 11.8% | 16.1 | fails eps latest, excl one offs, sales growth, eps each year, roe, growth slowing |

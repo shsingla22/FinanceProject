@@ -160,7 +160,7 @@ From the documents:
 - *call of 30 Nov 2026* — “government is taking very strict steps for all imports, whether it is medical devices or even, I would say, air purifier or TVs”
 - *call of 30 Nov 2026* — “CGM can take diabetic management from periodic testing towards continuous, connected and data monitoring basis.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

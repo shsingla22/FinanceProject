@@ -117,7 +117,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “A proposed Free Trade Agreement between India and the European Union is likely to enhance market access for pharmaceuticals and medical devices”
 - *annual report, year to 31 Mar 2026* — “Geopolitical tensions in West Asia continue to disrupt global energy supply chains and trade flows, fuelling inflationary pressures.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

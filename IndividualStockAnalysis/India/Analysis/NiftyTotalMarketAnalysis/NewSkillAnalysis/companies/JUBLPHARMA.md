@@ -214,7 +214,7 @@ From the documents:
 - *call of 27 May 2026* — “Ruby-Fill® is in a very good place because the market is growing at roughly 10% and together with the market growing, our market share is also growing.”
 - *call of 20 Nov 2026* — “Shrikant, the API business, the pricing pressure still continues given the geopolitical scenario.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

@@ -123,7 +123,7 @@ From the documents:
 - *presentation of 4 Nov 2026* — “Revenue declined 47.0% YoY and 29.6% QoQ, amidst the West Asia crisis.”
 - *call of 20 Aug 2026* — “We do see some of the big players are struggling a bit, but that is always good news for us.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 88% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 88% have a condition working for them that is at least moderate.
 
 ## Management
 

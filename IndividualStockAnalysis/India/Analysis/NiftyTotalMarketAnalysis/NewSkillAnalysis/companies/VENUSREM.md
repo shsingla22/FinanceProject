@@ -172,7 +172,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “Ayushman Bharat (AB PMJAY) funding grew to H9,500 Crore (up from H7,300 Crore).”
 - *annual report, year to 31 Mar 2026* — “When NPPA announces a price cap on domestic products, it affects less than 20% of total revenue.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

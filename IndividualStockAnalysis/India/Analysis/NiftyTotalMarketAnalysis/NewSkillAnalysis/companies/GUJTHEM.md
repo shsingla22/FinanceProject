@@ -154,7 +154,7 @@ From the documents:
 - *call of 14 Aug 2026* — “The global pharmaceutical industry continues to evolve with increasing demand for complex APIs, specialty pharmaceutical ingredients and fermentation-based products.”
 - *call of 14 Aug 2026* — “So there is -- there are more than enough buyers for the same product in the country.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

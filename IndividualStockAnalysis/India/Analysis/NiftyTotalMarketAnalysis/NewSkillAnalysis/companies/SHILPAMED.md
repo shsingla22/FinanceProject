@@ -224,7 +224,7 @@ From the documents:
 - *call of 11 Nov 2026* — “we are working with the U.S. FDA on the remediation measures. But that doesn't have any impact on our revenues or on our business plan for the next 2 to 3 years.”
 - *call of 10 Aug 2026* — “I think the entire industry in India is still monitoring how the Trump administration will behave on that, and what the terms and conditions will be.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

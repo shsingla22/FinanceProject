@@ -126,7 +126,7 @@ From the documents:
 - *call of 10 Aug 2026* — “But still, you know, the competition in the market is quite aggressive in this portfolio.”
 - *call of 10 Aug 2026* — “And we are facing certain challenge from Australia market where, heavy competition in this market for the mature products, but the good thing that,”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

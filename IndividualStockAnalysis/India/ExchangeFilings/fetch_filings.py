@@ -6,7 +6,7 @@ the first pages of the filings whose headline alone says too little.
     python3 fetch_filings.py                      # everything, the last 760 days
     python3 fetch_filings.py --stages feed        # only the list of filings
     python3 fetch_filings.py --stages feed,transcripts,filings
-    python3 fetch_filings.py --only GREAVESCOT,EMUDHRA
+    python3 fetch_filings.py --only GREAVESCOT,EMUDHRA   # these companies alone: their own feed and documents
     python3 fetch_filings.py --days 400 --workers 6
 
 The universe is the one the price store uses (`PriceVolume/NiftyTotalMarket/_universe.csv`: the Nifty Total
@@ -264,6 +264,38 @@ def fetch_feed(end: dt.date, days: int, names, isins) -> list[dict]:
     return rows
 
 
+def fetch_feed_of(symbols: list[str], end: dt.date, days: int, names, isins) -> list[dict]:
+    """The feed of a few companies, asked for by symbol over the whole window — for a company added to the
+    universe after the feed was read (the feed on file holds only the companies that were in it then)."""
+    old = read_rows(FILINGS)
+    new, failed = [], []
+    for sym in symbols:
+        got = 0
+        for a, b in month_windows(end, days):
+            url = NSE_API.format(frm=a.strftime("%d-%m-%Y"), to=b.strftime("%d-%m-%Y")) + "&symbol=" + sym
+            code, body = get(url, timeout=180, headers={
+                "Accept": "application/json",
+                "Referer": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"})
+            try:
+                data = json.loads(body) if code == 200 and body else None
+            except ValueError:
+                data = None
+            if not isinstance(data, list):
+                failed.append(f"{sym} {a}→{b}:http{code}")
+                continue
+            rows = [r for r in feed_rows(data, names, isins) if r["symbol"] == sym]
+            new += rows
+            got += len(rows)
+            time.sleep(0.6)
+        print(f"[filings] feed of {sym}: {got} filings from {end - dt.timedelta(days=days)} to {end}", flush=True)
+    if failed:
+        raise RuntimeError("the feed could not be read for " + ", ".join(failed))
+    rows = merge(old, new)
+    write_rows(FILINGS, rows, FILING_FIELDS)
+    note("feed", f"{len(new)} rows read for {', '.join(symbols)}; {len(rows)} filings on file")
+    return rows
+
+
 # ------------------------------------------------------------------ documents
 
 def is_transcript(r: dict) -> bool:
@@ -438,7 +470,12 @@ def fetch_documents(jobs: list[dict], workers: int) -> list[dict]:
 def run(days: int, stages: set[str], only: list[str], workers: int, end: dt.date | None = None) -> None:
     end = end or dt.date.today()
     names, isins = universe()
-    rows = fetch_feed(end, days, names, isins) if "feed" in stages else read_rows(FILINGS)
+    if "feed" not in stages:
+        rows = read_rows(FILINGS)
+    elif only:
+        rows = fetch_feed_of([s for s in only if s in names], end, days, names, isins)
+    else:
+        rows = fetch_feed(end, days, names, isins)
     symbols = only or sorted(names)
     if stages - {"feed"}:
         fetch_documents(jobs_for(rows, stages, symbols, end, workers), workers)

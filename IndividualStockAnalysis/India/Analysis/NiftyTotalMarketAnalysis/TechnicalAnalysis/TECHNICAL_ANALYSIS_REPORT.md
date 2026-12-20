@@ -2,7 +2,7 @@
 
 The Nifty Total Market's members and the rest of the 1,250 largest listed companies by market value (the *size list*), each judged by two skills at once and on one time axis: the **ChartPattern** skill (the seven patterns of *Common chart patterns* and its rules) and the **EarningsGrowth** skill (the rules of *Earnings growth*). The patterns and the earnings verdicts are those skills' own; this report adds the connections between them. **NTM** marks an index member, **Size** the size list.
 
-*As of 2026-12-15 · 1,254 companies · patterns of the last year (2025-12-15 → 2026-12-15) · the latest quarter on file for most: Sep 2026 · every chart weekly over the same 116 weeks (2024-10-04 → 2026-12-15) in every panel · each quarter's results placed on the day NSE published them (11,523 of 11,590 results inside the price history are dated from the filings; the rest are placed by estimate and marked).*
+*As of 2026-12-15 · 1,255 companies · patterns of the last year (2025-12-15 → 2026-12-15) · the latest quarter on file for most: Sep 2026 · every chart weekly over the same 116 weeks (2024-10-04 → 2026-12-15) in every panel · each quarter's results placed on the day NSE published them (11,533 of 11,600 results inside the price history are dated from the filings; the rest are placed by estimate and marked).*
 
 **How to read it.** A *qualifying pattern* passes every core rule of the ChartPattern skill; a company's *earnings qualify* when every core rule of the EarningsGrowth skill passes. Each company's page shows both verdicts rule by rule, one chart with the price, the patterns and the earnings on the same weeks, and how each result and each pattern line up.
 
@@ -15,9 +15,9 @@ Every company by what its chart shows (rows) and what its earnings show (columns
 | A qualifying pattern — forming now, or broken out in the last month | **0** | 0 | 3 | 5 | 0 | 8 |
 | A qualifying breakout earlier in the year | **2** | 4 | 24 | 46 | 0 | 76 |
 | A pattern one core rule short | 10 | 28 | 84 | 99 | 0 | 221 |
-| A pattern failing more rules | 15 | 44 | 208 | 661 | 0 | 928 |
+| A pattern failing more rules | 15 | 44 | 208 | 662 | 0 | 929 |
 | No pattern in the year | 0 | 1 | 3 | 17 | 0 | 21 |
-| **All** | 27 | 77 | 322 | 828 | 0 | 1254 |
+| **All** | 27 | 77 | 322 | 829 | 0 | 1255 |
 
 *Strong latest quarter*: EPS up 25%+ (or a loss turned to profit) on sales up 20%+ on the same quarter a year earlier, the EarningsGrowth skill's own measure of a strong quarter.
 
@@ -27,16 +27,16 @@ Pass and fail are the two skills' verdicts; a **rating** says how far a company 
 
 | Grade | Overall | Earnings | Chart | Earnings qualify (by earnings grade) | A qualifying pattern in the year (by chart grade) |
 |---|---:|---:|---:|---:|---:|
-| A+ | 22 | 63 | 81 | 21 | 33 |
+| A+ | 22 | 63 | 82 | 21 | 33 |
 | A | 101 | 173 | 107 | 6 | 17 |
 | B+ | 139 | 215 | 92 | 0 | 6 |
-| B | 210 | 228 | 116 | 0 | 7 |
+| B | 211 | 228 | 116 | 0 | 7 |
 | C | 405 | 304 | 177 | 0 | 5 |
-| D | 309 | 200 | 384 | 0 | 14 |
+| D | 309 | 201 | 384 | 0 | 14 |
 | E | 68 | 71 | 297 | 0 | 2 |
 | Not rated | 0 | 0 | 0 | | |
 
-### 1.2 The highest rated — the first 40 of 1,254
+### 1.2 The highest rated — the first 40 of 1,255
 
 | Company | Group | Industry | Rating (overall · earnings · chart) | Kind | Pattern | Stage | Chart | EPS, latest quarter | Sales | Earnings |
 |---|---|---|---|---|---|---|---|---:|---:|---|
@@ -237,7 +237,7 @@ Companies whose earnings pass every core rule but whose pattern fails a core rul
 
 ## 3. The stocks breaking out — and their earnings
 
-Every company the ChartPattern skill shows breaking out of a base in the last 21 sessions (its own span for a *recent* breakout): **313**, of which **89** broke out in the last 5 sessions (*breaking out now*). For each, the EarningsGrowth skill's judgment of its earnings. A base that the skill reads as several patterns is counted once, by the pattern that passes most core rules; most breakouts fail one or more of the chart rules, and the tables say which.
+Every company the ChartPattern skill shows breaking out of a base in the last 21 sessions (its own span for a *recent* breakout): **314**, of which **90** broke out in the last 5 sessions (*breaking out now*). For each, the EarningsGrowth skill's judgment of its earnings. A base that the skill reads as several patterns is counted once, by the pattern that passes most core rules; most breakouts fail one or more of the chart rules, and the tables say which.
 
 ### 3.1 The breakouts by their earnings
 
@@ -245,28 +245,28 @@ Every company the ChartPattern skill shows breaking out of a base in the last 21
 |---|---:|---:|---:|---:|---:|---:|
 | Passes every core chart rule | 0 | 0 | 2 | 1 | 0 | 3 |
 | One core chart rule short | 0 | 4 | 7 | 7 | 0 | 18 |
-| Two short | 1 | 6 | 11 | 17 | 0 | 35 |
+| Two short | 1 | 6 | 11 | 18 | 0 | 36 |
 | Three or more short | 7 | 15 | 51 | 184 | 0 | 257 |
-| **All** | 8 | 25 | 71 | 209 | 0 | 313 |
+| **All** | 8 | 25 | 71 | 210 | 0 | 314 |
 
-Against all 1,254 companies with results on file, the 313 breaking out with results on file:
+Against all 1,255 companies with results on file, the 314 breaking out with results on file:
 
 | | The stocks breaking out | All companies |
 |---|---:|---:|
-| Earnings qualify | 2.6% | 2.2% |
-| Strong latest quarter (EPS up 25%+ on sales up 20%+) | 32.6% | 33.1% |
-| Fail *ROE* — return on equity of 17%+ | 63.9% | 67.1% |
-| Fail *3-year growth* — EPS compounding 25%+ a year over 3 years | 56.2% | 58.5% |
-| Fail *one-offs* — the same growth with exceptional items taken out | 55.6% | 54.6% |
-| Fail *EPS each year* — EPS higher in each of the last 3 years | 54.6% | 59.6% |
-| Fail *EPS growth* — EPS up 25%+ on the same quarter a year earlier (or a loss turned to profit) | 54.0% | 53.4% |
-| Fail *profit vs sales* — profit after tax growing at least as fast as sales | 49.2% | 48.1% |
-| Fail *sales growth* — sales up 20%+ | 43.5% | 47.1% |
-| Fail *margin* — an operating margin not lower than a year earlier | 29.4% | 29.3% |
+| Earnings qualify | 2.5% | 2.2% |
+| Strong latest quarter (EPS up 25%+ on sales up 20%+) | 32.5% | 33.1% |
+| Fail *ROE* — return on equity of 17%+ | 64.0% | 67.1% |
+| Fail *3-year growth* — EPS compounding 25%+ a year over 3 years | 56.4% | 58.5% |
+| Fail *one-offs* — the same growth with exceptional items taken out | 55.7% | 54.7% |
+| Fail *EPS each year* — EPS higher in each of the last 3 years | 54.8% | 59.7% |
+| Fail *EPS growth* — EPS up 25%+ on the same quarter a year earlier (or a loss turned to profit) | 54.1% | 53.5% |
+| Fail *profit vs sales* — profit after tax growing at least as fast as sales | 49.0% | 48.0% |
+| Fail *sales growth* — sales up 20%+ | 43.6% | 47.2% |
+| Fail *margin* — an operating margin not lower than a year earlier | 29.3% | 29.3% |
 | Fail *growth slowing* — the latest year's EPS growth not half (or less) of an earlier rate of 25%+ | 20.1% | 18.0% |
-| Fail *operating profit* — operating profit higher than a year earlier | 19.5% | 24.2% |
-| Fail *industry group* — at least one other company of the industry with strong earnings | 16.0% | 16.8% |
-| Fail *deceleration* — no two quarters of major earnings deceleration | 15.7% | 15.9% |
+| Fail *operating profit* — operating profit higher than a year earlier | 19.4% | 24.2% |
+| Fail *deceleration* — no two quarters of major earnings deceleration | 15.9% | 16.0% |
+| Fail *industry group* — at least one other company of the industry with strong earnings | 15.9% | 16.8% |
 
 ### 3.2 Breakouts that pass the chart rules, or are one rule short — 21
 
@@ -818,7 +818,7 @@ Breakouts that fail two or more chart rules, on companies whose earnings pass ev
 - **At the breakout:** the latest quarter known that day was Sep 2026 (EPS +62.6%, sales +84.8%); the breakout came 2 sessions after those results — **on the results** (the results date is an estimate); the P/E that day was 50.5. Next results: Dec 2026, expected about 2027-02-14.
 - **Reading:** The earnings are one core rule short (ROE); the breakout is 8 core chart rules short. Also: breakout on the results; drastic earnings (§9).
 
-### 3.4 Every stock breaking out, with its earnings — 313
+### 3.4 Every stock breaking out, with its earnings — 314
 
 The newest breakouts first; **now** marks those of the last 5 sessions. *Chart rules failed*: the core rules of the ChartPattern skill the breakout fails (named when one or two). *Earnings rules failed*: the core rules of the EarningsGrowth skill, by the short names of the table in 3.1. *EPS, last 3 quarters*: growth on the same quarter a year earlier, oldest first. *Margin*: the operating margin, latest quarter · a year earlier. *Kind*: growth, cyclical, turnaround or other. *P/E*: on the day of the breakout · today — shown, not judged. Each company's page has both skills' rules one by one.
 
@@ -838,6 +838,7 @@ The newest breakouts first; **now** marks those of the last 5 sessions. *Chart r
 | [APLLTD](companies/APLLTD.md) — Alembic Pharmaceuticals Ltd. | NTM | **A+ 89** · E A 84 · C A+ 94 | growth | Base on top of base | 2026-12-14 · **now** | +624.2% | +2.1% | 3 | EPS each year, ROE | +81.4% | +36.3% | +29.2% → +12.1% → +81.4% | 22% · 17% | +25.4% | 12.4% | 24.3 · 24.1 | no | Dec 2026 · 2027-02-05 |
 | [ASTERDM](companies/ASTERDM.md) — Aster DM Quality Care Ltd. | NTM | **A 75** · E B 64 · C A+ 86 | other | Ascending base | 2026-12-14 · **now** | +55.1% | +6.6% | 4 | EPS each year, 3-year growth, ROE, growth slowing | +42.0% | +136.3% | +71.5% → -81.2% → +42.0% | 23% · 20% | -4.2% | 10.7% | 96.7 · 100.3 | no | Dec 2026 · 2027-01-31 |
 | [AVANTIFEED](companies/AVANTIFEED.md) — Avanti Feeds Ltd. | NTM | **D 38** · E D 39 · C D 38 | growth | Flat base | 2026-12-14 · **now** | +4535.4% | +5.7% | 5 | EPS growth, one-offs, operating profit, margin, profit vs sales, sales growth, industry group, growth slowing | -55.0% | +8.9% | -17.6% → -42.1% → -55.0% | 4% · 12% | +29.6% | 19.9% | 23.4 · 24.7 | no | Dec 2026 · 2027-02-11 |
+| [BAJAJHCARE](companies/BAJAJHCARE.md) — Bajaj Healthcare Limited | Size | **B 65** · E D 38 · C A+ 92 | turnaround | Double bottom | 2026-12-14 · **now** | +4966.1% | +11.4% | 2: clear uptrend, upper half | EPS growth, one-offs, sales growth, deceleration, EPS each year, 3-year growth, ROE | +19.0% | +18.9% | -291.8% → +8.5% → +19.0% | 18% · 18% | -33.0% | 3.2% | 21.7 · 23.5 | no | Dec 2026 · 2027-01-24 |
 | [GMMPFAUDLR](companies/GMMPFAUDLR.md) — GMM Pfaudler Ltd. | NTM | **B 62** · E D 35 · C A+ 88 | cyclical | Cup with handle | 2026-12-14 · **now** | +180.2% | +3.1% | 3 | EPS growth, one-offs, operating profit, margin, profit vs sales, sales growth, EPS each year, 3-year growth, ROE | -16.4% | +18.1% | a loss a year ago, a profit now → +114.5% → -16.4% | 10% · 13% | -29.7% | 5.2% | 57.5 · 58.6 | no | Dec 2026 · 2027-02-06 |
 | [MINDACORP](companies/MINDACORP.md) — Minda Corporation Ltd. | NTM | **A 85** · E A 79 · C A+ 90 | cyclical | Cup with handle | 2026-12-14 · **now** | +2064.9% | +4.5% | 2: vs market, rounded | EPS each year, 3-year growth, ROE | +69.2% | +42.6% | +139.0% → +215.8% → +69.2% | 12% · 12% | +8.2% | 14.9% | 40.5 · 41.4 | no | Dec 2026 · 2027-02-07 |
 | [NEULANDLAB](companies/NEULANDLAB.md) — Neuland Laboratories Ltd. | NTM | **B 62** · E C 41 · C A 82 | growth | Cup with handle | 2026-12-14 · **now** | +156.4% | +2.7% | 2: vs market, rs recovery | EPS growth, one-offs, operating profit, margin, profit vs sales, sales growth, EPS each year | -46.7% | -12.5% | +664.6% → +962.8% → -46.7% | 22% · 30% | +30.6% | 21.4% | 65.5 · 66.0 | no | Dec 2026 · 2027-02-05 |
@@ -2422,7 +2423,7 @@ Companies that pass every core earnings rule but one. The first column names the
 
 *Earnings growth*: "Large percentage earnings increase per share each winner reported in the latest quarter or the 2 before its major price advance … three out of 4 showed more than 70% earnings increase in the latest quarter before they took off."
 
-Every breakout the ChartPattern skill found in the year, by the EPS growth of the latest quarter **known on the day of the breakout** — results announced later are not used — and what the price did afterwards. The skill found 5,595 patterns that broke out; the same weeks are often read as several patterns (a cup and a double bottom breaking out the same day), so breakouts of one stock within 5 sessions of each other are counted once, by the pattern that passes most rules: 3,977 breakouts, most of which fail one or more of the skill's core rules. 27 are left out because a results date around them is estimated, leaving 3,950.
+Every breakout the ChartPattern skill found in the year, by the EPS growth of the latest quarter **known on the day of the breakout** — results announced later are not used — and what the price did afterwards. The skill found 5,602 patterns that broke out; the same weeks are often read as several patterns (a cup and a double bottom breaking out the same day), so breakouts of one stock within 5 sessions of each other are counted once, by the pattern that passes most rules: 3,982 breakouts, most of which fail one or more of the skill's core rules. 27 are left out because a results date around them is estimated, leaving 3,955.
 
 **All breakouts of the year**
 
@@ -2431,20 +2432,20 @@ Every breakout the ChartPattern skill found in the year, by the EPS growth of th
 | 70%+ | 797 | +19.6% | +1.3% | 48.9% | 56.7% | 52.8% | 113 |
 | 40–70% | 459 | +15.0% | +2.4% | 42.7% | 56.2% | 53.6% | 104 |
 | 25–40% | 434 | +14.2% | +1.5% | 38.0% | 60.4% | 53.2% | 114 |
-| 0–25% | 968 | +13.0% | +1.2% | 39.3% | 56.6% | 53.8% | 121 |
+| 0–25% | 971 | +13.0% | +1.3% | 39.2% | 56.5% | 54.0% | 120 |
 | down | 896 | +15.9% | -1.3% | 44.1% | 65.0% | 47.7% | 136 |
-| a loss | 238 | +15.5% | -4.0% | 42.0% | 68.1% | 45.4% | 124 |
+| a loss | 240 | +15.5% | -3.6% | 42.1% | 67.9% | 45.8% | 123 |
 | loss to profit | 155 | +15.6% | -6.6% | 43.2% | 71.6% | 35.5% | 121 |
 | no year-earlier quarter † | 3 | +14.8% | -13.9% | 33.3% | 66.7% | 33.3% | 133 |
-| All breakouts | 3950 | +15.3% | +0.4% | 42.9% | 60.2% | 50.9% | 121 |
+| All breakouts | 3955 | +15.3% | +0.4% | 42.9% | 60.2% | 50.9% | 121 |
 
 | Earnings known at the breakout | Breakouts | Median best close since, vs pivot | Median last close vs pivot | Rose 20%+ above the pivot | Fell 8%+ below it | Above the pivot today | Median sessions since |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | EPS up 25%+ on sales up 20%+ (strong) | 1095 | +18.2% | +3.1% | 47.3% | 53.8% | 55.7% | 99 |
 | EPS up 25%+, sales under 20% | 750 | +14.4% | -2.4% | 40.0% | 65.9% | 45.7% | 122 |
-| EPS under 25% (or a loss) | 2102 | +14.5% | +0.2% | 41.6% | 61.5% | 50.2% | 125 |
+| EPS under 25% (or a loss) | 2107 | +14.5% | +0.2% | 41.6% | 61.4% | 50.4% | 125 |
 | EPS growth accelerating | 1576 | +15.0% | +1.3% | 41.2% | 57.6% | 52.9% | 115 |
-| Two quarters of major deceleration | 585 | +15.6% | +0.9% | 44.6% | 62.1% | 52.1% | 123 |
+| Two quarters of major deceleration | 588 | +15.8% | +0.9% | 44.6% | 61.9% | 52.4% | 122 |
 
 **Qualifying breakouts only** — the 93 that pass every core rule of the ChartPattern skill
 
@@ -2457,39 +2458,39 @@ Every breakout the ChartPattern skill found in the year, by the EPS growth of th
 
 † fewer than 20 cases: too few to read much into. *Best close since* is the highest close after the breakout against the pivot; breakouts are of different ages (the last column), so a row of recent breakouts has had less time to rise or fall.
 
-**What the year shows.** Of all breakouts, those on a strong quarter rose 20%+ above the pivot 47.3% of the time against 41.6% for those on EPS under 25%, fell 8%+ below it 53.8% against 61.5%, and stand above the pivot today 55.7% against 50.2%. Among qualifying breakouts the same three figures are 52.9% against 50.0%, 50.0% against 41.7% and 73.5% against 69.4% (34 and 36 breakouts). One year in one market: a count of what happened, not a test of the rule.
+**What the year shows.** Of all breakouts, those on a strong quarter rose 20%+ above the pivot 47.3% of the time against 41.6% for those on EPS under 25%, fell 8%+ below it 53.8% against 61.4%, and stand above the pivot today 55.7% against 50.4%. Among qualifying breakouts the same three figures are 52.9% against 50.0%, 50.0% against 41.7% and 73.5% against 69.4% (34 and 36 breakouts). One year in one market: a count of what happened, not a test of the rule.
 
-**"Those that did not show the earnings increase did so in the very next quarter."** Of the breakouts that came on EPS growth under 25% and have had a result since, 1,835: the next quarter's EPS was up 25%+ in 674 (36.7%).
+**"Those that did not show the earnings increase did so in the very next quarter."** Of the breakouts that came on EPS growth under 25% and have had a result since, 1,838: the next quarter's EPS was up 25%+ in 674 (36.7%).
 
 | The next result after the breakout | Breakouts | Median best close since, vs pivot | Median last close vs pivot | Rose 20%+ above the pivot | Fell 8%+ below it | Above the pivot today | Median sessions since |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | EPS 25%+ in the next quarter | 674 | +24.8% | +5.6% | 59.1% | 56.2% | 57.7% | 140 |
-| still under 25% | 1161 | +13.8% | -4.5% | 39.4% | 75.7% | 43.1% | 138 |
+| still under 25% | 1164 | +13.9% | -4.4% | 39.4% | 75.7% | 43.2% | 138 |
 
 ## 6. Connection: results as the trigger
 
-**Breakouts on the results.** 555 of 3,950 breakouts (14.1%) came within 5 sessions of a results announcement. 9.7% of all trading sessions lie that close to one, so chance alone would give that share. Of the 93 qualifying breakouts, 21 came on the results.
+**Breakouts on the results.** 555 of 3,955 breakouts (14.0%) came within 5 sessions of a results announcement. 9.7% of all trading sessions lie that close to one, so chance alone would give that share. Of the 93 qualifying breakouts, 21 came on the results.
 
 | The breakout came | Breakouts | Median best close since, vs pivot | Median last close vs pivot | Rose 20%+ above the pivot | Fell 8%+ below it | Above the pivot today | Median sessions since |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Within 5 sessions of results | 555 | +18.8% | +3.5% | 47.9% | 55.0% | 57.3% | 133 |
-| Later than that | 3395 | +14.7% | -0.1% | 42.1% | 61.0% | 49.8% | 121 |
+| Later than that | 3400 | +14.7% | -0.0% | 42.1% | 61.0% | 49.9% | 121 |
 
-**What the year shows.** Breakouts came on the results 1.4 times as often as chance alone would give; they rose 20%+ above the pivot 47.9% of the time against 42.1% for the rest, and stand above the pivot today 57.3% against 49.8%.
+**What the year shows.** Breakouts came on the results 1.4 times as often as chance alone would give; they rose 20%+ above the pivot 47.9% of the time against 42.1% for the rest, and stand above the pivot today 57.3% against 49.9%.
 
 **The price on the day of the results**, by the EPS growth they showed. The first session that could trade on each result: its move less the Nifty 500's, the share of results on which the stock beat the market that session, the volume against the 50-session average, and the stock's move less the market's over the month before and the month and quarter after.
 
 | EPS on a year earlier | Results | Median move that session, vs the market | Beat the market that session | Median volume vs normal | Median month before | Median month after | Median quarter after |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 70%+ | 1,674 | +1.3% | 60.5% | 3.66x | +1.2% | -1.6% | -1.0% |
-| 40–70% | 949 | +0.8% | 59.0% | 3.44x | +0.9% | -1.6% | -1.4% |
-| 25–40% | 979 | +0.4% | 55.9% | 2.67x | +0.1% | -1.2% | -1.3% |
-| 0–25% | 2,515 | -0.5% | 44.9% | 2.17x | -0.9% | -1.7% | -1.8% |
+| 40–70% | 950 | +0.8% | 58.9% | 3.45x | +0.9% | -1.6% | -1.4% |
+| 25–40% | 980 | +0.4% | 55.9% | 2.67x | +0.1% | -1.2% | -1.3% |
+| 0–25% | 2,518 | -0.5% | 44.9% | 2.17x | -0.9% | -1.7% | -1.8% |
 | down | 2,923 | -2.0% | 28.0% | 1.96x | -2.0% | -2.0% | -2.8% |
-| a loss | 2,027 | -1.1% | 37.8% | 1.68x | -1.7% | -1.4% | -2.3% |
-| loss to profit | 444 | +0.3% | 52.7% | 2.75x | -0.8% | -3.3% | -3.5% |
-| EPS up 25%+ on sales up 20%+ (strong) | 2,203 | +1.2% | 60.2% | 3.37x | +1.2% | -1.3% | -0.3% |
-| everything else | 8,123 | -1.0% | 39.5% | 2.18x | -1.2% | -1.9% | -2.4% |
+| a loss | 2,029 | -1.1% | 37.8% | 1.68x | -1.7% | -1.4% | -2.3% |
+| loss to profit | 447 | +0.3% | 52.6% | 2.71x | -0.8% | -3.3% | -3.6% |
+| EPS up 25%+ on sales up 20%+ (strong) | 2,205 | +1.2% | 60.2% | 3.37x | +1.2% | -1.3% | -0.3% |
+| everything else | 8,130 | -1.0% | 39.4% | 2.18x | -1.2% | -1.9% | -2.4% |
 
 ## 7. Connection: from loose to tight (§9)
 
@@ -2500,9 +2501,9 @@ Each base counted once (as in section 5; a base still forming is judged on the e
 | At the base's end | Bases | Tight (the tight-weeks rule passes) | Wide and loose (§9's 40% and 6 months) | Median depth | Pass every core rule |
 |---|---:|---:|---:|---:|---:|
 | A drastic increase in earnings (EPS 40%+, or a loss turned to profit) | 1,727 | 10.5% | 0.3% | 14.8% | 2.5% |
-| No drastic increase | 3,098 | 12.0% | 0.4% | 14.3% | 1.8% |
+| No drastic increase | 3,103 | 12.0% | 0.4% | 14.3% | 1.8% |
 
-**What the year shows.** Bases that ended on a drastic increase in earnings were tight less often than the rest (10.5% against 12.0%) and passed every core rule more often (2.5% against 1.8%). Tightness is judged for 4,773 of the 4,825 bases (the patterns whose rules include tight weeks).
+**What the year shows.** Bases that ended on a drastic increase in earnings were tight less often than the rest (10.5% against 12.0%) and passed every core rule more often (2.5% against 1.8%). Tightness is judged for 4,778 of the 4,830 bases (the patterns whose rules include tight weeks).
 
 **Forming now, tight, on a drastic increase in earnings, and at most one core rule short** (4):
 
@@ -2627,6 +2628,7 @@ Of the 84 companies with a qualifying pattern in the year:
 | 5–10 years (young) | 186 | +25.2% | +11.5% | 36.6% | 2.7% | 7.0% |
 | 10–15 years | 112 | +15.3% | +18.9% | 29.5% | 0.9% | 4.5% |
 | over 15 years | 595 | +18.6% | +12.0% | 28.9% | 1.2% | 7.6% |
+| listing date not on file † | 1 | +19.0% | -33.0% | 0.0% | 0.0% | 0.0% |
 
 **What the year shows.** The latest quarter's median EPS growth is highest among companies listed 5–10 years (+25.2%); the 3-year rate is highest among those listed under 5 years (+29.0%).
 
@@ -2646,10 +2648,10 @@ The Nifty 500's closes on file run from 2020-01-01 to 2026-12-15 (7.0 years). A 
 |---|---:|---:|---:|---:|
 | Growth stocks | 271 | +21.7% | 36.2% | 5.9% |
 | Cyclicals | 255 | +33.7% | 40.0% | 11.0% |
-| Turnarounds | 145 | +17.4% | 32.4% | 4.1% |
+| Turnarounds | 146 | +17.1% | 32.9% | 4.1% |
 | Other | 583 | +4.9% | 31.2% | 5.8% |
 | Young growth stocks | 132 | +51.2% | 34.1% | 3.8% |
-| All companies | 1254 | +14.4% | 34.2% | 6.7% |
+| All companies | 1255 | +14.3% | 34.3% | 6.7% |
 
 **What the run shows.** Since the low, growth stocks are up a median +21.7% and cyclicals +33.7%: cyclicals have led — not what the document says of the initial phase of a bull market.
 
@@ -2659,11 +2661,11 @@ The Nifty 500's closes on file run from 2020-01-01 to 2026-12-15 (7.0 years). A 
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Growth stocks | 825 | +14.5% | +1.5% | 41.7% | 56.5% | 53.9% | 119 |
 | Cyclicals | 901 | +19.5% | +3.2% | 49.3% | 60.9% | 55.0% | 122 |
-| Turnarounds | 401 | +19.6% | +0.6% | 49.6% | 59.4% | 50.9% | 117 |
+| Turnarounds | 406 | +19.5% | +0.8% | 49.5% | 59.1% | 51.5% | 116 |
 | Other | 1823 | +13.4% | -1.2% | 38.8% | 61.7% | 47.4% | 121 |
-| All breakouts | 3950 | +15.3% | +0.4% | 42.9% | 60.2% | 50.9% | 121 |
+| All breakouts | 3955 | +15.3% | +0.4% | 42.9% | 60.2% | 50.9% | 121 |
 
-**"Three of the 4 big market winners were growth stocks."** Of the 1,694 breakouts that rose 20%+ above the pivot: growth stocks 20.3% (of all breakouts: 20.9%); cyclicals 26.2% (of all breakouts: 22.8%); turnarounds 11.7% (of all breakouts: 10.2%); other 41.7% (of all breakouts: 46.2%). One year in one market: a count, not a test of the rule.
+**"Three of the 4 big market winners were growth stocks."** Of the 1,696 breakouts that rose 20%+ above the pivot: growth stocks 20.3% (of all breakouts: 20.9%); cyclicals 26.2% (of all breakouts: 22.8%); turnarounds 11.9% (of all breakouts: 10.3%); other 41.7% (of all breakouts: 46.1%). One year in one market: a count, not a test of the rule.
 
 **Cyclicals in a rally, with the first hint of an earnings slowdown** (63): a cyclical in an uptrend, or above the pivot of a breakout of the year, whose latest quarter's EPS is lower than a year earlier or whose EPS growth is below both the quarter before's and the average of the three before — where, by the document, such rallies falter. Those nearest their 52-week high first.
 
@@ -2761,7 +2763,7 @@ The Nifty 500's closes on file run from 2020-01-01 to 2026-12-15 (7.0 years). A 
 
 | P/E on the day of the breakout | Breakouts | Median best close since, vs pivot | Median last close vs pivot | Rose 20%+ above the pivot | Fell 8%+ below it | Above the pivot today | Median sessions since |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Under 25 | 1209 | +14.5% | -2.2% | 42.2% | 61.4% | 45.2% | 124 |
+| Under 25 | 1214 | +14.5% | -2.1% | 42.2% | 61.3% | 45.4% | 124 |
 | 25–50 | 1358 | +15.0% | +0.9% | 42.5% | 61.8% | 51.7% | 121 |
 | 50–60 | 279 | +16.8% | +0.6% | 43.0% | 56.6% | 52.0% | 121 |
 | 60–115 | 619 | +16.4% | +5.3% | 44.4% | 54.1% | 62.2% | 117 |
@@ -2770,9 +2772,9 @@ The Nifty 500's closes on file run from 2020-01-01 to 2026-12-15 (7.0 years). A 
 
 † fewer than 20 cases. *No P/E*: a loss over the four quarters known, or under four quarters known.
 
-**What the year shows.** Breakouts that began at 25–50 times earnings rose 20%+ above the pivot 42.5% of the time, those that began under 25 times 42.2%; 51.7% and 45.2% stand above the pivot today. A count of one year, not a test of the rule.
+**What the year shows.** Breakouts that began at 25–50 times earnings rose 20%+ above the pivot 42.5% of the time, those that began under 25 times 42.2%; 51.7% and 45.4% stand above the pivot today. A count of one year, not a test of the rule.
 
-**P/E expansion.** 333 companies stand 20%+ above the pivot of a breakout of the year, with a P/E then and today. Their median P/E was 34.7 on the day of the breakout and is 39.7 today; it is higher today for 65.8% of them. The largest advances:
+**P/E expansion.** 334 companies stand 20%+ above the pivot of a breakout of the year, with a P/E then and today. Their median P/E was 34.6 on the day of the breakout and is 39.4 today; it is higher today for 65.9% of them. The largest advances:
 
 | Company | Group | Kind | Pattern | Breakout | Last close vs pivot | P/E at the breakout | P/E today | EPS, latest quarter | Earnings |
 |---|---|---|---|---|---:|---:|---:|---:|---|
@@ -2801,7 +2803,7 @@ The Nifty 500's closes on file run from 2020-01-01 to 2026-12-15 (7.0 years). A 
 | [CPPLUS](companies/CPPLUS.md) — Aditya Infotech Ltd. | NTM | cyclical | Base on top of base | 2026-03-25 | +151.7% | 81.7 | 85.5 | +153.4% | fails eps each year, growth slowing |
 | [SPORTKING](companies/SPORTKING.md) — SPORTKING INDIA LIMITED | Size | other | Flat base | 2026-02-03 | +149.6% | 11.0 | 13.6 | +241.4% | fails eps each year, annual growth, roe |
 | [SBC](companies/SBC.md) — SBC EXPORTS LIMITED | Size | growth · young | Flat base | 2026-04-10 | +148.0% | 61.5 | 100.6 | +41.2% | fails margin steady, pat vs sales |
-| … and 308 more | | | | | | | | | |
+| … and 309 more | | | | | | | | | |
 
 **Earnings rising, the P/E compressed — and the chart** (126): "companies whose profits have risen quarter [on] quarter but they are held by the general bear market. It compresses the P/E ratio of the stocks to the extent that it attracts institutions." EPS up on a year earlier in each of the last four quarters, a strong latest quarter, and a P/E lower than a year ago: the price has risen less than the earnings. Not in an uptrend: 84 of the 126. Those failing the fewest core earnings rules first, with the base each is forming:
 
@@ -2862,7 +2864,7 @@ Each stock's own trend on the last day (*uptrend*: the close above its 30-week a
 |---|---:|---|
 | Price and earnings both rising | 183 | a strong quarter, and the price in an uptrend: the price confirms the earnings |
 | Earnings ahead of the price | 213 | a strong quarter the price trend does not show: where a base may be forming |
-| Price ahead of the earnings | 246 | an uptrend without a strong latest quarter behind it |
+| Price ahead of the earnings | 247 | an uptrend without a strong latest quarter behind it |
 | Neither rising | 565 | |
 | Too little history to compare | 47 | no results, or under 35 weeks of prices |
 
@@ -3095,6 +3097,7 @@ Every rule of the two skills is in their own `HOW_THE_SKILL_WORKS.md`; what this
 | [BAJAJCON](companies/BAJAJCON.md) — BAJAJ CONSUMER CARE LTD | Size | **C 50** · E A 82 · C E 18 | other | Double bottom | forming | fails more | +65.7% | +25.7% | 18.6 | fails eps each year, annual growth | downtrend | Earnings ahead of the price |
 | [BAJAJELEC](companies/BAJAJELEC.md) — Bajaj Electricals Ltd | NTM | **C 41** · E C 54 · C D 28 | other | Double bottom | forming | fails more | +165.9% | +1.4% | — | fails sales growth, eps each year, annual growth, roe | downtrend | Neither rising |
 | [BAJAJFINSV](companies/BAJAJFINSV.md) — Bajaj Finserv Ltd. | NTM | **B 64** · E B+ 67 · C B 62 | other | Cup with handle | forming | fails more | +22.6% | +16.7% | 27.8 | fails eps latest, excl one offs, sales growth, annual growth, roe | uptrend | Price ahead of the earnings |
+| [BAJAJHCARE](companies/BAJAJHCARE.md) — Bajaj Healthcare Limited | Size | **B 65** · E D 38 · C A+ 92 | turnaround | Double bottom | breakout 2026-12-14 | fails more | +19.0% | +18.9% | 23.5 | fails eps latest, excl one offs, sales growth, decelerating, eps each year, annual growth, roe | uptrend | Price ahead of the earnings |
 | [BAJAJHFL](companies/BAJAJHFL.md) — Bajaj Housing Finance Ltd. | NTM | **C 46** · E B 63 · C D 29 | other | Cup with handle | forming | fails more | +18.2% | +18.3% | 22.7 | fails eps latest, excl one offs, pat vs sales, sales growth, annual growth, roe | downtrend | Neither rising |
 | [BAJAJHIND](companies/BAJAJHIND.md) — BAJAJ HINDUSTHAN SUGAR LT | Size | **E 25** · E E 22 · C D 27 | turnaround | Double bottom | breakout 2026-08-20 | fails more | a loss now | -16.3% | 31.1 | fails eps latest, excl one offs, operations, pat vs sales, sales growth, group, eps each year | downtrend | Neither rising |
 | [BAJAJHLDNG](companies/BAJAJHLDNG.md) — Bajaj Holdings & Investment Ltd. | NTM | **B+ 67** · E B 58 · C A 75 | growth | Saucer with handle | forming | fails more | +27.9% | -54.2% | 14.3 | fails operations, margin steady, sales growth, eps each year, roe | uptrend | Price ahead of the earnings |

@@ -1,19 +1,19 @@
 {
  "as_of": "2026-12-15",
  "N1": {
-  "companies": 1254,
-  "pages": 1254,
+  "companies": 1255,
+  "pages": 1255,
   "faults": [],
   "ok": true
  },
  "N2": {
-  "checked": 1254,
+  "checked": 1255,
   "faults": [],
   "n_faults": 0,
   "ok": true
  },
  "N3": {
-  "quotes": 31181,
+  "quotes": 31214,
   "not_found": [],
   "n_not_found": 0,
   "not_in_reading": [],
@@ -39,7 +39,7 @@
   "ok": true
  },
  "N7": {
-  "checked": 1254,
+  "checked": 1255,
   "faults": [],
   "n_faults": 0,
   "ok": true
@@ -51,7 +51,7 @@
   "ok": true
  },
  "N9": {
-  "read": 1250,
+  "read": 1251,
   "not_read": 4,
   "failed_last_try": [],
   "older_than_their_documents": 0,
@@ -59,7 +59,7 @@
   "output_tokens_millions": 15.9
  },
  "N10": {
-  "things_with_a_stated_share": 933,
+  "things_with_a_stated_share": 934,
   "above_their_band": 18,
   "examples": [
    [
@@ -127,18 +127,18 @@
  "N11": {
   "sona_blw_robotics": true,
   "parag_milk_avvatar_pride_of_cows": true,
-  "calls_dwell_on_peptides": 28,
-  "of_them_read": 28,
-  "with_a_peptide_thing": 28,
+  "calls_dwell_on_peptides": 29,
+  "of_them_read": 29,
+  "with_a_peptide_thing": 29,
   "read_without_one": [],
-  "peptide_theme_companies": 43
+  "peptide_theme_companies": 44
  },
  "tally": {
-  "kept_new": 7754,
-  "kept_orders": 3057,
-  "kept_partnerships": 4042,
-  "kept_industry": 5903,
-  "exact": 30889,
+  "kept_new": 7764,
+  "kept_orders": 3059,
+  "kept_partnerships": 4046,
+  "kept_industry": 5906,
+  "exact": 30922,
   "elsewhere": 2,
   "close": 26,
   "missing": 142,

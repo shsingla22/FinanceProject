@@ -139,7 +139,7 @@ From the documents:
 - *call of 30 May 2026* — “The competitive scenario continues to be the same. There is a lot of competition in the market from Chinese as well as Indian companies.”
 - *call of 18 Nov 2026* — “It is taking two to three years to onboard customers after receiving regulatory approval.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

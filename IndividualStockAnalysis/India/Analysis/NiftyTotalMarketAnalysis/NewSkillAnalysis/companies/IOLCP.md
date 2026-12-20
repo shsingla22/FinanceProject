@@ -196,7 +196,7 @@ From the documents:
 - *call of 17 Sep 2026* — “In fact, from the prices of Paracetamol from peak during the last six months, they have softened down.”
 - *call of 28 May 2026* — “The demand is increasing, and we also expect the increase in the demand -- either maybe because of the reduced investment by the European countries for the last few years and investment is also coming in India and the demand from India is increasing.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

@@ -207,7 +207,7 @@ From the documents:
 - *call of 6 Nov 2026* — “I think on the international business, about 10% has been the currency impact to the top line.”
 - *call of 11 May 2026* — “Phase III, which is essentially an efficacy study for a lot of biosimilars, could possibly be waived off.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

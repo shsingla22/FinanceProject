@@ -207,7 +207,7 @@ From the documents:
 - *filing of 18 Aug 2026* — “for the incentive package under the Electronics Component Manufacturing Scheme (“ECMS”) in respect of the Company’s Electrolyte Additives manufacturing business”
 - *call of 2 Nov 2026* — “whatever cost pressures we face due to geopolitical issues, we have been able to pass them on successfully.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

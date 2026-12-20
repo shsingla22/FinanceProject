@@ -191,7 +191,7 @@ From the documents:
 - *call of 29 Oct 2026* — “You know, you consistently see price erosion, you see more competition.”
 - *call of 10 Nov 2025* — “We have just back from CPHI, and we have seen that despite whatever has happened with Plant 2, both our customers as well as the market is hungry for sterile product.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

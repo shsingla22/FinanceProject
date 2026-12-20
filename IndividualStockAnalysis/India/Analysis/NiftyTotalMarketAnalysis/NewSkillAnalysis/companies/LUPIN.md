@@ -206,7 +206,7 @@ From the documents:
 - *call of 14 May 2026* — “When it comes to freight for example, ocean freighting is about 15% higher, air freight is about 60% higher.”
 - *call of 6 Nov 2026* — “Other Operating Income at INR 42 crores as against INR 216 crores in Q2FY26, has decreased around 81% YoY, primarily due to lower export benefits from the PLI schemes during the quarter.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

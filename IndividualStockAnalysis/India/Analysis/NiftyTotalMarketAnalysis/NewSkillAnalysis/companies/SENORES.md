@@ -191,7 +191,7 @@ From the documents:
 - *call of 5 Nov 2026* — “So generally, beta-lactam products are little relatively of a high price with a relatively competitive landscape”
 - *call of 5 Nov 2026* — “Quota takes about 45 to 50 days to come in.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 88% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 88% have a condition working for them that is at least moderate.
 
 ## Management
 

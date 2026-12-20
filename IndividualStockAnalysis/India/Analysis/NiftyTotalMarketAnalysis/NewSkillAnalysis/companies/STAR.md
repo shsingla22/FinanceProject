@@ -188,7 +188,7 @@ From the documents:
 - *call of 21 May 2026* — “In addition, the overall growth was impacted by access markets, which are currently facing donor funding challenges and remains tactical in the nature.”
 - *call of 3 Aug 2026* — “particularly around the proposed tariffs on generic pharmaceutical products starting August 2028.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 88% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 88% have a condition working for them that is at least moderate.
 
 ## Management
 

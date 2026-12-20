@@ -1,6 +1,6 @@
 # The 50 companies that rate best on what is new
 
-Judged on 15 Dec 2026. 1,250 of 1,254 companies were read by claude-opus-5-5 (961) and claude-fable-5-2 (289): the year's calls, presentations and filings of each. The rating comes after the findings — each company's page sets out what is new and how big it can be. Method: [the report](NEW_REPORT.md).
+Judged on 15 Dec 2026. 1,251 of 1,255 companies were read by claude-opus-5-5 (962) and claude-fable-5-2 (289): the year's calls, presentations and filings of each. The rating comes after the findings — each company's page sets out what is new and how big it can be. Method: [the report](NEW_REPORT.md).
 
 | # | Company | Symbol | Rating | The biggest new thing | Management | Industry | The chart | New business | Mgmt | Conditions | New high | Newer |
 |---:|---|---|---|---|---|---|---|---:|---:|---:|---:|---:|

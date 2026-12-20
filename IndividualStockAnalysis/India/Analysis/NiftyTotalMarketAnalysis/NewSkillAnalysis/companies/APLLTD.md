@@ -190,7 +190,7 @@ From the documents:
 - *call of 11 Feb 2026* — “possibly we were too conservative and extremely sensitive to it relative to the market.”
 - *call of 11 Nov 2025* — “The market is quite well supplied and there's a fair bit of erosion, so we're not seeing as many short-term supply-side opportunities.”
 
-**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 81 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 
