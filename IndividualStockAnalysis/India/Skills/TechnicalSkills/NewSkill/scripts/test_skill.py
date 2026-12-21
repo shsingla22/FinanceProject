@@ -868,6 +868,32 @@ def test_record_page_and_report_lead_with_what_is_new():
     assert [r["symbol"] for r in SC.by_score(recs)] == ["AAA", "BBB"] and SC.best_thing(rb) == "—"
 
 
+def test_the_top_50_by_new_business_and_by_new_management():
+    def rec(sym, business, points, share=None, score=50.0, mgmt=0.0, kind=None, source="ManagementChange skill", read=True):
+        things = [{"name": f"{sym} thing {i}", "stage": "significant", "potential": "over_25", "points": p, "share_of_sales_pct": share if i == 0 else None,
+                   "revenue_cr": None, "order_book_cr": None, "order_value_cr": None} for i, p in enumerate(points)]
+        found = {kind: {"date": "2026-03-01", "name": f"{sym} person", "role": "change_of_control" if kind == "control" else "Chief Executive Officer",
+                        "from": "external", "after": ""}} if kind else {}
+        return {"symbol": sym, "company": f"{sym} Ltd.", "read": read, "business": business, "new_things": things, "score": score, "grade": "B",
+                "management": mgmt, "management_kind": kind, "management_source": source, "management_found": found, "sales_ttm_cr": 100.0}
+    recs = [rec("CAP1", 100.0, [100, 100]), rec("CAP2", 100.0, [100, 100, 100], score=40.0), rec("CAP3", 100.0, [100, 100], share=30.0),
+            rec("LOW", 60.0, [60], mgmt=100.0, kind="chief_outside"), rec("NONE", 0.0, [], read=True), rec("UNREAD", None, [], read=False),
+            rec("OWN", 20.0, [20], mgmt=100.0, kind="control"), rec("PAT", 100.0, [100], mgmt=100.0, kind="chief", source="filings"),
+            rec("CFO", 100.0, [100], mgmt=25.0, kind="cfo"), rec("OUT2", 90.0, [90], mgmt=100.0, kind="chief_outside")]
+    assert [r["symbol"] for r in SC.by_business(recs)] == ["CAP2", "CAP3", "CAP1", "CFO", "PAT", "OUT2", "LOW", "OWN"]   # cap, before the cap, today's share, rating
+    assert SC.uncapped(recs[1]) == 145.0 and SC.proven(recs[2]) == 30.0 and SC.proven(recs[0]) == 0.0
+    assert [r["symbol"] for r in SC.by_management(recs)] == ["OWN", "OUT2", "LOW", "PAT", "CFO"]       # skill before patterns, owner before chief, then business
+    assert SC.change_words(recs[6]) == ("OWN person", "external", "1 Mar 2026") and SC.change_words(recs[3])[0] == "LOW person — Chief Executive Officer"
+    meta = {"as_of": "2026-12-15", "read": 9, "management_covered": 8, "management_skill": {"run_date": "2026-12-17"}}
+    tb, tm = SC.top_business(recs, meta), SC.top_management(recs, meta)
+    assert tb.index("| 1 | [CAP2 Ltd.](companies/CAP2.md) | CAP2 | 100 | 145 |") > 0 and "UNREAD" not in tb and "NONE" not in tb
+    assert tm.index("| 1 | [OWN Ltd.](companies/OWN.md) | OWN | 100 | a new controlling owner | OWN person |") > 0 and "| filings (patterns) |" in tm and "CAP1" not in tm
+    pg = SC.pages_of("T", "intro", SC.by_management(recs)[:2], {"OWN": "# OWN\n[a](../../ChartPatternAnalysis/companies/OWN.md) [b](../NEW_REPORT.md) [c](companies/X.md)",
+                                                                 "OUT2": "# OUT2"})
+    assert "1. [OWN Ltd.](#1) — OWN" in pg and "[a](../ChartPatternAnalysis/companies/OWN.md) [b](NEW_REPORT.md) [c](companies/X.md)" in pg
+    assert pg.index('<a id="1"></a>') < pg.index("# OWN") < pg.index('<a id="2"></a>') < pg.index("# OUT2") and "**2 of 2**" in pg
+
+
 def test_arithmetic_catches_each_wrong_figure():
     rec = SC.scan([full_co()])[0][2]
     assert E.arithmetic(rec) == []

@@ -133,6 +133,18 @@
   "read_without_one": [],
   "peptide_theme_companies": 44
  },
+ "N12": {
+  "TOP_50_NEW_BUSINESS": {
+   "companies": 50,
+   "lowest": 100.0
+  },
+  "TOP_50_NEW_MANAGEMENT": {
+   "companies": 50,
+   "lowest": 100.0
+  },
+  "faults": [],
+  "ok": true
+ },
  "tally": {
   "kept_new": 7764,
   "kept_orders": 3059,

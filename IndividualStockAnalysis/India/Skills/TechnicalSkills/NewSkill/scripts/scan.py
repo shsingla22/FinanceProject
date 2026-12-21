@@ -15,6 +15,9 @@ Writes, in Analysis/NiftyTotalMarketAnalysis/NewSkillAnalysis/:
                           themes across companies, orders against sales, partnerships, industry conditions, management,
                           then the ratings; what was read and how far to trust it; the method; every company
   TOP_50.md               the 50 highest rated, with the new thing each rests on
+  TOP_50_NEW_BUSINESS.md  the 50 that score highest on new business and products (part 1a), by its own order
+  TOP_50_NEW_MANAGEMENT.md  the 50 that score highest on a new management (part 1b), by its own order
+  TOP_50_PAGES.md, TOP_50_NEW_BUSINESS_PAGES.md, TOP_50_NEW_MANAGEMENT_PAGES.md   the full company pages of each list, in its order
   companies/{SYMBOL}.md   a page for each company: what is new and how big it can be, with the documents' own words
   _new.csv, _new_things.csv, _orders.csv, _partnerships.csv, new_latest.json.gz   the same as data
 """
@@ -573,6 +576,97 @@ def top50(recs: list[dict], meta: dict) -> str:
     return "\n".join(L) + "\n"
 
 
+# ------------------------------------------------------------------ the top 50 by each part
+
+def uncapped(rec: dict) -> float:
+    """New business and products before the cap of 100: the best new thing in full, the second and third in part."""
+    return sum((t.get("points") or 0.0) * w for t, w in zip(rec["new_things"], K.ITEM_WEIGHTS))
+
+
+def proven(rec: dict) -> float:
+    """The largest share of today's sales that one of its new things already has (0 when none is given)."""
+    return max((t["share_of_sales_pct"] for t in rec["new_things"] if is_number(t.get("share_of_sales_pct"))), default=0.0)
+
+
+def by_business(recs: list[dict]) -> list[dict]:
+    """The companies read, by new business and products: the score; then, among those at the cap, the score before
+    it (more than one large new thing); then the share of today's sales a new thing already has (proven, not only
+    promised); then the rating."""
+    return sorted((r for r in recs if r["read"] and r["business"]),
+                  key=lambda r: (-r["business"], -uncapped(r), -proven(r), -r["score"], r["symbol"]))
+
+
+KIND_ORDER = list(K.RATE_MANAGEMENT)
+
+
+def by_management(recs: list[dict]) -> list[dict]:
+    """The companies with a new management, by its score; then a change the ManagementChange skill confirmed before one
+    this skill read from filings by patterns; then the kind (a new controlling owner before a new chief from outside);
+    then what is new in the business (new management with new plans); then the rating."""
+    return sorted((r for r in recs if r["management"]),
+                  key=lambda r: (-r["management"], r["management_source"] != "ManagementChange skill", KIND_ORDER.index(r["management_kind"]),
+                                 -(r["business"] or 0.0), -r["score"], r["symbol"]))
+
+
+def change_words(rec: dict) -> tuple[str, str, str]:
+    """(who, from where, when) of the change a company's management score rests on."""
+    m = (rec.get("management_found") or {}).get(rec["management_kind"]) or {}
+    role = "" if m.get("role") in OWNERSHIP_KIND else m.get("role")         # an ownership change's role is only its verdict
+    who = " — ".join(x for x in (m.get("name"), role) if x) or "—"
+    frm = m.get("from") or (f"after {m['after']}" if m.get("after") else "")
+    return clip(who, 140), clip(frm, 60) or "—", long_date(m.get("date")) if m.get("date") else "—"
+
+
+def top_business(recs: list[dict], meta: dict) -> str:
+    ranked = by_business(recs)[:K.TOP]
+    L = [f"# The {K.TOP} companies with the most new business and products", "",
+         f"Judged on {long_date(meta['as_of'])}, from the readings of {meta['read']:,} companies' year of calls, presentations and filings. Ranked by part 1a of the "
+         "rating alone — new business and products — whatever the rest of the rating. Each new thing scores by the share of the company's sales it can reach "
+         "in about three years × how far along it is × how new it is to the company; the best counts in full, the second 30%, the third 15%, capped at 100. "
+         "Many companies reach the cap, so among them the order is: the score before the cap (more than one large new thing), then the share of today's "
+         "sales a new thing already has (proven, not only promised), then the rating. Full pages: [TOP_50_NEW_BUSINESS_PAGES.md](TOP_50_NEW_BUSINESS_PAGES.md).", ""]
+    rows = []
+    for i, r in enumerate(ranked, 1):
+        ts = r["new_things"]
+        rows.append([i, link(r), r["symbol"], num(r["business"]), num(uncapped(r)), clip(best_thing(r), 170), size_today(ts[0]) if ts else "—",
+                     clip(f"{ts[1]['name']} — can become {BAND_WORDS[ts[1]['potential']]}", 120) if len(ts) > 1 else "—",
+                     crore(r["sales_ttm_cr"]) if r["sales_ttm_cr"] else "—", f"{r['grade']} {num(r['score'])}"])
+    L += table(["#", "Company", "Symbol", "New business", "Before the cap", "The biggest new thing", "Its size today", "The second", "Sales, last 4 quarters",
+                "Rating"], rows, "rllrrlllrl")
+    return "\n".join(L) + "\n"
+
+
+def top_management(recs: list[dict], meta: dict) -> str:
+    ranked = by_management(recs)[:K.TOP]
+    run = meta.get("management_skill") or {}
+    L = [f"# The {K.TOP} companies with the strongest new management", "",
+         f"Judged on {long_date(meta['as_of'])}. Ranked by part 1b of the rating alone — a new management — whatever the rest of the rating. For the "
+         f"{meta.get('management_covered', 0):,} companies the ManagementChange skill follows, its findings (its run of {long_date(run.get('run_date'))}); "
+         f"changes of the last {K.WINDOW_DAYS // 365} years count; for the others, this skill's own reading of their filings, "
+         "which is less sure. A new controlling owner or a new chief executive from outside scores 100, a new chief from inside 80, a new co-promoter 70, "
+         "a hand-over in the promoter family 60, a promoter's exit 50, a new chief financial officer 25. Among equal scores the order is: a change the "
+         "ManagementChange skill confirmed before one read by patterns, then a new owner before a new chief, then what is new in the business, then the "
+         "rating. Full pages: [TOP_50_NEW_MANAGEMENT_PAGES.md](TOP_50_NEW_MANAGEMENT_PAGES.md).", ""]
+    rows = []
+    for i, r in enumerate(ranked, 1):
+        who, frm, when = change_words(r)
+        rows.append([i, link(r), r["symbol"], num(r["management"]), MGMT_WORDS[r["management_kind"]], who, frm, when,
+                     "ManagementChange skill" if r["management_source"] == "ManagementChange skill" else "filings (patterns)",
+                     num(r["business"]), clip(best_thing(r), 140), f"{r['grade']} {num(r['score'])}"])
+    L += table(["#", "Company", "Symbol", "New management", "The change", "Who", "From", "When", "Found by", "New business", "The biggest new thing",
+                "Rating"], rows, "rllrlllllrll")
+    return "\n".join(L) + "\n"
+
+
+def pages_of(title: str, intro: str, ranked: list[dict], pages: dict[str, str]) -> str:
+    """The full pages of a list's companies in its order, in one file beside the lists (links set for that folder)."""
+    L = [f"# {title}", "", intro, ""] + [f"{i}. [{r['company']}](#{i}) — {r['symbol']}" for i, r in enumerate(ranked, 1)]
+    for i, r in enumerate(ranked, 1):
+        body = pages[r["symbol"]].replace("](../../", "](\x00").replace("](../", "](").replace("](\x00", "](../")
+        L += ["", "---", "", f'<a id="{i}"></a>', "", f"**{i} of {len(ranked)}**", "", body.rstrip()]
+    return "\n".join(L) + "\n"
+
+
 def things(recs: list[dict]) -> list[tuple[dict, dict]]:
     return [(r, t) for r in recs for t in r["new_things"]]
 
@@ -691,7 +785,8 @@ def report(recs: list[dict], meta: dict, themes: list[dict] | None = None) -> st
     ranked = by_score(recs)
     L += ["", "## 9. The ratings", "", "### 9.1 How many at each grade", ""]
     L += table(["Grade", "Score", "Companies"], [[g, f"{f}+" if f else "under 25", sum(1 for r in recs if r["grade"] == g)] for f, g in K.GRADES], "lrr")
-    L += ["", f"### 9.2 The {K.TOP} highest rated", "", "Also in [TOP_50.md](TOP_50.md).", ""]
+    L += ["", f"### 9.2 The {K.TOP} highest rated", "", "Also in [TOP_50.md](TOP_50.md). The 50 with the most new business and products, by that part alone: "
+          "[TOP_50_NEW_BUSINESS.md](TOP_50_NEW_BUSINESS.md); the 50 with the strongest new management: [TOP_50_NEW_MANAGEMENT.md](TOP_50_NEW_MANAGEMENT.md).", ""]
     L += table(TOP_HEAD, top_rows(ranked, K.TOP), TOP_ALIGN)
     L += ["", "### 9.3 New highs off properly formed bases", "",
           "A recent breakout from a base that passes every core rule, or such a base still forming; by rating.", ""]
@@ -760,11 +855,19 @@ def write(results: list[tuple[R.Co, dict, dict]], meta: dict, themes: list[dict]
     for old in (out / "companies").glob("*.md"):
         if old.stem not in keep:
             old.unlink()
+    pages = {}
     for co, r, rec in results:
-        (out / "companies" / f"{co.symbol}.md").write_text(page(co, r, rec), encoding="utf-8")
+        pages[co.symbol] = page(co, r, rec)
+        (out / "companies" / f"{co.symbol}.md").write_text(pages[co.symbol], encoding="utf-8")
     recs = [rec for _, _, rec in results]
     (out / "NEW_REPORT.md").write_text(report(recs, meta, themes), encoding="utf-8")
     (out / "TOP_50.md").write_text(top50(recs, meta), encoding="utf-8")
+    (out / "TOP_50_NEW_BUSINESS.md").write_text(top_business(recs, meta), encoding="utf-8")
+    (out / "TOP_50_NEW_MANAGEMENT.md").write_text(top_management(recs, meta), encoding="utf-8")
+    for name, title, ranked, lst in (("TOP_50_PAGES.md", f"The {K.TOP} highest rated — their full pages", by_score(recs), "TOP_50.md"),
+                                     ("TOP_50_NEW_BUSINESS_PAGES.md", f"The {K.TOP} with the most new business and products — their full pages", by_business(recs), "TOP_50_NEW_BUSINESS.md"),
+                                     ("TOP_50_NEW_MANAGEMENT_PAGES.md", f"The {K.TOP} with the strongest new management — their full pages", by_management(recs), "TOP_50_NEW_MANAGEMENT.md")):
+        (out / name).write_text(pages_of(title, f"Each company's page as in `companies/`, in the order of [{lst}]({lst}).", ranked[:K.TOP], pages), encoding="utf-8")
     write_csv(out / "_new.csv", by_score(recs), CSV_FIELDS)
     write_csv(out / "_new_things.csv", [dict(t, symbol=r["symbol"], company=r["company"]) for r in by_score(recs) for t in r["new_things"]], THING_FIELDS)
     write_csv(out / "_orders.csv", [dict(o, symbol=r["symbol"], company=r["company"]) for r in recs for o in r["orders"]],

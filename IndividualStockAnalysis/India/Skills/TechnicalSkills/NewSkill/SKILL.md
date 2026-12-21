@@ -72,6 +72,14 @@ In `Analysis/NiftyTotalMarketAnalysis/NewSkillAnalysis/`:
   company; order books against sales; partnerships; industry conditions by industry; new management; then the
   ratings, what was read and how far to trust it, the method, and every company.
 - **`TOP_50.md`** — the 50 highest rated, with the new thing each rests on.
+- **`TOP_50_NEW_BUSINESS.md`** — the 50 with the most new business and products (part 1a alone, whatever the rest of
+  the rating). Many companies reach that part's cap of 100, so among them: the score before the cap (more than one
+  large new thing), then the share of today's sales a new thing already has, then the rating.
+- **`TOP_50_NEW_MANAGEMENT.md`** — the 50 with the strongest new management (part 1b alone). Among equal scores: a
+  change the ManagementChange skill confirmed before one read from filings by patterns, then a new controlling owner
+  before a new chief, then what is new in the business, then the rating.
+- **`TOP_50_PAGES.md`, `TOP_50_NEW_BUSINESS_PAGES.md`, `TOP_50_NEW_MANAGEMENT_PAGES.md`** — the full company pages of
+  each of the three lists, in its order, in one file each.
 - `_new.csv`, `_new_things.csv`, `_orders.csv`, `_partnerships.csv`, `new_latest.json.gz` — the results as data;
   `readings/` — the model's answers as given; `_themes.json`; `_reading_log.csv`; `NEW_EVAL.md` — the evaluation.
 

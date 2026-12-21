@@ -2245,7 +2245,7 @@ For the 503 companies that skill does not follow, this skill's own reading of fi
 
 ### 9.2 The 50 highest rated
 
-Also in [TOP_50.md](TOP_50.md).
+Also in [TOP_50.md](TOP_50.md). The 50 with the most new business and products, by that part alone: [TOP_50_NEW_BUSINESS.md](TOP_50_NEW_BUSINESS.md); the 50 with the strongest new management: [TOP_50_NEW_MANAGEMENT.md](TOP_50_NEW_MANAGEMENT.md).
 
 | # | Company | Symbol | Rating | The biggest new thing | Management | Industry | The chart | New business | Mgmt | Conditions | New high | Newer |
 |---:|---|---|---|---|---|---|---|---:|---:|---:|---:|---:|

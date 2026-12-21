@@ -228,6 +228,18 @@ successful growth stocks … fell into the above 3 categories": one is enough.
 **Rating** = 55% something new + 30% a new high off a proper base + 15% a newer company. Grades: A+ 85, A 75, B+ 65,
 B 55, C 40, D 25, E below.
 
+## Three top-50 lists
+
+`TOP_50.md` ranks by the whole rating. Two more rank by one part each, whatever the rest of the rating:
+`TOP_50_NEW_BUSINESS.md` by new business and products (1a) and `TOP_50_NEW_MANAGEMENT.md` by a new management (1b).
+Both parts top out at 100, and more than fifty companies reach it in each (259 and 124 on 15 Dec 2026), so the order
+among equals is stated in each list: for new business, the score before the cap (a second and third large new thing),
+then the share of today's sales a new thing already has (proven rather than promised), then the rating; for new
+management, a change the ManagementChange skill confirmed before one read from filings by patterns, then a new
+controlling owner before a new chief, then what is new in the business, then the rating. Each list comes with a file
+of its companies' full pages in its order. The evaluation (N12) reads the lists back and checks that each holds the 50
+highest of its part, with the record's own score, in falling order, and that its pages file follows the same order.
+
 ## What the skill cannot do
 
 - **Be surer than the documents.** It reads what the company said. Management's targets are management's, and a

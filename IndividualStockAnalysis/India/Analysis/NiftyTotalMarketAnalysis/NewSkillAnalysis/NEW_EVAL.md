@@ -12,6 +12,7 @@ Scan of 2026-12-15. Each check goes back to the files by a route other than the 
 | N6 | listing dates and first days of trading are the price store's | 1,254 companies | pass |
 | N7 | chart facts are the ChartPattern scan's; each state holds by its definition | 1,255 companies, 0 faults | pass |
 | N8 | the scans leaned on are of the same day | charts 2026-12-15, earnings 2026-12-15 | pass |
+| N12 | the top 50 by new business and by new management hold the 50 highest of their part, in order, with their pages | new business 50 (lowest 100); new management 50 (lowest 100) | pass |
 
 ## What the reading model was held to
 

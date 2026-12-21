@@ -12,6 +12,9 @@ evaluate.py — check the last scan against the files it was made from, by other
   N6  listing dates and first days of trading are the price store's
   N7  the chart facts are the ChartPattern scan's own, and each chart state holds by its definition
   N8  the scans leaned on are of the same day
+  N12 the top 50 by new business and products and by new management: read back from the files written, each holds
+      the 50 highest of its part with the record's own score, in falling order, and its pages file holds their pages
+      in that order
   N9  (information) how many companies were read, failed or not reached; readings older than their documents
   N10 (information) the reading's own judgements against its own figures: a stated share of sales outside the band
       it was graded into
@@ -304,6 +307,39 @@ def n11(recs, themes) -> dict:
     return out
 
 
+LIST_ROW = re.compile(r"^\| (\d+) \| \[[^\]]*\]\(companies/([^)]+)\.md\) \| [^|]+ \| ([\d.]+) \|", re.M)
+
+
+def n12(recs) -> dict:
+    """The two lists by one part, read back from the files written: each has min(50, companies scoring above 0)
+    companies, its score column is the record's, scores fall down the list, no company left out scores above the
+    last, and its pages file holds the pages in the same order."""
+    by = {r["symbol"]: r for r in recs}
+    out, faults = {}, []
+    for name, part in (("TOP_50_NEW_BUSINESS", "business"), ("TOP_50_NEW_MANAGEMENT", "management")):
+        rows = LIST_ROW.findall((D.OUT / f"{name}.md").read_text(encoding="utf-8"))
+        syms = [s for _, s, _ in rows]
+        scores = [(by[s][part] or 0.0) if s in by else None for s in syms]
+        eligible = [r for r in recs if r.get(part) and (part != "business" or r["read"])]
+        if len(syms) != min(K.TOP, len(eligible)) or [int(i) for i, _, _ in rows] != list(range(1, len(syms) + 1)):
+            faults.append(f"{name}: {len(syms)} rows")
+        for (_, s, shown), sc in zip(rows, scores):
+            if sc is None or abs(float(shown) - round(sc)) > 0.5:
+                faults.append(f"{name}: {s} shows {shown}, record {sc}")
+        if any(a < b for a, b in zip(scores, scores[1:]) if a is not None and b is not None):
+            faults.append(f"{name}: scores do not fall")
+        last = min((x for x in scores if x is not None), default=0.0)
+        above = [r["symbol"] for r in eligible if r["symbol"] not in syms and r[part] > last + 1e-9]
+        if above:
+            faults.append(f"{name}: left out though scoring above the last: {above[:5]}")
+        text = (D.OUT / f"{name}_PAGES.md").read_text(encoding="utf-8")
+        at = [text.find(f"({s}) — what is new") for s in syms]
+        if any(a < 0 for a in at) or at != sorted(at):
+            faults.append(f"{name}_PAGES: pages missing or out of order")
+        out[name] = {"companies": len(syms), "lowest": last}
+    return dict(out, faults=faults, ok=not faults)
+
+
 def run() -> dict:
     meta, recs, themes = load()
     load.as_of = meta["as_of"]
@@ -313,8 +349,8 @@ def run() -> dict:
     earnings, _ = D.scan_of(D.EARNINGS)
     res = {"as_of": meta["as_of"], "N1": n1(recs, universe), "N2": n2(recs), "N3": n3(recs, universe, documents), "N4": n4(recs),
            "N5": n5(recs), "N6": n6(recs, as_of), "N7": n7(recs, charts), "N8": n8(meta, chart_meta, earnings),
-           "N9": n9(recs), "N10": n10(recs), "N11": n11(recs, themes), "tally": meta.get("tally", {})}
-    res["hard_failures"] = [k for k in ("N1", "N2", "N3", "N4", "N5", "N6", "N7", "N8") if not res[k]["ok"]]
+           "N9": n9(recs), "N10": n10(recs), "N11": n11(recs, themes), "N12": n12(recs), "tally": meta.get("tally", {})}
+    res["hard_failures"] = [k for k in ("N1", "N2", "N3", "N4", "N5", "N6", "N7", "N8", "N12") if not res[k]["ok"]]
     return res
 
 
@@ -330,7 +366,10 @@ def write(res: dict) -> None:
         ("N5", "management is the ManagementChange skill's files, read again", f"{res['N5']['covered']:,} companies that skill follows (its run of {res['N5']['skill_run']}); {res['N5']['with_a_change']} with a change"),
         ("N6", "listing dates and first days of trading are the price store's", f"{res['N6']['with_listing_date']:,} companies"),
         ("N7", "chart facts are the ChartPattern scan's; each state holds by its definition", f"{res['N7']['checked']:,} companies, {res['N7']['n_faults']} faults"),
-        ("N8", "the scans leaned on are of the same day", f"charts {res['N8']['chart_scan']}, earnings {res['N8']['earnings_scan_price_day']}")]
+        ("N8", "the scans leaned on are of the same day", f"charts {res['N8']['chart_scan']}, earnings {res['N8']['earnings_scan_price_day']}"),
+        ("N12", "the top 50 by new business and by new management hold the 50 highest of their part, in order, with their pages",
+         f"new business {res['N12']['TOP_50_NEW_BUSINESS']['companies']} (lowest {res['N12']['TOP_50_NEW_BUSINESS']['lowest']:.0f}); new management "
+         f"{res['N12']['TOP_50_NEW_MANAGEMENT']['companies']} (lowest {res['N12']['TOP_50_NEW_MANAGEMENT']['lowest']:.0f})" + (f"; {res['N12']['faults'][:3]}" if res['N12']['faults'] else ""))]
     L += ["| Check | What | Result | |", "|---|---|---|---|"] + [f"| {k} | {w} | {r} | {'pass' if res[k]['ok'] else '**FAIL**'} |" for k, w, r in rows]
     q = sum(t.get(k, 0) for k in (C.EXACT, C.CLOSE, C.ELSEWHERE, C.MISSING))
     c9, c10, c11 = res["N9"], res["N10"], res["N11"]
