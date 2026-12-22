@@ -1,0 +1,476 @@
+{
+ "title": "The Invisible Break-in — two-minute preview",
+ "mark": "<b>THE INVISIBLE BREAK-IN</b>",
+ "voice": "bm_george",
+ "speed": 1.0,
+ "gap": 0.3,
+ "crf": 21,
+ "clips": {
+  "helpdesk": {
+   "url": "https://assets.mixkit.co/videos/4610/4610-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/woman-and-man-working-at-a-call-center-4610/",
+   "title": "woman and man working at a call center",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "caller": {
+   "url": "https://assets.mixkit.co/videos/39803/39803-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/man-in-his-apartment-during-a-phone-call-39803/",
+   "title": "man in his apartment during a phone call",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "mask": {
+   "url": "https://assets.mixkit.co/videos/50744/50744-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/close-up-of-person-wearing-an-anonymous-face-mask-50744/",
+   "title": "close up of person wearing an anonymous face mask",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "screens": {
+   "url": "https://assets.mixkit.co/videos/50739/50739-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/zooming-in-on-a-hacker-with-a-laptop-as-he-50739/",
+   "title": "zooming in on a hacker with a laptop as he",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "city": {
+   "url": "https://assets.mixkit.co/videos/42342/42342-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/aerial-shot-of-a-city-at-night-42342/",
+   "title": "aerial shot of a city at night",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "clock": {
+   "url": "https://assets.mixkit.co/videos/28897/28897-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/slowly-approaching-a-clock-on-a-black-background-28897/",
+   "title": "slowly approaching a clock on a black background",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "airport": {
+   "url": "https://assets.mixkit.co/videos/4642/4642-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/rolling-corridor-at-an-airport-4642/",
+   "title": "rolling corridor at an airport",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "keys": {
+   "url": "https://assets.mixkit.co/videos/3813/3813-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/many-metal-keys-on-rings-3813/",
+   "title": "many metal keys on rings",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "glasses": {
+   "url": "https://assets.mixkit.co/videos/221/221-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/reflection-of-a-screen-in-glasses-221/",
+   "title": "reflection of a screen in glasses",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "cctv": {
+   "url": "https://assets.mixkit.co/videos/31372/31372-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/two-thieves-recorded-on-a-security-camera-31372/",
+   "title": "two thieves recorded on a security camera",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "night": {
+   "url": "https://assets.mixkit.co/videos/39839/39839-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/man-working-on-computer-in-an-office-at-night-39839/",
+   "title": "man working on computer in an office at night",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "chip": {
+   "url": "https://assets.mixkit.co/videos/1140/1140-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/microchip-technology-close-up-1140/",
+   "title": "microchip technology close up",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "notes": {
+   "url": "https://assets.mixkit.co/videos/5023/5023-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/different-banknotes-a-close-up-of-money-5023/",
+   "title": "different banknotes a close up of money",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "belt": {
+   "url": "https://cdn.coverr.co/videos/coverr-baggage-carousel-7891/1080p.mp4",
+   "page": "https://coverr.co/license",
+   "title": "baggage carousel",
+   "licence": "Coverr License (free, commercial use)"
+  },
+  "street": {
+   "url": "https://cdn.coverr.co/videos/coverr-streets-of-trivandrum-india-936/1080p.mp4",
+   "page": "https://coverr.co/license",
+   "title": "streets of trivandrum india",
+   "licence": "Coverr License (free, commercial use)"
+  }
+ },
+ "music": {
+  "url": "https://assets.mixkit.co/music/184/184.mp3",
+  "title": "Vastness",
+  "licence": "Mixkit Stock Music Free License",
+  "volume": -9
+ },
+ "shots": [
+  {
+   "clip": "helpdesk",
+   "overlay": {
+    "type": "stamp",
+    "text": "09:10",
+    "sub": "An ordinary Tuesday"
+   },
+   "note": "Reconstruction, using the method of real attacks",
+   "lines": [
+    "Ten past nine. The phone rings at a bank's help desk."
+   ]
+  },
+  {
+   "clip": "caller",
+   "overlay": {
+    "type": "none"
+   },
+   "note": "Reconstruction, using the method of real attacks",
+   "lines": [
+    "The caller says he is a manager, with a new phone. He cannot log in.",
+    "He is polite. He even knows his boss's name."
+   ]
+  },
+  {
+   "clip": "mask",
+   "overlay": {
+    "type": "statement",
+    "l1": "He is not",
+    "l2": "a manager.",
+    "at": 0
+   },
+   "hit": "line",
+   "captions": false,
+   "shade": "low",
+   "tail": 0.9,
+   "lines": [
+    "He is not a manager."
+   ]
+  },
+  {
+   "clip": "screens",
+   "overlay": {
+    "type": "statement",
+    "l1": "No broken window.",
+    "l2": "No alarm.",
+    "at": 1
+   },
+   "note": "Reconstruction, using the method of real attacks",
+   "lines": [
+    "Fifteen minutes later, he is inside.",
+    "No broken window. No alarm. Somebody simply let him in."
+   ]
+  },
+  {
+   "clip": "city",
+   "overlay": {
+    "type": "number",
+    "from": 0,
+    "to": 300,
+    "pre": "£",
+    "post": " million",
+    "label": "Marks & Spencer, 2025 · profit lost",
+    "at": 1
+   },
+   "note": "Source: company statements, 2025. Approximate.",
+   "lines": [
+    {
+     "text": "This is how Marks & Spencer was hit, in 2025.",
+     "say": "This is how Marks and Spencer was hit, in twenty twenty-five."
+    },
+    {
+     "text": "The bill: about £300 million of profit.",
+     "say": "The bill: about three hundred million pounds of profit."
+    }
+   ],
+   "look": "eq=contrast=1.05:saturation=0.9:brightness=0.03:gamma=1.45"
+  },
+  {
+   "clip": "street",
+   "overlay": {
+    "type": "title",
+    "l1": "The Invisible",
+    "l2": "Break-in",
+    "sub": "India's cyber security value chain, decoded"
+   },
+   "hit": "start",
+   "captions": false,
+   "lead": 0.8,
+   "tail": 1.1,
+   "lines": [
+    "The invisible break-in. India's cyber security value chain, decoded."
+   ],
+   "look": "eq=contrast=1.05:saturation=0.85:gamma=1.15"
+  },
+  {
+   "clip": "clock",
+   "overlay": {
+    "type": "switch",
+    "a": "8+ hours",
+    "a_label": "2022",
+    "b": "22 seconds",
+    "b_label": "2025",
+    "at": 1
+   },
+   "hit": "line",
+   "note": "Source: Mandiant M-Trends 2026. Median time to hand over access.",
+   "lines": [
+    {
+     "text": "In 2022, a gang that broke in took over eight hours to pass the keys to the next gang.",
+     "say": "In twenty twenty-two, a gang that broke in took over eight hours to pass the keys to the next gang."
+    },
+    {
+     "text": "By 2025, it took 22 seconds.",
+     "say": "By twenty twenty-five, it took twenty-two seconds."
+    }
+   ],
+   "shift": 0.24,
+   "zoom": 0
+  },
+  {
+   "clip": "airport",
+   "overlay": {
+    "type": "steps",
+    "items": [
+     {
+      "title": "Passport desk",
+      "text": "Who are you?",
+      "means": "Identity"
+     },
+     {
+      "title": "Baggage scanner",
+      "text": "What are you carrying?",
+      "means": "Endpoint security"
+     },
+     {
+      "title": "Control room",
+      "text": "Who is watching?",
+      "means": "Security operations"
+     }
+    ]
+   },
+   "lines": [
+    "So one lock is never enough. Think of an airport.",
+    "You pass three checks before you fly. A company's network works the same way."
+   ],
+   "shade": "soft"
+  },
+  {
+   "clip": "airport",
+   "from": 9,
+   "overlay": {
+    "type": "steps",
+    "items": [
+     {
+      "title": "Passport desk",
+      "text": "Who are you?",
+      "means": "Identity"
+     },
+     {
+      "title": "Baggage scanner",
+      "text": "What are you carrying?",
+      "means": "Endpoint security"
+     },
+     {
+      "title": "Control room",
+      "text": "Who is watching?",
+      "means": "Security operations"
+     }
+    ],
+    "on": 0
+   },
+   "lines": [
+    "First, the passport desk. Who are you?",
+    "In a network, that is called identity."
+   ],
+   "shade": "soft"
+  },
+  {
+   "clip": "keys",
+   "overlay": {
+    "type": "company",
+    "name": "eMudhra",
+    "does": "Identity and digital trust",
+    "fact": "62%",
+    "fact_label": "of revenue comes from outside India (FY26)",
+    "at": 1
+   },
+   "note": "Source: company filings, FY26",
+   "lines": [
+    {
+     "text": "eMudhra sells this. Its digital certificates prove who is who.",
+     "say": "E-moodra sells this. Its digital certificates prove who is who."
+    },
+    {
+     "text": "62% of its revenue now comes from outside India.",
+     "say": "Sixty-two percent of its revenue now comes from outside India."
+    }
+   ]
+  },
+  {
+   "clip": "belt",
+   "overlay": {
+    "type": "steps",
+    "items": [
+     {
+      "title": "Passport desk",
+      "text": "Who are you?",
+      "means": "Identity"
+     },
+     {
+      "title": "Baggage scanner",
+      "text": "What are you carrying?",
+      "means": "Endpoint security"
+     },
+     {
+      "title": "Control room",
+      "text": "Who is watching?",
+      "means": "Security operations"
+     }
+    ],
+    "on": 1
+   },
+   "lines": [
+    "Second, the baggage scanner. What are you carrying?",
+    "On a laptop, that is endpoint security."
+   ],
+   "shade": "soft"
+  },
+  {
+   "clip": "glasses",
+   "overlay": {
+    "type": "company",
+    "name": "Quick Heal · Seqrite",
+    "does": "Endpoint security",
+    "fact": "50%+",
+    "fact_label": "of sales now come from businesses",
+    "at": 1,
+    "watch": "But it made a loss in FY26",
+    "watch_at": 2
+   },
+   "note": "Source: company filings, FY26",
+   "lines": [
+    {
+     "text": "Quick Heal does this, under the name Seqrite.",
+     "say": "Quick Heal does this, under the name Seek-rite."
+    },
+    "Businesses are now more than half its sales.",
+    "But last year, it made a loss."
+   ]
+  },
+  {
+   "clip": "cctv",
+   "overlay": {
+    "type": "steps",
+    "items": [
+     {
+      "title": "Passport desk",
+      "text": "Who are you?",
+      "means": "Identity"
+     },
+     {
+      "title": "Baggage scanner",
+      "text": "What are you carrying?",
+      "means": "Endpoint security"
+     },
+     {
+      "title": "Control room",
+      "text": "Who is watching?",
+      "means": "Security operations"
+     }
+    ],
+    "on": 2
+   },
+   "lines": [
+    "Third, the control room. Someone watching every camera, all night long.",
+    "That is security operations."
+   ],
+   "shade": "soft",
+   "look": "eq=contrast=1.1:brightness=0:gamma=1.0"
+  },
+  {
+   "clip": "night",
+   "overlay": {
+    "type": "company",
+    "name": "TechD  ·  Sattrix",
+    "does": "Security operations, rented out",
+    "fact": "71%",
+    "fact_label": "of Sattrix's revenue is recurring",
+    "at": 1
+   },
+   "note": "Source: Sattrix, first half of FY27",
+   "lines": [
+    {
+     "text": "TechD and Sattrix rent that room out.",
+     "say": "Tech Dee, and Sattricks, rent that room out."
+    },
+    "The client pays again and again, instead of hiring its own night shift."
+   ]
+  },
+  {
+   "clip": "notes",
+   "overlay": {
+    "type": "split",
+    "kicker": "A bank pays ₹100 for foreign software",
+    "lit": 20,
+    "lit_low": 10,
+    "l1": "₹10–20",
+    "l1_label": "stays with the Indian companies in the middle",
+    "l2": "The rest goes abroad.",
+    "at": 1,
+    "at2": 2
+   },
+   "note": "Indicative industry range, not from a single source",
+   "lines": [
+    {
+     "text": "Now, follow the money. A bank pays ₹100 for foreign security software.",
+     "say": "Now, follow the money. A bank pays one hundred rupees for foreign security software."
+    },
+    {
+     "text": "Roughly ₹10 to ₹20 stay with the Indian companies in the middle.",
+     "say": "Roughly ten to twenty rupees stay with the Indian companies in the middle."
+    },
+    "The rest goes abroad."
+   ]
+  },
+  {
+   "clip": "street",
+   "overlay": {
+    "type": "statement",
+    "l1": "Who owns the lock?",
+    "l2": "Who only delivers it?",
+    "at": 2
+   },
+   "lines": [
+    "So do not just ask who is in cyber security.",
+    "Ask, who owns the lock?",
+    "And who only delivers it?"
+   ],
+   "from": 17,
+   "look": "eq=contrast=1.05:saturation=0.85:gamma=1.15"
+  },
+  {
+   "clip": "chip",
+   "overlay": {
+    "type": "end",
+    "l1": "Every layer.",
+    "l2": "Every pure play.",
+    "items": [
+     "11 listed pure-play companies",
+     "What each one really sells",
+     "Who keeps the margin"
+    ]
+   },
+   "hit": "start",
+   "captions": false,
+   "tail": 2.6,
+   "note": "Research as of December 2026. For understanding, not investment advice.",
+   "lines": [
+    "That is the story of the full film."
+   ]
+  }
+ ],
+ "sources": [
+  "The bank story is a reconstruction: chapter 3, a working system end to end",
+  "Marks & Spencer, hand-over times: chapter 5, recent developments (Mandiant M-Trends 2026; company statements)",
+  "eMudhra and Quick Heal: chapter 5 and the company filings held in the stores",
+  "Sattrix: 71% recurring revenue, from its H1 FY27 filing, in the category report's member table",
+  "The ₹100 split: chapter 4, how a rupee travels (indicative ranges: integrator ₹8–15, distributor ₹2–5)"
+ ]
+}

@@ -14,3 +14,6 @@ IndividualStockAnalysis/India/ConferenceCalls/NiftyTotalMarket/.text_cache/
 IndividualStockAnalysis/India/ConferenceCalls/NiftyTotalMarket/.category_text_cache/
 IndividualStockAnalysis/India/Analysis/NiftyTotalMarketAnalysis/CategoryResearch/*/_sweep.json.gz
 IndividualStockAnalysis/India/Analysis/NiftyTotalMarketAnalysis/CategoryResearch/*/_daily_bars.csv
+
+# film previews are shared directly, not stored (the film file rebuilds them)
+**/technology/video/film/*_preview.mp4

@@ -1,0 +1,131 @@
+1
+00:00:00,350 --> 00:00:04,166
+Ten past nine. The phone rings at a bank's help desk.
+
+2
+00:00:05,070 --> 00:00:09,682
+The caller says he is a manager, with a new phone. He cannot log in.
+
+3
+00:00:09,982 --> 00:00:13,016
+He is polite. He even knows his boss's name.
+
+4
+00:00:13,910 --> 00:00:15,571
+He is not a manager.
+
+5
+00:00:16,830 --> 00:00:19,502
+Fifteen minutes later, he is inside.
+
+6
+00:00:19,802 --> 00:00:23,878
+No broken window. No alarm. Somebody simply let him in.
+
+7
+00:00:24,790 --> 00:00:28,816
+This is how Marks & Spencer was hit, in 2025.
+
+8
+00:00:29,116 --> 00:00:32,386
+The bill: about £300 million of profit.
+
+9
+00:00:33,720 --> 00:00:39,005
+The invisible break-in. India's cyber security value chain, decoded.
+
+10
+00:00:40,470 --> 00:00:46,795
+In 2022, a gang that broke in took over eight hours to pass the keys to the next gang.
+
+11
+00:00:47,095 --> 00:00:50,394
+By 2025, it took 22 seconds.
+
+12
+00:00:51,310 --> 00:00:54,666
+So one lock is never enough. Think of an airport.
+
+13
+00:00:54,966 --> 00:00:59,986
+You pass three checks before you fly. A company's network works the same way.
+
+14
+00:01:00,870 --> 00:01:03,426
+First, the passport desk. Who are you?
+
+15
+00:01:03,726 --> 00:01:06,503
+In a network, that is called identity.
+
+16
+00:01:07,390 --> 00:01:11,571
+eMudhra sells this. Its digital certificates prove who is who.
+
+17
+00:01:11,871 --> 00:01:16,740
+62% of its revenue now comes from outside India.
+
+18
+00:01:17,630 --> 00:01:20,470
+Second, the baggage scanner. What are you carrying?
+
+19
+00:01:20,770 --> 00:01:23,761
+On a laptop, that is endpoint security.
+
+20
+00:01:24,670 --> 00:01:27,617
+Quick Heal does this, under the name Seqrite.
+
+21
+00:01:27,917 --> 00:01:30,905
+Businesses are now more than half its sales.
+
+22
+00:01:31,205 --> 00:01:33,370
+But last year, it made a loss.
+
+23
+00:01:34,270 --> 00:01:38,810
+Third, the control room. Someone watching every camera, all night long.
+
+24
+00:01:39,110 --> 00:01:41,444
+That is security operations.
+
+25
+00:01:42,350 --> 00:01:45,272
+TechD and Sattrix rent that room out.
+
+26
+00:01:45,572 --> 00:01:50,132
+The client pays again and again, instead of hiring its own night shift.
+
+27
+00:01:51,030 --> 00:01:56,600
+Now, follow the money. A bank pays ₹100 for foreign security software.
+
+28
+00:01:56,900 --> 00:02:01,804
+Roughly ₹10 to ₹20 stay with the Indian companies in the middle.
+
+29
+00:02:02,104 --> 00:02:03,748
+The rest goes abroad.
+
+30
+00:02:04,630 --> 00:02:07,998
+So do not just ask who is in cyber security.
+
+31
+00:02:08,298 --> 00:02:09,999
+Ask, who owns the lock?
+
+32
+00:02:10,299 --> 00:02:11,941
+And who only delivers it?
+
+33
+00:02:12,830 --> 00:02:15,423
+That is the story of the full film.

@@ -1,0 +1,39 @@
+"""Tests for make_film.py — python3 -m pytest test_film.py -q"""
+import copy, json, re
+from pathlib import Path
+import pytest
+import make_film as F
+
+FILMS = sorted((Path(__file__).resolve().parents[3] / "Analysis/NiftyTotalMarketAnalysis/CategoryResearch").glob("*/technology/video/film/*.json"))
+BASE = {"title": "T", "voice": "bm_george", "clips": {"a": {"url": "u", "licence": "free"}}, "music": {"url": "m"},
+        "shots": [{"clip": "a", "lines": ["One.", {"text": "₹10", "say": "ten rupees"}], "overlay": {"type": "statement", "at": 1}}]}
+
+def test_a_sound_film_has_no_faults(): assert F.check(BASE) == []
+
+@pytest.mark.parametrize("change,word", [
+    (lambda f: f["shots"][0].update(clip="zzz"), "zzz"), (lambda f: f["shots"][0]["overlay"].update(type="odd"), "odd"),
+    (lambda f: f["shots"][0]["overlay"].update(at=5), "past its last line"), (lambda f: f["shots"][0].update(lines=[]), "nothing is spoken"),
+    (lambda f: f["clips"]["a"].pop("licence"), "no licence")])
+def test_each_fault_is_named(change, word):
+    f = copy.deepcopy(BASE); change(f); assert any(word in b for b in F.check(f))
+
+def test_the_voice_and_the_caption_may_differ():
+    l = BASE["shots"][0]["lines"][1]; assert F.shown(l) == "₹10" and F.spoken(l) == "ten rupees"
+
+def test_shots_follow_each_other_without_a_gap_and_lines_never_overlap():
+    f = {"shots": [{"lines": ["a", "b"]}, {"lines": ["c"]}]}; p = F.timeline(f, [[1.0, 2.0], [1.5]])
+    assert p[1]["start"] == pytest.approx(p[0]["frames"] / F.FPS)
+    (a, b), (c, d) = p[0]["lines"]; assert a < b < c < d <= p[0]["frames"] / F.FPS
+
+def test_subtitles_carry_the_shown_text_in_order():
+    p = F.timeline(BASE, [[1.0, 1.0]]); s = F.srt(BASE, p); assert "₹10" in s and "ten rupees" not in s and s.index("One.") < s.index("₹10")
+
+def test_every_overlay_type_is_drawn():
+    js = (Path(F.__file__).parent / "film_overlay.js").read_text(); draw = js[js.index("const DRAW"):]
+    for k in F.KINDS: assert re.search(rf"^ {k}:", draw, re.M), k
+
+@pytest.mark.parametrize("path", FILMS, ids=lambda p: p.stem)
+def test_stored_films_are_sound_and_only_use_free_footage(path):
+    f = json.loads(path.read_text()); assert F.check(f) == [] and f["sources"]
+    assert not [n for n, c in f["clips"].items() if "restricted" in c["licence"].lower()]
+    assert {s["clip"] for s in f["shots"]} == set(f["clips"])

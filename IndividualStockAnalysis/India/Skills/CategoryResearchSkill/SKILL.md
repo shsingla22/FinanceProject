@@ -361,3 +361,13 @@ by code, sources given as links.
   universe run by default, so they are as fresh as that run; its date is
   printed on each table.
 - Research tooling — not investment advice.
+
+## A film instead of slides
+
+`make_video.py` makes narrated slides. `make_film.py` makes a documentary-style film: full-screen footage, large type, company tags, captions, a natural voice and music.
+
+```bash
+python3 scripts/make_film.py <category>/technology/video/film/<name>.json
+```
+
+The film file lists the shots, the lines spoken, the overlay on each shot, the clips with their licences, and the sources of its facts. It writes `<name>.mp4`, `.srt` and `.credits.md`. Unchanged shots are kept between runs. Use only free-licence clips: on Mixkit each clip's page states "Free" or "Restricted", and the restricted ones are not used. Footage is illustration and never shown as the company itself. Tests: `scripts/test_film.py`.
