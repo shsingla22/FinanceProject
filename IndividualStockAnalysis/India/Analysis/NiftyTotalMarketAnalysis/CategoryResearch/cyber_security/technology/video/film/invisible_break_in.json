@@ -1,0 +1,2013 @@
+{
+ "title": "The Invisible Break-in — India's cyber security value chain, decoded",
+ "mark": "<b>THE INVISIBLE BREAK-IN</b>",
+ "voice": "bm_george",
+ "speed": 0.96,
+ "gap": 0.42,
+ "crf": 25,
+ "names": {
+  "eMudhra": "E-moodra",
+  "Seqrite": "Seek-rite",
+  "Sattrix": "Sattricks",
+  "TechD": "Tech Dee",
+  "iValue": "eye-Value",
+  "AIIMS": "Aims",
+  "TAC Infosec": "Tack Infosec",
+  "Kratikal": "Kraatikal",
+  "SOC": "sock",
+  "Wiz": "Whiz",
+  "CyberArk": "Cyber Ark"
+ },
+ "clips": {
+  "helpdesk": {
+   "url": "https://assets.mixkit.co/videos/4610/4610-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/woman-and-man-working-at-a-call-center-4610/",
+   "title": "woman and man working at a call center",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "caller": {
+   "url": "https://assets.mixkit.co/videos/39803/39803-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/man-in-his-apartment-during-a-phone-call-39803/",
+   "title": "man in his apartment during a phone call",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "mask": {
+   "url": "https://assets.mixkit.co/videos/50744/50744-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/close-up-of-person-wearing-an-anonymous-face-mask-50744/",
+   "title": "close up of person wearing an anonymous face mask",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "screens": {
+   "url": "https://assets.mixkit.co/videos/50739/50739-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/zooming-in-on-a-hacker-with-a-laptop-as-he-50739/",
+   "title": "zooming in on a hacker with a laptop as he",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "city": {
+   "url": "https://assets.mixkit.co/videos/42342/42342-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/aerial-shot-of-a-city-at-night-42342/",
+   "title": "aerial shot of a city at night",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "clock": {
+   "url": "https://assets.mixkit.co/videos/28897/28897-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/slowly-approaching-a-clock-on-a-black-background-28897/",
+   "title": "slowly approaching a clock on a black background",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "airport": {
+   "url": "https://assets.mixkit.co/videos/4642/4642-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/rolling-corridor-at-an-airport-4642/",
+   "title": "rolling corridor at an airport",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "keys": {
+   "url": "https://assets.mixkit.co/videos/3813/3813-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/many-metal-keys-on-rings-3813/",
+   "title": "many metal keys on rings",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "glasses": {
+   "url": "https://assets.mixkit.co/videos/221/221-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/reflection-of-a-screen-in-glasses-221/",
+   "title": "reflection of a screen in glasses",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "cctv": {
+   "url": "https://assets.mixkit.co/videos/31372/31372-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/two-thieves-recorded-on-a-security-camera-31372/",
+   "title": "two thieves recorded on a security camera",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "night": {
+   "url": "https://assets.mixkit.co/videos/39839/39839-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/man-working-on-computer-in-an-office-at-night-39839/",
+   "title": "man working on computer in an office at night",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "chip": {
+   "url": "https://assets.mixkit.co/videos/1140/1140-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/microchip-technology-close-up-1140/",
+   "title": "microchip technology close up",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "notes": {
+   "url": "https://assets.mixkit.co/videos/5023/5023-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/different-banknotes-a-close-up-of-money-5023/",
+   "title": "different banknotes a close up of money",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "belt": {
+   "url": "https://cdn.coverr.co/videos/coverr-baggage-carousel-7891/1080p.mp4",
+   "page": "https://coverr.co/license",
+   "title": "baggage carousel",
+   "licence": "Coverr License (free, commercial use)"
+  },
+  "street": {
+   "url": "https://cdn.coverr.co/videos/coverr-streets-of-trivandrum-india-936/1080p.mp4",
+   "page": "https://coverr.co/license",
+   "title": "streets of trivandrum india",
+   "licence": "Coverr License (free, commercial use)"
+  },
+  "skyline": {
+   "url": "https://assets.mixkit.co/videos/40654/40654-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/night-panorama-of-the-skyscrapers-of-a-big-city-40654/",
+   "title": "night panorama of the skyscrapers of a big city",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "traffic": {
+   "url": "https://assets.mixkit.co/videos/4238/4238-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/night-traffic-in-the-city-4238/",
+   "title": "night traffic in the city",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "coins": {
+   "url": "https://assets.mixkit.co/videos/18263/18263-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/hands-of-a-man-counting-coins-close-up-view-18263/",
+   "title": "hands of a man counting coins close up view",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "hospital": {
+   "url": "https://assets.mixkit.co/videos/4766/4766-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/clinic-staff-at-a-hospital-reception-4766/",
+   "title": "clinic staff at a hospital reception",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "lockpick": {
+   "url": "https://assets.mixkit.co/videos/31380/31380-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/mugger-opening-the-lock-at-night-31380/",
+   "title": "mugger opening the lock at night",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "crowd": {
+   "url": "https://assets.mixkit.co/videos/4401/4401-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/crowds-of-people-cross-a-street-junction-4401/",
+   "title": "crowds of people cross a street junction",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "tunnel": {
+   "url": "https://assets.mixkit.co/videos/2026/2026-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/driving-in-a-dark-tunnel-2026/",
+   "title": "driving in a dark tunnel",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "prints": {
+   "url": "https://assets.mixkit.co/videos/32791/32791-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/taking-and-analyzing-fingerprints-under-black-light-32791/",
+   "title": "taking and analyzing fingerprints under black light",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "writing": {
+   "url": "https://assets.mixkit.co/videos/39844/39844-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/man-writing-with-pen-on-a-sheet-in-his-office-39844/",
+   "title": "man writing with pen on a sheet in his office",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "under": {
+   "url": "https://assets.mixkit.co/videos/4067/4067-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/traffic-in-an-underground-tunnel-4067/",
+   "title": "traffic in an underground tunnel",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "code": {
+   "url": "https://assets.mixkit.co/videos/1729/1729-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/software-developer-typing-code-macro-close-up-1729/",
+   "title": "software developer typing code macro close up",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "clouds": {
+   "url": "https://assets.mixkit.co/videos/2684/2684-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/looking-at-the-clouds-from-a-plane-window-2684/",
+   "title": "looking at the clouds from a plane window",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "plant": {
+   "url": "https://assets.mixkit.co/videos/4360/4360-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/petrochemical-plant-lit-up-at-night-4360/",
+   "title": "petrochemical plant lit up at night",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "green": {
+   "url": "https://assets.mixkit.co/videos/50748/50748-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/computer-screens-display-green-text-and-matrix-like-scrolling-50748/",
+   "title": "computer screens display green text and matrix like scrolling",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "hands": {
+   "url": "https://assets.mixkit.co/videos/41646/41646-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/hands-of-a-programmer-typing-on-a-keyboard-41646/",
+   "title": "hands of a programmer typing on a keyboard",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "padlock": {
+   "url": "https://assets.mixkit.co/videos/2501/2501-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/shed-in-the-forest-closed-with-a-padlock-2501/",
+   "title": "shed in the forest closed with a padlock",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "screens2": {
+   "url": "https://assets.mixkit.co/videos/4192/4192-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/digital-animation-of-screens-4192/",
+   "title": "digital animation of screens",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "call": {
+   "url": "https://assets.mixkit.co/videos/44748/44748-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/portrait-man-on-a-call-working-in-an-office-44748/",
+   "title": "portrait man on a call working in an office",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "static": {
+   "url": "https://assets.mixkit.co/videos/4111/4111-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/screen-with-static-and-pixel-noise-4111/",
+   "title": "screen with static and pixel noise",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "engineer": {
+   "url": "https://assets.mixkit.co/videos/29994/29994-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/engineer-repairing-a-circuit-board-in-his-workshop-29994/",
+   "title": "engineer repairing a circuit board in his workshop",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "codes": {
+   "url": "https://assets.mixkit.co/videos/41648/41648-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/programming-codes-close-up-on-a-screen-41648/",
+   "title": "programming codes close up on a screen",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "stock": {
+   "url": "https://assets.mixkit.co/videos/4705/4705-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/young-worker-doing-inventory-4705/",
+   "title": "young worker doing inventory",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "ship": {
+   "url": "https://assets.mixkit.co/videos/4450/4450-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/workers-moving-containers-from-a-cargo-ship-4450/",
+   "title": "workers moving containers from a cargo ship",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "loading": {
+   "url": "https://assets.mixkit.co/videos/31346/31346-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/courier-worker-preparing-boxes-on-a-loading-truck-31346/",
+   "title": "courier worker preparing boxes on a loading truck",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "meeting": {
+   "url": "https://assets.mixkit.co/videos/42644/42644-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/business-meeting-in-a-meeting-room-42644/",
+   "title": "business meeting in a meeting room",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "table": {
+   "url": "https://assets.mixkit.co/videos/4547/4547-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/people-having-a-work-meeting-around-a-table-4547/",
+   "title": "people having a work meeting around a table",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "cardpay": {
+   "url": "https://assets.mixkit.co/videos/18264/18264-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/man-making-a-transaction-on-his-smartphone-with-his-card-18264/",
+   "title": "man making a transaction on his smartphone with his card",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "globe": {
+   "url": "https://assets.mixkit.co/videos/21607/21607-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/hand-turning-a-luminous-earth-globe-in-the-dark-21607/",
+   "title": "hand turning a luminous earth globe in the dark",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "timer": {
+   "url": "https://assets.mixkit.co/videos/39825/39825-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/pedestrian-traffic-light-with-a-timer-reaching-zero-39825/",
+   "title": "pedestrian traffic light with a timer reaching zero",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "hacker4": {
+   "url": "https://assets.mixkit.co/videos/50736/50736-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/script-code-running-on-four-screens-in-front-of-a-50736/",
+   "title": "script code running on four screens in front of a",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "drive": {
+   "url": "https://assets.mixkit.co/videos/42038/42038-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/driving-through-a-night-city-42038/",
+   "title": "driving through a night city",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "hallway": {
+   "url": "https://assets.mixkit.co/videos/4779/4779-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/doctor-walking-down-a-hospital-hallway-4779/",
+   "title": "doctor walking down a hospital hallway",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "income": {
+   "url": "https://assets.mixkit.co/videos/42649/42649-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/man-discussing-income-in-a-meeting-42649/",
+   "title": "man discussing income in a meeting",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "stars": {
+   "url": "https://assets.mixkit.co/videos/1704/1704-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/night-sky-with-stars-at-a-calm-lake-time-lapse-1704/",
+   "title": "night sky with stars at a calm lake time lapse",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "hacker2": {
+   "url": "https://assets.mixkit.co/videos/50735/50735-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/a-hacker-is-in-front-of-various-screens-with-technological-50735/",
+   "title": "a hacker is in front of various screens with technological",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "type": {
+   "url": "https://assets.mixkit.co/videos/10396/10396-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/typewriter-viewed-in-great-detail-when-typing-10396/",
+   "title": "typewriter viewed in great detail when typing",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "building": {
+   "url": "https://assets.mixkit.co/videos/4169/4169-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/people-walking-in-front-of-a-building-4169/",
+   "title": "people walking in front of a building",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "callroom": {
+   "url": "https://assets.mixkit.co/videos/4658/4658-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/man-and-woman-working-in-a-call-center-4658/",
+   "title": "man and woman working in a call center",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "callroom2": {
+   "url": "https://assets.mixkit.co/videos/4603/4603-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/a-pair-of-employees-working-in-a-call-center-4603/",
+   "title": "a pair of employees working in a call center",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "hacker3": {
+   "url": "https://assets.mixkit.co/videos/50740/50740-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/close-up-side-view-of-hacker-working-on-a-laptop-50740/",
+   "title": "close up side view of hacker working on a laptop",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "four": {
+   "url": "https://assets.mixkit.co/videos/50742/50742-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/wide-shot-of-laptop-and-four-screens-with-green-text-50742/",
+   "title": "wide shot of laptop and four screens with green text",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "mask2": {
+   "url": "https://assets.mixkit.co/videos/50744/50744-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/close-up-of-person-wearing-an-anonymous-face-mask-50744/",
+   "title": "close up of person wearing an anonymous face mask",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "night2": {
+   "url": "https://assets.mixkit.co/videos/39843/39843-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/portrait-of-a-man-working-overtime-in-the-office-39843/",
+   "title": "portrait of a man working overtime in the office",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "skyline2": {
+   "url": "https://assets.mixkit.co/videos/4308/4308-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/aerial-view-of-a-city-during-the-night-4308/",
+   "title": "aerial view of a city during the night",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "dollars": {
+   "url": "https://assets.mixkit.co/videos/18302/18302-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/person-counting-money-18302/",
+   "title": "person counting money",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "factory2": {
+   "url": "https://assets.mixkit.co/videos/1673/1673-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/aerial-view-of-a-factory-at-night-time-1673/",
+   "title": "aerial view of a factory at night time",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "traffic2": {
+   "url": "https://assets.mixkit.co/videos/4240/4240-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/time-lapse-of-traffic-at-night-4240/",
+   "title": "time lapse of traffic at night",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "code2": {
+   "url": "https://assets.mixkit.co/videos/1728/1728-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/software-developer-working-on-code-screen-close-up-1728/",
+   "title": "software developer working on code screen close up",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "codes2": {
+   "url": "https://assets.mixkit.co/videos/41637/41637-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/programmer-working-with-codes-on-a-computer-41637/",
+   "title": "programmer working with codes on a computer",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "handshake": {
+   "url": "https://assets.mixkit.co/videos/30010/30010-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/two-office-men-approving-data-with-a-handshake-30010/",
+   "title": "two office men approving data with a handshake",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "avenue": {
+   "url": "https://assets.mixkit.co/videos/41161/41161-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/night-movement-of-a-main-avenue-of-a-big-city-41161/",
+   "title": "night movement of a main avenue of a big city",
+   "licence": "Mixkit Stock Video Free License"
+  },
+  "typing": {
+   "url": "https://assets.mixkit.co/videos/4835/4835-1080.mp4",
+   "page": "https://mixkit.co/free-stock-video/office-workers-hands-typing-on-their-devices-4835/",
+   "title": "office workers hands typing on their devices",
+   "licence": "Mixkit Stock Video Free License"
+  }
+ },
+ "music": [
+  {
+   "url": "https://assets.mixkit.co/music/184/184.mp3",
+   "title": "Vastness",
+   "licence": "Mixkit Stock Music Free License"
+  },
+  {
+   "url": "https://assets.mixkit.co/music/614/614.mp3",
+   "title": "Silent Descent",
+   "licence": "Mixkit Stock Music Free License"
+  },
+  {
+   "url": "https://assets.mixkit.co/music/188/188.mp3",
+   "title": "Echoes",
+   "licence": "Mixkit Stock Music Free License"
+  },
+  {
+   "url": "https://assets.mixkit.co/music/597/597.mp3",
+   "title": "Vertigo",
+   "licence": "Mixkit Stock Music Free License"
+  }
+ ],
+ "shots": [
+  {
+   "clip": "helpdesk",
+   "overlay": {
+    "type": "stamp",
+    "text": "09:10",
+    "sub": "An ordinary Tuesday"
+   },
+   "note": "Reconstruction, using the method of real attacks",
+   "lines": [
+    "Ten past nine. The phone rings at a bank's help desk."
+   ]
+  },
+  {
+   "clip": "caller",
+   "overlay": {
+    "type": "none"
+   },
+   "note": "Reconstruction, using the method of real attacks",
+   "lines": [
+    "The caller says he is a manager, with a new phone. He cannot log in.",
+    "He is polite. He even knows his boss's name."
+   ]
+  },
+  {
+   "clip": "mask",
+   "overlay": {
+    "type": "statement",
+    "l1": "He is not",
+    "l2": "a manager.",
+    "at": 0
+   },
+   "hit": "line",
+   "captions": false,
+   "shade": "low",
+   "tail": 0.9,
+   "lines": [
+    "He is not a manager."
+   ]
+  },
+  {
+   "clip": "screens",
+   "overlay": {
+    "type": "statement",
+    "l1": "No broken window.",
+    "l2": "No alarm.",
+    "at": 1
+   },
+   "note": "Reconstruction, using the method of real attacks",
+   "lines": [
+    "Fifteen minutes later, he is inside.",
+    "No broken window. No alarm. Somebody simply let him in."
+   ]
+  },
+  {
+   "clip": "city",
+   "overlay": {
+    "type": "number",
+    "from": 0,
+    "to": 300,
+    "pre": "£",
+    "post": " million",
+    "label": "Marks & Spencer, 2025 · profit lost",
+    "at": 1
+   },
+   "note": "Source: company statements, 2025. Approximate.",
+   "lines": [
+    {
+     "text": "This is how Marks & Spencer was hit, in 2025.",
+     "say": "This is how Marks and Spencer was hit, in twenty twenty-five."
+    },
+    {
+     "text": "The bill: about £300 million of profit.",
+     "say": "The bill: about three hundred million pounds of profit."
+    }
+   ],
+   "look": "eq=contrast=1.05:saturation=0.9:brightness=0.03:gamma=1.45"
+  },
+  {
+   "clip": "street",
+   "overlay": {
+    "type": "title",
+    "l1": "The Invisible",
+    "l2": "Break-in",
+    "sub": "India's cyber security value chain, decoded"
+   },
+   "hit": "start",
+   "captions": false,
+   "lead": 0.8,
+   "tail": 1.1,
+   "lines": [
+    "The invisible break-in. India's cyber security value chain, decoded."
+   ],
+   "look": "eq=contrast=1.05:saturation=0.85:gamma=1.15"
+  },
+  {
+   "clip": "clock",
+   "overlay": {
+    "type": "switch",
+    "a": "8+ hours",
+    "a_label": "2022",
+    "b": "22 seconds",
+    "b_label": "2025",
+    "at": 1
+   },
+   "hit": "line",
+   "note": "Source: Mandiant M-Trends 2026. Median time to hand over access.",
+   "lines": [
+    {
+     "text": "In 2022, a gang that broke in took over eight hours to pass the keys to the next gang.",
+     "say": "In twenty twenty-two, a gang that broke in took over eight hours to pass the keys to the next gang."
+    },
+    {
+     "text": "By 2025, it took 22 seconds.",
+     "say": "By twenty twenty-five, it took twenty-two seconds."
+    }
+   ],
+   "shift": 0.24,
+   "zoom": 0
+  },
+  {
+   "clip": "skyline",
+   "overlay": {
+    "type": "list",
+    "head": "In this film",
+    "items": [
+     "What is being protected",
+     "The ten layers of defence",
+     "One attack, minute by minute",
+     "Eleven companies, and the money"
+    ]
+   },
+   "lines": [
+    "This film answers four questions. What is being protected?",
+    "How do the ten layers of defence work?",
+    "What happens, minute by minute, when a real attack meets them?",
+    "And which eleven listed companies sell this, and who keeps the money?"
+   ],
+   "look": "eq=contrast=1.05:saturation=0.85:brightness=0.02:gamma=1.25"
+  },
+  {
+   "clip": "traffic",
+   "overlay": {
+    "type": "chapter",
+    "n": "1",
+    "l1": "What are we",
+    "l2": "protecting?"
+   },
+   "lines": [
+    "Part one. What are we protecting?"
+   ],
+   "hit": "start",
+   "captions": false,
+   "lead": 0.7,
+   "tail": 1.2,
+   "look": "eq=contrast=1.05:saturation=0.85:brightness=0.02:gamma=1.25"
+  },
+  {
+   "clip": "coins",
+   "overlay": {
+    "type": "list",
+    "head": "A bank branch makes three promises",
+    "first": 1,
+    "items": [
+     {
+      "title": "The cash is not stolen",
+      "text": "Secrets stay secret"
+     },
+     {
+      "title": "The ledger is not altered",
+      "text": "Records stay true"
+     },
+     {
+      "title": "The doors open every morning",
+      "text": "Systems stay up"
+     }
+    ]
+   },
+   "lines": [
+    "Think of a bank branch. It makes you three promises.",
+    "The cash is not stolen. In cyber security, that means secrets stay secret.",
+    "The ledger is not altered. Records stay true.",
+    "And the doors open every morning. The systems stay up."
+   ],
+   "cuts": [
+    {
+     "line": 3,
+     "clip": "building",
+     "look": "eq=contrast=1.05:saturation=0.85:brightness=0.02:gamma=1.25",
+     "from": 3
+    }
+   ]
+  },
+  {
+   "clip": "hospital",
+   "overlay": {
+    "type": "statement",
+    "l1": "A great hospital,",
+    "l2": "back to paper.",
+    "at": 1
+   },
+   "lines": [
+    "When the third promise breaks, it looks like this. AIIMS Delhi, 2022.",
+    "Criminals locked its computers. For days, one of India's biggest hospitals ran on pen and paper."
+   ],
+   "note": "Stock footage. Not AIIMS."
+  },
+  {
+   "clip": "lockpick",
+   "overlay": {
+    "type": "bars",
+    "head": "How they get in · share of breaches",
+    "per_line": true,
+    "first": 1,
+    "items": [
+     {
+      "label": "A flaw in software",
+      "value": 31,
+      "text": "31%"
+     },
+     {
+      "label": "Tricking a person",
+      "value": 16,
+      "text": "16%"
+     },
+     {
+      "label": "A stolen password",
+      "value": 13,
+      "text": "13%"
+     }
+    ]
+   },
+   "lines": [
+    "Thieves come in through three main doors.",
+    "The biggest is a flaw in the software. A window somebody forgot to fix.",
+    "The second is tricking a person, like our phone call.",
+    "And the third is a stolen password. They simply walk in with your key."
+   ],
+   "note": "Source: Verizon Data Breach Investigations Report, 2026. Other routes make up the rest."
+  },
+  {
+   "clip": "crowd",
+   "overlay": {
+    "type": "number",
+    "from": 0,
+    "to": 25.5,
+    "dec": 1,
+    "pre": "₹",
+    "post": " crore",
+    "label": "Average cost of one breach in India",
+    "at": 1
+   },
+   "lines": [
+    "And it is expensive.",
+    {
+     "text": "In India, one breach now costs ₹25.5 crore on average.",
+     "say": "In India, one breach now costs twenty-five and a half crore rupees, on average."
+    }
+   ],
+   "note": "Source: IBM Cost of a Data Breach, 2026"
+  },
+  {
+   "clip": "tunnel",
+   "overlay": {
+    "type": "number",
+    "from": 0,
+    "to": 14,
+    "pre": "",
+    "post": " days",
+    "label": "Before a thief inside is noticed",
+    "at": 1
+   },
+   "lines": [
+    "But here is the number to remember.",
+    "Once a thief is inside, it typically takes fourteen days before anyone notices.",
+    "This whole industry exists to shorten those fourteen days."
+   ],
+   "note": "Source: Mandiant M-Trends 2026. Median, for 2025.",
+   "hit": "line"
+  },
+  {
+   "clip": "airport",
+   "overlay": {
+    "type": "chapter",
+    "n": "2",
+    "l1": "The ten layers",
+    "l2": "of defence"
+   },
+   "lines": [
+    "Part two. The ten layers of defence."
+   ],
+   "hit": "start",
+   "captions": false,
+   "lead": 0.7,
+   "tail": 1.2,
+   "from": 4
+  },
+  {
+   "clip": "airport",
+   "overlay": {
+    "type": "steps",
+    "items": [
+     {
+      "title": "Passport desk",
+      "text": "Who are you?",
+      "means": "Identity"
+     },
+     {
+      "title": "Baggage scanner",
+      "text": "What are you carrying?",
+      "means": "Endpoint security"
+     },
+     {
+      "title": "Control room",
+      "text": "Who is watching?",
+      "means": "Security operations"
+     }
+    ]
+   },
+   "lines": [
+    "One lock is never enough. Think of an airport.",
+    "You pass check after check. If one of them fails, the next one can still catch you."
+   ],
+   "shade": "soft"
+  },
+  {
+   "clip": "prints",
+   "overlay": {
+    "type": "layer",
+    "n": 1,
+    "of": 10,
+    "name": "Identity",
+    "ask": "Who are you, and what may you touch?",
+    "points": [
+     "Password: something you know",
+     "Second check: something you have",
+     "Passkey: nothing left to steal"
+    ],
+    "first": 1
+   },
+   "lines": [
+    "Layer one is identity. The passport desk.",
+    "A password is something you know. It can be stolen.",
+    "So a second check asks for something you have, like your phone.",
+    "The newest kind, a passkey, only answers the real website. There is nothing to type into a fake one."
+   ],
+   "cuts": [
+    {
+     "line": 2,
+     "clip": "caller"
+    }
+   ]
+  },
+  {
+   "clip": "writing",
+   "overlay": {
+    "type": "layer",
+    "n": 2,
+    "of": 10,
+    "name": "Digital trust",
+    "ask": "Can you prove it is genuine?",
+    "points": [
+     "A certificate is the seal",
+     "The browser padlock is one",
+     "So is a digital signature"
+    ],
+    "first": 0
+   },
+   "lines": [
+    "Layer two is digital trust. Think of a notary's seal.",
+    "A digital certificate proves that a website or a signature really belongs to who it claims.",
+    "The padlock in your browser is one. So is the digital signature on a company's tax filing."
+   ],
+   "cuts": [
+    {
+     "line": 2,
+     "clip": "padlock"
+    }
+   ]
+  },
+  {
+   "clip": "belt",
+   "overlay": {
+    "type": "layer",
+    "n": 3,
+    "of": 10,
+    "name": "Endpoint",
+    "ask": "Is this device behaving?",
+    "points": [
+     "Old: a list of wanted faces",
+     "New: watches how you behave",
+     "Stops it within seconds"
+    ],
+    "first": 1
+   },
+   "lines": [
+    "Layer three is the endpoint. That is your laptop, your phone, or a server. Here is the baggage scanner.",
+    "Old antivirus carried a list of wanted faces. A new thief walked straight past.",
+    "Modern tools watch behaviour instead.",
+    "A spreadsheet that suddenly starts downloading programs? It is stopped within seconds."
+   ],
+   "shade": "soft",
+   "cuts": [
+    {
+     "line": 1,
+     "clip": "crowd",
+     "from": 4
+    },
+    {
+     "line": 2,
+     "clip": "hands"
+    }
+   ]
+  },
+  {
+   "clip": "under",
+   "overlay": {
+    "type": "layer",
+    "n": 4,
+    "of": 10,
+    "name": "Network",
+    "ask": "What may travel, and from where?",
+    "points": [
+     "Firewall: the toll gate",
+     "Old way: the whole building",
+     "Zero trust: one room, every time"
+    ],
+    "first": 1
+   },
+   "lines": [
+    "Layer four is the network. The roads between machines.",
+    "A firewall is the toll gate. It decides which traffic may pass.",
+    "The old way let a remote worker into the whole building.",
+    "The new way is called zero trust. It walks you to one room, and checks you every single time."
+   ],
+   "cuts": [
+    {
+     "line": 1,
+     "clip": "traffic2"
+    },
+    {
+     "line": 2,
+     "clip": "building",
+     "look": "eq=contrast=1.05:saturation=0.85:brightness=0.02:gamma=1.25"
+    },
+    {
+     "line": 3,
+     "clip": "hallway"
+    }
+   ]
+  },
+  {
+   "clip": "code",
+   "overlay": {
+    "type": "layer",
+    "n": 5,
+    "of": 10,
+    "name": "Apps, email, data",
+    "ask": "Is the thing worth stealing safe?",
+    "points": [
+     "Suspicious mail: a sealed room",
+     "Data leaving: stopped at the door",
+     "Backups nobody can alter"
+    ],
+    "first": 1
+   },
+   "lines": [
+    "Layer five guards what thieves really want. Applications, email, and data.",
+    "One tool opens a suspicious attachment in a sealed room, to see what it does.",
+    "Another spots account numbers leaving the building, and stops them.",
+    "And a backup that nobody can alter lets a company refuse to pay a ransom."
+   ],
+   "cuts": [
+    {
+     "line": 1,
+     "clip": "typing"
+    },
+    {
+     "line": 2,
+     "clip": "codes2"
+    },
+    {
+     "line": 3,
+     "clip": "chip"
+    }
+   ]
+  },
+  {
+   "clip": "clouds",
+   "overlay": {
+    "type": "layer",
+    "n": 6,
+    "of": 10,
+    "name": "Cloud",
+    "ask": "Is what you rent set up safely?",
+    "points": [
+     "Landlord: guards the building",
+     "Tenant: locks the front door"
+    ],
+    "first": 1
+   },
+   "lines": [
+    "Layer six is the cloud. Think of it as renting a flat.",
+    "The landlord guards the building. But your own front door is your job.",
+    "Most often, a cloud breach is a door that the tenant left open."
+   ]
+  },
+  {
+   "clip": "night",
+   "overlay": {
+    "type": "layer",
+    "n": 7,
+    "of": 10,
+    "name": "The control room",
+    "ask": "Would we notice, and how fast?",
+    "points": [
+     "Collects every system's diary",
+     "Mumbai and Moscow in one hour?",
+     "Somebody picks up the phone"
+    ],
+    "first": 1
+   },
+   "lines": [
+    "Layer seven is the control room, open day and night. The industry calls it a SOC.",
+    "It collects a diary from every system, and looks for stories that do not fit.",
+    "The same person, logged in from Mumbai and from Moscow, within one hour?",
+    "Somebody picks up the phone."
+   ],
+   "look": "eq=contrast=1.05:saturation=0.85:brightness=0.02:gamma=1.25",
+   "cuts": [
+    {
+     "line": 1,
+     "clip": "four"
+    },
+    {
+     "line": 3,
+     "clip": "call",
+     "look": "eq=contrast=1.05:saturation=0.85:brightness=0.02:gamma=1.25"
+    }
+   ]
+  },
+  {
+   "clip": "cctv",
+   "overlay": {
+    "type": "layer",
+    "n": 8,
+    "of": 10,
+    "name": "Testing and audit",
+    "ask": "Does any of it really work?",
+    "points": [
+     "A burglar on your side",
+     "231 approved firms in India"
+    ],
+    "first": 1
+   },
+   "lines": [
+    "Layer eight is testing. You hire a burglar, politely, to break into your own house.",
+    "He writes down how he got in, before a real one tries.",
+    "In India, 231 firms are approved to do this kind of audit. So it is a crowded field."
+   ],
+   "shade": "soft",
+   "look": "eq=contrast=1.1:gamma=1.0",
+   "note": "Source: CERT-In panel, December 2025"
+  },
+  {
+   "clip": "plant",
+   "overlay": {
+    "type": "layer",
+    "n": 9,
+    "of": 10,
+    "name": "Factories and cars",
+    "ask": "How do you protect old machines?",
+    "points": [
+     "Built to run for 20 years",
+     "Cannot be switched off",
+     "So you listen, and watch"
+    ],
+    "first": 1
+   },
+   "lines": [
+    "Layer nine is for factories, power grids, and cars.",
+    "These machines were built to run for twenty years. Many were never meant to go online.",
+    "You cannot switch off a power plant to install an update.",
+    "So you listen quietly to its network, and watch for a strange command."
+   ],
+   "cuts": [
+    {
+     "line": 2,
+     "clip": "factory2"
+    }
+   ]
+  },
+  {
+   "clip": "green",
+   "overlay": {
+    "type": "layer",
+    "n": 10,
+    "of": 10,
+    "name": "Artificial intelligence",
+    "ask": "What do the new tools change?",
+    "points": [
+     "Attackers: better lies, copied voices",
+     "Defenders: faster sorting",
+     "AI itself can be hijacked"
+    ],
+    "first": 1
+   },
+   "lines": [
+    "And layer ten is artificial intelligence. It works for both sides.",
+    "Attackers use it to write better lies, and to copy voices.",
+    "Defenders use it to sort through hundreds of alerts.",
+    "And AI itself needs a guard. One hidden sentence on a web page can hijack an AI assistant. Nobody has fully solved that."
+   ],
+   "cuts": [
+    {
+     "line": 1,
+     "clip": "mask2"
+    },
+    {
+     "line": 2,
+     "clip": "night2",
+     "look": "eq=contrast=1.05:saturation=0.85:brightness=0.02:gamma=1.25"
+    },
+    {
+     "line": 3,
+     "clip": "globe",
+     "look": "eq=contrast=1.05:saturation=0.85:brightness=0.02:gamma=1.25"
+    }
+   ]
+  },
+  {
+   "clip": "clock",
+   "overlay": {
+    "type": "chapter",
+    "n": "3",
+    "l1": "One bank.",
+    "l2": "One Tuesday."
+   },
+   "lines": [
+    "Part three. One bank. One Tuesday."
+   ],
+   "hit": "start",
+   "captions": false,
+   "lead": 0.7,
+   "tail": 1.2,
+   "music": 1,
+   "shift": 0.24
+  },
+  {
+   "clip": "helpdesk",
+   "overlay": {
+    "type": "event",
+    "time": "09:10",
+    "what": "Identity: the help desk",
+    "result": "FAILED",
+    "good": false
+   },
+   "lines": [
+    "Let us go back to that phone call, and watch the layers at work.",
+    "The help desk was busy. It skipped one step: calling the real manager back.",
+    "The first layer has failed."
+   ],
+   "note": "Reconstruction, using the method of real attacks",
+   "from": 4
+  },
+  {
+   "clip": "hacker3",
+   "overlay": {
+    "type": "event",
+    "time": "09:25",
+    "what": "Network: a device nobody knows",
+    "result": "HALF HELD",
+    "good": null
+   },
+   "lines": [
+    "Fifteen minutes later, he signs in from his own laptop.",
+    "The bank does not recognise that device.",
+    "So it lets him read email, and nothing more. The second layer half holds."
+   ],
+   "note": "Reconstruction, using the method of real attacks",
+   "cuts": [
+    {
+     "line": 1,
+     "clip": "hacker4",
+     "from": 3
+    }
+   ]
+  },
+  {
+   "clip": "hacker2",
+   "overlay": {
+    "type": "event",
+    "time": "10:40",
+    "what": "Endpoint: the infected file",
+    "result": "CAUGHT, 40 SECONDS LATE",
+    "good": true
+   },
+   "lines": [
+    "Now he writes to a colleague, from the manager's real mailbox. Please review this file.",
+    "The mail filter trusts it. The colleague trusts it too, and opens it.",
+    "A hidden program starts. The laptop's guard sees it, and kills it, forty seconds later."
+   ],
+   "note": "Reconstruction, using the method of real attacks",
+   "cuts": [
+    {
+     "line": 1,
+     "clip": "glasses",
+     "from": 4
+    },
+    {
+     "line": 2,
+     "clip": "hands"
+    }
+   ]
+  },
+  {
+   "clip": "night",
+   "overlay": {
+    "type": "event",
+    "time": "10:44",
+    "what": "The control room",
+    "result": "CAUGHT",
+    "good": true
+   },
+   "lines": [
+    "In the control room, there are two small warnings.",
+    "A strange login. And a blocked program, from the same account.",
+    "Alone, each could wait. Together, they turn red. An analyst looks up."
+   ],
+   "note": "Reconstruction, using the method of real attacks",
+   "look": "eq=contrast=1.05:saturation=0.85:brightness=0.02:gamma=1.25",
+   "from": 3,
+   "cuts": [
+    {
+     "line": 2,
+     "clip": "night2",
+     "look": "eq=contrast=1.05:saturation=0.85:brightness=0.02:gamma=1.25"
+    }
+   ]
+  },
+  {
+   "clip": "padlock",
+   "overlay": {
+    "type": "event",
+    "time": "10:52",
+    "what": "The password vault",
+    "result": "HELD",
+    "good": true
+   },
+   "lines": [
+    "The thief is still moving. He searches the servers for an administrator's password.",
+    "He finds nothing. Those passwords are locked in a vault, and they change after every use."
+   ],
+   "note": "Reconstruction, using the method of real attacks"
+  },
+  {
+   "clip": "screens2",
+   "overlay": {
+    "type": "event",
+    "time": "Minutes later",
+    "what": "Data: the way out",
+    "result": "CAUGHT, AFTER 200 MB",
+    "good": true
+   },
+   "lines": [
+    "So he grabs what he can reach, and starts copying it out.",
+    "The data guard sees account numbers leaving, and shuts the door. But some files are already gone."
+   ],
+   "note": "Reconstruction, using the method of real attacks"
+  },
+  {
+   "clip": "call",
+   "overlay": {
+    "type": "event",
+    "time": "11:05",
+    "what": "Everyone, together",
+    "result": "CONTAINED",
+    "good": true
+   },
+   "lines": [
+    "Then, one phone call. Both accounts are closed. The laptop is cut off.",
+    "In under two hours, he is out."
+   ],
+   "note": "Reconstruction, using the method of real attacks"
+  },
+  {
+   "clip": "skyline",
+   "overlay": {
+    "type": "statement",
+    "l1": "Not prevention.",
+    "l2": "A much smaller bad day.",
+    "at": 1
+   },
+   "lines": [
+    "Count it up. Three defences failed, or half failed. Yet the customer database was never touched.",
+    "This is what the industry really sells. Not prevention. A much smaller bad day."
+   ],
+   "hit": "line",
+   "look": "eq=contrast=1.05:saturation=0.85:brightness=0.02:gamma=1.25",
+   "note": "Reconstruction, using the method of real attacks",
+   "from": 3
+  },
+  {
+   "clip": "static",
+   "overlay": {
+    "type": "statement",
+    "l1": "Without the layers?",
+    "l2": "Everything is locked.",
+    "at": 1
+   },
+   "lines": [
+    "And the same day, with only a firewall and an old antivirus?",
+    "He copies everything for a week. Then, on Saturday night, he locks every computer. The backups too."
+   ],
+   "note": "Reconstruction, using the method of real attacks"
+  },
+  {
+   "clip": "building",
+   "overlay": {
+    "type": "chapter",
+    "n": "4",
+    "l1": "Eleven companies.",
+    "l2": "Four businesses."
+   },
+   "lines": [
+    "Part four. Eleven companies. Four very different businesses."
+   ],
+   "hit": "start",
+   "captions": false,
+   "lead": 0.7,
+   "tail": 1.2,
+   "music": 2,
+   "look": "eq=contrast=1.05:saturation=0.85:brightness=0.02:gamma=1.25"
+  },
+  {
+   "clip": "keys",
+   "overlay": {
+    "type": "list",
+    "head": "Eleven listed pure plays",
+    "first": 1,
+    "items": [
+     {
+      "title": "5 own the lock",
+      "text": "They write the software"
+     },
+     {
+      "title": "3 guard the building",
+      "text": "They run the control room"
+     },
+     {
+      "title": "1 inspects it",
+      "text": "Audits and tests"
+     },
+     {
+      "title": "2 deliver the lock",
+      "text": "They sell and install other people's"
+     }
+    ]
+   },
+   "lines": [
+    "Eleven listed Indian companies live mainly on cyber security. They all say the same words. But look at what they do.",
+    "Five of them own the lock. They write the software.",
+    "Three guard the building, day and night.",
+    "One inspects it.",
+    "And two deliver locks that somebody else made."
+   ],
+   "look": "eq=contrast=1.05:saturation=0.85:brightness=0.02:gamma=1.25",
+   "cuts": [
+    {
+     "line": 2,
+     "clip": "night",
+     "look": "eq=contrast=1.05:saturation=0.85:brightness=0.02:gamma=1.25",
+     "from": 3
+    },
+    {
+     "line": 3,
+     "clip": "engineer",
+     "from": 2
+    },
+    {
+     "line": 4,
+     "clip": "loading"
+    }
+   ]
+  },
+  {
+   "clip": "globe",
+   "overlay": {
+    "type": "company",
+    "name": "eMudhra",
+    "does": "Owns the lock · digital trust",
+    "fact": "₹702 crore",
+    "fact_label": "of sales last year · 62% from outside India",
+    "at": 1,
+    "watch": "Watch: growth helped by acquisitions",
+    "watch_at": 2
+   },
+   "lines": [
+    "First, the owners. eMudhra issues the digital certificates that prove who is who.",
+    "Sales reached ₹702 crore last year. And 62% came from outside India.",
+    "The thing to watch: part of that overseas growth came from buying other companies."
+   ],
+   "note": "Source: company filings, FY26",
+   "cuts": [
+    {
+     "line": 1,
+     "clip": "skyline2",
+     "look": "eq=contrast=1.05:saturation=0.85:brightness=0.02:gamma=1.25"
+    },
+    {
+     "line": 2,
+     "clip": "handshake"
+    }
+   ]
+  },
+  {
+   "clip": "glasses",
+   "overlay": {
+    "type": "company",
+    "name": "Quick Heal · Seqrite",
+    "does": "Owns the lock · endpoint",
+    "fact": "₹261 crore",
+    "fact_label": "of sales last year · ₹342 crore in 2022",
+    "at": 1,
+    "watch": "Watch: a loss of ₹11 crore last year",
+    "watch_at": 2
+   },
+   "lines": [
+    "Quick Heal made one of India's best known antiviruses. It is the only listed Indian company that builds the endpoint layer itself.",
+    "Its business arm, Seqrite, is now over half of sales. But total sales have slipped, to ₹261 crore.",
+    "The thing to watch: last year, it made a loss of ₹11 crore."
+   ],
+   "note": "Source: company filings, FY26",
+   "cuts": [
+    {
+     "line": 2,
+     "clip": "code2"
+    }
+   ]
+  },
+  {
+   "clip": "codes",
+   "overlay": {
+    "type": "company",
+    "name": "TAC Infosec",
+    "does": "Owns the lock · finding weak spots",
+    "fact": "₹57 crore",
+    "fact_label": "of sales last year · almost doubled",
+    "at": 1,
+    "watch": "Watch: can such high margins last?",
+    "watch_at": 2
+   },
+   "lines": [
+    "TAC Infosec sells software that scans a company for weak spots. It reports over 10,000 clients.",
+    "Sales nearly doubled last year, to ₹57 crore. Over half of that was operating profit.",
+    "The thing to watch: can margins that high last, when AI can find weak spots too?"
+   ],
+   "note": "Source: company filings, FY26",
+   "cuts": [
+    {
+     "line": 1,
+     "clip": "four"
+    },
+    {
+     "line": 2,
+     "clip": "green"
+    }
+   ]
+  },
+  {
+   "clip": "type",
+   "overlay": {
+    "type": "company",
+    "name": "Kratikal",
+    "does": "Owns the lock · training and testing",
+    "fact": "₹37 crore",
+    "fact_label": "of sales last year · up 76%",
+    "at": 1,
+    "watch": "Watch: small, in a crowded field",
+    "watch_at": 2
+   },
+   "lines": [
+    "Kratikal does something clever. It sends fake scam emails to a company's own staff, to teach them. It also tests software for holes.",
+    "Sales grew 76% last year, to ₹37 crore.",
+    "The thing to watch: it is still very small, and testing is a crowded field."
+   ],
+   "note": "Source: company filings, FY26",
+   "cuts": [
+    {
+     "line": 1,
+     "clip": "table",
+     "from": 12
+    }
+   ]
+  },
+  {
+   "clip": "engineer",
+   "overlay": {
+    "type": "company",
+    "name": "Odyssey Technologies",
+    "does": "Owns the lock · encryption and signing",
+    "fact": "₹27 crore",
+    "fact_label": "of sales last year · flat on the year before",
+    "at": 1,
+    "watch": "Watch: sales have not grown",
+    "watch_at": 2
+   },
+   "lines": [
+    "Odyssey writes software for encryption, signing, and secure logins.",
+    "Sales were ₹27 crore last year. Almost exactly where they were the year before.",
+    "The thing to watch: is there any growth?"
+   ],
+   "note": "Source: Odyssey annual report, FY26"
+  },
+  {
+   "clip": "night",
+   "overlay": {
+    "type": "company",
+    "name": "TechD Cybersecurity",
+    "does": "Guards the building",
+    "fact": "₹52 crore",
+    "fact_label": "of sales last year · 690 customers",
+    "at": 1,
+    "watch": "Watch: can each guard watch more?",
+    "watch_at": 2
+   },
+   "lines": [
+    "Next, the guards. TechD watches its clients' systems, around the clock.",
+    "It made ₹52 crore of sales last year, and now has 690 customers.",
+    "The thing to watch: guards are people, and people are expensive. Can AI help each one watch more?"
+   ],
+   "note": "Source: company filings, FY26; customers as of the first half of FY27",
+   "look": "eq=contrast=1.05:saturation=0.85:brightness=0.02:gamma=1.25",
+   "from": 2,
+   "cuts": [
+    {
+     "line": 1,
+     "clip": "callroom2"
+    }
+   ]
+  },
+  {
+   "clip": "four",
+   "overlay": {
+    "type": "company",
+    "name": "Sattrix",
+    "does": "Guards the building",
+    "fact": "71%",
+    "fact_label": "of its revenue comes back every year",
+    "at": 1,
+    "watch": "Watch: some orders are resale",
+    "watch_at": 2
+   },
+   "lines": [
+    "Sattrix runs control rooms too, in India and abroad. Its clients include State Bank of India.",
+    "71% of its revenue is recurring. Sales grew 36% last year, to ₹61 crore.",
+    "The thing to watch: part of its orders is reselling other companies' software, which earns less."
+   ],
+   "note": "Source: Sattrix filings, FY26 and first half of FY27",
+   "cuts": [
+    {
+     "line": 1,
+     "clip": "callroom"
+    }
+   ]
+  },
+  {
+   "clip": "drive",
+   "overlay": {
+    "type": "company",
+    "name": "Globesecure",
+    "does": "Guards the building",
+    "fact": "₹21 crore",
+    "fact_label": "of sales last year · below its 2022 level",
+    "at": 1,
+    "watch": "Watch: two years of losses",
+    "watch_at": 2
+   },
+   "lines": [
+    "Globesecure is the smallest of the three.",
+    "Sales were ₹21 crore last year. That is below where they stood in 2022.",
+    "The thing to watch: it has made a loss two years in a row."
+   ],
+   "note": "Source: company filings, FY26",
+   "cuts": [
+    {
+     "line": 1,
+     "clip": "avenue",
+     "look": "eq=contrast=1.05:saturation=0.85:brightness=0.02:gamma=1.25"
+    }
+   ]
+  },
+  {
+   "clip": "income",
+   "overlay": {
+    "type": "company",
+    "name": "AAA Technologies",
+    "does": "Inspects the building",
+    "fact": "47%",
+    "fact_label": "of its revenue is via government IT bodies",
+    "at": 1,
+    "watch": "Watch: one big source, and lower profit",
+    "watch_at": 2
+   },
+   "lines": [
+    "Then, the inspector. AAA Technologies does security audits, for banks and for government.",
+    "About 47% of its revenue comes through the government's own technology bodies.",
+    "The thing to watch: that is a lot of eggs in one basket. And profit fell last year."
+   ],
+   "note": "Source: AAA Technologies annual report, FY26 (NIC and NICSI)",
+   "cuts": [
+    {
+     "line": 1,
+     "clip": "building",
+     "look": "eq=contrast=1.05:saturation=0.85:brightness=0.02:gamma=1.25",
+     "from": 4
+    }
+   ]
+  },
+  {
+   "clip": "loading",
+   "overlay": {
+    "type": "company",
+    "name": "iValue Infosolutions",
+    "does": "Delivers the lock",
+    "fact": "₹98 crore",
+    "fact_label": "of profit last year, the largest of the deliverers",
+    "at": 1,
+    "watch": "Watch: suppliers can leave at short notice",
+    "watch_at": 2
+   },
+   "lines": [
+    "And finally, the deliverers. iValue is a wholesaler. It brings global security brands to Indian companies.",
+    "It earned ₹98 crore of profit last year. About half of its sales are cyber security.",
+    "The thing to watch: those global brands can end a contract at short notice."
+   ],
+   "note": "Source: company filings, FY26, and its prospectus",
+   "cuts": [
+    {
+     "line": 1,
+     "clip": "stock"
+    }
+   ]
+  },
+  {
+   "clip": "meeting",
+   "overlay": {
+    "type": "company",
+    "name": "Meta Infotech",
+    "does": "Delivers the lock",
+    "fact": "₹270 crore",
+    "fact_label": "of sales last year · up from ₹219 crore",
+    "at": 1,
+    "watch": "Watch: sales up, profit down",
+    "watch_at": 2
+   },
+   "lines": [
+    "Meta Infotech installs those global brands for large companies. It is not connected to Facebook.",
+    "Sales grew to ₹270 crore last year.",
+    "The thing to watch: profit went the other way. It fell."
+   ],
+   "note": "Source: company filings, FY26",
+   "cuts": [
+    {
+     "line": 1,
+     "clip": "engineer",
+     "from": 4
+    }
+   ]
+  },
+  {
+   "clip": "stock",
+   "overlay": {
+    "type": "bars",
+    "head": "Operating profit on every ₹100 of sales · FY26",
+    "first": 1,
+    "items": [
+     {
+      "label": "TAC Infosec",
+      "value": 54,
+      "text": "₹54"
+     },
+     {
+      "label": "TechD",
+      "value": 36,
+      "text": "₹36"
+     },
+     {
+      "label": "Kratikal",
+      "value": 25,
+      "text": "₹25"
+     },
+     {
+      "label": "eMudhra",
+      "value": 23,
+      "text": "₹23"
+     },
+     {
+      "label": "Sattrix",
+      "value": 20,
+      "text": "₹20"
+     },
+     {
+      "label": "iValue",
+      "value": 13,
+      "text": "₹13"
+     },
+     {
+      "label": "Meta Infotech",
+      "value": 7,
+      "text": "₹7"
+     },
+     {
+      "label": "Globesecure",
+      "value": 6,
+      "text": "₹6"
+     },
+     {
+      "label": "Quick Heal",
+      "value": -11,
+      "text": "−₹11"
+     }
+    ]
+   },
+   "lines": [
+    "Now, put them side by side.",
+    "This is the operating profit on every ₹100 of sales.",
+    "The best keep over half. The deliverers keep a thin slice.",
+    "But look at the bottom. Quick Heal owns its lock too, and still loses money.",
+    "Owning the lock is not enough. You must also sell enough of them."
+   ],
+   "shade": "full",
+   "note": "Source: company statements, FY26. AAA and Odyssey are left out: no comparable figure.",
+   "tail": 1.4,
+   "cuts": [
+    {
+     "line": 2,
+     "clip": "crowd"
+    }
+   ]
+  },
+  {
+   "clip": "building",
+   "overlay": {
+    "type": "number",
+    "from": 0,
+    "to": 81,
+    "pre": "",
+    "post": " companies",
+    "label": "Listed in India with a cyber security business",
+    "at": 1
+   },
+   "lines": [
+    "And the giants? TCS, Infosys, Airtel and Bharat Electronics all sell security too.",
+    "In all, we counted 81 listed companies. But for most, it is one small line among many. The rest of the business moves the share."
+   ],
+   "note": "Source: this project's category report, December 2026",
+   "look": "eq=contrast=1.05:saturation=0.85:brightness=0.02:gamma=1.25",
+   "from": 2
+  },
+  {
+   "clip": "dollars",
+   "overlay": {
+    "type": "chapter",
+    "n": "5",
+    "l1": "Follow",
+    "l2": "the money"
+   },
+   "lines": [
+    "Part five. Follow the money."
+   ],
+   "hit": "start",
+   "captions": false,
+   "lead": 0.7,
+   "tail": 1.2,
+   "music": 0
+  },
+  {
+   "clip": "notes",
+   "overlay": {
+    "type": "split",
+    "kicker": "A bank pays ₹100 for foreign software",
+    "lit": 20,
+    "lit_low": 10,
+    "l1": "₹10–20",
+    "l1_label": "stays with the Indian companies in the middle",
+    "l2": "The rest goes abroad.",
+    "at": 1,
+    "at2": 2
+   },
+   "note": "Indicative industry range, not from a single source",
+   "lines": [
+    "A bank pays ₹100 for foreign security software.",
+    {
+     "text": "Roughly ₹10 to ₹20 stay with the Indian companies in the middle.",
+     "say": "Roughly ten to twenty rupees stay with the Indian companies in the middle."
+    },
+    "The rest goes abroad."
+   ]
+  },
+  {
+   "clip": "ship",
+   "overlay": {
+    "type": "switch",
+    "a": "US$240 billion",
+    "a_label": "Spent worldwide, 2026",
+    "b": "US$3.4 billion",
+    "b_label": "Spent in India",
+    "at": 1
+   },
+   "lines": [
+    "The world will spend about US$240 billion on security this year.",
+    "India will spend about US$3.4 billion. The home market is still small.",
+    "That is why the owners who sell abroad have more room to grow."
+   ],
+   "note": "Source: Gartner forecasts for 2026",
+   "look": "eq=contrast=1.05:saturation=0.85:brightness=0.02:gamma=1.25"
+  },
+  {
+   "clip": "cardpay",
+   "overlay": {
+    "type": "statement",
+    "l1": "Bought once.",
+    "l2": "Paid for every year.",
+    "at": 1
+   },
+   "lines": [
+    "So why do investors like this business at all?",
+    "Because the bill comes back. The software renews. The control room charges every month. The auditor returns every year.",
+    "And changing supplier is painful, so customers tend to stay."
+   ],
+   "cuts": [
+    {
+     "line": 1,
+     "clip": "night2",
+     "look": "eq=contrast=1.05:saturation=0.85:brightness=0.02:gamma=1.25"
+    },
+    {
+     "line": 2,
+     "clip": "handshake"
+    }
+   ]
+  },
+  {
+   "clip": "avenue",
+   "overlay": {
+    "type": "chapter",
+    "n": "6",
+    "l1": "What is",
+    "l2": "changing now"
+   },
+   "lines": [
+    "Part six. What is changing now."
+   ],
+   "hit": "start",
+   "captions": false,
+   "lead": 0.7,
+   "tail": 1.2,
+   "music": 3,
+   "look": "eq=contrast=1.05:saturation=0.85:brightness=0.02:gamma=1.25"
+  },
+  {
+   "clip": "table",
+   "overlay": {
+    "type": "list",
+    "head": "The rulebook is now the salesman",
+    "first": 1,
+    "items": [
+     {
+      "title": "6 hours",
+      "text": "for a bank to report an attack"
+     },
+     {
+      "title": "24 × 7",
+      "text": "a control room, for every bank it covers"
+     },
+     {
+      "title": "₹250 crore",
+      "text": "the highest data protection penalty, from about May 2027"
+     }
+    ]
+   },
+   "lines": [
+    "First, the rules. In India, the regulator has become the best salesman.",
+    "A bank must report an attack within six hours.",
+    "The Reserve Bank's new rules ask banks for a control room that never closes.",
+    {
+     "text": "And from about May 2027, a data protection law brings penalties of up to ₹250 crore.",
+     "say": "And from about May twenty twenty-seven, a data protection law brings penalties of up to two hundred and fifty crore rupees."
+    }
+   ],
+   "note": "Sources: RBI Directions, July 2026; DPDP Act and Rules"
+  },
+  {
+   "clip": "hacker2",
+   "overlay": {
+    "type": "switch",
+    "a": "10,000+ flaws",
+    "a_label": "Serious flaws found by one AI programme, early 2026",
+    "b": "26% fixed",
+    "b_label": "Known, dangerous flaws fully fixed in a year",
+    "at": 1
+   },
+   "lines": [
+    "Second, AI. In early 2026, one AI programme found over 10,000 serious flaws, in software the whole world uses.",
+    "But finding is not fixing. Companies fully fixed only 26% of the most dangerous known flaws.",
+    "So the money moves, from finding the hole, to closing it."
+   ],
+   "note": "Sources: Anthropic, 2026; Verizon, 2026",
+   "cuts": [
+    {
+     "line": 1,
+     "clip": "engineer"
+    }
+   ]
+  },
+  {
+   "clip": "stars",
+   "overlay": {
+    "type": "switch",
+    "a": "After 2030",
+    "a_label": "Today's digital locks: discouraged",
+    "b": "After 2035",
+    "b_label": "Not allowed",
+    "at": 2
+   },
+   "lines": [
+    "Third, quantum computers. One day, they could open today's digital locks.",
+    "So the American standards body has set a date. After 2030, the old locks are discouraged.",
+    "After 2035, they are not allowed. Every certificate must be replaced. That is years of work, for companies like eMudhra."
+   ],
+   "note": "Source: NIST timetable, October 2026",
+   "look": "eq=contrast=1.05:saturation=0.85:brightness=0.02:gamma=1.25",
+   "cuts": [
+    {
+     "line": 1,
+     "clip": "chip"
+    },
+    {
+     "line": 2,
+     "clip": "padlock"
+    }
+   ]
+  },
+  {
+   "clip": "city",
+   "overlay": {
+    "type": "list",
+    "head": "The giants are merging",
+    "first": 1,
+    "items": [
+     {
+      "title": "Google bought Wiz",
+      "text": "US$32 billion"
+     },
+     {
+      "title": "Palo Alto bought CyberArk",
+      "text": "about US$25 billion"
+     }
+    ]
+   },
+   "lines": [
+    "And fourth, the giants are swallowing each other.",
+    "Google paid US$32 billion for Wiz, a cloud security company.",
+    "Palo Alto paid about US$25 billion for CyberArk, which guards administrator passwords.",
+    "Fewer, bigger suppliers. That is bad news for anyone who only delivers the lock."
+   ],
+   "cuts": [
+    {
+     "line": 2,
+     "clip": "table",
+     "from": 5
+    }
+   ],
+   "look": "eq=contrast=1.05:saturation=0.9:brightness=0.03:gamma=1.45",
+   "from": 3
+  },
+  {
+   "clip": "timer",
+   "overlay": {
+    "type": "chapter",
+    "n": "7",
+    "l1": "Five questions",
+    "l2": "to ask"
+   },
+   "lines": [
+    "Part seven. Five questions to ask about any cyber security company."
+   ],
+   "hit": "start",
+   "captions": false,
+   "lead": 0.7,
+   "tail": 1.2,
+   "shift": 0
+  },
+  {
+   "clip": "table",
+   "overlay": {
+    "type": "list",
+    "head": "Before you believe the word cyber",
+    "items": [
+     "Does it own the lock, or deliver it?",
+     "How much of its sales is really cyber?",
+     "How much comes back every year?",
+     "How long does it wait to be paid?",
+     "What if AI does half the work?"
+    ]
+   },
+   "lines": [
+    "One. Does it own the lock, or only deliver it?",
+    "Two. How much of its sales is really cyber security?",
+    "Three. How much of its revenue comes back every year?",
+    "Four. How long does it wait to be paid?",
+    "And five. If AI does half the work, does it earn more, or less?"
+   ],
+   "shade": "full",
+   "gap": 0.75,
+   "tail": 1.3,
+   "from": 2
+  },
+  {
+   "clip": "street",
+   "overlay": {
+    "type": "statement",
+    "l1": "The break-in is invisible.",
+    "l2": "The business is not.",
+    "at": 1
+   },
+   "lines": [
+    "Somewhere tonight, a phone is ringing at a help desk.",
+    "The break-in is invisible. But now, you can see the business behind the defence."
+   ],
+   "look": "eq=contrast=1.05:saturation=0.85:gamma=1.15",
+   "from": 17
+  },
+  {
+   "clip": "chip",
+   "overlay": {
+    "type": "end",
+    "l1": "The Invisible",
+    "l2": "Break-in",
+    "items": [
+     "Every fact comes from the research folder",
+     "Footage is stock film, for illustration",
+     "For understanding, not investment advice"
+    ]
+   },
+   "lines": [
+    "Thank you for watching."
+   ],
+   "hit": "start",
+   "captions": false,
+   "tail": 4,
+   "note": "Research as of December 2026"
+  }
+ ],
+ "sources": [
+  "The bank story is a reconstruction: chapter 3 of this folder, a working system end to end",
+  "How thieves get in: Verizon Data Breach Investigations Report 2026; time to notice and hand-over times: Mandiant M-Trends 2026; cost of a breach in India: IBM 2026",
+  "The layers: chapter 2 of this folder; approved auditors: CERT-In, December 2025",
+  "Sales, profit and margins: company statements for FY26 held in the stores; Odyssey and AAA Technologies: their FY26 annual reports",
+  "TechD's customers, Sattrix's recurring revenue and clients, TAC Infosec's clients: company presentations and filings, as recorded in the category report",
+  "The ₹100 split: chapter 4 (indicative ranges: integrator ₹8–15, distributor ₹2–5)",
+  "Market sizes: Gartner forecasts for 2026",
+  "Rules: RBI Directions of July 2026; DPDP Act 2023 and Rules 2025",
+  "AI flaw finding: Anthropic 2026; fixing rate: Verizon 2026; quantum timetable: NIST, October 2026; acquisitions: company releases (chapter 5)"
+ ]
+}

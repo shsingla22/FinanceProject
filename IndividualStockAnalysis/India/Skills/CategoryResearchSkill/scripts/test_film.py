@@ -36,4 +36,20 @@ def test_every_overlay_type_is_drawn():
 def test_stored_films_are_sound_and_only_use_free_footage(path):
     f = json.loads(path.read_text()); assert F.check(f) == [] and f["sources"]
     assert not [n for n, c in f["clips"].items() if "restricted" in c["licence"].lower()]
-    assert {s["clip"] for s in f["shots"]} == set(f["clips"])
+    assert F.clips_of(f) == set(f["clips"])
+
+
+@pytest.mark.parametrize("text,said", [("Sales fell to ₹261 crore.", "Sales fell to 261 crore rupees."), ("about £300 million of profit", "about 300 million pounds of profit"),
+    ("US$3.4 billion", "3.4 billion dollars"), ("62% abroad in 2025", "62 percent abroad in twenty 25"), ("over 10,000 clients", "over 10000 clients"), ("2030", "twenty 30")])
+def test_figures_are_said_the_way_people_say_them(text, said): assert F.aloud(text) == said
+
+def test_names_the_voice_misreads_are_replaced_only_in_speech():
+    assert F.spoken("eMudhra sells", {"eMudhra": "E-moodra"}) == "E-moodra sells" and F.shown("eMudhra sells") == "eMudhra sells"
+
+def test_music_changes_where_a_shot_says_so():
+    f = {"music": [{}, {}], "shots": [{}, {"music": 1}, {}, {"music": 0}]}; plan = [{"frames": 25}] * 4
+    assert F.sections(f, plan) == [[0, 1.0], [1, 2.0], [0, 1.0]]
+
+def test_cuts_share_out_the_whole_shot():
+    p = {"frames": 100, "lines": [[.35, 1], [2.15, 3]]}
+    assert [(x["clip"], x["frames"]) for x in F.pieces({"clip": "a", "cuts": [{"clip": "b", "line": 1}]}, p)] == [("a", 50), ("b", 50)]
