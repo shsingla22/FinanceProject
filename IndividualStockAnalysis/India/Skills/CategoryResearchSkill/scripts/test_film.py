@@ -53,3 +53,7 @@ def test_music_changes_where_a_shot_says_so():
 def test_cuts_share_out_the_whole_shot():
     p = {"frames": 100, "lines": [[.35, 1], [2.15, 3]]}
     assert [(x["clip"], x["frames"]) for x in F.pieces({"clip": "a", "cuts": [{"clip": "b", "line": 1}]}, p)] == [("a", 50), ("b", 50)]
+
+def test_talk_track_has_every_line_with_its_time():
+    f = {"title": "T", "shots": [{"clip": "a", "lines": ["One.", {"text": "₹5 crore.", "say": "five"}]}]}; plan = [{"start": 60, "frames": 100, "lines": [[1, 2], [3, 3.5]]}]
+    t = F.talk_track(f, plan); assert "`1:01`  One." in t and "`1:03`  ₹5 crore." in t and "Shot 1 · 1:00–1:04" in t

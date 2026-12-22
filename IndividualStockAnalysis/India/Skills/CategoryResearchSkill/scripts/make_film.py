@@ -231,6 +231,27 @@ def srt(film, plan):
     return "\n".join(f"{n}\n{f(a)} --> {f(b)}\n{t}\n" for n, (a, b, t) in enumerate(rows, 1))
 
 
+def talk_track(film, plan):
+    """The script for a person to read: every line with its time in the film and what is on screen."""
+    clock = lambda s: f"{int(s) // 60}:{int(s) % 60:02d}"
+    total, words = plan[-1]["start"] + plan[-1]["frames"] / FPS, sum(len(shown(l).split()) for s in film["shots"] for l in s["lines"])
+    out = [f"# {film['title']} — talk track", f"**Length {clock(total)} · about {words:,} words · {len(film['shots'])} shots**",
+        "## How to record", "\n".join([
+        "- Each heading gives the shot's start and end in the film. Each line gives the moment the present voice begins it.",
+        "- Speak at your own pace. The picture can be re-timed to your recording, so do not rush to match the clock.",
+        "- Leave a second of silence between shots. If you slip, pause and say the whole line again.",
+        "- Change any wording that does not sound like you, but keep the figures and company names as written: they were checked against the sources.",
+        "- Record in a quiet room with soft furnishings, a hand's width from the microphone, with no music. WAV is best; a phone's voice memo also works.",
+        "- One file per part is easiest. Record the first part and listen back before doing the rest."]), "---", "## Opening"]
+    for n, (s, p) in enumerate(zip(film["shots"], plan), 1):
+        o = s.get("overlay") or {}
+        if o.get("type") == "chapter": out.append(f"---\n\n## Part {o['n']}: {o['l1']} {o.get('l2', '')}".rstrip())
+        see = o.get("name") or " ".join(str(o[k]) for k in ("text", "time", "head", "kicker", "l1", "l2", "a", "b", "what") if o.get(k)) or (f"{o.get('pre', '')}{o['to']}{o.get('post', '')}" if "to" in o else "") or ", ".join(x["title"] for x in o.get("items", []) if isinstance(x, dict) and "title" in x)
+        out.append(f"### Shot {n} · {clock(p['start'])}–{clock(p['start'] + p['frames'] / FPS)}" + (f" · on screen: {see}" if see else ""))
+        out += [f"`{clock(p['start'] + at[0])}`  {shown(l)}" for l, at in zip(s["lines"], p["lines"])]
+    return "\n\n".join(out) + "\n"
+
+
 def credits(film):
     rows = [f"| {n} | {c.get('title', '')} | {c['licence']} | {c.get('page', c['url'])} |" for n, c in film["clips"].items()]
     return (f"# {film['title']} — footage, music and sources\n\n*The footage is stock film used as illustration. It does not show the companies named, their staff or their customers.*\n\n"
@@ -277,7 +298,7 @@ def make(path, out, work, proof=False):
     audio, name = sound(film, voices, plan, work), path.stem
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", work / "list.txt", "-i", audio, "-map", "0:v", "-map", "1:a",
         "-c:v", "libx264", "-preset", "medium", "-crf", str(film.get("crf", 21)), "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", out / f"{name}.mp4"], check=True)
-    (out / f"{name}.srt").write_text(srt(film, plan)); (out / f"{name}.credits.md").write_text(credits(film))
+    (out / f"{name}.srt").write_text(srt(film, plan)); (out / f"{name}.credits.md").write_text(credits(film)); (out / f"{name}.talk_track.md").write_text(talk_track(film, plan))
     print("made", out / f"{name}.mp4"); return out / f"{name}.mp4"
 
 

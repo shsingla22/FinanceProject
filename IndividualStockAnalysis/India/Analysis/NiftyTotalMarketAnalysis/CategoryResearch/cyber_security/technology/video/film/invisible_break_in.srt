@@ -1,0 +1,695 @@
+1
+00:00:00,350 --> 00:00:04,342
+Ten past nine. The phone rings at a bank's help desk.
+
+2
+00:00:05,230 --> 00:00:09,951
+The caller says he is a manager, with a new phone. He cannot log in.
+
+3
+00:00:10,371 --> 00:00:13,466
+He is polite. He even knows his boss's name.
+
+4
+00:00:14,350 --> 00:00:16,025
+He is not a manager.
+
+5
+00:00:17,270 --> 00:00:20,002
+Fifteen minutes later, he is inside.
+
+6
+00:00:20,422 --> 00:00:24,584
+No broken window. No alarm. Somebody simply let him in.
+
+7
+00:00:25,470 --> 00:00:29,582
+This is how Marks & Spencer was hit, in 2025.
+
+8
+00:00:30,002 --> 00:00:33,315
+The bill: about £300 million of profit.
+
+9
+00:00:34,680 --> 00:00:40,199
+The invisible break-in. India's cyber security value chain, decoded.
+
+10
+00:00:41,630 --> 00:00:48,091
+In 2022, a gang that broke in took over eight hours to pass the keys to the next gang.
+
+11
+00:00:48,511 --> 00:00:51,876
+By 2025, it took 22 seconds.
+
+12
+00:00:52,790 --> 00:00:56,847
+This film answers four questions. What is being protected?
+
+13
+00:00:57,267 --> 00:00:59,986
+How do the ten layers of defence work?
+
+14
+00:01:00,406 --> 00:01:04,285
+What happens, minute by minute, when a real attack meets them?
+
+15
+00:01:04,705 --> 00:01:08,694
+And which eleven listed companies sell this, and who keeps the money?
+
+16
+00:01:09,940 --> 00:01:11,979
+Part one. What are we protecting?
+
+17
+00:01:13,510 --> 00:01:16,912
+Think of a bank branch. It makes you three promises.
+
+18
+00:01:17,332 --> 00:01:22,724
+The cash is not stolen. In cyber security, that means secrets stay secret.
+
+19
+00:01:23,144 --> 00:01:26,436
+The ledger is not altered. Records stay true.
+
+20
+00:01:26,856 --> 00:01:30,732
+And the doors open every morning. The systems stay up.
+
+21
+00:01:31,630 --> 00:01:36,985
+When the third promise breaks, it looks like this. AIIMS Delhi, 2022.
+
+22
+00:01:37,405 --> 00:01:44,169
+Criminals locked its computers. For days, one of India's biggest hospitals ran on pen and paper.
+
+23
+00:01:45,070 --> 00:01:47,801
+Thieves come in through three main doors.
+
+24
+00:01:48,221 --> 00:01:53,214
+The biggest is a flaw in the software. A window somebody forgot to fix.
+
+25
+00:01:53,634 --> 00:01:57,029
+The second is tricking a person, like our phone call.
+
+26
+00:01:57,449 --> 00:02:02,121
+And the third is a stolen password. They simply walk in with your key.
+
+27
+00:02:03,030 --> 00:02:04,769
+And it is expensive.
+
+28
+00:02:05,189 --> 00:02:10,693
+In India, one breach now costs ₹25.5 crore on average.
+
+29
+00:02:11,590 --> 00:02:14,160
+But here is the number to remember.
+
+30
+00:02:14,580 --> 00:02:20,336
+Once a thief is inside, it typically takes fourteen days before anyone notices.
+
+31
+00:02:20,756 --> 00:02:24,892
+This whole industry exists to shorten those fourteen days.
+
+32
+00:02:26,140 --> 00:02:28,766
+Part two. The ten layers of defence.
+
+33
+00:02:30,310 --> 00:02:33,519
+One lock is never enough. Think of an airport.
+
+34
+00:02:33,939 --> 00:02:39,404
+You pass check after check. If one of them fails, the next one can still catch you.
+
+35
+00:02:40,310 --> 00:02:43,660
+Layer one is identity. The passport desk.
+
+36
+00:02:44,080 --> 00:02:47,521
+A password is something you know. It can be stolen.
+
+37
+00:02:47,941 --> 00:02:52,070
+So a second check asks for something you have, like your phone.
+
+38
+00:02:52,490 --> 00:02:59,236
+The newest kind, a passkey, only answers the real website. There is nothing to type into a fake one.
+
+39
+00:03:00,150 --> 00:03:04,055
+Layer two is digital trust. Think of a notary's seal.
+
+40
+00:03:04,475 --> 00:03:10,790
+A digital certificate proves that a website or a signature really belongs to who it claims.
+
+41
+00:03:11,210 --> 00:03:17,884
+The padlock in your browser is one. So is the digital signature on a company's tax filing.
+
+42
+00:03:18,790 --> 00:03:25,611
+Layer three is the endpoint. That is your laptop, your phone, or a server. Here is the baggage scanner.
+
+43
+00:03:26,031 --> 00:03:31,976
+Old antivirus carried a list of wanted faces. A new thief walked straight past.
+
+44
+00:03:32,396 --> 00:03:35,338
+Modern tools watch behaviour instead.
+
+45
+00:03:35,758 --> 00:03:41,351
+A spreadsheet that suddenly starts downloading programs? It is stopped within seconds.
+
+46
+00:03:42,270 --> 00:03:46,195
+Layer four is the network. The roads between machines.
+
+47
+00:03:46,615 --> 00:03:51,079
+A firewall is the toll gate. It decides which traffic may pass.
+
+48
+00:03:51,499 --> 00:03:55,218
+The old way let a remote worker into the whole building.
+
+49
+00:03:55,638 --> 00:04:01,739
+The new way is called zero trust. It walks you to one room, and checks you every single time.
+
+50
+00:04:02,630 --> 00:04:08,150
+Layer five guards what thieves really want. Applications, email, and data.
+
+51
+00:04:08,570 --> 00:04:13,836
+One tool opens a suspicious attachment in a sealed room, to see what it does.
+
+52
+00:04:14,256 --> 00:04:18,381
+Another spots account numbers leaving the building, and stops them.
+
+53
+00:04:18,801 --> 00:04:24,219
+And a backup that nobody can alter lets a company refuse to pay a ransom.
+
+54
+00:04:25,110 --> 00:04:29,065
+Layer six is the cloud. Think of it as renting a flat.
+
+55
+00:04:29,485 --> 00:04:34,121
+The landlord guards the building. But your own front door is your job.
+
+56
+00:04:34,541 --> 00:04:38,914
+Most often, a cloud breach is a door that the tenant left open.
+
+57
+00:04:39,830 --> 00:04:45,656
+Layer seven is the control room, open day and night. The industry calls it a SOC.
+
+58
+00:04:46,076 --> 00:04:51,056
+It collects a diary from every system, and looks for stories that do not fit.
+
+59
+00:04:51,476 --> 00:04:56,302
+The same person, logged in from Mumbai and from Moscow, within one hour?
+
+60
+00:04:56,722 --> 00:04:58,609
+Somebody picks up the phone.
+
+61
+00:04:59,510 --> 00:05:05,246
+Layer eight is testing. You hire a burglar, politely, to break into your own house.
+
+62
+00:05:05,666 --> 00:05:09,371
+He writes down how he got in, before a real one tries.
+
+63
+00:05:09,791 --> 00:05:16,808
+In India, 231 firms are approved to do this kind of audit. So it is a crowded field.
+
+64
+00:05:17,710 --> 00:05:21,511
+Layer nine is for factories, power grids, and cars.
+
+65
+00:05:21,931 --> 00:05:27,619
+These machines were built to run for twenty years. Many were never meant to go online.
+
+66
+00:05:28,039 --> 00:05:31,561
+You cannot switch off a power plant to install an update.
+
+67
+00:05:31,981 --> 00:05:36,586
+So you listen quietly to its network, and watch for a strange command.
+
+68
+00:05:37,470 --> 00:05:42,248
+And layer ten is artificial intelligence. It works for both sides.
+
+69
+00:05:42,668 --> 00:05:46,764
+Attackers use it to write better lies, and to copy voices.
+
+70
+00:05:47,184 --> 00:05:50,934
+Defenders use it to sort through hundreds of alerts.
+
+71
+00:05:51,354 --> 00:06:00,666
+And AI itself needs a guard. One hidden sentence on a web page can hijack an AI assistant. Nobody has fully solved that.
+
+72
+00:06:01,900 --> 00:06:04,654
+Part three. One bank. One Tuesday.
+
+73
+00:06:06,190 --> 00:06:10,140
+Let us go back to that phone call, and watch the layers at work.
+
+74
+00:06:10,560 --> 00:06:15,655
+The help desk was busy. It skipped one step: calling the real manager back.
+
+75
+00:06:16,075 --> 00:06:18,146
+The first layer has failed.
+
+76
+00:06:19,030 --> 00:06:22,794
+Fifteen minutes later, he signs in from his own laptop.
+
+77
+00:06:23,214 --> 00:06:26,012
+The bank does not recognise that device.
+
+78
+00:06:26,432 --> 00:06:31,237
+So it lets him read email, and nothing more. The second layer half holds.
+
+79
+00:06:32,150 --> 00:06:37,826
+Now he writes to a colleague, from the manager's real mailbox. Please review this file.
+
+80
+00:06:38,246 --> 00:06:42,751
+The mail filter trusts it. The colleague trusts it too, and opens it.
+
+81
+00:06:43,171 --> 00:06:49,235
+A hidden program starts. The laptop's guard sees it, and kills it, forty seconds later.
+
+82
+00:06:50,150 --> 00:06:53,290
+In the control room, there are two small warnings.
+
+83
+00:06:53,710 --> 00:06:57,831
+A strange login. And a blocked program, from the same account.
+
+84
+00:06:58,251 --> 00:07:03,179
+Alone, each could wait. Together, they turn red. An analyst looks up.
+
+85
+00:07:04,070 --> 00:07:09,521
+The thief is still moving. He searches the servers for an administrator's password.
+
+86
+00:07:09,941 --> 00:07:15,852
+He finds nothing. Those passwords are locked in a vault, and they change after every use.
+
+87
+00:07:16,750 --> 00:07:20,311
+So he grabs what he can reach, and starts copying it out.
+
+88
+00:07:20,731 --> 00:07:27,176
+The data guard sees account numbers leaving, and shuts the door. But some files are already gone.
+
+89
+00:07:28,070 --> 00:07:32,864
+Then, one phone call. Both accounts are closed. The laptop is cut off.
+
+90
+00:07:33,284 --> 00:07:35,598
+In under two hours, he is out.
+
+91
+00:07:36,510 --> 00:07:43,123
+Count it up. Three defences failed, or half failed. Yet the customer database was never touched.
+
+92
+00:07:43,543 --> 00:07:48,917
+This is what the industry really sells. Not prevention. A much smaller bad day.
+
+93
+00:07:49,830 --> 00:07:54,137
+And the same day, with only a firewall and an old antivirus?
+
+94
+00:07:54,557 --> 00:08:01,398
+He copies everything for a week. Then, on Saturday night, he locks every computer. The backups too.
+
+95
+00:08:02,660 --> 00:08:06,753
+Part four. Eleven companies. Four very different businesses.
+
+96
+00:08:08,310 --> 00:08:16,628
+Eleven listed Indian companies live mainly on cyber security. They all say the same words. But look at what they do.
+
+97
+00:08:17,048 --> 00:08:20,288
+Five of them own the lock. They write the software.
+
+98
+00:08:20,708 --> 00:08:23,293
+Three guard the building, day and night.
+
+99
+00:08:23,713 --> 00:08:25,166
+One inspects it.
+
+100
+00:08:25,586 --> 00:08:28,786
+And two deliver locks that somebody else made.
+
+101
+00:08:29,670 --> 00:08:35,369
+First, the owners. eMudhra issues the digital certificates that prove who is who.
+
+102
+00:08:35,789 --> 00:08:42,816
+Sales reached ₹702 crore last year. And 62% came from outside India.
+
+103
+00:08:43,236 --> 00:08:48,375
+The thing to watch: part of that overseas growth came from buying other companies.
+
+104
+00:08:49,270 --> 00:08:58,512
+Quick Heal made one of India's best known antiviruses. It is the only listed Indian company that builds the endpoint layer itself.
+
+105
+00:08:58,932 --> 00:09:07,571
+Its business arm, Seqrite, is now over half of sales. But total sales have slipped, to ₹261 crore.
+
+106
+00:09:07,991 --> 00:09:12,744
+The thing to watch: last year, it made a loss of ₹11 crore.
+
+107
+00:09:13,630 --> 00:09:21,009
+TAC Infosec sells software that scans a company for weak spots. It reports over 10,000 clients.
+
+108
+00:09:21,429 --> 00:09:28,273
+Sales nearly doubled last year, to ₹57 crore. Over half of that was operating profit.
+
+109
+00:09:28,693 --> 00:09:34,386
+The thing to watch: can margins that high last, when AI can find weak spots too?
+
+110
+00:09:35,270 --> 00:09:44,437
+Kratikal does something clever. It sends fake scam emails to a company's own staff, to teach them. It also tests software for holes.
+
+111
+00:09:44,857 --> 00:09:49,793
+Sales grew 76% last year, to ₹37 crore.
+
+112
+00:09:50,213 --> 00:09:54,990
+The thing to watch: it is still very small, and testing is a crowded field.
+
+113
+00:09:55,870 --> 00:10:00,312
+Odyssey writes software for encryption, signing, and secure logins.
+
+114
+00:10:00,732 --> 00:10:06,701
+Sales were ₹27 crore last year. Almost exactly where they were the year before.
+
+115
+00:10:07,121 --> 00:10:09,659
+The thing to watch: is there any growth?
+
+116
+00:10:10,550 --> 00:10:15,501
+Next, the guards. TechD watches its clients' systems, around the clock.
+
+117
+00:10:15,921 --> 00:10:22,232
+It made ₹52 crore of sales last year, and now has 690 customers.
+
+118
+00:10:22,652 --> 00:10:29,046
+The thing to watch: guards are people, and people are expensive. Can AI help each one watch more?
+
+119
+00:10:29,950 --> 00:10:36,869
+Sattrix runs control rooms too, in India and abroad. Its clients include State Bank of India.
+
+120
+00:10:37,289 --> 00:10:45,831
+71% of its revenue is recurring. Sales grew 36% last year, to ₹61 crore.
+
+121
+00:10:46,251 --> 00:10:52,197
+The thing to watch: part of its orders is reselling other companies' software, which earns less.
+
+122
+00:10:53,110 --> 00:10:56,090
+Globesecure is the smallest of the three.
+
+123
+00:10:56,510 --> 00:11:03,123
+Sales were ₹21 crore last year. That is below where they stood in 2022.
+
+124
+00:11:03,543 --> 00:11:07,140
+The thing to watch: it has made a loss two years in a row.
+
+125
+00:11:08,030 --> 00:11:14,513
+Then, the inspector. AAA Technologies does security audits, for banks and for government.
+
+126
+00:11:14,933 --> 00:11:20,949
+About 47% of its revenue comes through the government's own technology bodies.
+
+127
+00:11:21,369 --> 00:11:26,762
+The thing to watch: that is a lot of eggs in one basket. And profit fell last year.
+
+128
+00:11:27,670 --> 00:11:35,324
+And finally, the deliverers. iValue is a wholesaler. It brings global security brands to Indian companies.
+
+129
+00:11:35,744 --> 00:11:42,415
+It earned ₹98 crore of profit last year. About half of its sales are cyber security.
+
+130
+00:11:42,835 --> 00:11:47,847
+The thing to watch: those global brands can end a contract at short notice.
+
+131
+00:11:48,750 --> 00:11:55,705
+Meta Infotech installs those global brands for large companies. It is not connected to Facebook.
+
+132
+00:11:56,125 --> 00:12:00,513
+Sales grew to ₹270 crore last year.
+
+133
+00:12:00,933 --> 00:12:04,385
+The thing to watch: profit went the other way. It fell.
+
+134
+00:12:05,270 --> 00:12:07,390
+Now, put them side by side.
+
+135
+00:12:07,810 --> 00:12:12,753
+This is the operating profit on every ₹100 of sales.
+
+136
+00:12:13,173 --> 00:12:17,210
+The best keep over half. The deliverers keep a thin slice.
+
+137
+00:12:17,630 --> 00:12:22,597
+But look at the bottom. Quick Heal owns its lock too, and still loses money.
+
+138
+00:12:23,017 --> 00:12:27,241
+Owning the lock is not enough. You must also sell enough of them.
+
+139
+00:12:28,990 --> 00:12:35,749
+And the giants? TCS, Infosys, Airtel and Bharat Electronics all sell security too.
+
+140
+00:12:36,169 --> 00:12:45,083
+In all, we counted 81 listed companies. But for most, it is one small line among many. The rest of the business moves the share.
+
+141
+00:12:46,340 --> 00:12:48,394
+Part five. Follow the money.
+
+142
+00:12:49,950 --> 00:12:54,390
+A bank pays ₹100 for foreign security software.
+
+143
+00:12:54,810 --> 00:12:59,885
+Roughly ₹10 to ₹20 stay with the Indian companies in the middle.
+
+144
+00:13:00,305 --> 00:13:01,997
+The rest goes abroad.
+
+145
+00:13:02,910 --> 00:13:08,774
+The world will spend about US$240 billion on security this year.
+
+146
+00:13:09,194 --> 00:13:15,039
+India will spend about US$3.4 billion. The home market is still small.
+
+147
+00:13:15,459 --> 00:13:19,442
+That is why the owners who sell abroad have more room to grow.
+
+148
+00:13:20,350 --> 00:13:23,657
+So why do investors like this business at all?
+
+149
+00:13:24,077 --> 00:13:32,066
+Because the bill comes back. The software renews. The control room charges every month. The auditor returns every year.
+
+150
+00:13:32,486 --> 00:13:36,795
+And changing supplier is painful, so customers tend to stay.
+
+151
+00:13:38,060 --> 00:13:40,429
+Part six. What is changing now.
+
+152
+00:13:41,990 --> 00:13:47,177
+First, the rules. In India, the regulator has become the best salesman.
+
+153
+00:13:47,597 --> 00:13:50,987
+A bank must report an attack within six hours.
+
+154
+00:13:51,407 --> 00:13:56,551
+The Reserve Bank's new rules ask banks for a control room that never closes.
+
+155
+00:13:56,971 --> 00:14:05,350
+And from about May 2027, a data protection law brings penalties of up to ₹250 crore.
+
+156
+00:14:06,230 --> 00:14:16,076
+Second, AI. In early 2026, one AI programme found over 10,000 serious flaws, in software the whole world uses.
+
+157
+00:14:16,496 --> 00:14:24,125
+But finding is not fixing. Companies fully fixed only 26% of the most dangerous known flaws.
+
+158
+00:14:24,545 --> 00:14:28,212
+So the money moves, from finding the hole, to closing it.
+
+159
+00:14:29,110 --> 00:14:34,264
+Third, quantum computers. One day, they could open today's digital locks.
+
+160
+00:14:34,684 --> 00:14:41,206
+So the American standards body has set a date. After 2030, the old locks are discouraged.
+
+161
+00:14:41,626 --> 00:14:50,391
+After 2035, they are not allowed. Every certificate must be replaced. That is years of work, for companies like eMudhra.
+
+162
+00:14:51,310 --> 00:14:54,239
+And fourth, the giants are swallowing each other.
+
+163
+00:14:54,659 --> 00:14:59,765
+Google paid US$32 billion for Wiz, a cloud security company.
+
+164
+00:15:00,185 --> 00:15:07,616
+Palo Alto paid about US$25 billion for CyberArk, which guards administrator passwords.
+
+165
+00:15:08,036 --> 00:15:13,451
+Fewer, bigger suppliers. That is bad news for anyone who only delivers the lock.
+
+166
+00:15:14,700 --> 00:15:19,689
+Part seven. Five questions to ask about any cyber security company.
+
+167
+00:15:21,230 --> 00:15:24,307
+One. Does it own the lock, or only deliver it?
+
+168
+00:15:25,057 --> 00:15:28,857
+Two. How much of its sales is really cyber security?
+
+169
+00:15:29,607 --> 00:15:32,971
+Three. How much of its revenue comes back every year?
+
+170
+00:15:33,721 --> 00:15:36,319
+Four. How long does it wait to be paid?
+
+171
+00:15:37,069 --> 00:15:41,547
+And five. If AI does half the work, does it earn more, or less?
+
+172
+00:15:43,190 --> 00:15:46,614
+Somewhere tonight, a phone is ringing at a help desk.
+
+173
+00:15:47,034 --> 00:15:52,268
+The break-in is invisible. But now, you can see the business behind the defence.
+
+174
+00:15:53,150 --> 00:15:54,654
+Thank you for watching.

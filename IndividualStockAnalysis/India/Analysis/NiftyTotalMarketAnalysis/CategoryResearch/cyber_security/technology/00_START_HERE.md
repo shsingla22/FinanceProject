@@ -12,7 +12,7 @@ Every organisation now runs on computers that are connected to everyone else's. 
 
 | If you have | Read |
 |---|---|
-| 16 minutes | Watch the film [`video/film/invisible_break_in.mp4`](video/film/invisible_break_in.mp4): the ten layers, one attack, the eleven pure plays and who keeps the money |
+| 16 minutes | Watch the film [`video/film/invisible_break_in.mp4`](video/film/invisible_break_in.mp4): the ten layers, one attack, the eleven pure plays and who keeps the money. Its script is [`invisible_break_in.talk_track.md`](video/film/invisible_break_in.talk_track.md) |
 | About an hour, at an easy pace | Watch the four videos in `video/`, in order (each has its script beside it as `….narration.md` and subtitles as `….srt`) |
 | 30 minutes | `01_the_basics.md`, then `03_a_working_system_end_to_end.md` |
 | An hour or two | All chapters in order |
