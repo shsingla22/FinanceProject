@@ -1,0 +1,285 @@
+{
+ "as_of": "2026-12-15",
+ "sample": 120,
+ "seed": 17,
+ "companies_with_days": 67,
+ "large_lot_days": 198,
+ "with_a_deal": 44,
+ "funds_or_investors": 13,
+ "funds_or_investors_buying": 10,
+ "only_trading_firms": 24,
+ "share": 0.29545454545454547,
+ "holds": false,
+ "by_kind": {
+  "fund": 13,
+  "trading_firm": 30,
+  "other": 3,
+  "company": 6,
+  "person": 4,
+  "growth_investor": 1
+ },
+ "clients": 59,
+ "clients_read": 59,
+ "model": "claude-opus-5-5",
+ "examples": [
+  {
+   "symbol": "ABCAPITAL",
+   "date": "2026-02-27",
+   "trade_size": 477.29020171312936,
+   "usual": 87.34233439150651,
+   "deals": [
+    "BNP PARIBAS FINANCIAL MARKETS (fund, buy 976)",
+    "BNP PARIBAS FINANCIAL MARKETS (fund, sell 30,609,786)"
+   ]
+  },
+  {
+   "symbol": "AFCONS",
+   "date": "2026-12-01",
+   "trade_size": 132.5746585396711,
+   "usual": 42.452009322692284,
+   "deals": [
+    "ALPHAGREP SECURITIES PRIVATE LIMITED (trading_firm, buy 2,511,266)",
+    "ALPHAGREP SECURITIES PRIVATE LIMITED (trading_firm, sell 2,511,266)",
+    "MICROCURVES TRADING PRIVATE LIMITED (trading_firm, buy 2,408,149)",
+    "MICROCURVES TRADING PRIVATE LIMITED (trading_firm, sell 2,408,149)",
+    "QE SECURITIES LLP (trading_firm, buy 2,446,999)",
+    "QE SECURITIES LLP (trading_firm, sell 2,422,245)"
+   ]
+  },
+  {
+   "symbol": "AWFIS",
+   "date": "2026-10-09",
+   "trade_size": 154.3763753751023,
+   "usual": 38.47292456805731,
+   "deals": [
+    "KRITAGYATA TRUST (other, buy 1,150,000)",
+    "PEAK XV PARTNERS INVESTMENTS V (fund, sell 1,215,493)"
+   ]
+  },
+  {
+   "symbol": "BAJAJELEC",
+   "date": "2026-01-20",
+   "trade_size": 77.73596341425085,
+   "usual": 15.088415692628168,
+   "deals": [
+    "NK SECURITIES RESEARCH PRIVATE LIMITED (trading_firm, buy 769,215)",
+    "NK SECURITIES RESEARCH PRIVATE LIMITED (trading_firm, sell 769,215)"
+   ]
+  },
+  {
+   "symbol": "BALAMINES",
+   "date": "2026-01-08",
+   "trade_size": 37.630094334162855,
+   "usual": 9.590708538800934,
+   "deals": [
+    "CLT RESEARCH TECH PRIVATE LTD (trading_firm, buy 189,324)",
+    "CLT RESEARCH TECH PRIVATE LTD (trading_firm, sell 189,324)",
+    "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED (trading_firm, buy 222,568)",
+    "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED (trading_firm, sell 222,568)",
+    "IRAGE BROKING SERVICES LLP (trading_firm, buy 263,057)",
+    "IRAGE BROKING SERVICES LLP (trading_firm, sell 208,653)",
+    "JUNOMONETA FINSOL PRIVATE LIMITED (trading_firm, buy 242,655)",
+    "JUNOMONETA FINSOL PRIVATE LIMITED (trading_firm, sell 242,464)",
+    "MICROCURVES TRADING PRIVATE LIMITED (trading_firm, buy 529,310)",
+    "MICROCURVES TRADING PRIVATE LIMITED (trading_firm, sell 529,310)",
+    "MUSIGMA SECURITIES (trading_firm, buy 300,000)",
+    "MUSIGMA SECURITIES (trading_firm, sell 300,000)",
+    "NK SECURITIES RESEARCH PRIVATE LIMITED (trading_firm, buy 588,576)",
+    "NK SECURITIES RESEARCH PRIVATE LIMITED (trading_firm, sell 588,576)",
+    "PACE STOCK BROKING SERVICES PVT LTD (trading_firm, buy 182,854)",
+    "PACE STOCK BROKING SERVICES PVT LTD (trading_firm, sell 182,854)",
+    "QE SECURITIES LLP (trading_firm, buy 203,074)",
+    "QE SECURITIES LLP (trading_firm, sell 204,478)"
+   ]
+  },
+  {
+   "symbol": "BALAMINES",
+   "date": "2026-01-13",
+   "trade_size": 37.6792093261661,
+   "usual": 9.85241153507115,
+   "deals": [
+    "ALPHAGREP SECURITIES PRIVATE LIMITED (trading_firm, buy 191,416)",
+    "ALPHAGREP SECURITIES PRIVATE LIMITED (trading_firm, sell 191,416)",
+    "HRTI PRIVATE LIMITED (trading_firm, buy 332,803)",
+    "HRTI PRIVATE LIMITED (trading_firm, sell 329,546)",
+    "JUNOMONETA FINSOL PRIVATE LIMITED (trading_firm, buy 275,134)",
+    "JUNOMONETA FINSOL PRIVATE LIMITED (trading_firm, sell 275,279)",
+    "QE SECURITIES LLP (trading_firm, buy 206,054)",
+    "QE SECURITIES LLP (trading_firm, sell 210,510)"
+   ]
+  },
+  {
+   "symbol": "BALAMINES",
+   "date": "2026-01-14",
+   "trade_size": 34.58814447649616,
+   "usual": 9.87484089944845,
+   "deals": [
+    "HRTI PRIVATE LIMITED (trading_firm, buy 262,509)",
+    "HRTI PRIVATE LIMITED (trading_firm, sell 265,315)",
+    "JUNOMONETA FINSOL PRIVATE LIMITED (trading_firm, buy 214,983)",
+    "JUNOMONETA FINSOL PRIVATE LIMITED (trading_firm, sell 215,674)"
+   ]
+  },
+  {
+   "symbol": "BALUFORGE",
+   "date": "2026-12-14",
+   "trade_size": 103.41274397244547,
+   "usual": 33.08125455871627,
+   "deals": [
+    "ARTHKUMBH VENTURES LLP (other, buy 640,696)",
+    "ARTHKUMBH VENTURES LLP (other, sell 1,375,150)",
+    "MORGAN STANLEY ASIA SINGAPORE PTE (fund, buy 1,200,000)"
+   ]
+  },
+  {
+   "symbol": "BLACKBUCK",
+   "date": "2026-04-22",
+   "trade_size": 92.50762437444804,
+   "usual": 21.028907168037602,
+   "deals": [
+    "QUANT MUTUAL FUND (fund, buy 1,080,000)"
+   ]
+  },
+  {
+   "symbol": "DBL",
+   "date": "2026-07-24",
+   "trade_size": 70.57625572977555,
+   "usual": 20.997177533163985,
+   "deals": [
+    "MICROCURVES TRADING PRIVATE LIMITED (trading_firm, buy 1,230,087)",
+    "MICROCURVES TRADING PRIVATE LIMITED (trading_firm, sell 1,230,087)"
+   ]
+  },
+  {
+   "symbol": "DIAMONDYD",
+   "date": "2026-03-06",
+   "trade_size": 78.3692883895131,
+   "usual": 18.320441988950275,
+   "deals": [
+    "IRAGE BROKING SERVICES LLP (trading_firm, buy 2,146)",
+    "IRAGE BROKING SERVICES LLP (trading_firm, sell 238,135)",
+    "SETU SECURITIES PRIVATE LIMITED (trading_firm, buy 249,000)"
+   ]
+  },
+  {
+   "symbol": "DIAMONDYD",
+   "date": "2026-03-27",
+   "trade_size": 69.76722873900293,
+   "usual": 18.320441988950275,
+   "deals": [
+    "AUTHUM INVESTMENT & INFRASTRUCTURE LIMITED (company, buy 160,000)",
+    "F3 ADVISORS PRIVATE LIMITED (trading_firm, buy 132,000)"
+   ]
+  },
+  {
+   "symbol": "DIAMONDYD",
+   "date": "2026-08-05",
+   "trade_size": 100.5570419918246,
+   "usual": 14.273869346733669,
+   "deals": [
+    "AUTHUM INVESTMENT & INFRASTRUCTURE LIMITED (company, buy 217,598)"
+   ]
+  },
+  {
+   "symbol": "DIAMONDYD",
+   "date": "2026-08-07",
+   "trade_size": 45.26008330793457,
+   "usual": 14.273869346733669,
+   "deals": [
+    "AUTHUM INVESTMENT & INFRASTRUCTURE LIMITED (company, buy 273,968)"
+   ]
+  },
+  {
+   "symbol": "DOLPHIN",
+   "date": "2026-02-24",
+   "trade_size": 100.19298190745751,
+   "usual": 18.529329608938546,
+   "deals": [
+    "IRAGE BROKING SERVICES LLP (trading_firm, buy 352,108)",
+    "IRAGE BROKING SERVICES LLP (trading_firm, sell 339,650)",
+    "NK SECURITIES RESEARCH PRIVATE LIMITED (trading_firm, buy 1,076,836)",
+    "NK SECURITIES RESEARCH PRIVATE LIMITED (trading_firm, sell 1,076,836)",
+    "PACE STOCK BROKING SERVICES PVT LTD (trading_firm, buy 220,791)",
+    "PACE STOCK BROKING SERVICES PVT LTD (trading_firm, sell 220,791)",
+    "PRRSAAR COMMODITIES PVT LTD (trading_firm, buy 275,023)",
+    "PRRSAAR COMMODITIES PVT LTD (trading_firm, sell 275,023)",
+    "QICAP MARKETS LLP (trading_firm, buy 483,897)",
+    "QICAP MARKETS LLP (trading_firm, sell 483,897)",
+    "SILVERLEAF CAPITAL SERVICES PRIVATE LIMITED (trading_firm, buy 537,032)",
+    "SILVERLEAF CAPITAL SERVICES PRIVATE LIMITED (trading_firm, sell 537,032)"
+   ]
+  },
+  {
+   "symbol": "DOLPHIN",
+   "date": "2026-08-12",
+   "trade_size": 101.24161385067244,
+   "usual": 15.477900552486188,
+   "deals": [
+    "JAYANTIBHAI VIRJIBHAI BABARIYA (person, buy 450,000)"
+   ]
+  },
+  {
+   "symbol": "ELECTCAST",
+   "date": "2026-09-28",
+   "trade_size": 827.6869920411,
+   "usual": 125.14703730797366,
+   "deals": [
+    "ASHA KEJRIWAL (person, buy 5,594,400)",
+    "BELGRAVE INVESTMENT FUND (fund, sell 18,762,000)",
+    "MAYANK KEJRIWAL (person, buy 8,342,600)",
+    "WILCOX MERCHANTS PRIVATE LIMITED (company, buy 4,825,000)",
+    "ASHA KEJRIWAL (person, buy 5,594,400)",
+    "BELGRAVE INVESTMENT FUND (fund, sell 18,762,000)",
+    "BELGRAVE INVESTMENT FUND (fund, sell 10,148,695)",
+    "MAYANK KEJRIWAL (person, buy 8,342,600)",
+    "WILCOX MERCHANTS PRIVATE LIMITED (company, buy 4,825,000)"
+   ]
+  },
+  {
+   "symbol": "FINPIPE",
+   "date": "2026-06-17",
+   "trade_size": 177.3723276993131,
+   "usual": 43.46664366229584,
+   "deals": [
+    "HDFC LIFE INSURANCE CO. LTD. (fund, sell 4,270,000)"
+   ]
+  },
+  {
+   "symbol": "GENUSPOWER",
+   "date": "2026-06-30",
+   "trade_size": 157.45365386305207,
+   "usual": 42.701450466850666,
+   "deals": [
+    "BUOYANT OPPORTUNITIES STRATEGY (fund, buy 2,241,379)",
+    "BUOYANT OPPORTUNITIES STRATEGY-III (fund, buy 2,241,379)",
+    "CHISWICK INVESTMENT PTE LTD (fund, sell 10,344,827)",
+    "MADHURI MADHUSUDAN KELA (growth_investor, buy 1,379,310)",
+    "PROFITEX SHARES & SECURITIES PRIVATE LIMITED (trading_firm, buy 4,482,759)",
+    "BUOYANT OPPORTUNITIES STRATEGY (fund, buy 2,241,379)",
+    "BUOYANT OPPORTUNITIES STRATEGY-III (fund, buy 2,241,379)",
+    "CHISWICK INVESTMENT PTE LTD (fund, sell 10,344,827)",
+    "D3 STOCK VISION LLP (trading_firm, buy 530,658)",
+    "D3 STOCK VISION LLP (trading_firm, sell 2,050,659)",
+    "IRAGE BROKING SERVICES LLP (trading_firm, buy 707,127)",
+    "IRAGE BROKING SERVICES LLP (trading_firm, sell 3,895,374)",
+    "MANSI SHARE AND STOCK BROKING PRIVATE LIMITED (trading_firm, buy 342,032)",
+    "MANSI SHARE AND STOCK BROKING PRIVATE LIMITED (trading_firm, sell 1,776,028)",
+    "MARWADI CHANDARANA INTERMEDIARIES BROKERS PRIVATE LIMITED (trading_firm, buy 1,909,034)",
+    "MARWADI CHANDARANA INTERMEDIARIES BROKERS PRIVATE LIMITED (trading_firm, sell 2,144,034)",
+    "PROFITEX SHARES & SECURITIES PRIVATE LIMITED (trading_firm, buy 4,482,759)"
+   ]
+  },
+  {
+   "symbol": "HAPPSTMNDS",
+   "date": "2026-03-10",
+   "trade_size": 73.90491180750257,
+   "usual": 21.193254249291783,
+   "deals": [
+    "JUNOMONETA FINSOL PRIVATE LIMITED (trading_firm, buy 900,697)",
+    "JUNOMONETA FINSOL PRIVATE LIMITED (trading_firm, sell 900,832)",
+    "MUSIGMA SECURITIES (trading_firm, buy 1,013,348)",
+    "MUSIGMA SECURITIES (trading_firm, sell 1,013,348)"
+   ]
+  }
+ ]
+}

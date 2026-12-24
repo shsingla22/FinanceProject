@@ -23,6 +23,8 @@ The daily data gives each day's volume and number of trades, so the average size
 
 **The assertion does not hold on this sample** (0% of the large-lot days with a deal had a fund or a growth investor): large trades alone are not taken as institutional buying, and the score counts only the buying that the deals name.
 
+**On the wider sample** (120 companies drawn at random, [ASSERTION_CHECK.md](ASSERTION_CHECK.md)): 198 large-lot days, 44 with a named deal, a fund or growth investor in 13 of them (30%) — the assertion **does not hold** there.
+
 Either way the score counts only the buying the deals name; the large-lot days are shown on each page for what they are.
 
 A fixed count of 1,000–10,000 shares is not used: a trade of 1,000 shares is ₹10 lakh at ₹1,000 a share and ₹1 lakh at ₹100, so a large trade is measured against the stock's own usual trade.
