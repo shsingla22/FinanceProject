@@ -2239,8 +2239,8 @@ For the 504 companies that skill does not follow, this skill's own reading of fi
 | A | 75+ | 3 |
 | B+ | 65+ | 87 |
 | B | 55+ | 265 |
-| C | 40+ | 550 |
-| D | 25+ | 282 |
+| C | 40+ | 551 |
+| D | 25+ | 281 |
 | E | under 25 | 68 |
 
 ### 9.2 The 50 highest rated
@@ -2469,7 +2469,7 @@ Every number is in `config.py`. The document gives none: it says what to look fo
 | [BAJAJ CONSUMER CARE LTD](companies/BAJAJCON.md) | BAJAJCON | C 46 | 100 | 50 | 62 | 0 | 0 | Scaling the non-ADHO 'growth portfolio' toward ₹500 crore (growing fast); Banjara's brand (Vishal Personal Care acquisition) (launched, still small); an appointment to the chief executive's seat |
 | [Bajaj Electricals Ltd](companies/BAJAJELEC.md) | BAJAJELEC | E 23 | 31 | 25 | 51 | 0 | 0 | BLDC (energy-efficient) fans and new BLDC capacity (growing fast) |
 | [Bajaj Finserv Ltd.](companies/BAJAJFINSV.md) | BAJAJFINSV | E 25 | 30 | 0 | 48 | 16 | 0 | AI across the group (FinAI and InsurAI) and Bajaj Finserv Intelligence (growing fast) |
-| [Bajaj Healthcare Limited](companies/BAJAJHCARE.md) | BAJAJHCARE | C 54 | 95 | 0 | 62 | 48 | — | Magnesium L-Threonate (Magtein) nutraceutical, now licensed for capsules in India (already significant); Peptide API plant (Semaglutide and other peptides) (being built) |
+| [Bajaj Healthcare Limited](companies/BAJAJHCARE.md) | BAJAJHCARE | C 54 | 95 | 0 | 62 | 48 | 0 | Magnesium L-Threonate (Magtein) nutraceutical, now licensed for capsules in India (already significant); Peptide API plant (Semaglutide and other peptides) (being built) |
 | [Bajaj Housing Finance Ltd.](companies/BAJAJHFL.md) | BAJAJHFL | C 50 | 78 | 0 | 40 | 14 | 98 | Sambhav Home Loans (near-prime and affordable housing) (growing fast) |
 | [BAJAJ HINDUSTHAN SUGAR LT](companies/BAJAJHIND.md) | BAJAJHIND | E 20 | 0 | 0 | 62 | 0 | 0 | nothing new found |
 | [Bajaj Holdings & Investment Ltd.](companies/BAJAJHLDNG.md) | BAJAJHLDNG | E 23 | 29 | 0 | 40 | 20 | 0 | Direct stakes in Bajaj General Insurance and Bajaj Life Insurance (bought from Allianz SE) (already significant) |
@@ -2722,7 +2722,7 @@ Every number is in `config.py`. The document gives none: it says what to look fo
 | [GANESH HOUSING LIMITED](companies/GANESHHOU.md) | GANESHHOU | D 35 | 80 | 0 | 62 | 0 | 0 | Million Minds Tower 1 – office leasing (annuity rental) business (first orders); Million Minds Phase 2 (Tower 2) – second rental office tower (being built) |
 | [GARWARE TECH FIBRES LTD](companies/GARFIBRES.md) | GARFIBRES | D 39 | 28 | 50 | 76 | 16 | 0 | Geosynthetics push into landfill and ash-pond lining, rockfall protection and exports (growing fast); an appointment to the chief executive's seat |
 | [GATEWAY DISTRIPARKS LTD](companies/GATEWAY.md) | GATEWAY | B 58 | 100 | 50 | 62 | 0 | 82 | Snowman Logistics cold chain consolidated as subsidiary (already significant); Domestic container rail business (launched, still small); an appointment to the chief executive's seat |
-| [Gaudium IVF and Women Health Limited](companies/GAUDIUMIVF.md) | GAUDIUMIVF | D 39 | 43 | 0 | 100 | 0 | — | IPO-funded rollout of 19 new IVF hubs into new cities (launched, still small); IVF insurance product with Care Health Insurance and Carepay (launched, still small); industry: Very low IVF penetration … |
+| [Gaudium IVF and Women Health Limited](companies/GAUDIUMIVF.md) | GAUDIUMIVF | C 54 | 43 | 0 | 100 | 0 | 100 | IPO-funded rollout of 19 new IVF hubs into new cities (launched, still small); IVF insurance product with Care Health Insurance and Carepay (launched, still small); industry: Very low IVF penetration … |
 | [GENESYS INTL CORPN LTD](companies/GENESYS.md) | GENESYS | D 38 | 64 | 50 | 76 | 0 | 0 | Climate-resilience and environmental geospatial services (being built); Saudi Arabia subsidiary (Genesys Middle East) (launched, still small); an appointment to the chief executive's seat |
 | [GENUS POWER INFRASTRU LTD](companies/GENUSPOWER.md) | GENUSPOWER | C 42 | 95 | 25 | 62 | 0 | 0 | Recurring operation & maintenance (O&M) revenue from installed AMISP meters (growing fast); Smart gas meters (first orders) |
 | [GEOJIT FINANCIAL SER L](companies/GEOJITFSL.md) | GEOJITFSL | C 50 | 90 | 100 | 62 | 0 | 0 | Insurance distribution scale-up, including health insurance (already significant); Geojit Yield Plus Category III AIF and the scaled-up in-house PMS (asset management) (growing fast); a new chief … |

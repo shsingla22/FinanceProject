@@ -214,7 +214,7 @@ No appointment to the seat of the chief executive, the chairman or the chief fin
 
 ## A newer company
 
-No listing date is on file.
+Listed on NSE on 25 Nov 2021 — but its shares were already trading (on BSE, or on NSE without a listing) when the price history on file begins, in January 2020. An older listing, of a date not on file: not counted as newer.
 
 ## The chart: a new high off a properly formed base?
 

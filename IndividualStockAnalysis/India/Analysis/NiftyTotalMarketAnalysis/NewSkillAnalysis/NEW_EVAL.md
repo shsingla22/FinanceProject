@@ -9,7 +9,7 @@ Scan of 2026-12-15. Each check goes back to the files by a route other than the 
 | N3 | every quote in the results is in the documents the reading was given; nothing is in the results that the reading did not say | 31,234 quotes, 0 not found | pass |
 | N4 | every graded value is one of the values allowed | 287 order figures could not be matched to a figure in their document (left out of the sums) | pass |
 | N5 | management is the ManagementChange skill's files, read again | 752 companies that skill follows (its run of 2026-12-17); 279 with a change | pass |
-| N6 | listing dates and first days of trading are the price store's | 1,254 companies | pass |
+| N6 | listing dates and first days of trading are the price store's | 1,256 companies | pass |
 | N7 | chart facts are the ChartPattern scan's; each state holds by its definition | 1,256 companies, 0 faults | pass |
 | N8 | the scans leaned on are of the same day | charts 2026-12-15, earnings 2026-12-15 | pass |
 | N12 | the top 50 by new business and by new management hold the 50 highest of their part, in order, with their pages | new business 50 (lowest 100); new management 50 (lowest 100) | pass |

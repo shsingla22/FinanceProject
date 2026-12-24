@@ -811,7 +811,10 @@ def main() -> None:
         print(json.dumps(find_codes(args.workers), indent=1))
         return
     if args.add:
-        log(f"added to the store: {', '.join(add_members(args.add.split(','))) or 'nothing new'}")
+        added = add_members(args.add.split(","))
+        log(f"added to the store: {', '.join(added) or 'nothing new'}")
+        if added:                                        # the skills read each company's listing date from _listings.csv
+            listings()
     global REREAD_PRICES
     REREAD_PRICES = False
     if args.reread_indices:

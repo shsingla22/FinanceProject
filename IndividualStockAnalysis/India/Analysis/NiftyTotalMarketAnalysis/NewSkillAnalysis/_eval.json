@@ -32,9 +32,9 @@
   "ok": true
  },
  "N6": {
-  "with_listing_date": 1254,
+  "with_listing_date": 1256,
   "counted_from_an_earlier_first_day": 14,
-  "older_than_the_price_history": 55,
+  "older_than_the_price_history": 56,
   "faults": [],
   "ok": true
  },

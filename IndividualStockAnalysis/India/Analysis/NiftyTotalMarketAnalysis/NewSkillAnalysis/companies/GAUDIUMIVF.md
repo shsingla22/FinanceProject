@@ -149,7 +149,7 @@ No appointment to the seat of the chief executive, the chairman or the chief fin
 
 ## A newer company
 
-No listing date is on file.
+Listed on NSE on 27 Feb 2026: 0.8 years ago.
 
 ## The chart: a new high off a properly formed base?
 
@@ -167,9 +167,9 @@ The rating comes after the findings and is built from them by fixed tables; the 
 | 1b. A new management | 0 | none found |
 | 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
 | **1. Something new** | **71** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
+| **2. Newer company** | **100** | 15% of the rating |
 | **3. New high off a proper base** | **0** | 30% of the rating |
-| **Rating** | **39 — D** |  |
+| **Rating** | **54 — C** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*
