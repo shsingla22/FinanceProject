@@ -16,6 +16,10 @@ An analysis is only as current as the files it reads, so the refresh comes first
   5. ChartPattern scan + evaluate, EarningsGrowth scan + evaluate, TechnicalAnalysis analyse + verify,
      NewSkill: the reading model reads each company whose documents have changed (read.py), then scan + evaluate
      (it also reads the ChartPattern and EarningsGrowth scans of the same run, and the ManagementChange skill's last run)
+  6. SupplyDemand, Leaders, InstitutionalSponsorship on the NewSkill's best rated (--sdl-top, 10 by default): their
+     shareholding patterns (six quarters) and bulk and block deals are fetched first, and every company's latest
+     shareholding quarter (for the ranks of supply and of institutional ownership); each skill asks the reading model
+     (Opus 5.5) only what has changed (--no-sdl leaves them out)
 
   python3 run_all.py                     # refresh, then all four skills
   python3 run_all.py --no-refresh        # the skills only, on the data as it is
@@ -81,6 +85,8 @@ def main() -> None:
     ap.add_argument("--no-filings", action="store_true")
     ap.add_argument("--no-reading", action="store_true")
     ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--no-sdl", action="store_true", help="leave out SupplyDemand, Leaders and InstitutionalSponsorship")
+    ap.add_argument("--sdl-top", type=int, default=10, help="run those three on the NewSkill's best rated N")
     args = ap.parse_args()
     if not args.no_refresh:
         fin = read(QR / "NiftyTotalMarket" / "_companies.csv")
@@ -111,6 +117,19 @@ def main() -> None:
             step("what is new: the reading model reads each company's year", new, "read.py", "--workers", str(2 * args.workers))
         step("what is new", new, "scan.py", "--workers", w)
         step("what is new, evaluation", new, "evaluate.py")
+    if not args.no_filings and not args.no_sdl:
+        sys.path.insert(0, str(HERE / "common"))
+        import stocks as S                                               # noqa: PLC0415
+        top = ",".join(S.new_top(args.sdl_top))
+        shp, deals = INDIA / "ShareholdingPattern", INDIA / "BulkBlockDeals"
+        if not args.no_refresh:
+            step("shareholding patterns, every company's latest quarter", shp, "fetch_shareholding_nse.py", "--quarters", "1")
+            step(f"shareholding patterns of the {args.sdl_top} best rated, six quarters", shp, "fetch_shareholding_nse.py", "--only", top, "--quarters", "6")
+            step(f"bulk and block deals of the {args.sdl_top} best rated", deals, "fetch_deals_nse.py", "--only", top)
+        n = str(args.sdl_top)
+        for name in ("SupplyDemand", "Leaders", "InstitutionalSponsorship"):
+            step(name, HERE / name / "scripts", "scan.py", "--new-top", n)
+            step(f"{name}, evaluation", HERE / name / "scripts", "evaluate.py")
     day, today = last_price_day(), dt.date.today()
     age = (today - dt.date.fromisoformat(day)).days if day else None
     print(f"[run-all] done. Prices on file to {day or '—'}" + (f" ({age} day{'s' if age != 1 else ''} before today, {today})" if age is not None else "")

@@ -1,0 +1,23 @@
+{
+ "key": "ROSSTECH",
+ "stamp": "ca1fda1e9fa8cb61000fe8065d04e640",
+ "model": "claude-opus-5-5",
+ "version": "1",
+ "asked_at": "2026-12-24T03:34:41",
+ "usage": {
+  "input": 1959,
+  "output": 246,
+  "seconds": 4
+ },
+ "cost_usd": 0.012756,
+ "answer": {
+  "kinds": {
+   "H1": "fund",
+   "H2": "person",
+   "H3": "fund",
+   "H4": "fund",
+   "D1": "trading_firm"
+  },
+  "investors": []
+ }
+}

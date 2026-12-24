@@ -1,0 +1,25 @@
+{
+ "key": "SANATHAN",
+ "stamp": "3e4c42d6e0b1ad6c12031797a15b6378",
+ "model": "claude-opus-5-5",
+ "version": "1",
+ "asked_at": "2026-12-24T03:34:20",
+ "usage": {
+  "input": 3994,
+  "output": 976,
+  "seconds": 9
+ },
+ "cost_usd": 0.035496,
+ "answer": {
+  "same_field": [
+   "SPORTKING",
+   "NITINSPIN",
+   "SANGAMIND",
+   "INDORAMA",
+   "VTL"
+  ],
+  "leader": "SPORTKING",
+  "verdict": "follower",
+  "why": "SANATHAN makes polyester filament and cotton yarn. That puts it against the cotton and blended yarn spinners (SPORTKING, NITINSPIN, SANGAMIND, VTL) and against INDORAMA's POY/FDY/DTY polyester yarns. SPORTKING leads the group with quarterly EPS of +241.4%, positive annual EPS of +5.8%, a 20% operating margin and the strongest stock move at +176.1%. SANATHAN has the fastest sales growth (+120.5%) and quarterly EPS of +204.6%, but annual EPS is -51.8%, ROE is the group's lowest at 4.2%, operating margin is only 9%, and its price gain of +38.8% trails SPORTKING, NITINSPIN (+138.2%), SANGAMIND (+71.1%) and INDORAMA (+69.4%). That makes it a sympathy-style follower rather than a leader."
+ }
+}

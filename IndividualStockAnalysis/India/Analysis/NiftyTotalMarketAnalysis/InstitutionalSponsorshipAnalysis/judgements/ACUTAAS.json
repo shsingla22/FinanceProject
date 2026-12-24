@@ -1,0 +1,48 @@
+{
+ "key": "ACUTAAS",
+ "stamp": "774a1c2a2943e5a26febe4cde5eb5e6f",
+ "model": "claude-opus-5-5",
+ "version": "1",
+ "asked_at": "2026-12-24T03:34:37",
+ "usage": {
+  "input": 2386,
+  "output": 253,
+  "seconds": 3
+ },
+ "cost_usd": 0.014604,
+ "answer": {
+  "kinds": {
+   "H1": "fund",
+   "H2": "fund",
+   "H3": "fund",
+   "H4": "fund",
+   "H5": "fund",
+   "H6": "person",
+   "H7": "growth_investor",
+   "H8": "fund",
+   "H9": "fund",
+   "H10": "fund",
+   "H11": "fund",
+   "H12": "person",
+   "H13": "growth_investor",
+   "H14": "fund",
+   "H15": "fund",
+   "H16": "fund",
+   "H17": "fund",
+   "H18": "fund",
+   "H19": "fund",
+   "H20": "fund"
+  },
+  "investors": [
+   {
+    "investor": "Vanaja Sundar Iyer",
+    "ids": [
+     "H7",
+     "H13"
+    ],
+    "how": "direct",
+    "note": "Name matches the listed investor exactly; H13 is a case variant of H7."
+   }
+  ]
+ }
+}

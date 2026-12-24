@@ -1,0 +1,48 @@
+{
+ "key": "METROPOLIS",
+ "stamp": "74a522101d454cd1fccd2f502ca654d6",
+ "model": "claude-opus-5-5",
+ "version": "2",
+ "asked_at": "2026-12-24T03:37:17",
+ "usage": {
+  "input": 5828,
+  "output": 1321,
+  "seconds": 12
+ },
+ "cost_usd": 0.049732,
+ "answer": {
+  "chief": {
+   "name": "Ameera Shah",
+   "role": "Chairperson and Whole-time Director",
+   "founder_or_promoter": true
+  },
+  "kind": "promoter_family_led",
+  "why": "Ameera Shah, a named promoter-group holder, is the executive (whole-time) Chairperson and leads the senior management. A professional Managing Director, Surendran Chemmenkotil, sits under her. The promoter group holds 47.82%, mostly through Metz Advisory LLP (29.75%) and two Shah family trusts (10.54% and 7.18%), so the family has a large stake in the business it runs. The sources do not call her the founder, and her direct personal holding is only 0.35%, so this is classed as promoter-family-led rather than founder-led.",
+  "evidence": [
+   {
+    "source": "T",
+    "quote": "MS. AMEERA SHAH – CHAIRPERSON AND WHOLETIME DIRECTOR"
+   },
+   {
+    "source": "T",
+    "quote": "Surendran Chemmenkotil, Managing Director"
+   },
+   {
+    "source": "S",
+    "quote": "promoter and promoter group: 47.82% of the shares"
+   },
+   {
+    "source": "S",
+    "quote": "promoter-group holder: Metz Advisory LLP (OthersIndianShareholders): 29.75%"
+   },
+   {
+    "source": "S",
+    "quote": "promoter-group holder: Duru Shah Family Trust (Duru Sushil Shah & Sushil Kanubhai Shah) (OthersIndianShareholders): 10.54%"
+   },
+   {
+    "source": "S",
+    "quote": "promoter-group holder: Ameera Sushil Shah (IndividualsOrHUF): 0.35%"
+   }
+  ]
+ }
+}

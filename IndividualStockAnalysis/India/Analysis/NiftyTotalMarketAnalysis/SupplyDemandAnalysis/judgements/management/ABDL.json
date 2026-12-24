@@ -1,0 +1,44 @@
+{
+ "key": "ABDL",
+ "stamp": "1bdae9a92c6410a539decaef383bd107",
+ "model": "claude-opus-5-5",
+ "version": "2",
+ "asked_at": "2026-12-24T03:37:26",
+ "usage": {
+  "input": 6065,
+  "output": 891,
+  "seconds": 8
+ },
+ "cost_usd": 0.04208,
+ "answer": {
+  "chief": {
+   "name": "Amar Sinha",
+   "role": "Managing Director",
+   "founder_or_promoter": false
+  },
+  "kind": "promoter_owned_professional_run",
+  "why": "The Chhabria promoter family owns 78.95% of ABDL, led by Bina Kishore Chhabria (56.24%) and Resham Chhabria J Hemdev (19.40%). But the sources show no family member in an executive role on the Q2 FY27 call. Day-to-day leadership sits with Managing Director Amar Sinha, hired from outside in April 2026, and Executive Deputy Chairman Shekhar Ramamurthy, neither of whom appears among the promoter-group holders. Key managerial personnel hold 0.00% of the shares, so the hired chief has no meaningful stake.",
+  "evidence": [
+   {
+    "source": "S",
+    "quote": "promoter and promoter group: 78.95% of the shares"
+   },
+   {
+    "source": "S",
+    "quote": "promoter-group holder: Bina Kishore Chhabria (IndividualsOrHUF): 56.24%"
+   },
+   {
+    "source": "S",
+    "quote": "key managerial personnel: 0.00% of the shares"
+   },
+   {
+    "source": "M",
+    "quote": "2026-04-02: MD — Amar Sinha (Managing Director & KMP); from external; after Alok Gupta"
+   },
+   {
+    "source": "T",
+    "quote": "MR. SHEKHAR RAMAMURTHY – EXECUTIVE DEPUTY CHAIRMAN"
+   }
+  ]
+ }
+}

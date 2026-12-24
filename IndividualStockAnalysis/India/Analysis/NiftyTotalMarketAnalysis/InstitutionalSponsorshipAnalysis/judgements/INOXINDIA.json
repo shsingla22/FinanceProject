@@ -1,0 +1,24 @@
+{
+ "key": "INOXINDIA",
+ "stamp": "b197d038061306688ecf81360fe152fa",
+ "model": "claude-opus-5-5",
+ "version": "1",
+ "asked_at": "2026-12-24T03:34:23",
+ "usage": {
+  "input": 2012,
+  "output": 65,
+  "seconds": 2
+ },
+ "cost_usd": 0.009347999999999999,
+ "answer": {
+  "kinds": {
+   "H1": "fund",
+   "H2": "fund",
+   "H3": "fund",
+   "H4": "fund",
+   "H5": "fund",
+   "H6": "fund"
+  },
+  "investors": []
+ }
+}

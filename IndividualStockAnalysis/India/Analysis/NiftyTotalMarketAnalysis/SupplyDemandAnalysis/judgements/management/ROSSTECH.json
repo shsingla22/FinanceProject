@@ -1,0 +1,48 @@
+{
+ "key": "ROSSTECH",
+ "stamp": "6ac34e61aeaf0a085d14a28b11dbfab2",
+ "model": "claude-opus-5-5",
+ "version": "2",
+ "asked_at": "2026-12-24T03:38:10",
+ "usage": {
+  "input": 5374,
+  "output": 886,
+  "seconds": 7
+ },
+ "cost_usd": 0.039216,
+ "answer": {
+  "chief": {
+   "name": "Rishab Mohan Gupta",
+   "role": "Managing Director",
+   "founder_or_promoter": true
+  },
+  "kind": "promoter_family_led",
+  "why": "The Managing Director, Rishab Mohan Gupta, belongs to the promoter group and personally holds 16.77% of the shares. The promoter group as a whole holds 69.90%, led by Harsh Mohan Gupta with 39.49%, so the Gupta family has a large amount of its own money in the company. The company also has a professional CEO (Senthil B.), but the promoter MD opened the earnings call and spoke for the company's strategy and capital raise, which shows the family runs it day to day. The sources do not say whether he is the founder.",
+  "evidence": [
+   {
+    "source": "S",
+    "quote": "promoter-group holder: Rishab Mohan Gupta (NonResidentIndividualsOrForeignIndividuals): 16.77%"
+   },
+   {
+    "source": "S",
+    "quote": "promoter and promoter group: 69.90% of the shares"
+   },
+   {
+    "source": "S",
+    "quote": "promoter-group holder: Harsh Mohan Gupta (IndividualsOrHUF): 39.49%"
+   },
+   {
+    "source": "T",
+    "quote": "I now hand the conference over to Mr. Rishab Mohan Gupta, Managing Director, for his"
+   },
+   {
+    "source": "T",
+    "quote": "Mr. Senthil B., Chief Executive Officer."
+   },
+   {
+    "source": "T",
+    "quote": "The company and its promoters have consciously focused on bringing reputed long-term institutional investors into Rossell Techsys"
+   }
+  ]
+ }
+}

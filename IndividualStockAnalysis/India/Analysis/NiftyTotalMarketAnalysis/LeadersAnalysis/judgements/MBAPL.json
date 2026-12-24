@@ -1,0 +1,25 @@
+{
+ "key": "MBAPL",
+ "stamp": "9e382d1f2c1ac7992d0a38906f242ae9",
+ "model": "claude-opus-5-5",
+ "version": "1",
+ "asked_at": "2026-12-24T03:34:28",
+ "usage": {
+  "input": 3553,
+  "output": 826,
+  "seconds": 7
+ },
+ "cost_usd": 0.030732000000000002,
+ "answer": {
+  "same_field": [
+   "KRISHANA",
+   "COROMANDEL",
+   "PARADEEP",
+   "FACT",
+   "GSFC"
+  ],
+  "leader": "MBAPL",
+  "verdict": "leader",
+  "why": "MBAPL leads its phosphatic-fertilizer peers (SSP, DAP and NPK makers) on quarterly EPS growth (+142.9% vs KRISHANA's +135.5%), annual EPS growth (+161.8% vs +108.2%) and sales growth (+58.9% vs +15.6%), and ties KRISHANA for the widest operating margin at 18.0%. KRISHANA is a close second, with a higher ROE (38.1% vs 31.4%) and a slightly stronger 52-week price gain (+144.2% vs +139.2%). Larger phosphate players COROMANDEL (-33.7% quarterly EPS, -7.6% price) and PARADEEP (-72.1% quarterly EPS, -6.7% price) look like sympathy stocks by comparison. RCF and NFL are excluded because they are mainly urea makers; FACT and GSFC are included because they make NP/NPK and DAP complex grades."
+ }
+}

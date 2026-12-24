@@ -1,0 +1,27 @@
+{
+ "as_of": "2026-12-15",
+ "S1": {
+  "companies": 10,
+  "missing": [],
+  "ok": true
+ },
+ "S2": {
+  "checked": 10,
+  "faults": [],
+  "ok": true
+ },
+ "S3": {
+  "quotes": 54,
+  "not_found": [],
+  "ok": true
+ },
+ "S4": {
+  "faults": [],
+  "ok": true
+ },
+ "S5": {
+  "faults": [],
+  "ok": true
+ },
+ "hard_failures": []
+}

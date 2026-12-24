@@ -1,0 +1,40 @@
+{
+ "key": "ACUTAAS",
+ "stamp": "b89f60756e511fdd07990f57ce89d43b",
+ "model": "claude-opus-5-5",
+ "version": "2",
+ "asked_at": "2026-12-24T03:38:02",
+ "usage": {
+  "input": 5918,
+  "output": 693,
+  "seconds": 7
+ },
+ "cost_usd": 0.037531999999999996,
+ "answer": {
+  "chief": {
+   "name": "Naresh Patel",
+   "role": "Chairman and Managing Director",
+   "founder_or_promoter": true
+  },
+  "kind": "promoter_family_led",
+  "why": "The company is run by Naresh Patel, who is Chairman and Managing Director and also the largest promoter-group holder, with 17.69% personally. The promoter group as a whole owns 32.66%, so the person running the business has a large amount of his own money in it. He also sets the growth targets himself, such as doubling CDMO revenue to Rs. 2,000 crore by FY2030 and building a new battery chemicals business, which is entrepreneurial rather than caretaker behaviour. The sources do not say he founded the company, so it is classed as promoter-led rather than founder-led.",
+  "evidence": [
+   {
+    "source": "T",
+    "quote": "MR. NARESH PATEL – CHAIRMAN AND MANAGING\nDIRECTOR, ACUTAAS CHEMICALS LIMITED"
+   },
+   {
+    "source": "S",
+    "quote": "promoter-group holder: Nareshkumar Ramjibhai Patel (IndividualsOrHUF): 17.69%"
+   },
+   {
+    "source": "S",
+    "quote": "promoter and promoter group: 32.66% of the shares"
+   },
+   {
+    "source": "T",
+    "quote": "the new target we had set is Rs. 2,000\ncrore by FY 2030"
+   }
+  ]
+ }
+}

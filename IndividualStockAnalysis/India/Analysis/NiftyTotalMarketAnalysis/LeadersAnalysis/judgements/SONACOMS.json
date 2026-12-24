@@ -1,0 +1,24 @@
+{
+ "key": "SONACOMS",
+ "stamp": "aa2ef7aa628acbd0e29ada05ffd3d2b4",
+ "model": "claude-opus-5-5",
+ "version": "1",
+ "asked_at": "2026-12-24T03:34:10",
+ "usage": {
+  "input": 4196,
+  "output": 767,
+  "seconds": 8
+ },
+ "cost_usd": 0.032124,
+ "answer": {
+  "same_field": [
+   "DIVGIITTS",
+   "RACLGEAR",
+   "SEDEMAC",
+   "ROLEXRINGS"
+  ],
+  "leader": "SEDEMAC",
+  "verdict": "follower",
+  "why": "SONACOMS makes driveline gears, differentials and EV traction motors and controllers. That puts it alongside DIVGIITTS (drivetrain and EV transmissions), RACLGEAR (transmission gears), ROLEXRINGS (gear blanks and ring gears) and SEDEMAC (motor control units and ECUs). SEDEMAC leads this group with +120.2% annual EPS growth, the highest ROE at 27.7%, +40.2% sales growth and a +133.5% price gain, and it ranks 2. SONACOMS has a strong +111.9% price move and a 23% margin, but its annual EPS growth of +6.4%, quarterly EPS growth of +28.8% and ROE of 11.2% are the weakest or near-weakest in the group, and it ranks 24. It is in the leader's space without matching the leader's profit gains, which makes it a sympathy stock."
+ }
+}

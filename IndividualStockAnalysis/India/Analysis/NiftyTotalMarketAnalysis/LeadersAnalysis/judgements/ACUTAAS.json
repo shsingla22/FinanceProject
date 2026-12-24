@@ -1,0 +1,23 @@
+{
+ "key": "ACUTAAS",
+ "stamp": "32246b17c3bd575ed8c01f18ccffb9e8",
+ "model": "claude-opus-5-5",
+ "version": "1",
+ "asked_at": "2026-12-24T03:35:17",
+ "usage": {
+  "input": 3818,
+  "output": 1278,
+  "seconds": 12
+ },
+ "cost_usd": 0.040832,
+ "answer": {
+  "same_field": [
+   "LAURUSLABS",
+   "DIVISLAB",
+   "SHILPAMED"
+  ],
+  "leader": "ACUTAAS",
+  "verdict": "leader",
+  "why": "ACUTAAS, LAURUSLABS, DIVISLAB and SHILPAMED all supply drug ingredients (intermediates or APIs) and CDMO work to generic and innovator drug companies. Among them ACUTAAS has the highest ROE (24.0% vs 18.2%, 16.2% and 9.8%), the second-widest margin (40% vs DIVISLAB's 43%) and near-top sales growth (+42.8% vs SHILPAMED's +43.0%), with strong EPS growth of +73.4% quarterly and +124.5% annual. LAURUSLABS is a very close co-leader: it has faster EPS growth (+126.3% and +147.9%) and a bigger price gain (+177.5% vs +149.1%), but lower ROE, margin and sales growth. DIVISLAB (+17.2% annual EPS, +105.3% price) and SHILPAMED (9.8% ROE, no annual EPS figure) trail and look like sympathy names."
+ }
+}

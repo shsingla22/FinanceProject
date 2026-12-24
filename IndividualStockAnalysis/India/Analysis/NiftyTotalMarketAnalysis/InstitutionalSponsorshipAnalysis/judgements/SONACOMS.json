@@ -1,0 +1,48 @@
+{
+ "key": "SONACOMS",
+ "stamp": "f431e5f1169c3de82b18d96e0ed727a3",
+ "model": "claude-opus-5-5",
+ "version": "1",
+ "asked_at": "2026-12-24T03:34:04",
+ "usage": {
+  "input": 2675,
+  "output": 313,
+  "seconds": 4
+ },
+ "cost_usd": 0.01696,
+ "answer": {
+  "kinds": {
+   "H1": "fund",
+   "H2": "fund",
+   "H3": "fund",
+   "H4": "fund",
+   "H5": "fund",
+   "H6": "fund",
+   "H7": "fund",
+   "H8": "fund",
+   "H9": "fund",
+   "H10": "fund",
+   "H11": "fund",
+   "H12": "fund",
+   "H13": "fund",
+   "H14": "fund",
+   "H15": "fund",
+   "H16": "fund",
+   "H17": "fund",
+   "H18": "fund",
+   "H19": "fund",
+   "H20": "fund",
+   "H21": "fund",
+   "H22": "fund",
+   "H23": "fund",
+   "H24": "fund",
+   "H25": "fund",
+   "H26": "fund",
+   "H27": "fund",
+   "H28": "fund",
+   "H29": "fund",
+   "H30": "fund"
+  },
+  "investors": []
+ }
+}

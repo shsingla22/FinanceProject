@@ -1,0 +1,48 @@
+{
+ "key": "INOXINDIA",
+ "stamp": "e8e5d756a5bd4c5a41e27d3e77dbd8d1",
+ "model": "claude-opus-5-5",
+ "version": "2",
+ "asked_at": "2026-12-24T03:37:36",
+ "usage": {
+  "input": 5691,
+  "output": 1015,
+  "seconds": 9
+ },
+ "cost_usd": 0.043064000000000005,
+ "answer": {
+  "chief": {
+   "name": "Deepak Acharya",
+   "role": "Chief Executive Officer",
+   "founder_or_promoter": false
+  },
+  "kind": "promoter_owned_professional_run",
+  "why": "The Jain promoter family controls 74.73% of the shares; Siddharth Jain alone holds 37.21% and Pavan Kumar Jain 16.39%. The Q2 FY27 earnings call was led by CEO Deepak Acharya, with CFO Pavan Logar and an IR head, and no Jain family member appeared in an executive role. Acharya is not among the listed promoter-group holders, and key managerial personnel together hold only 0.04%. So the promoters have their own money heavily at stake, but day-to-day leadership, as far as the sources show, sits with a hired chief who has little stake.",
+  "evidence": [
+   {
+    "source": "T",
+    "quote": "MR. DEEPAK ACHARYA – CHIEF EXECUTIVE OFFICER"
+   },
+   {
+    "source": "T",
+    "quote": "Today, we have with us from the management, Mr. Deepak Acharya, CEO; Mr. Pavan Logar, CFO; and Mr. Sunil Lavati, Head, Investor Relations."
+   },
+   {
+    "source": "S",
+    "quote": "promoter and promoter group: 74.73% of the shares"
+   },
+   {
+    "source": "S",
+    "quote": "promoter-group holder: SIDDHARTH JAIN (IndividualsOrHUF): 37.21%"
+   },
+   {
+    "source": "S",
+    "quote": "promoter-group holder: PAVAN KUMAR JAIN (IndividualsOrHUF): 16.39%"
+   },
+   {
+    "source": "S",
+    "quote": "key managerial personnel: 0.04% of the shares"
+   }
+  ]
+ }
+}

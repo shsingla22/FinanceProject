@@ -1,0 +1,23 @@
+{
+ "key": "LGEINDIA",
+ "stamp": "59550727c302ca842925851c84483091",
+ "model": "claude-opus-5-5",
+ "version": "1",
+ "asked_at": "2026-12-24T03:34:59",
+ "usage": {
+  "input": 3905,
+  "output": 794,
+  "seconds": 7
+ },
+ "cost_usd": 0.0315,
+ "answer": {
+  "same_field": [
+   "IFBIND",
+   "VOLTAS",
+   "BLUESTARCO"
+  ],
+  "leader": "LGEINDIA",
+  "verdict": "leader",
+  "why": "LGEINDIA competes with IFBIND (washing machines, refrigerators, ACs, microwaves), VOLTAS (room ACs) and BLUESTARCO (household ACs) for Indian appliance buyers. AMBER is excluded as a B2B contract maker and SYMPHONY as an air-cooler specialist. Among these peers LGEINDIA has the highest ROE (24.7% vs 16.3%, 15.7% and 5.8%), the widest operating margin (10.0% vs 7.0%, 5.0% and 3.2%) and the best 52-week price change (+12.7% vs +0.5%, -7.9% and -25.2%), and it still posts solid quarterly EPS growth (+25.6%) and sales growth (+19.5%). VOLTAS's +52.9% quarterly EPS comes with -55.3% annual EPS, BLUESTARCO's slightly higher +21.0% sales growth comes with -10.7% annual EPS, and LGEINDIA has no annual EPS figure, which leaves that one measure unconfirmed."
+ }
+}

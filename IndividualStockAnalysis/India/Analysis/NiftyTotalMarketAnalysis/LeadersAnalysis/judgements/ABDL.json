@@ -1,0 +1,24 @@
+{
+ "key": "ABDL",
+ "stamp": "f962eb0dd61e8e92075ec8c7e8811faf",
+ "model": "claude-opus-5-5",
+ "version": "1",
+ "asked_at": "2026-12-24T03:34:44",
+ "usage": {
+  "input": 3389,
+  "output": 783,
+  "seconds": 8
+ },
+ "cost_usd": 0.029216,
+ "answer": {
+  "same_field": [
+   "RADICO",
+   "UNITDSPR",
+   "TI",
+   "PICCADIL"
+  ],
+  "leader": "RADICO",
+  "verdict": "follower",
+  "why": "ABDL competes with RADICO, UNITDSPR and TI in Indian-made spirits, mainly whisky, sold through state channels, CSD and exports, and with PICCADIL in premium branded spirits. GMBREW (country liquor), UBL (beer), GLOBUSSPR (mostly bulk ENA and ethanol) and INDIAGLYCO (now chemicals) are excluded. RADICO leads on nearly every measure: quarterly EPS +66.4% vs ABDL's +11.3%, annual EPS +74.8% vs +17.1%, ROE 19.9% vs 14.2%, operating margin 20.0% vs 12.0%, sales +16.8% vs +16.0% and price +36.1% vs +29.5%. ABDL's sales growth and price action are respectable, but its earnings growth, ROE and margin trail the leader well behind, so it is a sympathy stock in RADICO's space rather than a co-leader."
+ }
+}

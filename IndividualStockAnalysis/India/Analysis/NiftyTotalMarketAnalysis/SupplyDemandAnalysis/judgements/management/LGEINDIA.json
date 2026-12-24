@@ -1,0 +1,40 @@
+{
+ "key": "LGEINDIA",
+ "stamp": "f10815cb8bc1a19f4975fc61183dacc3",
+ "model": "claude-opus-5-5",
+ "version": "2",
+ "asked_at": "2026-12-24T03:37:41",
+ "usage": {
+  "input": 6072,
+  "output": 407,
+  "seconds": 4
+ },
+ "cost_usd": 0.032428,
+ "answer": {
+  "chief": {
+   "name": "Hong Ju Jeon",
+   "role": "Managing Director",
+   "founder_or_promoter": false
+  },
+  "kind": "mnc_subsidiary",
+  "why": "LG Electronics Inc, a foreign parent, holds 85.00% of the shares as the promoter, and the public holds only 15.00%. The company is run by Managing Director Hong Ju Jeon, who is an appointee of the parent rather than a founder. Key managerial personnel hold 0.00% of the shares, so the people running it have no money of their own in it. This makes it a caretaker-style management of a foreign multinational's subsidiary, not an entrepreneurial one.",
+  "evidence": [
+   {
+    "source": "S",
+    "quote": "promoter-group holder: LG ELECTRONICS INC (OtherForeignShareholders): 85.00%"
+   },
+   {
+    "source": "S",
+    "quote": "key managerial personnel: 0.00% of the shares"
+   },
+   {
+    "source": "S",
+    "quote": "public: 15.00% of the shares"
+   },
+   {
+    "source": "T",
+    "quote": "MR. HONG JU JEON –MANAGING DIRECTOR– LG\nELECTRONICS INDIA LIMITED"
+   }
+  ]
+ }
+}

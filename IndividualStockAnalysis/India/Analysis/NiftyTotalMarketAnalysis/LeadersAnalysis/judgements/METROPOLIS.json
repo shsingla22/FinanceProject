@@ -1,0 +1,24 @@
+{
+ "key": "METROPOLIS",
+ "stamp": "c8a1a486f12f2e9e642de7ef5dfe1ab1",
+ "model": "claude-opus-5-5",
+ "version": "1",
+ "asked_at": "2026-12-24T03:34:36",
+ "usage": {
+  "input": 3109,
+  "output": 756,
+  "seconds": 7
+ },
+ "cost_usd": 0.027556,
+ "answer": {
+  "same_field": [
+   "VIJAYA",
+   "THYROCARE",
+   "SURAKSHA",
+   "LALPATHLAB"
+  ],
+  "leader": "VIJAYA",
+  "verdict": "follower",
+  "why": "VIJAYA leads the diagnostics group on the widest operating margin (44.0%), the strongest price action (+56.0%) and the second-best sales growth (+26.2%), while also posting solid earnings growth (+37.1% quarterly, +20.0% annual) and a 19.7% ROE. METROPOLIS does show strong earnings growth (+42.9% quarterly, +31.0% annual). However, it has the lowest operating margin (27.0%), the slowest sales growth (+15.9%) and the second-lowest ROE (13.4%) among its diagnostics peers. Its +29.3% price gain also trails VIJAYA (+56.0%) and LALPATHLAB (+42.1%), so it sits in the leader's space without matching its gains. KRSNAA is excluded because it serves government hospitals under PPP contracts, and NEPHROPLUS is excluded because it runs dialysis clinics, not diagnostics."
+ }
+}

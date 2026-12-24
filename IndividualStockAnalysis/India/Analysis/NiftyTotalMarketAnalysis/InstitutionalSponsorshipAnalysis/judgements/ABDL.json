@@ -1,0 +1,22 @@
+{
+ "key": "ABDL",
+ "stamp": "b36945ea55153ae32cc8f9436d6ea049",
+ "model": "claude-opus-5-5",
+ "version": "1",
+ "asked_at": "2026-12-24T03:34:20",
+ "usage": {
+  "input": 1932,
+  "output": 90,
+  "seconds": 2
+ },
+ "cost_usd": 0.009528,
+ "answer": {
+  "kinds": {
+   "H1": "fund",
+   "H2": "fund",
+   "H3": "fund",
+   "H4": "fund"
+  },
+  "investors": []
+ }
+}

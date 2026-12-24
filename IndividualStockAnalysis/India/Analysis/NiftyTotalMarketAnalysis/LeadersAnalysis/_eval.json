@@ -1,0 +1,32 @@
+{
+ "as_of": "2026-12-15",
+ "L1": {
+  "companies": 10,
+  "missing": [],
+  "ok": true
+ },
+ "L2": {
+  "checked": 10,
+  "faults": [],
+  "ok": true
+ },
+ "L3": {
+  "checked": 10,
+  "companies_ranked": 1214,
+  "faults": [],
+  "ok": true
+ },
+ "L4": {
+  "faults": [],
+  "ok": true
+ },
+ "L5": {
+  "market": {
+   "dd_from": "2026-01-02",
+   "dd_to": "2026-03-30",
+   "max_drawdown": 0.14817834764928006
+  },
+  "ok": true
+ },
+ "hard_failures": []
+}

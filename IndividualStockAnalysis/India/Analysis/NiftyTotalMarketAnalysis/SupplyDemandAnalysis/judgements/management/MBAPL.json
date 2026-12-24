@@ -1,0 +1,48 @@
+{
+ "key": "MBAPL",
+ "stamp": "abb6f3e6a158485b5bf81cbfa7e65b4d",
+ "model": "claude-opus-5-5",
+ "version": "2",
+ "asked_at": "2026-12-24T03:37:04",
+ "usage": {
+  "input": 5853,
+  "output": 929,
+  "seconds": 8
+ },
+ "cost_usd": 0.041992,
+ "answer": {
+  "chief": {
+   "name": "Pankaj Ostwal",
+   "role": "Managing Director",
+   "founder_or_promoter": true
+  },
+  "kind": "promoter_family_led",
+  "why": "The company is run day to day by Managing Director Pankaj Ostwal, who is listed as a promoter-group shareholder (0.90% personally, plus 0.28% through his HUF). The promoter group holds 71.38% in total, mostly through Ostwal Phoschem (India) Limited at 62.28%, and several other Ostwal family members are also promoter-group holders. The sources do not say whether he founded the company, so this is promoter-family management with a large family stake, not a confirmed founder-led company or a hired caretaker. Management also shows an entrepreneurial bent: it is building a large new Dhule complex and guiding to roughly ₹4,000 crore revenue by FY28.",
+  "evidence": [
+   {
+    "source": "T",
+    "quote": "From the senior management, we have with us today Mr. Pankaj Ostwal – Managing Director;"
+   },
+   {
+    "source": "S",
+    "quote": "promoter and promoter group: 71.38% of the shares"
+   },
+   {
+    "source": "S",
+    "quote": "promoter-group holder: OSTWAL PHOSCHEM (INDIA) LIMITED (OthersIndianShareholders): 62.28%"
+   },
+   {
+    "source": "S",
+    "quote": "promoter-group holder: PANKAJ OSTWAL (IndividualsOrHUF): 0.90%"
+   },
+   {
+    "source": "S",
+    "quote": "promoter-group holder: PANKAJ OSTWAL HUF . (IndividualsOrHUF): 0.28%"
+   },
+   {
+    "source": "B",
+    "quote": "Management puts their full-capacity revenue at about ₹2,000 crore and ₹600–700 crore, against trailing sales of ₹2,138 crore, and has kept its FY28 revenue guidance of about ₹4,000 crore."
+   }
+  ]
+ }
+}

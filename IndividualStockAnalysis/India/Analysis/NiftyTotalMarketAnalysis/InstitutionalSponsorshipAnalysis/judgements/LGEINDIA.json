@@ -1,0 +1,24 @@
+{
+ "key": "LGEINDIA",
+ "stamp": "6638a6cb0814ba4958c06441396b6af9",
+ "model": "claude-opus-5-5",
+ "version": "1",
+ "asked_at": "2026-12-24T03:34:26",
+ "usage": {
+  "input": 2043,
+  "output": 70,
+  "seconds": 2
+ },
+ "cost_usd": 0.009572,
+ "answer": {
+  "kinds": {
+   "H1": "fund",
+   "H2": "fund",
+   "H3": "fund",
+   "D1": "fund",
+   "D2": "trading_firm",
+   "D3": "promoter"
+  },
+  "investors": []
+ }
+}

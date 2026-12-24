@@ -1,0 +1,36 @@
+{
+ "key": "METROPOLIS",
+ "stamp": "337a4ac87aeb08e2ecbcf26002cd89e4",
+ "model": "claude-opus-5-5",
+ "version": "1",
+ "asked_at": "2026-12-24T03:34:17",
+ "usage": {
+  "input": 2310,
+  "output": 461,
+  "seconds": 5
+ },
+ "cost_usd": 0.018459999999999997,
+ "answer": {
+  "kinds": {
+   "H1": "fund",
+   "H2": "fund",
+   "H3": "fund",
+   "H4": "fund",
+   "H5": "fund",
+   "H6": "fund",
+   "H7": "fund",
+   "H8": "fund",
+   "H9": "fund",
+   "H10": "fund",
+   "H11": "fund",
+   "H12": "fund",
+   "H13": "company",
+   "D1": "fund",
+   "D2": "promoter",
+   "D3": "fund",
+   "D4": "promoter",
+   "D5": "trading_firm"
+  },
+  "investors": []
+ }
+}

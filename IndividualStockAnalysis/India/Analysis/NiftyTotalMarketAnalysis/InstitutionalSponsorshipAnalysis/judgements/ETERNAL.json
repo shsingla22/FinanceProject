@@ -1,0 +1,50 @@
+{
+ "key": "ETERNAL",
+ "stamp": "c5a59dd7d2ad6b3bece8525b6b9d94e1",
+ "model": "claude-opus-5-5",
+ "version": "1",
+ "asked_at": "2026-12-24T03:34:33",
+ "usage": {
+  "input": 2633,
+  "output": 630,
+  "seconds": 6
+ },
+ "cost_usd": 0.023132,
+ "answer": {
+  "kinds": {
+   "H1": "fund",
+   "H2": "fund",
+   "H3": "fund",
+   "H4": "fund",
+   "H5": "fund",
+   "H6": "fund",
+   "H7": "fund",
+   "H8": "fund",
+   "H9": "fund",
+   "H10": "fund",
+   "H11": "fund",
+   "H12": "fund",
+   "H13": "fund",
+   "H14": "fund",
+   "H15": "company",
+   "H16": "person",
+   "H17": "other",
+   "H18": "fund",
+   "H19": "fund",
+   "H20": "other",
+   "H21": "other",
+   "H22": "fund",
+   "H23": "fund",
+   "H24": "fund",
+   "H25": "fund",
+   "H26": "fund",
+   "H27": "fund",
+   "H28": "fund",
+   "D1": "trading_firm",
+   "D2": "trading_firm",
+   "D3": "trading_firm",
+   "D4": "trading_firm"
+  },
+  "investors": []
+ }
+}

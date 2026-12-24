@@ -1,0 +1,22 @@
+{
+ "key": "ROSSTECH",
+ "stamp": "f45f4a1f9d82591d63cf2a3ef158d8d6",
+ "model": "claude-opus-5-5",
+ "version": "1",
+ "asked_at": "2026-12-24T03:35:25",
+ "usage": {
+  "input": 3939,
+  "output": 721,
+  "seconds": 7
+ },
+ "cost_usd": 0.030175999999999998,
+ "answer": {
+  "same_field": [
+   "SIGMAADV",
+   "UNIMECH"
+  ],
+  "leader": "SIGMAADV",
+  "verdict": "follower",
+  "why": "ROSSTECH, SIGMAADV and UNIMECH all make parts for global aerospace OEMs (Boeing, Lockheed Martin, Rolls-Royce and engine makers) and earn mostly from exports. SIGMAADV leads on quarterly EPS growth (+293.0%), ROE (79.6%), sales growth (+2216.7%, though that likely reflects acquisitions) and 52-week price change (+438.6%). ROSSTECH's +70.7% quarterly EPS, 15.4% ROE, +47.5% sales and +144.8% price move are respectable but far behind. Its 13.8% operating margin is the lowest of the three, below UNIMECH's 40.0% and SIGMAADV's 21.0%, which makes ROSSTECH a follower in the leader's space."
+ }
+}

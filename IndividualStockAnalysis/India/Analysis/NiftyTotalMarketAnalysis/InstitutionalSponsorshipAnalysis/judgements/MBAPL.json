@@ -1,0 +1,28 @@
+{
+ "key": "MBAPL",
+ "stamp": "cdf77524f6976f2027f8bc80e231cafd",
+ "model": "claude-opus-5-5",
+ "version": "1",
+ "asked_at": "2026-12-24T03:34:11",
+ "usage": {
+  "input": 2069,
+  "output": 246,
+  "seconds": 3
+ },
+ "cost_usd": 0.013196000000000001,
+ "answer": {
+  "kinds": {
+   "H1": "company",
+   "H2": "company",
+   "H3": "company",
+   "H4": "person",
+   "H5": "person",
+   "H6": "person",
+   "H7": "other",
+   "H8": "company",
+   "D1": "company",
+   "D2": "company"
+  },
+  "investors": []
+ }
+}

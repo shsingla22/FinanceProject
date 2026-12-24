@@ -1,0 +1,28 @@
+{
+ "as_of": "2026-12-15",
+ "I1": {
+  "companies": 10,
+  "missing": [],
+  "ok": true
+ },
+ "I2": {
+  "checked": 10,
+  "faults": [],
+  "ok": true
+ },
+ "I3": {
+  "faults": [],
+  "ok": true
+ },
+ "I4": {
+  "found": 1,
+  "faults": [],
+  "ok": true
+ },
+ "I5": {
+  "deals": 21,
+  "faults": [],
+  "ok": true
+ },
+ "hard_failures": []
+}

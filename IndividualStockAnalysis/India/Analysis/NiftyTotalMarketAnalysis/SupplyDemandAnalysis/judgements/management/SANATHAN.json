@@ -1,0 +1,44 @@
+{
+ "key": "SANATHAN",
+ "stamp": "012c2a732bf4959df66f4174f525a102",
+ "model": "claude-opus-5-5",
+ "version": "2",
+ "asked_at": "2026-12-24T03:36:56",
+ "usage": {
+  "input": 5803,
+  "output": 490,
+  "seconds": 5
+ },
+ "cost_usd": 0.033012,
+ "answer": {
+  "chief": {
+   "name": "Paresh Dattani",
+   "role": "Chairman and Managing Director",
+   "founder_or_promoter": true
+  },
+  "kind": "promoter_family_led",
+  "why": "Paresh Dattani, a promoter-group shareholder, is Chairman and Managing Director, and family member Sammir Dattani is Executive Director, so the Dattani family runs the company day to day. The promoter and promoter group hold 78.58% of the shares, mostly through Dattani family trusts and individual family members, including 7.17% held directly by Paresh Vrajlal Dattani. The sources do not state that he founded the company, so it is classed as promoter-family-led rather than founder-led.",
+  "evidence": [
+   {
+    "source": "S",
+    "quote": "promoter and promoter group: 78.58% of the shares"
+   },
+   {
+    "source": "S",
+    "quote": "promoter-group holder: PARESH VRAJLAL DATTANI (IndividualsOrHUF): 7.17%"
+   },
+   {
+    "source": "S",
+    "quote": "promoter-group holder: SAMMIR DATTANI (IndividualsOrHUF): 0.43%"
+   },
+   {
+    "source": "T",
+    "quote": "MR. PARESH DATTANI – CHAIRMAN AND MANAGING\nDIRECTOR – SANATHAN TEXTILES LIMITED"
+   },
+   {
+    "source": "T",
+    "quote": "Mr. Sammir Dattani, the Executive Director"
+   }
+  ]
+ }
+}
