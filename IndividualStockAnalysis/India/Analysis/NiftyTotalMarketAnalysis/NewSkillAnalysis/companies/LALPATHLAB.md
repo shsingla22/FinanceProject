@@ -159,7 +159,7 @@ From the documents:
 - *call of 10 Nov 2026* — “The need for accurate, accredited, high-quality confirmatory diagnostics tests is only going to increase.”
 - *presentation of 4 Nov 2026* — “The organized diagnostics sector is also witnessing sustained consolidation, creating opportunities for scaled players with strong quality credentials and nationwide reach.”
 
-**Across the industry** (Healthcare Service Provider): of the 6 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Healthcare Service Provider): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

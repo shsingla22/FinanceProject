@@ -15,3 +15,6 @@ documents,filing:failed 6; filing:no-text 107; filing:read 42342; filing:skipped
 feed,157 rows read for BAJAJHCARE; 237994 filings on file,2026-12-20T02:03:38+00:00
 documents,"27 wanted, 0 on file, 27 to read",2026-12-20T02:03:39+00:00
 documents,filing:failed 6; filing:no-text 107; filing:read 42364; filing:skipped 392; presentation:no-text 9; presentation:read 3600; presentation:skipped 2; report:failed 4; report:no-text 56; report:read 2271; report:skipped 8; transcript:no-text 5; transcript:read 7511,2026-12-20T02:03:46+00:00
+feed,73 rows read for GAUDIUMIVF; 238067 filings on file,2026-12-24T04:41:38+00:00
+documents,"25 wanted, 0 on file, 25 to read",2026-12-24T04:41:40+00:00
+documents,filing:failed 6; filing:no-text 107; filing:read 42382; filing:skipped 393; presentation:no-text 9; presentation:read 3603; presentation:skipped 2; report:failed 4; report:no-text 56; report:read 2272; report:skipped 8; transcript:no-text 5; transcript:read 7513,2026-12-24T04:41:46+00:00

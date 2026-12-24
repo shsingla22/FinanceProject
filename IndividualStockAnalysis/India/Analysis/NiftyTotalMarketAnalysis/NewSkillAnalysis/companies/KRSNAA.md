@@ -202,7 +202,7 @@ From the documents:
 - *call of 11 Feb 2026* — “The Ministry of Health and Family Welfare allocation almost INR1 lakh crore, reflecting a stronger national commitment to healthcare infrastructure, preventive care and capacity building.”
 - *call of 14 Nov 2025* — “The competition intensity continues to increase. People are also looking PPP as a model.”
 
-**Across the industry** (Healthcare Service Provider): of the 6 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Healthcare Service Provider): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

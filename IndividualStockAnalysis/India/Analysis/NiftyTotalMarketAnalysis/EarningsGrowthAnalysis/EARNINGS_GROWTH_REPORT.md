@@ -2,7 +2,7 @@
 
 The Nifty Total Market's members and the rest of the 1,250 largest listed companies by market value (the *size list*), judged by the document *Earnings growth*: §1 big or accelerating quarterly earnings per share and sales, §2 big annual earnings growth and return on equity. **NTM** marks an index member, **Size** the size list.
 
-*As of 2026-12-15 · 1255 companies · 1255 with quarterly results to judge · the latest quarter on file: Sep 2026 for 1248, Jun 2026 for 7 · consolidated figures where the company reports them · every growth figure is against the same quarter (or year) a year earlier, as the document asks.*
+*As of 2026-12-15 · 1256 companies · 1256 with quarterly results to judge · the latest quarter on file: Sep 2026 for 1249, Jun 2026 for 7 · consolidated figures where the company reports them · every growth figure is against the same quarter (or year) a year earlier, as the document asks.*
 
 **A company qualifies** when every core rule passes: EPS up 25%+ in the latest quarter, also without one-offs; operating profit up; the operating margin not deteriorating; profit up at least as much as sales; sales up 20%+; no two quarters of major deceleration; at least one other strong company in its industry; EPS up in each of the last 3 years, compounding 25%+ a year, and the latest year's growth not dropped to half an earlier rate of 25%+; return on equity of 17%+; results not out of date — and the annual rules can be judged (four consecutive years of EPS, a balance sheet). Each company is also marked a growth stock, a cyclical or a turnaround, and its P/E is shown — never judged.
 
@@ -10,20 +10,20 @@ The Nifty Total Market's members and the rest of the 1,250 largest listed compan
 
 | | Companies |
 |---|---:|
-| With quarterly results to judge | 1255 |
+| With quarterly results to judge | 1256 |
 | EPS up 25%+ in the latest quarter (the document's minimum) | 584 |
 | EPS up 70%+ ("three out of 4 showed more than 70%") | 244 |
 | Sales up 20%+ | 663 |
 | EPS up in each of the last 3 years | 428 |
 | EPS compounding 25%+ a year over 3 years | 354 |
-| Return on equity 17%+ | 411 |
+| Return on equity 17%+ | 412 |
 | **Every core rule passes — qualify** | **27** (20 NTM, 7 Size) |
 | Fail exactly one core rule | 77 |
 | Both sales and earnings accelerating 3 quarters running ("hold on") | 37 |
 | Two quarters of major earnings deceleration | 201 |
 | Annual growth dropped to half an earlier rate of 25%+ (a red flag) | 226 |
-| Growth stocks · cyclicals · turnarounds · other | 271 · 255 · 146 · 583 |
-| With a P/E (a profit over the last four quarters) · at 25–50 times | 1126 · 362 |
+| Growth stocks · cyclicals · turnarounds · other | 271 · 255 · 146 · 584 |
+| With a P/E (a profit over the last four quarters) · at 25–50 times | 1126 · 363 |
 
 ## 1. Companies that pass every core rule
 
@@ -362,7 +362,7 @@ Industries by how many of their companies are strong now (EPS up 25%+ on sales u
 | Iron & Steel | 11 | 3 | +21.2% | JAIBALAJI, JSWSTEEL, SANDUMA |  |
 | E-Retail/ E-Commerce | 10 | 3 | +41.7% | ETERNAL, NYKAA, SHIPROCKET |  |
 | Personal Care | 9 | 3 | +11.8% | CUPID, HONASA, BAJAJCON |  |
-| Healthcare Service Provider | 7 | 3 | +32.8% | VIJAYA, NEPHROPLUS, SURAKSHA | [VIJAYA](companies/VIJAYA.md) |
+| Healthcare Service Provider | 8 | 3 | +28.5% | VIJAYA, NEPHROPLUS, SURAKSHA | [VIJAYA](companies/VIJAYA.md) |
 | Abrasives & Bearings | 6 | 3 | +27.0% | SKFINDUS, TIMKEN, WENDT |  |
 | Oil Exploration & Production | 6 | 3 | +222.5% | OIL, ONGC, ANTELOPUS |  |
 | Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO) | 5 | 3 | +29.5% | FSL, ONEPOINT, RPSGVENT |  |
@@ -382,9 +382,9 @@ The Nifty 500's closes on file run from 2020-01-01 to 2026-12-15 (7.0 years). A 
 | Kind | Companies | Strong latest quarter | Median EPS growth, latest quarter | Qualify | One core rule short | Median P/E |
 |---|---:|---:|---:|---:|---:|---:|
 | Growth | 271 | 80 (29.5%) | +18.9% | 17 | 33 | 27.2 |
-| Cyclical | 255 | 103 (40.4%) | +24.9% | 6 | 13 | 31.1 |
+| Cyclical | 255 | 103 (40.4%) | +24.9% | 6 | 13 | 30.9 |
 | Turnaround | 146 | 72 (49.3%) | +40.1% | 4 | 14 | 41.4 |
-| Other | 583 | 160 (27.4%) | +20.0% | 0 | 17 | 25.7 |
+| Other | 584 | 160 (27.4%) | +19.9% | 0 | 17 | 25.7 |
 
 **Of the 27 companies that qualify, 17 are growth stocks (63.0%), 6 cyclicals and 4 turnarounds** — the document's winners were three growth stocks in four.
 
@@ -457,7 +457,7 @@ The Nifty 500's closes on file run from 2020-01-01 to 2026-12-15 (7.0 years). A 
 
 ## 7. Weeding out the losers
 
-**"Insisting on 3 years of earnings growth will help weed out 80% of the stocks."** Of the 1177 companies with four consecutive years of EPS on file, 749 (63.6%) do not have EPS up in each of the last 3 years.
+**"Insisting on 3 years of earnings growth will help weed out 80% of the stocks."** Of the 1178 companies with four consecutive years of EPS on file, 750 (63.7%) do not have EPS up in each of the last 3 years.
 
 **"If the growth rates drop from the earlier rates that is a red flag. Example YoY annual growth of 30% if drops to 10-15%."** 226 companies grew EPS 25%+ a year over the two years before the latest and then half that rate or less, and under 25%, in the latest year. 4 of them pass every other core rule: [TARIL](companies/TARIL.md), [NATIONALUM](companies/NATIONALUM.md), [TINNARUBR](companies/TINNARUBR.md), [NDRAUTO](companies/NDRAUTO.md). Those that fail the fewest other rules:
 
@@ -512,11 +512,11 @@ The Nifty 500's closes on file run from 2020-01-01 to 2026-12-15 (7.0 years). A 
 | P/E | All companies | Strong latest quarter | Qualify |
 |---|---:|---:|---:|
 | Under 25 | 493 | 154 | 7 |
-| 25–50 — where most of the biggest winners began | 362 | 111 | 6 |
+| 25–50 — where most of the biggest winners began | 363 | 111 | 6 |
 | 50–60 | 65 | 32 | 3 |
-| 60–115 — where the winners' P/Es expanded to | 148 | 65 | 10 |
+| 60–115 — where the winners' P/Es expanded to | 147 | 65 | 10 |
 | Over 115 | 58 | 25 | 0 |
-| No P/E (a loss over four quarters, or too few quarters) | 129 | 28 | 1 |
+| No P/E (a loss over four quarters, or too few quarters) | 130 | 28 | 1 |
 
 **"If you were not willing to buy growth stocks at 25-50 times earnings, you automatically eliminated biggest winners."** Of the 26 qualifiers with a P/E, 19 trade at 25 times earnings or more: a limit of 25 would drop them.
 
@@ -524,9 +524,9 @@ The Nifty 500's closes on file run from 2020-01-01 to 2026-12-15 (7.0 years). A 
 
 | | Companies | Median P/E today | A year ago |
 |---|---:|---:|---:|
-| All companies | 1051 | 27.8 | 32.7 |
+| All companies | 1050 | 27.8 | 32.6 |
 | Growth stocks | 234 | 27.5 | 29.9 |
-| Cyclicals | 226 | 30.3 | 34.1 |
+| Cyclicals | 225 | 29.9 | 34.1 |
 | Turnarounds | 92 | 36.7 | 44.6 |
 | Other | 499 | 25.0 | 30.9 |
 | Companies that qualify | 25 | 53.7 | 52.3 |
@@ -618,7 +618,7 @@ The Nifty 500's closes on file run from 2020-01-01 to 2026-12-15 (7.0 years). A 
 | Industry | Companies with a P/E | Median P/E | The lowest | Its P/E | The reason — qualifies / fails |
 |---|---:|---:|---|---:|---|
 | Pharmaceuticals | 78 | 38.3 | [SPARC](companies/SPARC.md) — Sun Pharma Advanced Research Company Ltd. | 3.5 | fails eps latest, excl one offs, operations, pat vs sales, eps each year |
-| Auto Components & Equipments | 58 | 33.6 | [AUTOAXLES](companies/AUTOAXLES.md) — AUTOMOTIVE AXLES LIMITED | 12.6 | fails eps each year, roe, growth slowing |
+| Auto Components & Equipments | 57 | 32.7 | [AUTOAXLES](companies/AUTOAXLES.md) — AUTOMOTIVE AXLES LIMITED | 12.6 | fails eps each year, roe, growth slowing |
 | Civil Construction | 35 | 18.8 | [ASHOKA](companies/ASHOKA.md) — Ashoka Buildcon Ltd. | 4.7 | fails eps latest, excl one offs, operations, margin steady, pat vs sales, sales growth, decelerating |
 | Specialty Chemicals | 34 | 28.2 | [DDEVPLSTIK](companies/DDEVPLSTIK.md) — DDEV PLASTIKS IND LTD | 10.8 | fails eps latest, excl one offs, pat vs sales, annual growth, growth slowing |
 | Industrial Products | 30 | 64.0 | [PENIND](companies/PENIND.md) — PENNAR INDUSTRIES LTD | 16.6 | fails eps latest, excl one offs, sales growth, annual growth, roe |
@@ -653,29 +653,29 @@ The Nifty 500's closes on file run from 2020-01-01 to 2026-12-15 (7.0 years). A 
 | Cables - Electricals | 8 | 26.3 | [UNIVCABLES](companies/UNIVCABLES.md) — UNIVERSAL CABLES LTD | 16.1 | fails eps each year, annual growth, roe |
 | Fertilizers | 8 | 15.0 | [CHAMBLFERT](companies/CHAMBLFERT.md) — Chambal Fertilizers & Chemicals Ltd. | 7.3 | fails eps latest, excl one offs, pat vs sales, sales growth |
 | Garments & Apparels | 8 | 36.0 | [KKCL](companies/KKCL.md) — KEWAL KIRAN CLOTHING LTD | 16.0 | fails eps latest, excl one offs, sales growth, eps each year, annual growth, roe |
+| Healthcare Service Provider | 8 | 49.4 | [KRSNAA](companies/KRSNAA.md) — KRSNAA DIAGNOSTICS LTD | 16.8 | fails eps latest, excl one offs, margin steady, pat vs sales, decelerating, eps each year, annual growth, roe |
 | Other Agricultural Products | 8 | 16.5 | [TRUALT](companies/TRUALT.md) — TRUALT BIOENERGY LIMITED | 9.8 | fails group, eps each year, roe, growth slowing |
 | Packaging | 8 | 12.8 | [UFLEX](companies/UFLEX.md) — UFLEX LIMITED | 4.5 | fails eps each year, annual growth, roe |
 | Plastic Products - Industrial | 8 | 27.5 | [FINPIPE](companies/FINPIPE.md) — Finolex Industries Ltd. | 14.2 | fails eps latest, excl one offs, operations, margin steady, pat vs sales, decelerating, eps each year, roe, growth slowing |
-| Speciality Retail | 8 | 34.5 | [MANYAVAR](companies/MANYAVAR.md) — Vedant Fashions Ltd. | 30.5 | fails eps latest, excl one offs, operations, margin steady, pat vs sales, sales growth, eps each year, annual growth |
 | … and 70 more industries | | | | | |
 
 ## 9. Why companies fail — each core rule
 
-Of the 1255 companies with results (a company can fail several):
+Of the 1256 companies with results (a company can fail several):
 
 | Rule | Fails | Cannot be judged |
 |---|---:|---:|
 | fresh: The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | 0 | 0 |
-| eps latest: Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last | 671 | 0 |
-| excl one offs: Focus on profit after tax per share, and eliminate any one-offs from the earnings (look at the operations earn | 686 | 0 |
-| operations: Eliminate one-offs: look at the operations earnings as well (operating profit, before other income). (Core: op | 304 | 0 |
-| margin steady: Deteriorating profit margin is a red flag and should be avoided (operating profit margin). | 368 | 0 |
-| pat vs sales: The PAT should at least increase as much as the sales (the PAT margin should not fall). | 603 | 0 |
-| sales growth: Insist on sales growth and also earnings growth (Waste Management: earnings up 75% on sales up 5%; the stock f | 592 | 0 |
+| eps latest: Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last | 672 | 0 |
+| excl one offs: Focus on profit after tax per share, and eliminate any one-offs from the earnings (look at the operations earn | 687 | 0 |
+| operations: Eliminate one-offs: look at the operations earnings as well (operating profit, before other income). (Core: op | 305 | 0 |
+| margin steady: Deteriorating profit margin is a red flag and should be avoided (operating profit margin). | 369 | 0 |
+| pat vs sales: The PAT should at least increase as much as the sales (the PAT margin should not fall). | 604 | 0 |
+| sales growth: Insist on sales growth and also earnings growth (Waste Management: earnings up 75% on sales up 5%; the stock f | 593 | 0 |
 | decelerating: 2 quarters of major earnings deceleration can be trouble (growing at 50% and suddenly 15%) — but wait for 2 qu | 201 | 51 |
 | group: Check the earnings of other companies in the industry group: if you can't find at least one other impressive s | 211 | 2 |
-| eps each year: Look for earnings per share that have increased in each of the last 3 years (not a flash in the pan). | 749 | 78 |
-| annual growth: Select stocks with 25–50% and higher annual earnings growth rate (the median of outstanding stocks at their ea | 734 | 130 |
+| eps each year: Look for earnings per share that have increased in each of the last 3 years (not a flash in the pan). | 750 | 78 |
+| annual growth: Select stocks with 25–50% and higher annual earnings growth rate (the median of outstanding stocks at their ea | 735 | 130 |
 | roe: Look for big return on equity: all the really great stocks had ROE of at least 17%. | 842 | 2 |
 | growth slowing: A growth stock of the previous cycle might not remain a growth stock of this cycle: if the growth rates drop f | 226 | 236 |
 
@@ -905,7 +905,7 @@ Of the 1255 companies with results (a company can fail several):
 | [BOROLTD](companies/BOROLTD.md) — BOROSIL LIMITED | Size | Houseware | other | Sep 2026 | +40.5% | +7.6% | +11.3% | 8.8% | 46.3 | fails sales growth, group, annual growth, roe |
 | [BORORENEW](companies/BORORENEW.md) — Borosil Renewables Ltd. | NTM | Glass - Industrial | turnaround | Sep 2026 | +136.4% | +4.7% | +19.9% | 10.3% | 13.6 | fails operations, margin steady, sales growth, eps each year, annual growth, roe |
 | [BOSCH-HCIL](companies/BOSCH-HCIL.md) — BOSCH HOME COMFRT IND LTD | Size | Household Appliances | other | Sep 2026 | a loss now | +16.3% | — | -0.5% | 525.5 | fails eps latest, excl one offs, operations, pat vs sales, sales growth, eps each year, annual growth, roe |
-| [BOSCHLTD](companies/BOSCHLTD.md) — Bosch Ltd. | NTM | Auto Components & Equipments | cyclical | Sep 2026 | +18.6% | +28.2% | +18.3% | 19.4% | 64.3 | fails eps latest, excl one offs, pat vs sales, decelerating, eps each year, annual growth, growth slowing |
+| [BOSCHLTD](companies/BOSCHLTD.md) — Bosch Ltd. | NTM | Auto Components & Equipments | cyclical | Sep 2026 | +18.6% | +28.2% | +18.3% | 19.4% | — | fails eps latest, excl one offs, pat vs sales, decelerating, eps each year, annual growth, growth slowing |
 | [BPCL](companies/BPCL.md) — Bharat Petroleum Corporation Ltd. | NTM | Refineries & Marketing | growth | Sep 2026 | -21.4% | +42.1% | +129.8% | 28.5% | 9.3 | fails eps latest, excl one offs, operations, margin steady, pat vs sales, decelerating, eps each year |
 | [BRIGADE](companies/BRIGADE.md) — Brigade Enterprises Ltd. | NTM | Residential, Commercial Projects | growth | Sep 2026 | +19.1% | -13.5% | +27.8% | 10.3% | 27.2 | fails eps latest, excl one offs, sales growth, eps each year, roe, growth slowing |
 | [BRIGHOTEL](companies/BRIGHOTEL.md) — BRIGADE HOTEL VENTURE LTD | Size | Hotels & Resorts | turnaround | Sep 2026 | +116.7% | +9.5% | — | 11.1% | 25.4 | fails sales growth, eps each year, roe |
@@ -1097,6 +1097,7 @@ Of the 1255 companies with results (a company can fail several):
 | [GANESHHOU](companies/GANESHHOU.md) — GANESH HOUSING LIMITED | Size | Residential, Commercial Projects | growth | Sep 2026 | -38.1% | -30.5% | +45.8% | 16.0% | 22.3 | fails eps latest, excl one offs, operations, margin steady, pat vs sales, sales growth, eps each year, roe, growth slowing |
 | [GARFIBRES](companies/GARFIBRES.md) — GARWARE TECH FIBRES LTD | Size | Other Textile Products | other | Sep 2026 | +86.3% | +33.0% | +5.8% | 15.3% | 28.7 | fails eps each year, annual growth, roe |
 | [GATEWAY](companies/GATEWAY.md) — GATEWAY DISTRIPARKS LTD | Size | Logistics Solution Provider | other | Sep 2026 | -13.4% | +2.3% | +2.2% | 11.4% | 11.6 | fails eps latest, excl one offs, pat vs sales, sales growth, eps each year, annual growth, roe |
+| [GAUDIUMIVF](companies/GAUDIUMIVF.md) — Gaudium IVF and Women Health Limited | Size | Healthcare Service Provider | other | Sep 2026 | -15.7% | +17.9% | +15.2% | 24.6% | 28.8 | fails eps latest, excl one offs, operations, margin steady, pat vs sales, sales growth, eps each year, annual growth |
 | [GENESYS](companies/GENESYS.md) — GENESYS INTL CORPN LTD | Size | IT Enabled Services | other | Sep 2026 | -51.0% | +14.3% | +15.6% | 5.2% | 40.0 | fails eps latest, excl one offs, operations, margin steady, pat vs sales, sales growth, eps each year, annual growth, roe, growth slowing |
 | [GENUSPOWER](companies/GENUSPOWER.md) — GENUS POWER INFRASTRU LTD | Size | Other Electrical Equipment | growth | Sep 2026 | +10.9% | -1.4% | +159.0% | 29.0% | 11.1 | fails eps latest, excl one offs, operations, sales growth |
 | [GEOJITFSL](companies/GEOJITFSL.md) — GEOJIT FINANCIAL SER L | Size | Stockbroking & Allied | other | Sep 2026 | -26.3% | +2.5% | -7.7% | 6.8% | 30.1 | fails eps latest, excl one offs, operations, pat vs sales, sales growth, eps each year, annual growth, roe, growth slowing |

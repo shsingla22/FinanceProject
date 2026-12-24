@@ -1,6 +1,6 @@
 # What is new — company by company
 
-**1,255 companies** (the Nifty Total Market and the 1,250 largest by market value), judged on **15 Dec 2026**. **1,251 were read by claude-opus-5-5 (962) and claude-fable-5-2 (289)**: every call transcript of the last year, the two latest presentations and the year's filings of each — to find what is genuinely new and how much it can add to the business. Built from *New*: "It takes something new to produce a startling advance in the price of a stock."
+**1,256 companies** (the Nifty Total Market and the 1,250 largest by market value), judged on **15 Dec 2026**. **1,252 were read by claude-opus-5-5 (963) and claude-fable-5-2 (289)**: every call transcript of the last year, the two latest presentations and the year's filings of each — to find what is genuinely new and how much it can add to the business. Built from *New*: "It takes something new to produce a startling advance in the price of a stock."
 
 The findings come first; the rating is at the end and is built from them.
 
@@ -8,15 +8,15 @@ The findings come first; the rating is at the end and is built from them.
 
 |  | Count |
 |---|---:|
-| Companies read | 1,251 |
-| … with at least one new thing | 1,236 |
-| … with a new thing that can reach 10% or more of sales | 797 |
-| … entering a business new to the company | 868 |
-| New things in all | 7,764 — new product 1876, new business line 1634, new capacity 1310, new geography 785, new kind of customer 577, acquisition 522, new technology 519, partnership 374, order win 167 |
+| Companies read | 1,252 |
+| … with at least one new thing | 1,237 |
+| … with a new thing that can reach 10% or more of sales | 798 |
+| … entering a business new to the company | 869 |
+| New things in all | 7,769 — new product 1876, new business line 1635, new capacity 1310, new geography 787, new kind of customer 578, acquisition 522, new technology 520, partnership 374, order win 167 |
 | Companies with a stated order book | 264 |
 | Orders named; and those 5% or more of a year's sales | 3,059; 716 |
-| Joint ventures, partnerships, tie-ups and acquisitions | 4,046 |
-| Companies with a strong condition working for them | 545 |
+| Joint ventures, partnerships, tie-ups and acquisitions | 4,050 |
+| Companies with a strong condition working for them | 546 |
 
 ## 2. The largest new things
 
@@ -2039,7 +2039,7 @@ By industry: of the companies read, the share with a condition working for them 
 | Financial Technology (Fintech) | 8 | 100% | A merchant fee (MDR) is being introduced on UPI merchant payments above ₹2,000; it was postponed from 15 … (PAYTM); Wider RFID adoption as tags and hardware get cheaper and early deployments show results (STYL) |
 | Gems, Jewellery And Watches | 21 | 100% | Shift of jewellery buying from unorganised to organised jewellers, which the company says is driving its … (KALYANKJIL); High gold prices are pushing buyers from 22-karat to 18, 14 and 9-karat and to lighter pieces, which suits … (SKYGOLD); Steep rises in gold and silver prices lifted FY26 rupee revenue and EBITDA. (THANGAMAYL) |
 | General Insurance | 6 | 100% | Record vehicle sales after the September 2025 GST cut are lifting motor premium. Industry motor premium grew … (ICICIGI); The GST exemption on health insurance has lowered retail premiums and lifted demand. Industry retail health … (NIVABUPA); Retail health insurance became GST-exempt in September 2025. This lifted demand sharply, especially from … (STARHEALTH) |
-| Healthcare Service Provider | 7 | 100% | Rising awareness of preventive health, including in Tier-2 and Tier-3 towns, is driving demand for wellness … (VIJAYA) |
+| Healthcare Service Provider | 8 | 100% | Rising awareness of preventive health, including in Tier-2 and Tier-3 towns, is driving demand for wellness … (VIJAYA); Very low IVF penetration relative to the number of infertile couples in India. (GAUDIUMIVF) |
 | Heavy Electrical Equipment | 30 | 100% | Data-centre and AI infrastructure build-out in India is driving switchgear, UPS and drive orders, with fast … (ABB); A large multi-year transmission build-out is under way, with planned spending through 2032 (ATLANTAELE); Power demand, including from data centres, is driving strong gas turbine orders at Azad's OEM customers (AZAD) |
 | IT Enabled Services | 21 | 100% | Hyperscaler AI capex is surging, driving large data-centre build-outs in the US (BBOX); Aircraft volume growth driving aerospace aftermarket and lifecycle work (CYIENT); Client technology spending is moving toward AI infrastructure, silicon, cloud and data centers. This benefits … (LTTS) |
 | Industrial Gases | 4 | 100% | A global helium shortage has lifted helium prices to about ₹3,000-4,000/kg from about ₹800-900 earlier. (STALLION); Government-sponsored Bulk Drug Parks and PM MITRA textile parks want plug-and-play common steam, generating … (STEAMHOUSE) |
@@ -2227,7 +2227,7 @@ From the ManagementChange skill (its run of 17 Dec 2026, the year to 17 Dec 2026
 | [Siemens Ltd.](companies/SIEMENS.md) | SIEMENS | a promoter's exit |  | Siemens Energy Holding B.V. | 9 Dec 2025 |
 | [Sun Pharmaceutical Industries Ltd.](companies/SUNPHARMA.md) | SUNPHARMA | a promoter's exit |  | Sudhir, Raksha and Krishna Valia | 14 May 2026 |
 
-For the 503 companies that skill does not follow, this skill's own reading of filings finds a new chief executive or an open offer at 62: [ALEMBICLTD](companies/ALEMBICLTD.md), [ARVSMART](companies/ARVSMART.md), [ASTRAZEN](companies/ASTRAZEN.md), [BLISSGVS](companies/BLISSGVS.md), [BOSCH-HCIL](companies/BOSCH-HCIL.md), [BUILDPRO](companies/BUILDPRO.md), [CEIGALL](companies/CEIGALL.md), [CYIENTDLM](companies/CYIENTDLM.md), [DCAL](companies/DCAL.md), [DIAMONDYD](companies/DIAMONDYD.md), [EASEMYTRIP](companies/EASEMYTRIP.md), [FMGOETZE](companies/FMGOETZE.md), [FOSECOIND](companies/FOSECOIND.md), [GEOJITFSL](companies/GEOJITFSL.md), [GUJALKALI](companies/GUJALKALI.md), [GUJENERGY](companies/GUJENERGY.md), [GUJTHEM](companies/GUJTHEM.md), [HATHWAY](companies/HATHWAY.md), [HGS](companies/HGS.md), [HINDOILEXP](companies/HINDOILEXP.md), [HIRECT](companies/HIRECT.md), [HUHTAMAKI](companies/HUHTAMAKI.md), [IBULLSLTD](companies/IBULLSLTD.md), [IGPL](companies/IGPL.md), [INDOSTAR](companies/INDOSTAR.md), [INDOTECH](companies/INDOTECH.md), [ITDC](companies/ITDC.md), [JTEKTINDIA](companies/JTEKTINDIA.md), [KICL](companies/KICL.md), [KINGFA](companies/KINGFA.md), [KIRLOSIND](companies/KIRLOSIND.md), [KOLTEPATIL](companies/KOLTEPATIL.md), [KSHINTL](companies/KSHINTL.md), [KWIL](companies/KWIL.md), [MAHLOG](companies/MAHLOG.md), [MAITHANALL](companies/MAITHANALL.md), [MENONBE](companies/MENONBE.md), [NACLIND](companies/NACLIND.md), [NIBE](companies/NIBE.md), [NUCLEUS](companies/NUCLEUS.md), [PREMEXPLN](companies/PREMEXPLN.md), [PROTEAN](companies/PROTEAN.md), [RPGLIFE](companies/RPGLIFE.md), [SCILAL](companies/SCILAL.md), [SGFIN](companies/SGFIN.md), [SINDHUTRAD](companies/SINDHUTRAD.md), [SOLARA](companies/SOLARA.md), [SPORTKING](companies/SPORTKING.md), [STLNETWORK](companies/STLNETWORK.md), [STYLAMIND](companies/STYLAMIND.md), [SUNFLAG](companies/SUNFLAG.md), [TBZ](companies/TBZ.md), [TCI](companies/TCI.md), [TCPLPACK](companies/TCPLPACK.md), [TEAMLEASE](companies/TEAMLEASE.md), [UFBL](companies/UFBL.md), [UNIPARTS](companies/UNIPARTS.md), [VEEDOL](companies/VEEDOL.md), [VESUVIUS](companies/VESUVIUS.md), [VSTIND](companies/VSTIND.md), [WENDT](companies/WENDT.md), [WINDMACHIN](companies/WINDMACHIN.md).
+For the 504 companies that skill does not follow, this skill's own reading of filings finds a new chief executive or an open offer at 62: [ALEMBICLTD](companies/ALEMBICLTD.md), [ARVSMART](companies/ARVSMART.md), [ASTRAZEN](companies/ASTRAZEN.md), [BLISSGVS](companies/BLISSGVS.md), [BOSCH-HCIL](companies/BOSCH-HCIL.md), [BUILDPRO](companies/BUILDPRO.md), [CEIGALL](companies/CEIGALL.md), [CYIENTDLM](companies/CYIENTDLM.md), [DCAL](companies/DCAL.md), [DIAMONDYD](companies/DIAMONDYD.md), [EASEMYTRIP](companies/EASEMYTRIP.md), [FMGOETZE](companies/FMGOETZE.md), [FOSECOIND](companies/FOSECOIND.md), [GEOJITFSL](companies/GEOJITFSL.md), [GUJALKALI](companies/GUJALKALI.md), [GUJENERGY](companies/GUJENERGY.md), [GUJTHEM](companies/GUJTHEM.md), [HATHWAY](companies/HATHWAY.md), [HGS](companies/HGS.md), [HINDOILEXP](companies/HINDOILEXP.md), [HIRECT](companies/HIRECT.md), [HUHTAMAKI](companies/HUHTAMAKI.md), [IBULLSLTD](companies/IBULLSLTD.md), [IGPL](companies/IGPL.md), [INDOSTAR](companies/INDOSTAR.md), [INDOTECH](companies/INDOTECH.md), [ITDC](companies/ITDC.md), [JTEKTINDIA](companies/JTEKTINDIA.md), [KICL](companies/KICL.md), [KINGFA](companies/KINGFA.md), [KIRLOSIND](companies/KIRLOSIND.md), [KOLTEPATIL](companies/KOLTEPATIL.md), [KSHINTL](companies/KSHINTL.md), [KWIL](companies/KWIL.md), [MAHLOG](companies/MAHLOG.md), [MAITHANALL](companies/MAITHANALL.md), [MENONBE](companies/MENONBE.md), [NACLIND](companies/NACLIND.md), [NIBE](companies/NIBE.md), [NUCLEUS](companies/NUCLEUS.md), [PREMEXPLN](companies/PREMEXPLN.md), [PROTEAN](companies/PROTEAN.md), [RPGLIFE](companies/RPGLIFE.md), [SCILAL](companies/SCILAL.md), [SGFIN](companies/SGFIN.md), [SINDHUTRAD](companies/SINDHUTRAD.md), [SOLARA](companies/SOLARA.md), [SPORTKING](companies/SPORTKING.md), [STLNETWORK](companies/STLNETWORK.md), [STYLAMIND](companies/STYLAMIND.md), [SUNFLAG](companies/SUNFLAG.md), [TBZ](companies/TBZ.md), [TCI](companies/TCI.md), [TCPLPACK](companies/TCPLPACK.md), [TEAMLEASE](companies/TEAMLEASE.md), [UFBL](companies/UFBL.md), [UNIPARTS](companies/UNIPARTS.md), [VEEDOL](companies/VEEDOL.md), [VESUVIUS](companies/VESUVIUS.md), [VSTIND](companies/VSTIND.md), [WENDT](companies/WENDT.md), [WINDMACHIN](companies/WINDMACHIN.md).
 
 ## 9. The ratings
 
@@ -2240,7 +2240,7 @@ For the 503 companies that skill does not follow, this skill's own reading of fi
 | B+ | 65+ | 87 |
 | B | 55+ | 265 |
 | C | 40+ | 550 |
-| D | 25+ | 281 |
+| D | 25+ | 282 |
 | E | under 25 | 68 |
 
 ### 9.2 The 50 highest rated
@@ -2323,8 +2323,8 @@ A recent breakout from a base that passes every core rule, or such a base still 
 
 ## 10. What was read, and how far to trust it
 
-- **1,251 companies read** by claude-opus-5-5 (962) and claude-fable-5-2 (289) (prompt version 3): 4,299 call transcripts, 1,860 presentations, 181 annual reports (their openings, for companies with no call or presentation on file) and 56,071 filings of the year, 34,004 of them with the letter opened. 4 companies were not read.
-- **Every quote was looked for again in its document.** Of 31,092 quotes: 30,922 found word for word, 26 found with small differences, 2 found in another of the company's documents, **142 not found**. An item with no quote found is dropped: 84 items were (industry 29, new 10, order_book 5, orders 25, partnerships 15).
+- **1,252 companies read** by claude-opus-5-5 (963) and claude-fable-5-2 (289) (prompt version 3): 4,301 call transcripts, 1,862 presentations, 181 annual reports (their openings, for companies with no call or presentation on file) and 56,100 filings of the year, 34,022 of them with the letter opened. 4 companies were not read.
+- **Every quote was looked for again in its document.** Of 31,112 quotes: 30,942 found word for word, 26 found with small differences, 2 found in another of the company's documents, **142 not found**. An item with no quote found is dropped: 84 items were (industry 29, new 10, order_book 5, orders 25, partnerships 15).
 - **The facts are the documents'; the judgements are the model's.** That a business exists, what was said of it and the figures given are checked against the documents. How large it *can become*, how far along it is and how new it is are the model's reading of those documents — reasoned from stated revenue, order books, capacity and targets, with the reasoning printed beside each — and can be wrong. Management's own targets are management's.
 - **Only what the company filed with NSE as text.** A call held but not filed, a scanned PDF, or news that reached the press but not the exchange is not here. Nothing from outside the documents is used.
 - Sales are the reported results of the last four quarters; bases, pivots and highs are the ChartPattern skill's; management changes are the ManagementChange skill's.
@@ -2722,6 +2722,7 @@ Every number is in `config.py`. The document gives none: it says what to look fo
 | [GANESH HOUSING LIMITED](companies/GANESHHOU.md) | GANESHHOU | D 35 | 80 | 0 | 62 | 0 | 0 | Million Minds Tower 1 – office leasing (annuity rental) business (first orders); Million Minds Phase 2 (Tower 2) – second rental office tower (being built) |
 | [GARWARE TECH FIBRES LTD](companies/GARFIBRES.md) | GARFIBRES | D 39 | 28 | 50 | 76 | 16 | 0 | Geosynthetics push into landfill and ash-pond lining, rockfall protection and exports (growing fast); an appointment to the chief executive's seat |
 | [GATEWAY DISTRIPARKS LTD](companies/GATEWAY.md) | GATEWAY | B 58 | 100 | 50 | 62 | 0 | 82 | Snowman Logistics cold chain consolidated as subsidiary (already significant); Domestic container rail business (launched, still small); an appointment to the chief executive's seat |
+| [Gaudium IVF and Women Health Limited](companies/GAUDIUMIVF.md) | GAUDIUMIVF | D 39 | 43 | 0 | 100 | 0 | — | IPO-funded rollout of 19 new IVF hubs into new cities (launched, still small); IVF insurance product with Care Health Insurance and Carepay (launched, still small); industry: Very low IVF penetration … |
 | [GENESYS INTL CORPN LTD](companies/GENESYS.md) | GENESYS | D 38 | 64 | 50 | 76 | 0 | 0 | Climate-resilience and environmental geospatial services (being built); Saudi Arabia subsidiary (Genesys Middle East) (launched, still small); an appointment to the chief executive's seat |
 | [GENUS POWER INFRASTRU LTD](companies/GENUSPOWER.md) | GENUSPOWER | C 42 | 95 | 25 | 62 | 0 | 0 | Recurring operation & maintenance (O&M) revenue from installed AMISP meters (growing fast); Smart gas meters (first orders) |
 | [GEOJIT FINANCIAL SER L](companies/GEOJITFSL.md) | GEOJITFSL | C 50 | 90 | 100 | 62 | 0 | 0 | Insurance distribution scale-up, including health insurance (already significant); Geojit Yield Plus Category III AIF and the scaled-up in-house PMS (asset management) (growing fast); a new chief … |

@@ -164,7 +164,7 @@ From the documents:
 - *call of 12 Nov 2026* — “Harsh, we do not expect any price increase to be coming in there because this price also increased probably close to a decade, after close to a decade.”
 - *call of 12 Nov 2026* — “pharmacy products account for less than 1% of our overall revenue, and we do not make much margins on that small base.”
 
-**Across the industry** (Healthcare Service Provider): of the 6 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Healthcare Service Provider): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

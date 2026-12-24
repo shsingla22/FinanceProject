@@ -168,7 +168,7 @@ From the documents:
 - *call of 19 Nov 2026* — “See, Q3 is always a muted quarter for the whole industry.”
 - *call of 14 Nov 2025* — “Yes, we do see a reduction.”
 
-**Across the industry** (Healthcare Service Provider): of the 6 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Healthcare Service Provider): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

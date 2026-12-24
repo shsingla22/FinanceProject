@@ -157,7 +157,7 @@ From the documents:
 - *call of 10 Nov 2026* — “We estimate a rollout of this in quarter 4 for part of the business.”
 - *call of 10 Nov 2026* — “It's also worth noting that we delivered this growth in a quarter where the monsoon was one of the weakest in over 2 decades, with rainfall about 13% below normal and highly uneven across regions.”
 
-**Across the industry** (Healthcare Service Provider): of the 6 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Healthcare Service Provider): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

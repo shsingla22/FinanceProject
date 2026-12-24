@@ -141,7 +141,7 @@ From the documents:
 - *call of 2 Feb 2026* — “We haven't seen the uptick that we thought we would see on GLP, right?”
 - *call of 2 Feb 2026* — “See, the market grows at 10%, right, 10%, 11%.”
 
-**Across the industry** (Healthcare Service Provider): of the 6 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Healthcare Service Provider): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

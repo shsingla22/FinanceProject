@@ -1,19 +1,19 @@
 {
  "as_of": "2026-12-15",
  "N1": {
-  "companies": 1255,
-  "pages": 1255,
+  "companies": 1256,
+  "pages": 1256,
   "faults": [],
   "ok": true
  },
  "N2": {
-  "checked": 1255,
+  "checked": 1256,
   "faults": [],
   "n_faults": 0,
   "ok": true
  },
  "N3": {
-  "quotes": 31214,
+  "quotes": 31234,
   "not_found": [],
   "n_not_found": 0,
   "not_in_reading": [],
@@ -39,7 +39,7 @@
   "ok": true
  },
  "N7": {
-  "checked": 1255,
+  "checked": 1256,
   "faults": [],
   "n_faults": 0,
   "ok": true
@@ -51,11 +51,11 @@
   "ok": true
  },
  "N9": {
-  "read": 1251,
+  "read": 1252,
   "not_read": 4,
   "failed_last_try": [],
   "older_than_their_documents": 0,
-  "input_tokens_millions": 128.8,
+  "input_tokens_millions": 128.9,
   "output_tokens_millions": 15.9
  },
  "N10": {
@@ -146,11 +146,11 @@
   "ok": true
  },
  "tally": {
-  "kept_new": 7764,
+  "kept_new": 7769,
   "kept_orders": 3059,
-  "kept_partnerships": 4046,
-  "kept_industry": 5906,
-  "exact": 30922,
+  "kept_partnerships": 4050,
+  "kept_industry": 5910,
+  "exact": 30942,
   "elsewhere": 2,
   "close": 26,
   "missing": 142,

@@ -191,7 +191,7 @@ From the documents:
 - *call of 6 Nov 2026* — “Also, we continue to gain market share from the unorganized players.”
 - *call of 19 Feb 2026* — “these players, we also heard that they're starting up with advance and basic radiology. But I think that they're at a very initial stage where they're doing a pilot in their home geographies.”
 
-**Across the industry** (Healthcare Service Provider): of the 6 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Healthcare Service Provider): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

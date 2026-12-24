@@ -84716,6 +84716,116 @@ GATEWAY,Mar 2023,Profit Growth %,Net Profit,10.0
 GATEWAY,Mar 2024,Profit Growth %,Net Profit,8.0
 GATEWAY,Mar 2025,Profit Growth %,Net Profit,0.0
 GATEWAY,Mar 2026,Profit Growth %,Net Profit,1.0
+GAUDIUMIVF,Mar 2022,Sales,,37.0
+GAUDIUMIVF,Mar 2023,Sales,,44.0
+GAUDIUMIVF,Mar 2024,Sales,,48.0
+GAUDIUMIVF,Mar 2025,Sales,,71.0
+GAUDIUMIVF,Mar 2026,Sales,,104.0
+GAUDIUMIVF,Mar 2022,Expenses,,23.0
+GAUDIUMIVF,Mar 2023,Expenses,,24.0
+GAUDIUMIVF,Mar 2024,Expenses,,28.0
+GAUDIUMIVF,Mar 2025,Expenses,,42.0
+GAUDIUMIVF,Mar 2026,Expenses,,66.0
+GAUDIUMIVF,Mar 2022,Operating Profit,,14.0
+GAUDIUMIVF,Mar 2023,Operating Profit,,20.0
+GAUDIUMIVF,Mar 2024,Operating Profit,,19.0
+GAUDIUMIVF,Mar 2025,Operating Profit,,29.0
+GAUDIUMIVF,Mar 2026,Operating Profit,,38.0
+GAUDIUMIVF,Mar 2022,OPM %,,37.0
+GAUDIUMIVF,Mar 2023,OPM %,,46.0
+GAUDIUMIVF,Mar 2024,OPM %,,41.0
+GAUDIUMIVF,Mar 2025,OPM %,,41.0
+GAUDIUMIVF,Mar 2026,OPM %,,36.0
+GAUDIUMIVF,Mar 2022,Other Income,,0.0
+GAUDIUMIVF,Mar 2023,Other Income,,0.0
+GAUDIUMIVF,Mar 2024,Other Income,,0.0
+GAUDIUMIVF,Mar 2025,Other Income,,0.0
+GAUDIUMIVF,Mar 2026,Other Income,,0.0
+GAUDIUMIVF,Mar 2022,Interest,,1.0
+GAUDIUMIVF,Mar 2023,Interest,,0.0
+GAUDIUMIVF,Mar 2024,Interest,,1.0
+GAUDIUMIVF,Mar 2025,Interest,,2.0
+GAUDIUMIVF,Mar 2026,Interest,,4.0
+GAUDIUMIVF,Mar 2022,Depreciation,,1.0
+GAUDIUMIVF,Mar 2023,Depreciation,,1.0
+GAUDIUMIVF,Mar 2024,Depreciation,,2.0
+GAUDIUMIVF,Mar 2025,Depreciation,,2.0
+GAUDIUMIVF,Mar 2026,Depreciation,,3.0
+GAUDIUMIVF,Mar 2022,Profit before tax,,12.0
+GAUDIUMIVF,Mar 2023,Profit before tax,,18.0
+GAUDIUMIVF,Mar 2024,Profit before tax,,17.0
+GAUDIUMIVF,Mar 2025,Profit before tax,,25.0
+GAUDIUMIVF,Mar 2026,Profit before tax,,32.0
+GAUDIUMIVF,Mar 2022,Tax %,,26.0
+GAUDIUMIVF,Mar 2023,Tax %,,26.0
+GAUDIUMIVF,Mar 2024,Tax %,,38.0
+GAUDIUMIVF,Mar 2025,Tax %,,25.0
+GAUDIUMIVF,Mar 2026,Tax %,,24.0
+GAUDIUMIVF,Mar 2022,Net Profit,,9.0
+GAUDIUMIVF,Mar 2023,Net Profit,,14.0
+GAUDIUMIVF,Mar 2024,Net Profit,,10.0
+GAUDIUMIVF,Mar 2025,Net Profit,,19.0
+GAUDIUMIVF,Mar 2026,Net Profit,,24.0
+GAUDIUMIVF,Mar 2022,EPS in Rs,,1.44
+GAUDIUMIVF,Mar 2023,EPS in Rs,,2.2
+GAUDIUMIVF,Mar 2024,EPS in Rs,,1.68
+GAUDIUMIVF,Mar 2025,EPS in Rs,,3.12
+GAUDIUMIVF,Mar 2026,EPS in Rs,,3.36
+GAUDIUMIVF,Mar 2022,Dividend Payout %,,0.0
+GAUDIUMIVF,Mar 2023,Dividend Payout %,,0.0
+GAUDIUMIVF,Mar 2024,Dividend Payout %,,0.0
+GAUDIUMIVF,Mar 2025,Dividend Payout %,,0.0
+GAUDIUMIVF,Mar 2026,Dividend Payout %,,0.0
+GAUDIUMIVF,Mar 2022,Material Cost %,Expenses,11.75
+GAUDIUMIVF,Mar 2023,Material Cost %,Expenses,11.19
+GAUDIUMIVF,Mar 2024,Material Cost %,Expenses,9.5
+GAUDIUMIVF,Mar 2025,Material Cost %,Expenses,21.32
+GAUDIUMIVF,Mar 2026,Material Cost %,Expenses,32.21
+GAUDIUMIVF,Mar 2022,Employee Cost %,Expenses,13.55
+GAUDIUMIVF,Mar 2023,Employee Cost %,Expenses,12.86
+GAUDIUMIVF,Mar 2024,Employee Cost %,Expenses,13.26
+GAUDIUMIVF,Mar 2025,Employee Cost %,Expenses,10.85
+GAUDIUMIVF,Mar 2026,Employee Cost %,Expenses,7.89
+GAUDIUMIVF,Mar 2022,Other Expenses %,Expenses,37.65
+GAUDIUMIVF,Mar 2023,Other Expenses %,Expenses,30.24
+GAUDIUMIVF,Mar 2024,Other Expenses %,Expenses,36.65
+GAUDIUMIVF,Mar 2025,Other Expenses %,Expenses,26.99
+GAUDIUMIVF,Mar 2026,Other Expenses %,Expenses,23.44
+GAUDIUMIVF,Mar 2022,Other income normal,Other Income,0.0
+GAUDIUMIVF,Mar 2023,Other income normal,Other Income,0.02
+GAUDIUMIVF,Mar 2024,Other income normal,Other Income,0.26
+GAUDIUMIVF,Mar 2025,Other income normal,Other Income,0.23
+GAUDIUMIVF,Mar 2026,Other income normal,Other Income,0.5
+GAUDIUMIVF,Mar 2022,NPM %,Net Profit,24.18
+GAUDIUMIVF,Mar 2023,NPM %,Net Profit,30.56
+GAUDIUMIVF,Mar 2024,NPM %,Net Profit,21.55
+GAUDIUMIVF,Mar 2025,NPM %,Net Profit,27.11
+GAUDIUMIVF,Mar 2026,NPM %,Net Profit,23.4
+GAUDIUMIVF,Mar 2022,Exceptional items AT,Net Profit,0.0
+GAUDIUMIVF,Mar 2023,Exceptional items AT,Net Profit,0.0
+GAUDIUMIVF,Mar 2024,Exceptional items AT,Net Profit,0.0
+GAUDIUMIVF,Mar 2025,Exceptional items AT,Net Profit,0.0
+GAUDIUMIVF,Mar 2026,Exceptional items AT,Net Profit,0.04
+GAUDIUMIVF,Mar 2022,Profit excl Excep,Net Profit,8.83
+GAUDIUMIVF,Mar 2023,Profit excl Excep,Net Profit,13.52
+GAUDIUMIVF,Mar 2024,Profit excl Excep,Net Profit,10.32
+GAUDIUMIVF,Mar 2025,Profit excl Excep,Net Profit,19.17
+GAUDIUMIVF,Mar 2026,Profit excl Excep,Net Profit,24.42
+GAUDIUMIVF,Mar 2022,Profit for PE,Net Profit,8.83
+GAUDIUMIVF,Mar 2023,Profit for PE,Net Profit,13.52
+GAUDIUMIVF,Mar 2024,Profit for PE,Net Profit,10.32
+GAUDIUMIVF,Mar 2025,Profit for PE,Net Profit,19.17
+GAUDIUMIVF,Mar 2026,Profit for PE,Net Profit,24.42
+GAUDIUMIVF,Mar 2022,Profit for EPS,Net Profit,8.83
+GAUDIUMIVF,Mar 2023,Profit for EPS,Net Profit,13.52
+GAUDIUMIVF,Mar 2024,Profit for EPS,Net Profit,10.32
+GAUDIUMIVF,Mar 2025,Profit for EPS,Net Profit,19.17
+GAUDIUMIVF,Mar 2026,Profit for EPS,Net Profit,24.46
+GAUDIUMIVF,Mar 2022,Profit Growth %,Net Profit,
+GAUDIUMIVF,Mar 2023,Profit Growth %,Net Profit,53.11
+GAUDIUMIVF,Mar 2024,Profit Growth %,Net Profit,-23.67
+GAUDIUMIVF,Mar 2025,Profit Growth %,Net Profit,85.76
+GAUDIUMIVF,Mar 2026,Profit Growth %,Net Profit,27.39
 GENESYS,Mar 2015,Sales,,60.0
 GENESYS,Mar 2016,Sales,,47.0
 GENESYS,Mar 2017,Sales,,64.0

@@ -1,8 +1,8 @@
 # Chart patterns — NiftyTotalMarket and the 1,250 largest companies
 
-The Nifty Total Market's 752 members and 503 more of the 1,250 largest listed companies by market value that are not in the index (the *size list*, mostly ranks 751–1,250), judged by the same rules. The **Group** column says which is which: **NTM** for an index member, **Size** for the size list.
+The Nifty Total Market's 752 members and 504 more of the 1,250 largest listed companies by market value that are not in the index (the *size list*, mostly ranks 751–1,250), judged by the same rules. The **Group** column says which is which: **NTM** for an index member, **Size** for the size list.
 
-*As of 2026-12-15 · the last year (2025-12-15 → 2026-12-15) · 1255 companies · seven patterns of *Common chart patterns*, each judged by its own rules and the document's general rules, with the document's sections 9–12 (wide and loose structures, faulty patterns, relative strength, newer stocks) laid over every pattern · daily prices from NSE, volume NSE + BSE, from the exchanges' own files (2024-07-08 onward), adjusted for splits and bonuses · market: NSE's indices.*
+*As of 2026-12-15 · the last year (2025-12-15 → 2026-12-15) · 1256 companies · seven patterns of *Common chart patterns*, each judged by its own rules and the document's general rules, with the document's sections 9–12 (wide and loose structures, faulty patterns, relative strength, newer stocks) laid over every pattern · daily prices from NSE, volume NSE + BSE, from the exchanges' own files (2024-07-08 onward), adjusted for splits and bonuses · market: NSE's indices.*
 
 **A pattern qualifies** when every core rule passes: its own, the general rules, and the core rules of sections 9–11 (no wide and loose structure; 7–8 weeks of consolidation; no heavy selling; no three bottoms; the RS line not falling through the base and recovered for as long as it fell; the stock beating the market over the last six months).
 
@@ -27,19 +27,19 @@ Several of the patterns are defined by the market around them: a base on top of 
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Cup with handle | 1337 | 859 | 3 | **2** | 0 | 0 | 7 |
 | Saucer with handle | 132 | 132 | 0 | **0** | 0 | 0 | 2 |
-| Double bottom | 2126 | 1043 | 5 | **1** | 1 | 0 | 19 |
-| Flat base | 1534 | 1021 | 42 | **34** | 0 | 1 | 131 |
+| Double bottom | 2128 | 1044 | 5 | **1** | 1 | 0 | 19 |
+| Flat base | 1535 | 1022 | 42 | **34** | 0 | 1 | 132 |
 | High tight flag | 64 | 55 | 5 | **5** | 0 | 2 | 23 |
 | Base on top of base | 1810 | 876 | 82 | **56** | 2 | 2 | 188 |
 | Ascending base | 253 | 217 | 0 | **0** | 0 | 0 | 5 |
-| **All** | 7256 | 1234 | 137 | **98** | 3 | 5 | 375 |
+| **All** | 7259 | 1235 | 137 | **98** | 3 | 5 | 376 |
 
 **By group**
 
 | Group | Companies | Patterns found | Pass every core rule | Qualifying breakouts, last month | Qualifying, forming now | Fail exactly one core rule |
 |---|---:|---:|---:|---:|---:|---:|
 | Nifty Total Market members | 752 | 4608 | **73** | 2 | 4 | 257 |
-| Size list (not in the index) | 503 | 2648 | **25** | 1 | 1 | 118 |
+| Size list (not in the index) | 504 | 2651 | **25** | 1 | 1 | 119 |
 
 ## 1. Breakouts in the last month — every core rule passes
 
@@ -211,7 +211,7 @@ A pattern that is forming or broke out in the year and fails exactly one core ru
 | [SGFIN](companies/SGFIN.md) — SG FINSERVE LIMITED | Size | Breakout on 2026-03-24 over the pivot ₹412.00 on volume +248.6% vs normal; last close ₹625.45,  | Its horizontal length is similar to a cup's: 3–6 months. | 1.3 months, 2026-02-12 to 2026-03-24 |
 | [CREDITACC](companies/CREDITACC.md) — CreditAccess Grameen Ltd. | NTM | Breakout on 2026-01-22 over the pivot ₹1,442.00 on volume +1576.0% vs normal; last close ₹986.0 | A downturn more than 2.5 times the market's decline is too wide and loose. | 12.3% against the Nifty 500's 1.8% over the same weeks: 6.7x |
 
-**Flat base** (131)
+**Flat base** (132)
 
 | Company | Group | Stage | The rule it fails | Measured |
 |---|---|---|---|---|
@@ -240,7 +240,7 @@ A pattern that is forming or broke out in the year and fails exactly one core ru
 | [DIVISLAB](companies/DIVISLAB.md) — Divi's Laboratories Ltd. | NTM | Breakout on 2026-10-30 over the pivot ₹9,740.00 on volume +90.6% vs normal; last close ₹12,920. | It moves sideways for at least 5 or 6 weeks. | 24 sessions (4.8 weeks) from 2026-09-24 |
 | [ACUTAAS](companies/ACUTAAS.md) — Acutaas Chemicals Ltd. | NTM | Breakout on 2026-10-27 over the pivot ₹3,740.00 on volume +1254.2% vs normal; last close ₹4,189 | It does not correct more than 10% or 15%. | 19.1% from the base's high ₹3,740.00 to its low ₹3,025.00 (2026-08-03) |
 | [KRISHANA](companies/KRISHANA.md) — KRISHANA PHOSCHEM LIMITED | Size | Breakout on 2026-10-14 over the pivot ₹206.39 on volume +205.9% vs normal; last close ₹244.65,  | It does not correct more than 10% or 15%. | 17.0% from the base's high ₹206.39 to its low ₹171.21 (2026-09-16) |
-| … and 106 more | | | | |
+| … and 107 more | | | | |
 
 **High tight flag** (23)
 
@@ -363,22 +363,22 @@ For each pattern found in the year (forming or broken out), how many fail each c
 | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | 4 |
 | A saucer stretches over a longer period of time than a cup (3–6 months). | 1 |
 
-**Double bottom** — 2126 found
+**Double bottom** — 2128 found
 
 | Core rule | Fails |
 |---|---:|
-| A downturn more than 2.5 times the market's decline is too wide and loose. | 1662 |
-| Its horizontal length is similar to a cup's: 3–6 months. | 1574 |
-| There should be a clear and definite price uptrend before the base begins. | 1325 |
-| The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does no | 1300 |
-| Buy stocks performing better than the general market just as they begin to emerge from sound bases. | 1092 |
-| The second bottom matches the first or slightly undercuts it; one that does not may be a faulty pattern. | 986 |
-| A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | 799 |
+| A downturn more than 2.5 times the market's decline is too wide and loose. | 1664 |
+| Its horizontal length is similar to a cup's: 3–6 months. | 1576 |
+| There should be a clear and definite price uptrend before the base begins. | 1326 |
+| The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does no | 1301 |
+| Buy stocks performing better than the general market just as they begin to emerge from sound bases. | 1093 |
+| The second bottom matches the first or slightly undercuts it; one that does not may be a faulty pattern. | 987 |
+| A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | 800 |
 | Look for at least a 30% increase in the prior uptrend. | 592 |
 | The handle forms in the upper half of the base (handles in the bottom half are weak). | 546 |
 | Volume should be at least 40–50% above normal on the breakout (the cup's rule; the same rules apply to a W's h | 506 |
 | The handle forms above the 10-week moving average (below it is weak). | 478 |
-| The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks | 378 |
+| The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks | 379 |
 | The depth of a double bottom is similar to a cup's: 12–15% to upwards of 33%; 50% cuts don't work. | 369 |
 | Upward wedging of the handle is error prone (§10: a cup with a wedging handle is a faulty pattern). | 154 |
 | The price drop in a handle should be contained within 10–12%, unless the base is very big. | 149 |
@@ -389,14 +389,14 @@ For each pattern found in the year (forming or broken out), how many fail each c
 | Three bottoms is a red flag, not a good pattern. | 57 |
 | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to | 30 |
 
-**Flat base** — 1534 found
+**Flat base** — 1535 found
 
 | Core rule | Fails |
 |---|---:|
 | There should be a clear and definite price uptrend before the base begins. | 1152 |
 | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does no | 1014 |
 | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | 830 |
-| It does not correct more than 10% or 15%. | 770 |
+| It does not correct more than 10% or 15%. | 771 |
 | It moves sideways for at least 5 or 6 weeks. | 714 |
 | Look for at least a 30% increase in the prior uptrend. | 582 |
 | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks | 481 |
@@ -516,7 +516,7 @@ Of the 137 patterns that pass their own rules and the general rules, **98 pass s
 
 ## 7. Newer stocks (§12)
 
-"Excellent opportunities in the unfamiliar, newer stocks": the document asks to track every new issue of the last 10–15 years (young growth stocks have their fastest earnings 5–10 years in), and to watch newcomers that fell to new lows in a bear market when they bounce back. By NSE's listing dates, **659 of the 1255 companies listed within the last 15 years** (186 of them 5–10 years ago).
+"Excellent opportunities in the unfamiliar, newer stocks": the document asks to track every new issue of the last 10–15 years (young growth stocks have their fastest earnings 5–10 years in), and to watch newcomers that fell to new lows in a bear market when they bounce back. By NSE's listing dates, **659 of the 1256 companies listed within the last 15 years** (186 of them 5–10 years ago).
 
 **Newer stocks with a qualifying pattern — forming now or broken out in the last month**
 
@@ -656,9 +656,9 @@ Each company's volume over the last 3 weeks (the week in progress included) agai
 | Volume, last 3 weeks | Price up over 2% | Price within 2% | Price down over 2% | All |
 |---|---:|---:|---:|---:|
 | Heavier | 161 | 54 | 79 | 294 |
-| About the same | 152 | 93 | 135 | 380 |
+| About the same | 152 | 93 | 136 | 381 |
 | Lighter | 116 | 177 | 288 | 581 |
-| **All** | 429 | 324 | 502 | 1255 |
+| **All** | 429 | 324 | 503 | 1256 |
 
 **Patterns forming now that pass every core rule or all but one** (20) — the nearest to their pivot first. Volume drying up in a base is what the document looks for; heavier volume with the price falling is selling.
 
@@ -1241,6 +1241,7 @@ Every rule, with exactly how it is measured and which numbers are the skill's ow
 | [GANESHHOU](companies/GANESHHOU.md) — GANESH HOUSING LIMITED | Size | beyond the Microcap 250 | 2007 | Saucer with handle | Breakout on 2026-07-03 over the pivot ₹799.00 on volume +93.4% vs normal; last close ₹599.75, -24.9% from the pivot — since fallen below the | 0.99x (0.67 → 0.79 → 2.26) |
 | [GARFIBRES](companies/GARFIBRES.md) — GARWARE TECH FIBRES LTD | Size | Nifty Microcap 250 | 2007 | Double bottom | Right side of the W forming for 90 sessions; pivot ₹852.00 is 18.5% above the last close ₹718.75 | 1.34x (2.32 → 0.54 → 0.91) |
 | [GATEWAY](companies/GATEWAY.md) — GATEWAY DISTRIPARKS LTD | Size | beyond the Microcap 250 | 2022 · newer | Cup with handle | Breakout on 2025-12-23 over the pivot ₹63.49 on volume +28.9% vs normal; last close ₹54.92, -13.5% from the pivot — since fallen below the b | 2.22x (4.25 → 0.83 → 0.62) |
+| [GAUDIUMIVF](companies/GAUDIUMIVF.md) — Gaudium IVF and Women Health Limited | Size | Nifty 500 | — | Double bottom | Right side of the W forming for 33 sessions; pivot ₹106.55 is 13.1% above the last close ₹94.17 | 0.79x (1.10 → 0.68 → 0.29) |
 | [GENESYS](companies/GENESYS.md) — GENESYS INTL CORPN LTD | Size | beyond the Microcap 250 | 2003 | Base on top of base | Breakout on 2026-09-08 over the pivot ₹257.10 on volume +703.2% vs normal; last close ₹161.36, -37.2% from the pivot — since fallen below th | 0.65x (0.55 → 0.78 → 0.57) |
 | [GENUSPOWER](companies/GENUSPOWER.md) — GENUS POWER INFRASTRU LTD | Size | Nifty Microcap 250 | 2005 | Double bottom | Right side of the W forming for 74 sessions; pivot ₹299.00 is 23.1% above the last close ₹242.80 | 1.42x (0.66 → 2.53 → 0.54) |
 | [GEOJITFSL](companies/GEOJITFSL.md) — GEOJIT FINANCIAL SER L | Size | beyond the Microcap 250 | 2005 | Cup with handle | Breakout on 2026-08-13 over the pivot ₹79.80 on volume +122.3% vs normal; last close ₹78.23, -2.0% from the pivot | 0.49x (0.87 → 0.26 → 0.12) |
