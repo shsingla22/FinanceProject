@@ -75,8 +75,13 @@ def _all_pl() -> pd.DataFrame:
 
 
 def company_names() -> dict[str, str]:
-    return _cached("names", lambda: {r["nse_symbol"]: r["company_name"]
-                                     for _, r in pd.read_csv(CONST).iterrows()})
+    def load() -> dict[str, str]:
+        # companies added to the price store outside the index list first, then the index list over them
+        uni = INDIA / "PriceVolume" / "NiftyTotalMarket" / "_universe.csv"
+        out = {r["symbol"]: r["company"] for _, r in pd.read_csv(uni).iterrows()} if uni.exists() else {}
+        out.update({r["nse_symbol"]: r["company_name"] for _, r in pd.read_csv(CONST).iterrows()})
+        return out
+    return _cached("names", load)
 
 
 def company_prices(sym: str) -> dict[str, tuple[str, float]]:

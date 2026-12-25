@@ -353,6 +353,13 @@ def company_meta(sym: str) -> dict:
                         / "niftytotalmarket_constituents.csv")
     row = const[const.nse_symbol == sym]
     if not len(row):
+        # a company added to the price store outside the index list (PriceVolume/NiftyTotalMarket/_universe.csv)
+        uni = INDIA / "PriceVolume" / "NiftyTotalMarket" / "_universe.csv"
+        if uni.exists():
+            u = pd.read_csv(uni)
+            hit = u[u.symbol == sym]
+            if len(hit):
+                return {"name": str(hit.iloc[0].company), "industry": ""}
         return {"name": sym, "industry": ""}
     ind = row.iloc[0].industry if "industry" in row.columns else ""
     return {"name": str(row.iloc[0].company_name),
