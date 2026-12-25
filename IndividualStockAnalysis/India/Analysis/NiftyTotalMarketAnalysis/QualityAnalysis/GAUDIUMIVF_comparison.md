@@ -4,12 +4,12 @@
 
 ## Step 1 — The overall rating: HELD STEADY in the last year ➡️
 
-Long-term view: Strong (66/100). Last one year: Strong (68/100). The last year looks in line with the long-term picture (+2 points) — the company has held steady in the recent period.
+Long-term view: Decent (60/100). Last one year: Decent (62/100). The last year looks in line with the long-term picture (+2 points) — the company has held steady in the recent period.
 
 | Pillar | Long view | Last one year | Change |
 |---|---|---|---|
-| Business quality | 60 | 62 | +2 |
-| Multibagger fit | 55 | 52 | -3 |
+| Business quality | 55 | 57 | +2 |
+| Multibagger fit | 40 | 37 | -3 |
 | Risk safety | 84 | 88 | +4 |
 | Relative to the index | 81 | 88 | +7 |
 
@@ -17,10 +17,10 @@ Long-term view: Strong (66/100). Last one year: Strong (68/100). The last year l
 
 **How each side built its number:**
 
-- **Business quality, long view:** The 34-check quality framework scored the business +0.40 on its −2 (poor) to +2 (excellent) scale, with 88% of checks backed by evidence; mapped onto 0–100 that is 60 points.
-- **Business quality, last one year:** The 34-check quality framework scored the business +0.48 on its −2 (poor) to +2 (excellent) scale, with 88% of checks backed by evidence; mapped onto 0–100 that is 62 points.
-- **Multibagger fit, long view:** the foundation test (steady cash + high returns on capital + growth) passed in full (+25); 3 likely (+24); 2 numbers-only hints (+6) → 55 of 100.
-- **Multibagger fit, last one year:** the foundation test (steady cash + high returns on capital + growth) passed in full (+25); 3 likely (+24); 1 numbers-only hint (+3) → 52 of 100.
+- **Business quality, long view:** The 34-check quality framework scored the business +0.19 on its −2 (poor) to +2 (excellent) scale, with 91% of checks backed by evidence; mapped onto 0–100 that is 55 points.
+- **Business quality, last one year:** The 34-check quality framework scored the business +0.27 on its −2 (poor) to +2 (excellent) scale, with 91% of checks backed by evidence; mapped onto 0–100 that is 57 points.
+- **Multibagger fit, long view:** the foundation test partly passed (+10); 3 likely (+24); 2 numbers-only hints (+6) → 40 of 100.
+- **Multibagger fit, last one year:** the foundation test partly passed (+10); 3 likely (+24); 1 numbers-only hint (+3) → 37 of 100.
 - **Risk safety, long view:** started from a clean 100; 4 worth watching (−16) → 84 of 100.
 - **Risk safety, last one year:** started from a clean 100; 3 worth watching (−12) → 88 of 100.
 - **Relative to the index, long view:** Across 4 of 12 measure-and-window pairs the stored data could answer, the company scored +1.25 on the −2 (lagged badly) to +2 (gained strongly) scale against the Nifty 50; mapped onto 0–100 that is 81 points.
@@ -34,17 +34,19 @@ Long-term view: Strong (66/100). Last one year: Strong (68/100). The last year l
 |---|---|---|---|---|
 | Sales (₹ crore) | 61 *(avg of 5 years)* | 71 | 104 | ▲ 46% vs the year before |
 | Operating margin (%) | 40 *(avg of 5 years)* | 41 | 36 | ▼ 5.0 points vs the year before |
+| Return on capital employed (%) | 50 *(avg of 4 years)* | 49 | 30 | ▼ 19.0 points vs the year before |
+| Cash conversion cycle (days; negative = customers pay first) | 65 *(avg of 5 years)* | 1 | 92 | ▲ 91 days vs the year before |
 
 ## Step 2 — Where it improved and where it regressed
 
 ### Bucket 1 — Business quality (34-check framework)
 
-Of the 34 quality checks, 26 could be genuinely re-tested on both views: 5 improved, 1 regressed, 20 unchanged. 4 checks carry the long view's verdict forward unchanged (the window could not re-test them).
+Of the 34 quality checks, 27 could be genuinely re-tested on both views: 5 improved, 1 regressed, 21 unchanged. 4 checks carry the long view's verdict forward unchanged (the window could not re-test them).
 
 | Area | Long view | Last one year | Change |
 |---|---|---|---|
-| Capital Allocation | Neutral (+0.33) | Neutral (+0.33) | +0.00 |
-| Return on Capital | Good (+1.00) | Good (+1.00) | +0.00 |
+| Capital Allocation | Neutral (+0.00) | Neutral (+0.00) | +0.00 |
+| Return on Capital | Neutral (+0.00) | Neutral (+0.00) | +0.00 |
 | Growth | Neutral (+0.50) | Neutral (+0.50) | +0.00 |
 | Management | Neutral (+0.00) | Neutral (+0.33) | +0.33 |
 | Industry Structure | Neutral (+0.00) | Neutral (-0.17) | -0.17 |
@@ -53,25 +55,25 @@ Of the 34 quality checks, 26 could be genuinely re-tested on both views: 5 impro
 
 **Checks that improved:**
 
-- **Intangible benefits** (Customer Benefits): Good → Excellent. Now: After direct input costs, the company keeps ₹68 of every ₹100 of sales — pricing power customers are happy to pay for. And from the calls: Reputation brings strong core margins (Q2 EBITDA 36%, against 43% a year earlier) and revenue per patient is rising, though the draw is clinical trust more than image. | The long view had said: After direct input costs, the company keeps ₹68 of every ₹100 of sales — pricing power customers are happy to pay for. And from the calls: EBITDA margins are high (36–43% in Q2), but management says pricing hasn't moved much and growth comes from volume. Demand rests on clinical results more than on image or taste.
+- **Candor** (Management): Weak → Neutral. Now: Management explains the margin pressure clearly, but it agrees loosely to analysts' growth numbers (40% asked, then 30%, then 25%), leans on 'adjusted' EBITDA, and gives muddled answers on utilisation. | The long view had said: In Q1 the margin hit was put down to a 'one-time' marketing push and an 'adjusted' 27.6% margin was presented, yet marketing rose again in Q2. Guidance moved between about 30%, ₹130cr and '25% fair', while H1 grew only 14.7%. The unit economics were also inconsistent (payback of 1.5 years on hubs earning less than their capex each year). Receivables were explained openly, which is a plus.
 - **Share donators** (Industry Structure): Good → Excellent. Now: Many small unorganised 'mushroom' centres are expected to fail under the ART Act, which leaves share to be taken. | The long view had said: Many small centres that can't meet the regulations are natural share donors as the ART Act comes in, though how fast depends on uneven enforcement across states.
 - **People matter (talent development)** (Management): Neutral → Good. Now: The SOP-driven model deliberately avoids depending on star doctors, and a dedicated Head of National Expansion has been hired; there is no evidence about a leadership succession pipeline. | The long view had said: The no-star-doctor SOP model and one month of pre-launch training for doctors and embryologists point to systematic replication. But the head of national expansion was hired from outside, a family member sits as director, and there's no evidence of an internal leadership pipeline.
 - **Assurance benefits** (Customer Benefits): Good → Excellent. Now: Patients are buying certainty of outcome: 62% first-attempt and 85% cumulative pregnancy rates, and an ethical, clinician-led positioning. | The long view had said: Patients pay for certainty of outcome: 62% first-attempt and 85% cumulative pregnancy rates are claimed. An insurer backing three-cycle packages and the refusal to discount support this, though the success rates are self-reported.
-- **Candor** (Management): Weak → Neutral. Now: Management explains the margin pressure clearly, but it agrees loosely to analysts' growth numbers (40% asked, then 30%, then 25%), leans on 'adjusted' EBITDA, and gives muddled answers on utilisation. | The long view had said: In Q1 the margin hit was put down to a 'one-time' marketing push and an 'adjusted' 27.6% margin was presented, yet marketing rose again in Q2. Guidance moved between about 30%, ₹130cr and '25% fair', while H1 grew only 14.7%. The unit economics were also inconsistent (payback of 1.5 years on hubs earning less than their capex each year). Receivables were explained openly, which is a plus.
+- **Intangible benefits** (Customer Benefits): Good → Excellent. Now: After direct input costs, the company keeps ₹68 of every ₹100 of sales — pricing power customers are happy to pay for. And from the calls: Reputation brings strong core margins (Q2 EBITDA 36%, against 43% a year earlier) and revenue per patient is rising, though the draw is clinical trust more than image. | The long view had said: After direct input costs, the company keeps ₹68 of every ₹100 of sales — pricing power customers are happy to pay for. And from the calls: EBITDA margins are high (36–43% in Q2), but management says pricing hasn't moved much and growth comes from volume. Demand rests on clinical results more than on image or taste.
 
 **Checks that regressed:**
 
 - **Partial monopoly / broken competition / switching costs** (Industry Structure): Good → Weak. Now: IVF treatment is episodic and the market is crowded with local centres, so there is little regional lock-in or switching cost. | The long view had said: Frozen embryos stay with the clinic and the ART law limits moving them. That creates patient lock-in through the transfer stage and protects collection of deferred payments.
 
-*Unchanged: Halo effect (caution); Research and development; Profit margin; Pricing, Mix and Volume; Mini-monopolies; Structural end-market growth; Technology advantage; Oligopoly (vs duopoly); Security by obscurity; Capex for growth (not maintenance); Convenience benefits; Disciplined stewards; Asset turn; Return on capital (headline); Distribution advantage; Gain in market share; Customer types (retail vs corporate); Geographical expansion; Barriers to entry and rationality; Advertisement and promotion.*
+*Unchanged: Structural end-market growth; Mini-monopolies; Geographical expansion; Asset turn; Capex for growth (not maintenance); Oligopoly (vs duopoly); Technology advantage; Convenience benefits; Security by obscurity; Advertisement and promotion; Profit margin; Barriers to entry and rationality; Disciplined stewards; Return on capital (headline); Gain in market share; Research and development; Pricing, Mix and Volume; Distribution advantage; Halo effect (caution); Customer types (retail vs corporate); Cost of working capital.*
 
-*Carried forward from the long view unchanged (the window could not re-test these — identical by construction): Persistence of growth (Neutral); Independent, long-term and tenacious (Good); Cyclical market growth (Neutral); Out of limelight (Neutral).*
+*Carried forward from the long view unchanged (the window could not re-test these — identical by construction): Independent, long-term and tenacious (Good); Out of limelight (Neutral); Cyclical market growth (Neutral); Persistence of growth (Neutral).*
 
 ### Bucket 2 — Multibagger patterns (11 patterns)
 
 The long view matches 5 of the 11 winning patterns; the one-year view matches 4. Genuinely re-tested pattern verdicts: 0 strengthened, 1 weakened, 8 unchanged; 2 carried forward unchanged from the long view.
 
-*Foundation test: PASS on the long view, PASS on the one-year view.*
+*Foundation test: PARTIAL on the long view, PARTIAL on the one-year view.*
 
 **That weakened:**
 
