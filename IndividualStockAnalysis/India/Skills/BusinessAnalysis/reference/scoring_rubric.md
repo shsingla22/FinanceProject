@@ -25,7 +25,7 @@ auto-mapped. Illustrative thresholds (tune per mandate):
 
 | Signal | direction | strong (+2) | good (+1) | bad (−1) | weak (−2) |
 |---|---|---|---|---|---|
-| ROC.headline (CROCI proxy) | maximize | ≥ 0.25 | ≥ 0.15 | ≤ 0.08 | ≤ 0.04 |
+| ROC.headline (CROCI proxy: the median of the last 3 years, leaving out IPO and fund-raise years) | maximize | ≥ 0.25 | ≥ 0.15 | ≤ 0.08 | ≤ 0.04 |
 | ROC.asset_turn | maximize | ≥ 1.5 | ≥ 1.0 | ≤ 0.5 | ≤ 0.3 |
 | ROC.profit_margin (OPM level) | maximize | ≥ 25% | ≥ 15% | ≤ 8% | ≤ 3% |
 | ROC.profit_margin (OPM std, penalty) | minimize | ≤ 2 | ≤ 4 | ≥ 8 | ≥ 12 |

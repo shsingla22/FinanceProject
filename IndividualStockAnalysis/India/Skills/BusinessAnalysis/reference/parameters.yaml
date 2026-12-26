@@ -154,8 +154,14 @@ parameters:
     data_sources: [profit_loss, balance_sheet, cash_flow]
     signal: "High and durable CROCI / return on capital, adjusted for goodwill."
     direction: maximize
+    measured_as: >
+      Cash from operations ÷ (equity + reserves + borrowings) each fiscal year; the rating takes the MEDIAN of the last
+      3 years, leaving out years when new money came into the business — the IPO year, new equity beyond the year's
+      profit of 25% or more of the capital a year earlier, or new borrowing of 50% or more of it. New capital sits in
+      the base before it can earn and drags that year's return down, so those years are reported apart.
     examples: []
-    cautions: ["Adjust capital for accounting conventions (e.g. goodwill) before judging"]
+    cautions: ["Adjust capital for accounting conventions (e.g. goodwill) before judging",
+               "An IPO or large fund raise depresses the return of its year: judged apart, not in the median"]
 
   - id: ROC.asset_turn
     module: ROC

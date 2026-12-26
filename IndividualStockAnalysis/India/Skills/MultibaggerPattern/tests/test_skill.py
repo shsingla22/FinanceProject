@@ -244,3 +244,17 @@ def test_real_data_integration():
     rec = PE.analyse("NAUKRI", checks)
     assert rec["core_gate"]["of"] >= 2
     assert len(rec["verdicts"]) == 11
+
+
+def test_foundation_return_on_capital_is_the_median_of_three_years_without_new_money(monkeypatch):
+    years = ["Mar 2021", "Mar 2022", "Mar 2023", "Mar 2024", "Mar 2025", "Mar 2026"]
+    roce = [30.0, 40.0, 8.0, 25.0, 20.0, None]
+    g = {k: [] for k in ("sales", "opm", "gm", "op", "cfo", "capex", "wcd", "ccc", "advances", "total_assets")}
+    g.update({"roce": roce, "roce_years": list(zip(years, roce)),
+              "new_money": [{"year": "Mar 2023", "why": "the year of the IPO"}]})
+    monkeypatch.setattr(QE, "gather", lambda *a, **k: g)
+    c = QE.compute_checks("X")["core_return_on_capital"]
+    assert c["value"]["years"] == ["Mar 2022", "Mar 2024", "Mar 2025"] and c["value"]["median_roce"] == 25.0 and c["passed"]
+    assert c["value"]["left_out"] == ["Mar 2023"] and "FY2023 — the year of the IPO, 8%" in c["explanation"]
+    g["roce_years"] = list(zip(years[-2:], [20.0, 30.0]))
+    assert QE.compute_checks("X")["core_return_on_capital"]["passed"] is None        # fewer than 3 years: not judged

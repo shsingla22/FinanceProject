@@ -62,6 +62,36 @@ def tmap(key, value):
     return S.quant_to_score(value, t["dir"], t)
 
 
+def _fy(y: str) -> str:
+    """'Mar 2025' -> 'FY2025'."""
+    return "FY" + str(y).split()[-1]
+
+
+def roc_words(v: dict, val) -> str:
+    """The cash return on capital in words: the median of the years used, each year's figure, and the years of new money
+    (an IPO, a large fund raise) left out and given apart — new capital sits in the base before it can earn."""
+    if val is None:
+        return "Not enough data to work out the cash return on capital."
+    d = v["value"] if isinstance(v.get("value"), dict) else {}
+    rows = {r["year"]: r for r in (v.get("evidence") or {}).get("series", [])}
+    used = d.get("years_used") or []
+    kind = "operating cash" if d.get("croci_proxy") is not None else "operating profit"
+    key = "croci" if d.get("croci_proxy") is not None else "roce"
+    each = ", ".join(f"{_fy(y)} {rows[y][key]:.0%}" for y in used if y in rows and rows[y].get(key) is not None)
+    names = [_fy(y) for y in used]
+    span = (("the median of " + ", ".join(names[:-1]) + " and " + names[-1]) if len(names) > 1 else f"{names[0]} alone") if names else "the years on file"
+    text = (f"For every ₹100 of capital in the business (shareholders' funds + borrowings), it generated ₹{val * 100:.0f} of "
+            f"{kind} a year — a {val:.0%} cash return on capital, {span}" + (f" ({each})" if each else "") + ".")
+    if len(used) < 3:
+        text += f" Only {len(used)} year{'s' if len(used) != 1 else ''} could be used."
+    fr = d.get("fund_raise_years") or []
+    if fr:
+        text += " Left out, as years when new money came in before it could earn: " + "; ".join(
+            f"{_fy(x['year'])} — {x['why']}, return {x[key]:.0%}" if x.get(key) is not None else f"{_fy(x['year'])} — {x['why']}"
+            for x in fr) + "."
+    return text
+
+
 def score_params(sig: dict, fw) -> list:
     """Map the quant signals of one company to ParamScore objects for the
     quantitatively-scorable parameters. Every OTHER framework parameter is
@@ -81,12 +111,7 @@ def score_params(sig: dict, fw) -> list:
     if v["data_available"] and isinstance(v["value"], dict):
         val = v["value"].get("croci_proxy") or v["value"].get("roce_proxy")
     sc = tmap("croci", val)
-    add("ROC.headline", "ROC", "quantitative", sc,
-        (f"For every ₹100 of capital in the business (shareholders' funds + "
-         f"borrowings), it generated ₹{val*100:.0f} of operating cash this "
-         f"year — a {val:.0%} cash return on capital."
-         if val is not None else
-         "Not enough data to work out the cash return on capital."),
+    add("ROC.headline", "ROC", "quantitative", sc, roc_words(v, val),
         v["evidence"] if v["data_available"] else {}, val is not None)
 
     # ROC.asset_turn

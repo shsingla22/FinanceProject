@@ -73,6 +73,52 @@ def _series(df, sym, item, value_col, item_col="line_item"):
     return out
 
 
+def _series_years(df, sym, item, value_col, item_col="line_item"):
+    """[(fiscal year, value)] oldest first, for the year labels _series drops."""
+    if df.empty:
+        return []
+    sub = df[(df["nse_symbol"] == sym) & (df[item_col] == item)]
+    sub = sub.sort_values("year", key=lambda s: s.map(_year_key))
+    return [(r["year"], None if (r[value_col] is None or (isinstance(r[value_col], float) and math.isnan(r[value_col])))
+             else float(r[value_col])) for _, r in sub.iterrows()]
+
+
+_BA = None
+
+
+def _business_analysis():
+    """BusinessAnalysis's quant engine, loaded under its own name (its return-on-capital rule decides the years of new
+    money, so both skills leave out the same years)."""
+    global _BA
+    if _BA is None:
+        import importlib.util
+        path = Path(__file__).resolve().parents[2] / "BusinessAnalysis" / "scripts" / "quant_signals.py"
+        spec = importlib.util.spec_from_file_location("_ba_quant_signals", path)
+        _BA = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(_BA)
+    return _BA
+
+
+def new_money_years(sym: str, f: dict, base: Path, universe: str) -> list[dict]:
+    """The years when new money came into the business (the IPO year, a large equity raise or new borrowing), by
+    BusinessAnalysis's rule, from the same frames."""
+    def piv(df, col, item_col="line_item"):
+        if df.empty:
+            return pd.DataFrame()
+        sub = df[df["nse_symbol"] == sym]
+        return sub.pivot_table(index="year", columns=item_col, values=col, aggfunc="first") if not sub.empty else pd.DataFrame()
+    try:
+        ba = _business_analysis()
+        roc = ba.return_on_capital(piv(f["pl"], "value"), piv(f["bs"], "value_rs_cr"), piv(f["cf"], "value_rs_cr"),
+                                   ba.listed_on(base, universe, sym))
+        return roc["fund_raise_years"]
+    except Exception:
+        return []
+
+
+ROC_YEARS = 3              # the median of the last 3 years with a reported return on capital, years of new money left out
+
+
 def _clean(xs):
     return [x for x in xs if x is not None]
 
@@ -109,6 +155,8 @@ def gather(sym: str, base: Path = INDIA, universe: str = UNIVERSE) -> dict:
         "wcd": _series(f["wc"], sym, "Working Capital Days", "value", "metric"),
         "ccc": _series(f["wc"], sym, "Cash Conversion Cycle", "value", "metric"),
         "roce": _series(f["wc"], sym, "ROCE %", "value", "metric"),
+        "roce_years": _series_years(f["wc"], sym, "ROCE %", "value", "metric"),
+        "new_money": new_money_years(sym, f, base, universe),
         "advances": _series(f["bs"], sym, "Advance from Customers", "value_rs_cr"),
         "total_assets": _series(f["bs"], sym, "Total Assets", "value_rs_cr"),
     }
@@ -143,15 +191,25 @@ def compute_checks(sym: str, base: Path = INDIA, universe: str = UNIVERSE) -> di
         out["core_cash_generation"] = _check(None, None,
                                              "Not enough cash-flow history to judge.")
 
-    roce = _clean(g["roce"])
-    if len(roce) >= 4:
-        med = sorted(roce)[len(roce) // 2]
-        out["core_return_on_capital"] = _check(
-            med >= 15, {"median_roce": med},
-            f"Median return on capital employed of {med:.0f}% across "
-            f"{len(roce)} years" + (" — comfortably above the 15% quality bar."
-                                    if med >= 15 else
-                                    " — below the 15% quality bar."))
+    # the median of the last ROC_YEARS years, leaving out years of new money (an IPO, a large fund raise): the new capital
+    # sits in the base before it can earn, which drags that year's return down — those years are said apart
+    skip = {x["year"]: x["why"] for x in g.get("new_money") or []}
+    have = [(y, v) for y, v in g.get("roce_years") or [] if v is not None]
+    kept = [(y, v) for y, v in have if y not in skip][-ROC_YEARS:]
+    left = [(y, v) for y, v in have if y in skip]
+    # the pattern checks below weigh return on capital by the same years, when there are enough of them
+    roce = [v for _, v in kept] if len(kept) >= ROC_YEARS else _clean(g["roce"])
+    if len(kept) >= ROC_YEARS:
+        vals = sorted(v for _, v in kept)
+        med = vals[len(vals) // 2]
+        fy = lambda y: "FY" + str(y).split()[-1]                         # noqa: E731
+        expl = (f"Median return on capital employed of {med:.0f}% over {', '.join(fy(y) for y, _ in kept[:-1])} and {fy(kept[-1][0])} ("
+                + ", ".join(f"{fy(y)} {v:.0f}%" for y, v in kept) + ")"
+                + (" — comfortably above the 15% quality bar." if med >= 15 else " — below the 15% quality bar."))
+        if left:
+            expl += " Left out, as years when new money came in: " + "; ".join(f"{fy(y)} — {skip[y]}, {v:.0f}%" for y, v in left) + "."
+        out["core_return_on_capital"] = _check(med >= 15, {"median_roce": med, "years": [y for y, _ in kept],
+                                                           "left_out": [y for y, _ in left]}, expl)
     else:
         out["core_return_on_capital"] = _check(None, None,
                                                "Not enough return-on-capital history.")

@@ -104,6 +104,85 @@ def _std(xs):
     return (sum((x - mu) ** 2 for x in xs) / (len(xs) - 1)) ** 0.5
 
 
+# ----------------------------------------------------------------- return on capital
+ROC_YEARS = 3              # the median of the last 3 fiscal years …
+ROC_LOOKBACK = 6           # … looked for among the last 6 (so years of new money can be passed over)
+NEW_MONEY_SHARE = 0.25     # a year of new money: new equity (beyond the year's profit) of 25% or more of the capital a
+NEW_DEBT_SHARE = 0.50      # year earlier, or new borrowing of 50% or more of it, or the year of the IPO
+
+
+def _median(xs):
+    xs = sorted(x for x in xs if x is not None)
+    if not xs:
+        return None
+    n = len(xs)
+    return xs[n // 2] if n % 2 else (xs[n // 2 - 1] + xs[n // 2]) / 2
+
+
+def listed_on(base: Path, universe: str, sym: str) -> str | None:
+    """The company's NSE listing date from the price store's list (PriceVolume/{universe}/_listings.csv), if any."""
+    p = base / "PriceVolume" / universe / "_listings.csv"
+    if not p.exists():
+        return None
+    try:
+        df = pd.read_csv(p, dtype=str)
+    except Exception:
+        return None
+    hit = df[df["symbol"] == sym] if "symbol" in df.columns else df.iloc[0:0]
+    return str(hit.iloc[0]["listed"]) if len(hit) and isinstance(hit.iloc[0].get("listed"), str) else None
+
+
+def _fiscal_year_of(day: str) -> str | None:
+    """'2026-02-27' -> 'Mar 2026' (an Indian fiscal year runs April to March)."""
+    try:
+        y, m = int(day[:4]), int(day[5:7])
+    except (TypeError, ValueError):
+        return None
+    return f"Mar {y + 1 if m >= 4 else y}"
+
+
+def return_on_capital(plp: pd.DataFrame, bsp: pd.DataFrame, cfp: pd.DataFrame, listed: str | None = None) -> dict:
+    """Cash return on capital (CFO ÷ equity + reserves + borrowings at the year's end) and the operating-profit return
+    on the same capital, year by year over the fiscal years the cash-flow statement has (the profit-and-loss years when
+    it has none). A year of new money — the IPO year, new equity beyond the year's profit of NEW_MONEY_SHARE of the
+    capital a year earlier or more, or new borrowing of NEW_DEBT_SHARE of it or more — is left out of the median and
+    listed apart. The median is of the last ROC_YEARS years left (fewer when fewer are on file)."""
+    years = _ordered_years(cfp) if not cfp.empty else _ordered_years(plp)
+    years = [y for y in years if str(y).startswith("Mar ")][-ROC_LOOKBACK:]
+    ipo_year = _fiscal_year_of(listed) if listed else None
+    series, prev = [], None
+    for y in years:
+        e, r, b = (_num(bsp, y, k) for k in ("Equity Capital", "Reserves", "Borrowings"))
+        cap = e + r + b if None not in (e, r, b) and (e + r + b) > 0 else None
+        cfo = _num(cfp, y, "Cash from Operating Activity")
+        op = _num(plp, y, "Operating Profit")
+        row = {"year": y, "capital": cap, "cfo": cfo, "operating_profit": op,
+               "croci": cfo / cap if cap and cfo is not None else None, "roce": op / cap if cap and op is not None else None,
+               "new_money": None, "why": None}
+        if prev is not None and prev["capital"] and cap:
+            eq_now, eq_then = (e or 0) + (r or 0), (prev["_equity"] or 0)
+            profit = _num(plp, y, "Net Profit") or 0.0
+            equity = max(0.0, eq_now - eq_then - profit)
+            debt = max(0.0, (b or 0) - (prev["_borrowings"] or 0))
+            row["new_money"] = equity + debt
+            if equity >= NEW_MONEY_SHARE * prev["capital"]:
+                row["why"] = f"₹{equity:.0f} cr of new equity, {equity / prev['capital']:.0%} of the capital a year earlier"
+            elif debt >= NEW_DEBT_SHARE * prev["capital"]:
+                row["why"] = f"₹{debt:.0f} cr of new borrowing, {debt / prev['capital']:.0%} of the capital a year earlier"
+        if ipo_year and y == ipo_year:
+            row["why"] = "the year of the IPO" + (f" (₹{row['new_money']:.0f} cr of new money)" if row["new_money"] else "")
+        row["_equity"], row["_borrowings"] = ((e or 0) + (r or 0)) if None not in (e, r) else None, b
+        series.append(row)
+        prev = row
+    clean = [r for r in series if not r["why"]]
+    used = clean[-ROC_YEARS:]
+    out_series = [{k: v for k, v in r.items() if not k.startswith("_")} for r in series]
+    return {"series": out_series, "years_used": [r["year"] for r in used],
+            "croci_median": _median([r["croci"] for r in used]), "roce_median": _median([r["roce"] for r in used]),
+            "croci_latest": series[-1]["croci"] if series else None,
+            "fund_raise_years": [{"year": r["year"], "croci": r["croci"], "roce": r["roce"], "why": r["why"]} for r in series if r["why"]]}
+
+
 # ----------------------------------------------------------------- engine
 def compute(sym: str, base: Path = INDIA_ROOT,
             universe: str = "NiftyTotalMarket") -> dict:
@@ -161,30 +240,20 @@ def compute(sym: str, base: Path = INDIA_ROOT,
         note="Sales / Total Assets; asset-light (high) preferred, needs a moat too")
 
     # ============================ ROC.headline (return on capital / CROCI proxy)
-    op_latest = _num(plp, latest_pl, "Operating Profit")
-    eq = _num(bsp, latest_bs, "Equity Capital")
-    res = _num(bsp, latest_bs, "Reserves")
-    bor = _num(bsp, latest_bs, "Borrowings")
-    cfo_years = _ordered_years(cfp)
-    cfo_latest = _num(cfp, cfo_years[-1], "Cash from Operating Activity") if cfo_years else None
-    cap_base = None
-    roce_proxy = None
-    croci_proxy = None
-    if None not in (eq, res, bor) and (eq + res + bor) > 0:
-        cap_base = eq + res + bor
-        if op_latest is not None:
-            roce_proxy = op_latest / cap_base
-        if cfo_latest is not None:
-            croci_proxy = cfo_latest / cap_base  # cash return on capital, pre-goodwill-adj
-    roce_pct_reported = _num(wcp, _ordered_years(wcp)[-1], "ROCE %") if not wcp.empty and _ordered_years(wcp) else None
+    # The median over the last ROC_YEARS fiscal years, leaving out the years when new money came into the business —
+    # the IPO year, a large fund raise or new borrowing (NEW_MONEY_SHARE of the capital a year earlier or more): the new
+    # capital sits in the base before it can earn, which drags that year's return down. Those years are reported apart.
+    roc = return_on_capital(plp, bsp, cfp, listed_on(base, universe, sym))
     sig("ROC.headline",
-        {"roce_proxy": roce_proxy, "croci_proxy": croci_proxy,
-         "roce_pct_reported": roce_pct_reported},
+        {"croci_proxy": roc["croci_median"], "roce_proxy": roc["roce_median"],
+         "croci_latest": roc["croci_latest"], "years_used": roc["years_used"],
+         "fund_raise_years": roc["fund_raise_years"], "roce_pct_reported":
+         _num(wcp, _ordered_years(wcp)[-1], "ROCE %") if not wcp.empty and _ordered_years(wcp) else None},
         "maximize",
-        {"operating_profit": op_latest, "cfo_latest": cfo_latest,
-         "capital_base": cap_base},
-        available=(roce_proxy is not None or croci_proxy is not None),
-        note="CROCI proxy = CFO / (Equity+Reserves+Borrowings); goodwill adj not applied (flag)")
+        {"series": roc["series"], "years_used": roc["years_used"], "fund_raise_years": roc["fund_raise_years"]},
+        available=(roc["croci_median"] is not None or roc["roce_median"] is not None),
+        note=(f"CROCI proxy = CFO / (Equity+Reserves+Borrowings), the median of up to {ROC_YEARS} years leaving out "
+              "years of new money; goodwill adj not applied (flag)"))
 
     # ============================ CAP.working_capital_cost
     if wcp.empty:

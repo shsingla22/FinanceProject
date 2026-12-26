@@ -24,6 +24,8 @@ core_principle:
     generation, sustainable high returns on capital, and attractive growth
     opportunities. A company failing this gate is unlikely to be a durable
     multibagger regardless of pattern fit.
+  # core_return_on_capital: the median return on capital employed of the last 3 years, leaving out years when new
+  # money came in (the IPO year, a large equity raise or new borrowing, by BusinessAnalysis's rule); 15% or more passes
   quant_checks: [core_cash_generation, core_return_on_capital, core_growth]
 
 patterns:
